@@ -322,7 +322,8 @@ html:lang(ar) body * { letter-spacing: 0 !important; }
 /* Fixed columns so the strips are all the same width and read as a comparison. */
 .pal-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:6px; }
 /* Each palette button shows the palette itself as a 12-stop strip above its name. */
-.pal-btn { display:flex; flex-direction:column; align-items:stretch; gap:5px; font-size:11px; padding:6px; border-radius: 10px; border:0.5px solid var(--bd2); background:var(--bg); color:var(--text2); cursor:pointer; font-family:var(--font); transition:all .12s; text-align:center; }
+.pal-btn > [data-t] { white-space: nowrap; min-width: 0; margin: 0 -4px; }
+.pal-btn { display:flex; flex-direction:column; align-items:stretch; gap:5px; font-size:11px; min-width:0; padding:6px; border-radius: 10px; border:0.5px solid var(--bd2); background:var(--bg); color:var(--text2); cursor:pointer; font-family:var(--font); transition:all .12s; text-align:center; }
 .pal-strip { display:block; height:14px; border-radius: 8px; }
 .pal-btn:hover { background:var(--bg3); }
 .pal-btn.active { background:var(--text); color:var(--bg); border-color:var(--text); font-weight:500; }
@@ -583,10 +584,12 @@ html:lang(ar) body * { letter-spacing: 0 !important; }
   .mode-strip-wrap { margin: 0 0 6px; }
   .mbtn { padding: 6px 2px; min-height: 44px; }
   /* Two rows of four (_fitModeStrip) when a language's mode names cannot fit seven across;
-     a name still too long for its box breaks, hyphenated where the language allows. */
-  .mode-strip.two { grid-template-columns: repeat(4, 1fr); }
-  .mode-strip.two .mb-mode { white-space: normal; text-align: center; overflow-wrap: anywhere;
-                             -webkit-hyphens: auto; hyphens: auto; line-height: 1.15; }
+     a name breaks only between words, and a word still too long for its box is drawn
+     smaller (Russian "миксолидийский" was hyphenated mid-word, 18 Dec). */
+  .mode-strip.two { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .mode-strip.two .mbtn { min-width: 0; }
+  .mode-strip.two .mb-mode { white-space: normal; text-align: center; overflow-wrap: normal;
+                             -webkit-hyphens: manual; hyphens: manual; line-height: 1.15; }
   .mbtn .mb-mood { display: none; }
   .mode-div { display: none; }
   /* Mood/relation tiles as an equal grid (was ragged-width wrapping chips). */
@@ -1626,7 +1629,7 @@ var RTL_LANGS = { he: 1, ar: 1 };
 // these are offered or taken from the device: a language with no file yet would change the
 // note names and nothing else, which reads as broken.
 /* I18N_READY:start */
-var I18N_READY = ["en"];
+var I18N_READY = ["en","ru","uk","ka","es","fr","de","it","pt-BR","tr","ja","he","ar"];
 /* I18N_READY:end */
 
 // ── Note names ──
@@ -2409,6 +2412,13 @@ function toggleSettings() {
 function _fitSettings() {
   var p = document.getElementById('settings-pop');
   if (!p || p.style.display === 'none') return;
+  // A palette name stays on one line and is drawn smaller if it must: Japanese
+  // スクリャービン broke mid-word with "ー" opening the second line (18 Dec).
+  [].forEach.call(p.querySelectorAll('.pal-btn > [data-t]'), function(e) {
+    e.style.fontSize = '';
+    var sw = e.scrollWidth, avail = e.clientWidth;
+    if (sw > avail + 0.5) e.style.fontSize = Math.max(8, 11 * avail / sw).toFixed(1) + 'px';
+  });
   p.classList.remove('wrap');
   var rows = p.querySelectorAll('.set-row');
   for (var i = 0; i < rows.length; i++) if (rows[i].scrollWidth > rows[i].clientWidth + 1) { p.classList.add('wrap'); return; }
@@ -3631,7 +3641,14 @@ function _fitModeStrip() {
   [].forEach.call(strip.querySelectorAll('.mb-mode'), function(e) {
     if (e.scrollWidth > (e.parentElement.clientWidth - 4) * 1.4) over = true;
   });
-  if (over) { strip.classList.add('two'); return; }
+  if (over) {
+    strip.classList.add('two');
+    [].forEach.call(strip.querySelectorAll('.mb-mode'), function(e) {
+      var avail = e.clientWidth, sw = e.scrollWidth;
+      if (sw > avail + 0.5) e.style.fontSize = Math.max(8, 10 * avail / sw).toFixed(1) + 'px';
+    });
+    return;
+  }
   // Seven across, but a name a little wider than its box (English Mixolydian at 375px: 53px
   // in 44) is drawn smaller until it fits, never under 8px, instead of running past the
   // button's edges. A hyphenated break was tried: without a hyphenation dictionary the

@@ -1,0 +1,3662 @@
+{
+  "meta.title": {
+    "text": "Keymood - Beşliler Çemberi",
+    "from": "ff5c49b98c"
+  },
+  "app.getProAria": {
+    "text": "Keymood Pro'yu al",
+    "from": "7b795cfcbe"
+  },
+  "app.getPro": {
+    "text": "Pro'yu al",
+    "from": "c3a96fb818"
+  },
+  "app.quizTip": {
+    "text": "Kulak eğitimi testi",
+    "from": "e9ebab2b71"
+  },
+  "app.quiz": {
+    "text": "Test",
+    "from": "25c86f6a92"
+  },
+  "app.shareTip": {
+    "text": "Bu tonun bağlantısını kopyala",
+    "from": "328c81a29c"
+  },
+  "app.share": {
+    "text": "Paylaş",
+    "from": "09ca55ca52"
+  },
+  "app.themeTip": {
+    "text": "Açık/koyu görünüm arasında geçiş yap",
+    "from": "4a6e11dc55"
+  },
+  "app.theme": {
+    "text": "Tema",
+    "from": "a797e30923"
+  },
+  "app.settings": {
+    "text": "Ayarlar",
+    "from": "c7f73bb54d"
+  },
+  "set.language": {
+    "text": "Dil",
+    "from": "89b86ab0e6"
+  },
+  "set.noteNames": {
+    "text": "Nota adları",
+    "from": "8c110f6b8a"
+  },
+  "set.chordSymbols": {
+    "text": "Akor sembolleri",
+    "from": "016784427f"
+  },
+  "set.notation": {
+    "text": "Gösterim",
+    "from": "9f3163ffda"
+  },
+  "set.notesTip": {
+    "text": "Standart nota adları",
+    "from": "3936b1d7b0"
+  },
+  "set.notes": {
+    "text": "Notalar",
+    "from": "70440046a3"
+  },
+  "set.camelotTip": {
+    "text": "DJ'ler için Camelot gösterimi",
+    "from": "0ade680d0a"
+  },
+  "set.camelot": {
+    "text": "Camelot",
+    "from": "b856282cad"
+  },
+  "set.keySigs": {
+    "text": "Donanım",
+    "from": "5b9874ad31"
+  },
+  "set.keySigsAria": {
+    "text": "Donanım halkası",
+    "from": "634830228b"
+  },
+  "set.showTip": {
+    "text": "İç halkada her tonun değiştirici sayısını göster",
+    "from": "a39e42873f"
+  },
+  "set.show": {
+    "text": "Göster",
+    "from": "d97d1ee339"
+  },
+  "set.hideTip": {
+    "text": "Çemberde yalnızca tonları bırak",
+    "from": "0a1a2e492f"
+  },
+  "set.hide": {
+    "text": "Gizle",
+    "from": "34d8b60fe2"
+  },
+  "set.awake": {
+    "text": "Ekranı açık tut",
+    "from": "d984efac3b"
+  },
+  "set.awakeAria": {
+    "text": "Keymood açıkken ekranı açık tut",
+    "from": "2db78d1167"
+  },
+  "set.on": {
+    "text": "Açık",
+    "from": "e0049a6651"
+  },
+  "set.off": {
+    "text": "Kapalı",
+    "from": "e3de5ab0ca"
+  },
+  "set.version": {
+    "text": "Sürüm",
+    "from": "2da600bf94"
+  },
+  "set.madeBy": {
+    "text": "Yapımcı",
+    "from": "eae192773b"
+  },
+  "set.piano": {
+    "text": "Piyano",
+    "from": "71e5b1f872"
+  },
+  "set.pianoCredit": {
+    "text": "Salamander Grand Piano, Alexander Holm,",
+    "from": "7697064188"
+  },
+  "set.progSources": {
+    "text": "Akor dizisi kaynakları",
+    "from": "ef998388eb"
+  },
+  "set.palette": {
+    "text": "Palet",
+    "from": "bd6f1035d2"
+  },
+  "pal.ittenTip": {
+    "text": "Varsayılan - gerçek tamamlayıcı renkler: karşılıklı renkler arasında bir triton vardır",
+    "from": "32aafe91bd"
+  },
+  "pal.itten": {
+    "text": "Itten",
+    "from": "39d7a50fb9"
+  },
+  "pal.pastelTip": {
+    "text": "Sakin - renk çemberi izler, bu yüzden bir beşli küçük bir renk adımıdır",
+    "from": "70150615c8"
+  },
+  "pal.pastel": {
+    "text": "Pastel",
+    "from": "5beab5ad64"
+  },
+  "pal.scriabinTip": {
+    "text": "Skryabin'in her ton için kendi renkleri (1910) - tarihsel, geometrik değil",
+    "from": "02acd691e6"
+  },
+  "pal.scriabin": {
+    "text": "Skryabin",
+    "from": "df35531cbb"
+  },
+  "pal.zodiacTip": {
+    "text": "Her büyük üçlü ailesine bir renk - her renk tonu bir artık üç sesli akordur (C-E-A♭)",
+    "from": "0394d096b3"
+  },
+  "pal.zodiac": {
+    "text": "Zodyak",
+    "from": "d1628e5e6e"
+  },
+  "pal.zebraTip": {
+    "text": "Gri tonlama - en yüksek etiket kontrastı, renk kodlaması yok",
+    "from": "1c56c20b92"
+  },
+  "pal.zebra": {
+    "text": "Zebra",
+    "from": "b2d43dc84d"
+  },
+  "pro.close": {
+    "text": "Kapat",
+    "from": "bbfa773e5a"
+  },
+  "pro.sub": {
+    "text": "Bayatlamayan bir pratik.",
+    "from": "7373344777"
+  },
+  "pro.libText": {
+    "text": "Caz, barok ve galant, blues, modal, flamenko, film, folk ve daha fazlası; her birinin neden işe yaradığıyla birlikte.",
+    "from": "15d899d608"
+  },
+  "pro.loop": {
+    "text": "Döngü ve klik",
+    "from": "88469d7e99"
+  },
+  "pro.loopText": {
+    "text": "Bir akor dizisine ya da zara, tekrar tekrar ve kendi temponuzda eşlik edin.",
+    "from": "29a583c753"
+  },
+  "pro.drone": {
+    "text": "Dem",
+    "from": "7816c4fc58"
+  },
+  "pro.droneText": {
+    "text": "Çemberde seçtiğiniz tonun altında, modun kendi beşlisiyle birlikte tutulan bir tonik.",
+    "from": "e98767c407"
+  },
+  "pro.twist": {
+    "text": "Sürpriz",
+    "from": "737f29e4fc"
+  },
+  "pro.twistText": {
+    "text": "Aynı akor dizisi bir kez daha, içinde beklenmedik bir dönüşle.",
+    "from": "7e0dbde6d7"
+  },
+  "pro.oneOff": {
+    "text": "Apple Hesabınızda tek seferlik satın alma, süresiz.",
+    "from": "eba3596f91"
+  },
+  "pro.restore": {
+    "text": "Satın alımı geri yükle",
+    "from": "deed233450"
+  },
+  "pro.notOnSale": {
+    "text": "Henüz satışta değil.",
+    "from": "f9598699bb"
+  },
+  "pro.tellMe": {
+    "text": "Satışa çıkınca haber ver",
+    "from": "0e5ac630d8"
+  },
+  "pro.opensEmail": {
+    "text": "hello@dafaspace.com adresine bir e-posta açar.",
+    "from": "59dff5384f"
+  },
+  "pro.haveCode": {
+    "text": "Kodunuz mu var?",
+    "from": "740c0cbac1"
+  },
+  "pro.codePlaceholder": {
+    "text": "Kodu ya da bağlantıyı yapıştırın",
+    "from": "cf101beb39"
+  },
+  "pro.use": {
+    "text": "Kullan",
+    "from": "1d4d43cc6f"
+  },
+  "tab.view": {
+    "text": "Görünüm",
+    "from": "69bd4ef9fb"
+  },
+  "tab.tonal": {
+    "text": "Tonal",
+    "from": "db35de686a"
+  },
+  "tab.modal": {
+    "text": "Modal",
+    "from": "d44c2c5216"
+  },
+  "tab.assist": {
+    "text": "Asistan",
+    "from": "04503968ec"
+  },
+  "app.loadingPiano": {
+    "text": "Piyano yükleniyor",
+    "from": "cb48801922"
+  },
+  "panel.info": {
+    "text": "Bilgi",
+    "from": "4b631f6984"
+  },
+  "panel.clickKey": {
+    "text": "Çemberde bir tona tıklayın",
+    "from": "df82c36ef3"
+  },
+  "key.major": {
+    "text": "{note} majör",
+    "from": "8f5ce3343a"
+  },
+  "key.minor": {
+    "text": "{note} minör",
+    "from": "017a843e3c"
+  },
+  "key.mode": {
+    "text": "{note} {mode}",
+    "from": "2b99ba4d31"
+  },
+  "key.shortMinor": {
+    "text": "{note}m",
+    "from": "b2ca0b7495"
+  },
+  "mode.ionian": {
+    "text": "İyonyen",
+    "from": "4af4ab5a56"
+  },
+  "mode.ionian.mood": {
+    "text": "Parlak",
+    "from": "8d87070201"
+  },
+  "mode.lydian": {
+    "text": "Lidyen",
+    "from": "253fa34d4b"
+  },
+  "mode.lydian.mood": {
+    "text": "Rüya gibi",
+    "from": "130b1227d5"
+  },
+  "mode.mixolydian": {
+    "text": "Miksolidyen",
+    "from": "5ff73f848c"
+  },
+  "mode.mixolydian.mood": {
+    "text": "Groovy",
+    "from": "9c53c00c11"
+  },
+  "mode.dorian": {
+    "text": "Doryen",
+    "from": "53f03649fc"
+  },
+  "mode.dorian.mood": {
+    "text": "Ruhlu",
+    "from": "f32927e094"
+  },
+  "mode.aeolian": {
+    "text": "Eolyen",
+    "from": "ab27162fc1"
+  },
+  "mode.aeolian.mood": {
+    "text": "Hüzünlü",
+    "from": "8057f8b2a5"
+  },
+  "mode.phrygian": {
+    "text": "Frigyen",
+    "from": "5b7d43cee6"
+  },
+  "mode.phrygian.mood": {
+    "text": "Karanlık",
+    "from": "ae1ef01432"
+  },
+  "mode.locrian": {
+    "text": "Lokriyen",
+    "from": "316f7fdda8"
+  },
+  "mode.locrian.mood": {
+    "text": "Dengesiz",
+    "from": "ef59cb131d"
+  },
+  "pmode.major": {
+    "text": "majör",
+    "from": "18c9d4621e"
+  },
+  "pmode.minor": {
+    "text": "minör",
+    "from": "fee63d97ca"
+  },
+  "pmode.dorian": {
+    "text": "Doryen",
+    "from": "53f03649fc"
+  },
+  "pmode.mixolydian": {
+    "text": "Miksolidyen",
+    "from": "5ff73f848c"
+  },
+  "pmode.lydian": {
+    "text": "Lidyen",
+    "from": "253fa34d4b"
+  },
+  "pmode.phrygian": {
+    "text": "Frigyen",
+    "from": "5b7d43cee6"
+  },
+  "pmode.phrygian-dominant": {
+    "text": "Frigyen dominant",
+    "from": "2337c2e1b8"
+  },
+  "pmode.harmonic-minor": {
+    "text": "armonik minör",
+    "from": "7540a39e22"
+  },
+  "pmode.locrian": {
+    "text": "Lokriyen",
+    "from": "316f7fdda8"
+  },
+  "pmode.blues": {
+    "text": "blues",
+    "from": "2e00f41599"
+  },
+  "num.flat": {
+    "text": "bemol {num}",
+    "from": "32dabf51c4"
+  },
+  "num.sharp": {
+    "text": "diyez {num}",
+    "from": "5eb36e42f7"
+  },
+  "wheel.aria": {
+    "text": "Beşliler çemberi. Seçili: {key} {mode}. Ok tuşları tonu değiştirir, yukarı ve aşağı tuşları majör ile minör arasında geçiş yapar, Enter yeniden çalar.",
+    "from": "1acd3727ac"
+  },
+  "wheel.ariaNone": {
+    "text": "Beşliler çemberi. Ton seçilmedi. Ok tuşları tonu değiştirir, yukarı ve aşağı tuşları majör ile minör arasında geçiş yapar, Enter yeniden çalar.",
+    "from": "b1092d17cc"
+  },
+  "say.accShown": {
+    "text": "Donanım gösteriliyor",
+    "from": "0216e4ac1d"
+  },
+  "say.accHidden": {
+    "text": "Donanım gizlendi",
+    "from": "cf8f6bde31"
+  },
+  "say.key": {
+    "text": "{key}, {acc}",
+    "from": "bb7adf8131"
+  },
+  "say.noAcc": {
+    "text": "değiştirici yok",
+    "from": "9d4ea1e6ef"
+  },
+  "say.nothing": {
+    "text": "Hiçbir şey seçilmedi",
+    "from": "3d95f46c04"
+  },
+  "say.dice.one": {
+    "text": "{key}, dakikada {n} vuruş",
+    "from": "4360d0a2b6"
+  },
+  "say.dice.other": {
+    "text": "{key}, dakikada {n} vuruş",
+    "from": "4360d0a2b6"
+  },
+  "say.proOn": {
+    "text": "Keymood Pro açık",
+    "from": "d63524cfe9"
+  },
+  "say.proOnDevice": {
+    "text": "Keymood Pro bu cihazda açık",
+    "from": "5cc4a536f7"
+  },
+  "say.proOnUntil": {
+    "text": "Keymood Pro bu cihazda {date} tarihine kadar açık",
+    "from": "e98bb27a89"
+  },
+  "say.proEnded": {
+    "text": "Bu Keymood Pro test kodunun süresi {date} tarihinde doldu",
+    "from": "d336d2b544"
+  },
+  "say.moodCleared": {
+    "text": "Ruh hali kaldırıldı",
+    "from": "a58ec47d23"
+  },
+  "say.moodPicked": {
+    "text": "{mood} seçildi. Öneriler güncellendi.",
+    "from": "f2f7b76f8a"
+  },
+  "say.backTo": {
+    "text": "Geri dönüldü: {key}",
+    "from": "106e700cb3"
+  },
+  "say.twistMax": {
+    "text": "En fazla dört sürpriz olabilir; “Sürprizleri geri al” ile baştan başlayın",
+    "from": "68ce5b4793"
+  },
+  "say.twistAll": {
+    "text": "Bu dizi bu kadar sürpriz alabiliyor; “Sürprizleri geri al” ile baştan başlayın",
+    "from": "4c75dfc666"
+  },
+  "say.twistNone": {
+    "text": "Burada kulağa yerinde gelecek bir sürpriz yok",
+    "from": "2d61615232"
+  },
+  "app.mute": {
+    "text": "Sesi kapat",
+    "from": "0f0973483d"
+  },
+  "app.unmuteTip": {
+    "text": "Ses KAPALI - açmak için dokunun",
+    "from": "c4c3ee4cb6"
+  },
+  "app.unmute": {
+    "text": "Ses kapalı, açmak için dokunun",
+    "from": "4d3400a98f"
+  },
+  "share.copied": {
+    "text": "Kopyalandı",
+    "from": "b7c3ca0ee3"
+  },
+  "share.failed": {
+    "text": "Kopyalanamadı",
+    "from": "bd5acbff63"
+  },
+  "set.solfege": {
+    "text": "Solfej",
+    "from": "620c639942"
+  },
+  "set.solfegeTip": {
+    "text": "Gezici do solfeji: Do toniktir, bu yüzden çember ve gam dereceleri gösterir",
+    "from": "90d59e251b"
+  },
+  "set.degrees": {
+    "text": "Dereceler",
+    "from": "f36756a237"
+  },
+  "set.degreesTip": {
+    "text": "Gam dereceleri: 1 toniktir, bu yüzden çember ve gam dereceleri gösterir",
+    "from": "52088e70b2"
+  },
+  "set.awakeNo": {
+    "text": "Bu tarayıcı ekranı açık tutamıyor. iPhone'da: Ayarlar, Ekran ve Parlaklık, Otomatik Kilit.",
+    "from": "4daf15588b"
+  },
+  "panel.tapKey": {
+    "text": "Çemberde bir tona dokunun",
+    "from": "751a509713"
+  },
+  "panel.keyParen": {
+    "text": "{key} ({mode})",
+    "from": "301cb3e622"
+  },
+  "panel.modeOf": {
+    "text": "<strong>{key}</strong> tonunun {num}. modu",
+    "from": "6983306db5"
+  },
+  "panel.sig": {
+    "text": "{acc} ({notes}) · {mood}",
+    "from": "cc7acba469"
+  },
+  "panel.minorRing": {
+    "text": "Minör halka",
+    "from": "d828c5d20e"
+  },
+  "panel.minorRingTip": {
+    "text": "Minör (iç) halkayı göster",
+    "from": "96bfe4f21a"
+  },
+  "panel.scale": {
+    "text": "Gam",
+    "from": "a29f025627"
+  },
+  "panel.chords": {
+    "text": "Diyatonik akorlar",
+    "from": "a2994de29d"
+  },
+  "panel.more": {
+    "text": "Daha fazla",
+    "from": "4bab2d8fe1"
+  },
+  "panel.less": {
+    "text": "Daha az",
+    "from": "526cb7425a"
+  },
+  "panel.quickNav": {
+    "text": "Hızlı geçiş",
+    "from": "23988645f6"
+  },
+  "panel.parMinor": {
+    "text": "Paralel minör",
+    "from": "0dd839dc20"
+  },
+  "panel.parMajor": {
+    "text": "Paralel majör",
+    "from": "1884318273"
+  },
+  "panel.dominant": {
+    "text": "Dominant",
+    "from": "afa7e9c38b"
+  },
+  "panel.subdominant": {
+    "text": "Subdominant",
+    "from": "44cdfdb0f7"
+  },
+  "panel.secDoms": {
+    "text": "İkincil dominantlar",
+    "from": "471ca3f083"
+  },
+  "panel.playNote": {
+    "text": "{note} sesini çal",
+    "from": "25ddaac0e2"
+  },
+  "panel.playNoteRole": {
+    "text": "{note} sesini çal, {role}",
+    "from": "ff9c016b0c"
+  },
+  "panel.roleTonic": {
+    "text": "tonik",
+    "from": "6887711caa"
+  },
+  "panel.roleThird": {
+    "text": "tonik akorunun üçlüsü",
+    "from": "6b5ef4d877"
+  },
+  "panel.roleFifth": {
+    "text": "tonik akorunun beşlisi",
+    "from": "b8dea759f9"
+  },
+  "panel.playChord": {
+    "text": "{chord} çal, {num} akoru",
+    "from": "6a9dd006fa"
+  },
+  "panel.playSecDom": {
+    "text": "{chord} çal, {num}, şu akora çözülür: {target}",
+    "from": "94818a70b1"
+  },
+  "panel.transpose": {
+    "text": "Transpoze",
+    "from": "fa257429d8"
+  },
+  "panel.transposeUp": {
+    "text": "Yarım ses yukarı transpoze et",
+    "from": "9dfd503788"
+  },
+  "panel.transposeDown": {
+    "text": "Yarım ses aşağı transpoze et",
+    "from": "9e1acb2585"
+  },
+  "quiz.title": {
+    "text": "Test",
+    "from": "25c86f6a92"
+  },
+  "quiz.exit": {
+    "text": "Çık",
+    "from": "f83b6fe3ae"
+  },
+  "quiz.exitAria": {
+    "text": "Testten çık",
+    "from": "819f4555e6"
+  },
+  "quiz.next": {
+    "text": "Sonraki",
+    "from": "bc981983e7"
+  },
+  "quiz.right": {
+    "text": "Doğru!",
+    "from": "d7a7079239"
+  },
+  "quiz.shownAbove": {
+    "text": "Doğru cevap yukarıda gösterildi",
+    "from": "a780575e86"
+  },
+  "quiz.onWheel": {
+    "text": "Doğru cevap çemberde işaretlendi",
+    "from": "6e70bb4223"
+  },
+  "quiz.saidRight": {
+    "text": "Doğru. Puan: {total} üzerinden {score}.",
+    "from": "4f2949734e"
+  },
+  "quiz.saidWrong": {
+    "text": "Pek değil. Cevap: {answer}. Puan: {total} üzerinden {score}.",
+    "from": "72603a51ee"
+  },
+  "quiz.accCount": {
+    "text": "{key} tonunda kaç değiştirici var?",
+    "from": "1452ff737d"
+  },
+  "quiz.none": {
+    "text": "yok",
+    "from": "71f8e7976e"
+  },
+  "quiz.dominant": {
+    "text": "{key} tonunun dominant tonu hangisidir?",
+    "from": "ba9fc428fe"
+  },
+  "quiz.subdominant": {
+    "text": "{key} tonunun subdominant tonu hangisidir?",
+    "from": "133aca4e66"
+  },
+  "quiz.relMinor": {
+    "text": "{key} tonunun ilgili minörü hangisidir?",
+    "from": "1ec1ebec5d"
+  },
+  "quiz.dorian": {
+    "text": "{key}, hangi majör tonun II. modudur?",
+    "from": "5c58919b7f"
+  },
+  "quiz.mixolydian": {
+    "text": "{key}, hangi majör tonun V. modudur?",
+    "from": "abeb0ab464"
+  },
+  "quiz.aeolian": {
+    "text": "{key}, hangi majör tonun VI. modudur?",
+    "from": "36d2de723b"
+  },
+  "quiz.tritone": {
+    "text": "Hangi ton {key} tonundan bir triton uzaktadır?",
+    "from": "f84503321e"
+  },
+  "quiz.fifthChord": {
+    "text": "{key} tonundaki diyatonik V akorunu söyleyin.",
+    "from": "fdcacea613"
+  },
+  "quiz.parMinor": {
+    "text": "{key} tonunun paralel minörü hangisidir?",
+    "from": "45019f9aad"
+  },
+  "quiz.parMajor": {
+    "text": "{key} tonunun paralel majörü hangisidir?",
+    "from": "dac908adbf"
+  },
+  "quiz.relMajor": {
+    "text": "{key} tonunun ilgili majörü?",
+    "from": "23b2df0f9a"
+  },
+  "quiz.lydian": {
+    "text": "Lidyen modda majöre göre hangi derece yükseltilmiştir?",
+    "from": "02ef557e2b"
+  },
+  "quiz.mixoLow": {
+    "text": "Miksolidyen modda majöre göre hangi derece alçaltılmıştır?",
+    "from": "4539b2b433"
+  },
+  "quiz.phrygian": {
+    "text": "Frigyen modu Eolyen moddan daha karanlık yapan nedir?",
+    "from": "03f3a6af86"
+  },
+  "quiz.low2": {
+    "text": "Alçaltılmış 2. derece (b2)",
+    "from": "d062c68e2c"
+  },
+  "quiz.low4": {
+    "text": "Alçaltılmış 4. derece (b4)",
+    "from": "783f351ef9"
+  },
+  "quiz.low5": {
+    "text": "Alçaltılmış 5. derece (b5)",
+    "from": "017985b05f"
+  },
+  "quiz.low6": {
+    "text": "Alçaltılmış 6. derece (b6)",
+    "from": "c12e6ed9fb"
+  },
+  "quiz.neapolitan": {
+    "text": "{key} tonunda Napoliten (bII) akoru hangisidir?",
+    "from": "0a6e9c2463"
+  },
+  "pro.paste": {
+    "text": "Size verilen kodu ya da bağlantıyı yapıştırın.",
+    "from": "0baf847711"
+  },
+  "pro.ended": {
+    "text": "Bu kodun süresi {date} tarihinde doldu.",
+    "from": "e136676ca7"
+  },
+  "pro.invalid": {
+    "text": "Bu kod geçerli değil.",
+    "from": "03530aade5"
+  },
+  "pro.label": {
+    "text": "Pro",
+    "from": "66d0c5e6b1"
+  },
+  "pro.on": {
+    "text": "Açık",
+    "from": "e0049a6651"
+  },
+  "pro.onUntil": {
+    "text": "{date} tarihine kadar açık",
+    "from": "26b5033ec3"
+  },
+  "pro.see": {
+    "text": "Keymood Pro'ya göz atın",
+    "from": "5de9b02fbc"
+  },
+  "pro.count.one": {
+    "text": "Her tonda {n} akor dizisi",
+    "from": "09325d2ca3"
+  },
+  "pro.count.other": {
+    "text": "Her tonda {n} akor dizisi",
+    "from": "09325d2ca3"
+  },
+  "pro.get": {
+    "text": "Keymood Pro'yu al",
+    "from": "7b795cfcbe"
+  },
+  "pro.buyFor": {
+    "text": "Satın al: {price}",
+    "from": "b3ad466711"
+  },
+  "pro.pending": {
+    "text": "Onay bekleniyor. Satın alma tamamlanınca Pro kendiliğinden açılır.",
+    "from": "fd6cd6328d"
+  },
+  "pro.unverified": {
+    "text": "App Store bu satın almayı doğrulayamadı. “Satın alımı geri yükle”yi deneyin.",
+    "from": "57eafca921"
+  },
+  "pro.noAnswer": {
+    "text": "App Store yanıt vermedi. Bağlantıyı kontrol edip yeniden deneyin.",
+    "from": "b1bd8308bc"
+  },
+  "pro.checking": {
+    "text": "App Store ile kontrol ediliyor...",
+    "from": "29b5560450"
+  },
+  "pro.noPurchase": {
+    "text": "Bu Apple Hesabında Keymood Pro satın alımı yok.",
+    "from": "d8685e4633"
+  },
+  "tools.aria": {
+    "text": "Araçlar",
+    "from": "4fa8cc860c"
+  },
+  "tools.dice": {
+    "text": "Zar",
+    "from": "7927f13871"
+  },
+  "tools.metro": {
+    "text": "Metronom",
+    "from": "470aedded4"
+  },
+  "tools.prog": {
+    "text": "Akor dizileri",
+    "from": "3cb48ad52b"
+  },
+  "tools.progLocked": {
+    "text": "Akor dizileri, Keymood Pro",
+    "from": "3567fb3cf3"
+  },
+  "tools.slower": {
+    "text": "Daha yavaş",
+    "from": "cf606d0913"
+  },
+  "tools.faster": {
+    "text": "Daha hızlı",
+    "from": "adc7ac2ae5"
+  },
+  "unit.bpm": {
+    "text": "bpm",
+    "from": "46e490cac4"
+  },
+  "unit.nbpm": {
+    "text": "{n} bpm",
+    "from": "ff82795a08"
+  },
+  "ctl.loop": {
+    "text": "Döngü",
+    "from": "dc7f77b4cc"
+  },
+  "ctl.roll": {
+    "text": "Zar at",
+    "from": "03d4b05666"
+  },
+  "ctl.tap": {
+    "text": "Tap",
+    "from": "6aeb017fb9"
+  },
+  "ctl.drone": {
+    "text": "Dem",
+    "from": "7816c4fc58"
+  },
+  "ctl.twist": {
+    "text": "Sürpriz",
+    "from": "737f29e4fc"
+  },
+  "ctl.loopDiceAria": {
+    "text": "Akor dizisini döngüye al",
+    "from": "4c3581f989"
+  },
+  "ctl.rollAria": {
+    "text": "Zar at",
+    "from": "a255233a00"
+  },
+  "ctl.tapAria": {
+    "text": "Dokunarak tempo belirle",
+    "from": "bee03e8bbf"
+  },
+  "ctl.droneAria": {
+    "text": "Tonikte dem",
+    "from": "02779b5fb0"
+  },
+  "ctl.loopAria": {
+    "text": "Döngü",
+    "from": "dc7f77b4cc"
+  },
+  "ctl.twistAria": {
+    "text": "Sürpriz: şaşırtıcı bir değişiklikle yeniden çal",
+    "from": "00cd03fa3c"
+  },
+  "grip.more": {
+    "text": "Listenin daha fazlasını göster",
+    "from": "baf591e149"
+  },
+  "grip.less": {
+    "text": "Çemberin tamamını göster",
+    "from": "22298b45e2"
+  },
+  "hub.tapRoll": {
+    "text": "Zar at",
+    "from": "0069d10fe7"
+  },
+  "hub.diceSub": {
+    "text": "{mode} · {n} bpm",
+    "from": "249c27e786"
+  },
+  "hub.pick": {
+    "text": "Akor dizisi seçin",
+    "from": "29a91fd865"
+  },
+  "hub.metroSub": {
+    "text": "BPM · {meter}",
+    "from": "77fe875e1c"
+  },
+  "dice.changeOnRoll": {
+    "text": "Zar atınca değişsin",
+    "from": "8213b11d2c"
+  },
+  "dice.key": {
+    "text": "Ton",
+    "from": "c67dd20ee8"
+  },
+  "dice.majmin": {
+    "text": "Majör/minör",
+    "from": "8e3e8e34fc"
+  },
+  "dice.majminName": {
+    "text": "Majör ya da minör",
+    "from": "6072adde6d"
+  },
+  "dice.mode": {
+    "text": "Mod",
+    "from": "a7b93d2128"
+  },
+  "dice.chords": {
+    "text": "Akorlar",
+    "from": "34ec58a8e1"
+  },
+  "dice.tempo": {
+    "text": "Tempo",
+    "from": "899658e27a"
+  },
+  "dice.changes": {
+    "text": "Sonraki atışta değişir",
+    "from": "8c331928fe"
+  },
+  "dice.stays": {
+    "text": "Olduğu gibi kalır",
+    "from": "2f853d9cca"
+  },
+  "dice.chipOn": {
+    "text": "{name}, sonraki atışta değişir",
+    "from": "f52901526c"
+  },
+  "dice.chipOff": {
+    "text": "{name}, olduğu gibi kalır",
+    "from": "ac083877b9"
+  },
+  "dice.roll": {
+    "text": "Zar at",
+    "from": "03d4b05666"
+  },
+  "dice.stop": {
+    "text": "Durdur",
+    "from": "9e253470c8"
+  },
+  "dice.again": {
+    "text": "Yeniden çal",
+    "from": "576766d387"
+  },
+  "dice.continue": {
+    "text": "Devam",
+    "from": "2e02623966"
+  },
+  "dice.help": {
+    "text": "Bir ton, bir mod, dört akor ve bir tempo; son zamanlarda çalmadıklarınız öne çıkar. “Zar at” düğmesine ya da çemberin ortasına dokunun.",
+    "from": "f41bb19b9f"
+  },
+  "metro.tempoAria": {
+    "text": "Dakikadaki vuruş sayısı olarak tempo",
+    "from": "c8a51f596e"
+  },
+  "metro.meter": {
+    "text": "Ölçü",
+    "from": "df8fad2cc2"
+  },
+  "metro.groupedAria": {
+    "text": "{meter}, {full} olarak gruplanmış, başka bir gruplama için dokunun",
+    "from": "ded0b40887"
+  },
+  "metro.groupingsAria": {
+    "text": "{meter}, birkaç gruplama",
+    "from": "3cca2cfde9"
+  },
+  "metro.placeholder": {
+    "text": "3+3+2/8 ya da 6/8 3/4",
+    "from": "5af6a8bee3"
+  },
+  "metro.anyAria": {
+    "text": "Herhangi bir ölçü, örneğin 3+3+2/8 ya da 6/8 3/4",
+    "from": "9f85762ff3"
+  },
+  "metro.invalid": {
+    "text": "7/8, 2+2+3/8 ya da 6/8 3/4 biçiminde yazın - toplamda en fazla 64 vuruş.",
+    "from": "b40837104e"
+  },
+  "metro.start": {
+    "text": "Başlat",
+    "from": "952f375412"
+  },
+  "metro.stop": {
+    "text": "Durdur",
+    "from": "9e253470c8"
+  },
+  "metro.tapTempo": {
+    "text": "Tap tempo",
+    "from": "bee03e8bbf"
+  },
+  "metro.counts.1": {
+    "text": "Tempo birlikleri sayar.",
+    "from": "6a703b37b1"
+  },
+  "metro.counts.2": {
+    "text": "Tempo ikilikleri sayar.",
+    "from": "b0faaf8bdc"
+  },
+  "metro.counts.4": {
+    "text": "Tempo dörtlükleri sayar.",
+    "from": "e55b1f9626"
+  },
+  "metro.counts.8": {
+    "text": "Tempo sekizlikleri sayar.",
+    "from": "60284e6bd1"
+  },
+  "metro.counts.16": {
+    "text": "Tempo onaltılıkları sayar.",
+    "from": "8cade84d38"
+  },
+  "metro.counts.32": {
+    "text": "Tempo otuzikilikleri sayar.",
+    "from": "8e56667b75"
+  },
+  "metro.counts.64": {
+    "text": "Tempo altmışdörtlükleri sayar.",
+    "from": "d3cda7f3e0"
+  },
+  "metro.dotted.1": {
+    "text": "Tempo noktalı birlikleri sayar.",
+    "from": "42ef600399"
+  },
+  "metro.dotted.2": {
+    "text": "Tempo noktalı ikilikleri sayar.",
+    "from": "bf35a42ee9"
+  },
+  "metro.dotted.4": {
+    "text": "Tempo noktalı dörtlükleri sayar.",
+    "from": "109d70a25a"
+  },
+  "metro.dotted.8": {
+    "text": "Tempo noktalı sekizlikleri sayar.",
+    "from": "6db67f6435"
+  },
+  "metro.dotted.16": {
+    "text": "Tempo noktalı onaltılıkları sayar.",
+    "from": "6c7942f224"
+  },
+  "metro.dotted.32": {
+    "text": "Tempo noktalı otuzikilikleri sayar.",
+    "from": "d416a980e8"
+  },
+  "metro.dotted.64": {
+    "text": "Tempo noktalı altmışdörtlükleri sayar.",
+    "from": "81c0b0bf2c"
+  },
+  "metro.tuplet": {
+    "text": "Tempo 1/{n} notaları sayar.",
+    "from": "0b26683508"
+  },
+  "metro.beats": {
+    "text": "Tempo vuruşları sayar.",
+    "from": "581ed27fc0"
+  },
+  "drone.label": {
+    "text": "Dem",
+    "from": "7816c4fc58"
+  },
+  "drone.on": {
+    "text": "Açık",
+    "from": "e0049a6651"
+  },
+  "drone.off": {
+    "text": "Kapalı",
+    "from": "e3de5ab0ca"
+  },
+  "drone.fifth": {
+    "text": "Beşliyle",
+    "from": "1a54d1be5d"
+  },
+  "drone.note": {
+    "text": "{key} tonunun toniği olan {note} sesini tutar. Çemberde başka bir ton seçin, dem onu izler.",
+    "from": "105988ad16"
+  },
+  "pg.style": {
+    "text": "Tarz",
+    "from": "99a0efc6cf"
+  },
+  "pg.fam.pop": {
+    "text": "Pop ve rock",
+    "from": "eb99377fcf"
+  },
+  "pg.fam.jazz": {
+    "text": "Caz",
+    "from": "0f940a4107"
+  },
+  "pg.fam.blues": {
+    "text": "Blues ve soul",
+    "from": "832c0c6049"
+  },
+  "pg.fam.classical": {
+    "text": "Klasik",
+    "from": "1dd4129242"
+  },
+  "pg.fam.modal": {
+    "text": "Modal",
+    "from": "d44c2c5216"
+  },
+  "pg.fam.flamenco": {
+    "text": "Flamenko ve Latin",
+    "from": "78703fa0ea"
+  },
+  "pg.fam.film": {
+    "text": "Film",
+    "from": "b9aec11128"
+  },
+  "pg.fam.folk": {
+    "text": "Folk ve dünya",
+    "from": "f190bc40c3"
+  },
+  "pg.fam.jpop": {
+    "text": "J-pop",
+    "from": "873152e5dc"
+  },
+  "pg.bars.one": {
+    "text": "{n} ölçü",
+    "from": "c254146c32"
+  },
+  "pg.bars.other": {
+    "text": "{n} ölçü",
+    "from": "c254146c32"
+  },
+  "pg.beats.one": {
+    "text": "{n} vuruş",
+    "from": "44b77191a0"
+  },
+  "pg.beats.other": {
+    "text": "{n} vuruş",
+    "from": "44b77191a0"
+  },
+  "pg.playFrom": {
+    "text": "{chord} akorundan çal ({label})",
+    "from": "eb19b49324"
+  },
+  "pg.playFromTwist": {
+    "text": "{chord} akorundan çal ({label}), {twist}",
+    "from": "c1f75898fd"
+  },
+  "pg.secondTime": {
+    "text": "İkinci turda: {list}",
+    "from": "effd5724bc"
+  },
+  "pg.twistIn": {
+    "text": "{bar}. ölçüde {name}",
+    "from": "8bfd15fb1d"
+  },
+  "pg.undo": {
+    "text": "Sürprizleri geri al",
+    "from": "1d5cfb0c38"
+  },
+  "pg.common.3": {
+    "text": "Çok yaygın",
+    "from": "3ed1117a78"
+  },
+  "pg.common.2": {
+    "text": "Yaygın",
+    "from": "7de90a6524"
+  },
+  "pg.common.1": {
+    "text": "Nadir",
+    "from": "cce370d2f9"
+  },
+  "pg.commonMid.3": {
+    "text": "çok yaygın",
+    "from": "9be1509ba1"
+  },
+  "pg.commonMid.2": {
+    "text": "yaygın",
+    "from": "94c8c21d08"
+  },
+  "pg.commonMid.1": {
+    "text": "nadir",
+    "from": "d5e62fc1fc"
+  },
+  "pg.dots": {
+    "text": "Noktalar, bir akor dizisinin kendi tarzındaki diğerlerine göre aşağı yukarı ne kadar yaygın olduğunu gösterir; yaklaşık 28.000 şarkı ve parçanın akor analizlerine dayanır (kaynaklar Ayarlar'da). Noktası olmayan bir dizi, bu analizlerde bir şey söylemeye yetecek kadar geçmiyor.",
+    "from": "acf08f1c54"
+  },
+  "pg.noDots": {
+    "text": "Bu tarzda nokta yok: arkalarındaki akor analizleri bu tarzın kendi müziğinden çok az içeriyor.",
+    "from": "54518321ea"
+  },
+  "pg.click": {
+    "text": "Vuruşlarda klik",
+    "from": "863ad5e970"
+  },
+  "pg.help": {
+    "text": "Çalmak için bir akor dizisine, oradan başlatmak için akorlarından birine dokunun; çemberin ortası çalar ve durdurur. Sağ üstteki Sürpriz, diziyi şaşırtıcı bir değişiklikle yeniden çalar; her basışta bir tane daha eklenir. Dizi çemberde seçtiğiniz tonda çalar ve tonu değiştirdiğinizde onu izler.",
+    "from": "eb7f8eb506"
+  },
+  "tw.seventh": {
+    "text": "Yedili",
+    "from": "4716f06a93"
+  },
+  "tw.seventh.in": {
+    "text": "yedili",
+    "from": "11aee24917"
+  },
+  "tw.seventh.tag": {
+    "text": "Yedili",
+    "from": "4716f06a93"
+  },
+  "tw.ext": {
+    "text": "Dokuzlu",
+    "from": "77fce1a6ed"
+  },
+  "tw.ext.in": {
+    "text": "dokuzlu",
+    "from": "a511b41abd"
+  },
+  "tw.ext.tag": {
+    "text": "Dokuzlu",
+    "from": "77fce1a6ed"
+  },
+  "tw.flat9": {
+    "text": "Küçük dokuzlu",
+    "from": "aa39568fa2"
+  },
+  "tw.flat9.in": {
+    "text": "küçük dokuzlu",
+    "from": "4a0b5d7066"
+  },
+  "tw.flat9.tag": {
+    "text": "♭9",
+    "from": "aa39568fa2"
+  },
+  "tw.add9": {
+    "text": "Eklenmiş dokuzlu",
+    "from": "e35c390c04"
+  },
+  "tw.add9.in": {
+    "text": "eklenmiş dokuzlu",
+    "from": "e182c75aa2"
+  },
+  "tw.add9.tag": {
+    "text": "Add9",
+    "from": "dfa971bbd1"
+  },
+  "tw.sixth": {
+    "text": "Eklenmiş altılı",
+    "from": "212e6bf39f"
+  },
+  "tw.sixth.in": {
+    "text": "eklenmiş altılı",
+    "from": "04053a7b8a"
+  },
+  "tw.sixth.tag": {
+    "text": "Altılı",
+    "from": "212e6bf39f"
+  },
+  "tw.sub": {
+    "text": "Diyatonik ikame",
+    "from": "7bffab85b4"
+  },
+  "tw.sub.in": {
+    "text": "diyatonik ikame",
+    "from": "cff52093e5"
+  },
+  "tw.sub.tag": {
+    "text": "İkame",
+    "from": "8017bd7de9"
+  },
+  "tw.sus": {
+    "text": "Geciktirme",
+    "from": "1e88c1effb"
+  },
+  "tw.sus.in": {
+    "text": "geciktirme",
+    "from": "066b4eb7b4"
+  },
+  "tw.sus.tag": {
+    "text": "Sus4",
+    "from": "ea0cac7774"
+  },
+  "tw.susdom": {
+    "text": "Asılı dominant",
+    "from": "73fabd18b4"
+  },
+  "tw.susdom.in": {
+    "text": "asılı dominant",
+    "from": "c6c3d3de4b"
+  },
+  "tw.susdom.tag": {
+    "text": "Sus V",
+    "from": "af33489f54"
+  },
+  "tw.inv": {
+    "text": "Çevrim",
+    "from": "9cd2bd97c2"
+  },
+  "tw.inv.in": {
+    "text": "çevrim",
+    "from": "6b348594e0"
+  },
+  "tw.inv.tag": {
+    "text": "Çevrim",
+    "from": "9cd2bd97c2"
+  },
+  "tw.borrow": {
+    "text": "Ödünç akor",
+    "from": "99c2063db4"
+  },
+  "tw.borrow.in": {
+    "text": "ödünç akor",
+    "from": "5a757f2c31"
+  },
+  "tw.borrow.tag": {
+    "text": "Ödünç",
+    "from": "50d58ef5d0"
+  },
+  "tw.borrowMajor": {
+    "text": "Majörden ödünç",
+    "from": "eae11badfc"
+  },
+  "tw.borrowMajor.in": {
+    "text": "majörden ödünç",
+    "from": "e69fef7096"
+  },
+  "tw.borrowHarm": {
+    "text": "Armonik minörden ödünç",
+    "from": "a49b3cc139"
+  },
+  "tw.borrowHarm.in": {
+    "text": "armonik minörden ödünç",
+    "from": "ae14d6068e"
+  },
+  "tw.borrowPhryg": {
+    "text": "Frigyen moddan ödünç",
+    "from": "8e0daaeb97"
+  },
+  "tw.borrowPhryg.in": {
+    "text": "Frigyen moddan ödünç",
+    "from": "b762930544"
+  },
+  "tw.borrowLyd": {
+    "text": "Lidyen moddan ödünç",
+    "from": "1f0c72a603"
+  },
+  "tw.borrowLyd.in": {
+    "text": "Lidyen moddan ödünç",
+    "from": "57da84eedd"
+  },
+  "tw.borrowMinor": {
+    "text": "Minörden ödünç",
+    "from": "1144cbc3b6"
+  },
+  "tw.borrowMinor.in": {
+    "text": "minörden ödünç",
+    "from": "cb2faafa20"
+  },
+  "tw.picardy": {
+    "text": "Pikardi üçlüsü",
+    "from": "1533d6e2dd"
+  },
+  "tw.picardy.in": {
+    "text": "Pikardi üçlüsü",
+    "from": "1533d6e2dd"
+  },
+  "tw.picardy.tag": {
+    "text": "Pikardi",
+    "from": "a1f48e0606"
+  },
+  "tw.lyddom": {
+    "text": "Lidyen dominant",
+    "from": "30b25d3992"
+  },
+  "tw.lyddom.in": {
+    "text": "Lidyen dominant",
+    "from": "30b25d3992"
+  },
+  "tw.lyddom.tag": {
+    "text": "Lidyen 7",
+    "from": "015737eb19"
+  },
+  "tw.appl": {
+    "text": "İkincil dominant",
+    "from": "647d464591"
+  },
+  "tw.appl.in": {
+    "text": "ikincil dominant",
+    "from": "7327a90020"
+  },
+  "tw.appl.tag": {
+    "text": "İkincil V",
+    "from": "3016ec8728"
+  },
+  "tw.twofive": {
+    "text": "İki-beş",
+    "from": "44e15973c8"
+  },
+  "tw.twofive.in": {
+    "text": "iki-beş",
+    "from": "9a930ee56d"
+  },
+  "tw.twofive.tag": {
+    "text": "II-V",
+    "from": "44e15973c8"
+  },
+  "tw.deceptive": {
+    "text": "Aldatıcı kadans",
+    "from": "5c69278bf1"
+  },
+  "tw.deceptive.in": {
+    "text": "aldatıcı kadans",
+    "from": "e0dac405da"
+  },
+  "tw.deceptive.tag": {
+    "text": "Aldatıcı",
+    "from": "1476e6f86b"
+  },
+  "tw.pedal": {
+    "text": "Pedal sesi",
+    "from": "b346b135eb"
+  },
+  "tw.pedal.in": {
+    "text": "pedal sesi",
+    "from": "9aaee1c834"
+  },
+  "tw.pedal.tag": {
+    "text": "Pedal",
+    "from": "40744d6322"
+  },
+  "tw.tritone": {
+    "text": "Triton ikamesi",
+    "from": "a6dd1e8fad"
+  },
+  "tw.tritone.in": {
+    "text": "triton ikamesi",
+    "from": "1cdf1d07ac"
+  },
+  "tw.tritone.tag": {
+    "text": "Triton ikame",
+    "from": "0570384e43"
+  },
+  "tw.extdom": {
+    "text": "Dominant zinciri",
+    "from": "cf392b0f4e"
+  },
+  "tw.extdom.in": {
+    "text": "dominant zinciri",
+    "from": "28ae0ddbb1"
+  },
+  "tw.extdom.tag": {
+    "text": "Dominant zinciri",
+    "from": "3da1fc7cfa"
+  },
+  "tw.ltdim": {
+    "text": "Yeden eksik yedilisi",
+    "from": "5fc94db3f7"
+  },
+  "tw.ltdim.in": {
+    "text": "yeden eksik yedilisi",
+    "from": "8dfbe848cb"
+  },
+  "tw.ltdim.tag": {
+    "text": "Eksik",
+    "from": "2e7d43d0bf"
+  },
+  "tw.ctdim": {
+    "text": "Ortak sesli eksik yedili",
+    "from": "a57474861c"
+  },
+  "tw.ctdim.in": {
+    "text": "ortak sesli eksik yedili",
+    "from": "13714d822c"
+  },
+  "tw.ctdim.tag": {
+    "text": "Ortak ses °7",
+    "from": "ad5a374bbb"
+  },
+  "tw.passdim": {
+    "text": "Geçit eksik akoru",
+    "from": "c72cc23211"
+  },
+  "tw.passdim.in": {
+    "text": "geçit eksik akoru",
+    "from": "7ce2b1712a"
+  },
+  "tw.passdim.tag": {
+    "text": "Geçit °7",
+    "from": "369debe7c2"
+  },
+  "tw.backdoor": {
+    "text": "Backdoor",
+    "from": "0a67ce5c67"
+  },
+  "tw.backdoor.in": {
+    "text": "backdoor",
+    "from": "21bf21f8a9"
+  },
+  "tw.backdoor.tag": {
+    "text": "Backdoor",
+    "from": "0a67ce5c67"
+  },
+  "tw.neap": {
+    "text": "Napoliten altılısı",
+    "from": "60e2f095e9"
+  },
+  "tw.neap.in": {
+    "text": "Napoliten altılısı",
+    "from": "60e2f095e9"
+  },
+  "tw.neap.tag": {
+    "text": "Napoliten",
+    "from": "1aba4bbde1"
+  },
+  "tw.cliche": {
+    "text": "Klişe",
+    "from": "d406f82760"
+  },
+  "tw.cliche.in": {
+    "text": "klişe",
+    "from": "ddca75ef7f"
+  },
+  "tw.cliche.tag": {
+    "text": "Klişe",
+    "from": "45fa30ca74"
+  },
+  "tw.mediant": {
+    "text": "Kromatik mediant",
+    "from": "ed59388483"
+  },
+  "tw.mediant.in": {
+    "text": "kromatik mediant",
+    "from": "171d2dbecb"
+  },
+  "tw.mediant.tag": {
+    "text": "Mediant",
+    "from": "fa288d1bbc"
+  },
+  "tw.aug6": {
+    "text": "Artık altılı",
+    "from": "67b8b12784"
+  },
+  "tw.aug6.in": {
+    "text": "artık altılı",
+    "from": "0ab6441d6c"
+  },
+  "tw.aug6.tag": {
+    "text": "Artık 6",
+    "from": "b9589f3df9"
+  },
+  "tw.it6": {
+    "text": "İtalyan altılısı",
+    "from": "f90e358931"
+  },
+  "tw.it6.in": {
+    "text": "İtalyan altılısı",
+    "from": "f90e358931"
+  },
+  "tw.it6.tag": {
+    "text": "It+6",
+    "from": "93a323fd6e"
+  },
+  "tw.ger6": {
+    "text": "Alman altılısı",
+    "from": "5c3094ad75"
+  },
+  "tw.ger6.in": {
+    "text": "Alman altılısı",
+    "from": "5c3094ad75"
+  },
+  "tw.ger6.tag": {
+    "text": "Ger+6",
+    "from": "c838d71758"
+  },
+  "tw.fr6": {
+    "text": "Fransız altılısı",
+    "from": "ad5c6eeb2d"
+  },
+  "tw.fr6.in": {
+    "text": "Fransız altılısı",
+    "from": "ad5c6eeb2d"
+  },
+  "tw.fr6.tag": {
+    "text": "Fr+6",
+    "from": "490fb0d8bf"
+  },
+  "tw.planing": {
+    "text": "Kromatik paralel kaydırma",
+    "from": "751c5990f0"
+  },
+  "tw.planing.in": {
+    "text": "kromatik paralel kaydırma",
+    "from": "55bdc7ef4e"
+  },
+  "tw.planing.tag": {
+    "text": "Kaydırma",
+    "from": "f8ab3e921c"
+  },
+  "tw.tt25": {
+    "text": "Triton II-V",
+    "from": "feb9924ec7"
+  },
+  "tw.tt25.in": {
+    "text": "triton II-V",
+    "from": "e659c9b1eb"
+  },
+  "tw.tt25.tag": {
+    "text": "Triton II-V",
+    "from": "dd6ab058ac"
+  },
+  "tw.slide": {
+    "text": "Slide (S)",
+    "from": "a5d5b46a77"
+  },
+  "tw.slide.in": {
+    "text": "Slide (S)",
+    "from": "e75e1be665"
+  },
+  "tw.slide.tag": {
+    "text": "Slide",
+    "from": "a5d5b46a77"
+  },
+  "tw.coltrane": {
+    "text": "Coltrane changes",
+    "from": "778bfb4027"
+  },
+  "tw.coltrane.in": {
+    "text": "Coltrane changes",
+    "from": "778bfb4027"
+  },
+  "tw.coltrane.tag": {
+    "text": "Coltrane",
+    "from": "d8fcbb6b36"
+  },
+  "tw.hexpole": {
+    "text": "Heksatonik kutup",
+    "from": "1a6d1c30a6"
+  },
+  "tw.hexpole.in": {
+    "text": "heksatonik kutup",
+    "from": "605b9f55ab"
+  },
+  "tw.hexpole.tag": {
+    "text": "Heks. kutup",
+    "from": "d47c99f2d3"
+  },
+  "assist.title": {
+    "text": "Geçiş Asistanı",
+    "from": "b9e50dd471"
+  },
+  "assist.moods": {
+    "text": "Ruh halleri",
+    "from": "ba8c0defc9"
+  },
+  "assist.moodsTip": {
+    "text": "Ruh hali etiketleri - video yapanlar ve müzisyen olmayanlar için",
+    "from": "1ef386fd52"
+  },
+  "assist.relations": {
+    "text": "İlişkiler",
+    "from": "6519fe11ef"
+  },
+  "assist.relationsTip": {
+    "text": "Adı konmuş armonik ilişkiler - besteciler için",
+    "from": "e48ae295c5"
+  },
+  "assist.dj": {
+    "text": "DJ",
+    "from": "9f46ca3ef6"
+  },
+  "assist.djTip": {
+    "text": "Camelot geçiş hamleleri - DJ'ler için",
+    "from": "2e17474b2f"
+  },
+  "assist.empty": {
+    "text": "Çemberde şu an çalan tona dokunun.",
+    "from": "afb68d1eea"
+  },
+  "assist.nowPlaying": {
+    "text": "Şu an çalan",
+    "from": "1c388f146f"
+  },
+  "assist.backTo": {
+    "text": "Şu tona geri dön: {key}",
+    "from": "e0139cf7d0"
+  },
+  "assist.relation": {
+    "text": "İlişki",
+    "from": "33a5a7571b"
+  },
+  "assist.move": {
+    "text": "Geçiş hamlesi",
+    "from": "efeb941e06"
+  },
+  "assist.pickMood": {
+    "text": "Bir ruh hali seçin…",
+    "from": "7cf77a3496"
+  },
+  "assist.close": {
+    "text": "Kapat",
+    "from": "bbfa773e5a"
+  },
+  "assist.change": {
+    "text": "Değiştir",
+    "from": "64fbd995d3"
+  },
+  "assist.choose": {
+    "text": "Seç",
+    "from": "78b7c9f6d6"
+  },
+  "assist.intense": {
+    "text": "Yoğun",
+    "from": "42b74e4d07"
+  },
+  "assist.calm": {
+    "text": "Sakin",
+    "from": "7930bf9fc2"
+  },
+  "assist.dark": {
+    "text": "Karanlık",
+    "from": "ae1ef01432"
+  },
+  "assist.bright": {
+    "text": "Parlak",
+    "from": "8d87070201"
+  },
+  "assist.sound": {
+    "text": "Ses",
+    "from": "3a4d00fdf6"
+  },
+  "assist.tempoTip": {
+    "text": "Bu ruh halinin temposunu duymak için dokunun",
+    "from": "543c136940"
+  },
+  "assist.bpmRange": {
+    "text": "{lo}-{hi} BPM",
+    "from": "de37661ac6"
+  },
+  "assist.pickMove": {
+    "text": "Sonra nereye gidileceğini görmek için yukarıdan bir hamle seçin.",
+    "from": "cad8f861d0"
+  },
+  "assist.nextKey": {
+    "text": "Sonraki ton",
+    "from": "3d880772f1"
+  },
+  "assist.legend": {
+    "text": "daha parlak/karanlık = renk değişimi &nbsp;·&nbsp; Kesintisiz{arrow}Kesme = sıçramanın büyüklüğü",
+    "from": "6298d93295"
+  },
+  "assist.moreBolder": {
+    "text": "Daha fazla - daha cesur tonlar",
+    "from": "0f079ec47a"
+  },
+  "assist.less": {
+    "text": "Daha az",
+    "from": "526cb7425a"
+  },
+  "move.muchBrighter": {
+    "text": "çok daha parlak",
+    "from": "da921c44a2"
+  },
+  "move.brighter": {
+    "text": "daha parlak",
+    "from": "f545eda98f"
+  },
+  "move.same": {
+    "text": "aynı ışık",
+    "from": "059518684c"
+  },
+  "move.darker": {
+    "text": "daha karanlık",
+    "from": "520f62c5b9"
+  },
+  "move.muchDarker": {
+    "text": "çok daha karanlık",
+    "from": "84e98b9fec"
+  },
+  "hard.0": {
+    "text": "Kesintisiz",
+    "from": "662a2c3a94"
+  },
+  "hard.1": {
+    "text": "Yumuşak",
+    "from": "968c009e49"
+  },
+  "hard.2": {
+    "text": "Orta",
+    "from": "d404968ea9"
+  },
+  "hard.3": {
+    "text": "Sert",
+    "from": "20a89915f1"
+  },
+  "hard.4": {
+    "text": "Çok sert",
+    "from": "4008178087"
+  },
+  "hard.5": {
+    "text": "Kesme",
+    "from": "38d13bda5c"
+  },
+  "tip.relMinor": {
+    "text": "ilgili minör - aynı donanım",
+    "from": "1c988d7075"
+  },
+  "tip.relMajor": {
+    "text": "ilgili majör - aynı donanım",
+    "from": "e829a2c024"
+  },
+  "tip.dominant": {
+    "text": "dominant - bir değiştirici fark",
+    "from": "bb6768ce87"
+  },
+  "tip.subdominant": {
+    "text": "subdominant - bir değiştirici fark",
+    "from": "40952ffd27"
+  },
+  "tip.two": {
+    "text": "çemberde iki adım",
+    "from": "3c220d0d41"
+  },
+  "tip.three": {
+    "text": "uzak - belirgin renk değişimi",
+    "from": "533f636e3d"
+  },
+  "tip.far": {
+    "text": "çok uzak - cesur sıçrama",
+    "from": "779f53cd8e"
+  },
+  "tip.samePitch": {
+    "text": "aynı perde",
+    "from": "f61b871485"
+  },
+  "tip.pitch.one": {
+    "text": "perde {n} yarım ses",
+    "from": "6dc979e91c"
+  },
+  "tip.pitch.other": {
+    "text": "perde {n} yarım ses",
+    "from": "6dc979e91c"
+  },
+  "tip.colour": {
+    "text": "{mode} rengi",
+    "from": "9aa871b815"
+  },
+  "rel.neighbours": {
+    "text": "Beşli komşular",
+    "from": "4788fa9e4a"
+  },
+  "rel.neighbours.text": {
+    "text": "Dominant ve subdominant - bir beşli uzaktaki tonlar (V ve IV). En temel hamle; her blues ve nakaratta yükselen her pop şarkısı bunları kullanır. Örneğin C için: G ve F.",
+    "from": "ccb00a76de"
+  },
+  "rel.minmed": {
+    "text": "Küçük üçlü mediant",
+    "from": "1c2d5b5889"
+  },
+  "rel.minmed.text": {
+    "text": "Bir küçük üçlü uzakta (C↔E♭ / C↔A). Hayranlık ya da büyüklük için yumuşak ama şaşırtıcı bir geçiş, dominant gerekmez. Sinematik - son nakaratın bir küçük üçlü yukarı çıkması.",
+    "from": "aca4dd4e55"
+  },
+  "rel.majmed": {
+    "text": "Büyük üçlü mediant",
+    "from": "00154126e8"
+  },
+  "rel.majmed.text": {
+    "text": "Bir büyük üçlü uzakta (C↔E / C↔A♭). Destansı kromatik mediant - yükselen, başka bir dünyadan gelen. Star Wars müzikleri; Coltrane'in Giant Steps'i bunların arasında döner.",
+    "from": "b0c347c111"
+  },
+  "rel.tritone": {
+    "text": "Triton",
+    "from": "2903321f3c"
+  },
+  "rel.tritone.text": {
+    "text": "Bir triton uzakta (C↔F♯). Cazda triton ikamesi: bir ii-V-I üzerinde G7 yerine D♭7 çalın, bas kromatik ilerlesin. Aynı zamanda klasik tehdit rengi.",
+    "from": "514c85b805"
+  },
+  "rel.dim7": {
+    "text": "Eksik yedili köprüsü",
+    "from": "c7f72e85fa"
+  },
+  "rel.dim7.text": {
+    "text": "Simetrik eksik yedili aynı anda birkaç tona aittir - onu araya koyun ve neredeyse her yere modülasyon yapın. Romantik dönemin ışınlanması; sessiz filmlerin tehlike anları.",
+    "from": "f91c2fc15b"
+  },
+  "rel.neapolitan": {
+    "text": "Napoliten",
+    "from": "1aba4bbde1"
+  },
+  "rel.neapolitan.text": {
+    "text": "♭II, toniğin yarım ses üstü (C→D♭), genellikle bir kadanstan önce. Karanlık, dramatik bir ağırlık - Beethoven; flamenkonun İspanyol sesi.",
+    "from": "824770512d"
+  },
+  "rel.nrlP": {
+    "text": "Paralel (P)",
+    "from": "66ebbec453"
+  },
+  "rel.nrlP.text": {
+    "text": "Aynı kök, majör ↔ minör (C↔Cm). En doğrudan duygu dönüşü: kahraman düştüğünde teması minöre döner. Aynı melodi, zıt duygu.",
+    "from": "387966d138"
+  },
+  "rel.nrlR": {
+    "text": "İlgili (R)",
+    "from": "80bd66a3a7"
+  },
+  "rel.nrlR.text": {
+    "text": "İlgili majör/minör, aynı donanım (C↔Am). En yumuşak hamle - yedi sesin tamamı ortak. Sayısız kıta/nakarat çifti.",
+    "from": "94252ce315"
+  },
+  "rel.nrlL": {
+    "text": "Yeden değişimi (L)",
+    "from": "d2c7f1c4c5"
+  },
+  "rel.nrlL.text": {
+    "text": "C↔Em - iki ortak ses (E ve G). Acı tatlı, tutumlu bir ses yürütme hamlesi; P-L-R zincirleri akıcı, kromatik bir film armonisi verir.",
+    "from": "61d9a5e809"
+  },
+  "dj.lift": {
+    "text": "Enerjiyi yükselt",
+    "from": "ac87cd240a"
+  },
+  "dj.lift.sub": {
+    "text": "+1 adım · yumuşak",
+    "from": "3291ed567d"
+  },
+  "dj.drop": {
+    "text": "Enerjiyi düşür",
+    "from": "2e34b7a0a6"
+  },
+  "dj.drop.sub": {
+    "text": "-1 adım · yumuşak",
+    "from": "ca519720d1"
+  },
+  "dj.bigLift": {
+    "text": "Daha çok yükselt",
+    "from": "ff156f6d3d"
+  },
+  "dj.bigLift.sub": {
+    "text": "+2 adım · daha cesur",
+    "from": "f4db918e97"
+  },
+  "dj.bigDrop": {
+    "text": "Daha çok düşür",
+    "from": "a90a77ca8c"
+  },
+  "dj.bigDrop.sub": {
+    "text": "-2 adım · daha cesur",
+    "from": "df5aeff7c2"
+  },
+  "dj.switch": {
+    "text": "Havayı değiştir",
+    "from": "d55aac765a"
+  },
+  "dj.switch.sub": {
+    "text": "majör / minör dönüşü",
+    "from": "8e7a892962"
+  },
+  "mood.action.name": {
+    "text": "Aksiyon",
+    "from": "97c89a4d66"
+  },
+  "mood.action.traj": {
+    "text": "en yüksek enerji patlaması",
+    "from": "a1963da9dd"
+  },
+  "mood.tension.name": {
+    "text": "Gerginlik",
+    "from": "471e1c6039"
+  },
+  "mood.tension.traj": {
+    "text": "zirvede kalır, hiç çözülmez",
+    "from": "5ee8937147"
+  },
+  "mood.suspense.name": {
+    "text": "Gerilim",
+    "from": "abd40b2a3a"
+  },
+  "mood.suspense.traj": {
+    "text": "dramatik zirveye doğru yavaş yavaş yükselir",
+    "from": "f46e62a0d9"
+  },
+  "mood.horror.name": {
+    "text": "Korku",
+    "from": "cf80dcfced"
+  },
+  "mood.horror.traj": {
+    "text": "ani dehşet, öngörülemez",
+    "from": "31186772c5"
+  },
+  "mood.detective.name": {
+    "text": "Polisiye",
+    "from": "4306cdbf11"
+  },
+  "mood.detective.traj": {
+    "text": "etkin arayış - dramatik açığa çıkış",
+    "from": "2578513514"
+  },
+  "mood.sneaky.name": {
+    "text": "Sinsi",
+    "from": "809395b6dc"
+  },
+  "mood.sneaky.traj": {
+    "text": "temkinli gizlilik, doruk yok",
+    "from": "6a96c04493"
+  },
+  "mood.mysterious.name": {
+    "text": "Gizemli",
+    "from": "89f329e471"
+  },
+  "mood.mysterious.traj": {
+    "text": "durağan, cevapsız bir soru",
+    "from": "93073a2d1c"
+  },
+  "mood.sad.name": {
+    "text": "Hüzünlü",
+    "from": "8057f8b2a5"
+  },
+  "mood.sad.traj": {
+    "text": "süregiden keder, inen bir yay",
+    "from": "88dddad656"
+  },
+  "mood.nostalgic.name": {
+    "text": "Nostaljik",
+    "from": "07f3547aef"
+  },
+  "mood.nostalgic.traj": {
+    "text": "düşünceli, dinmeyen özlem",
+    "from": "ae0cf60ec3"
+  },
+  "mood.running.name": {
+    "text": "Kovalamaca",
+    "from": "73989d9c59"
+  },
+  "mood.running.traj": {
+    "text": "süregiden nötr enerji, anlatısal doruk yok",
+    "from": "a3fda677e0"
+  },
+  "mood.peaceful.name": {
+    "text": "Huzurlu",
+    "from": "049d15a482"
+  },
+  "mood.peaceful.traj": {
+    "text": "dinlendirici durgunluk, yükseliş yok",
+    "from": "b6baa11a1d"
+  },
+  "mood.romantic.name": {
+    "text": "Romantik",
+    "from": "b0c22e56bf"
+  },
+  "mood.romantic.traj": {
+    "text": "özlem dolu yükselip alçalma, şefkatli",
+    "from": "270a485cdb"
+  },
+  "mood.hopeful.name": {
+    "text": "Umutlu",
+    "from": "2fc428d1a5"
+  },
+  "mood.hopeful.traj": {
+    "text": "ileriye bakar, ışığa doğru yükselir",
+    "from": "01b747d7ff"
+  },
+  "mood.quirky.name": {
+    "text": "Tuhaf",
+    "from": "735224ad8a"
+  },
+  "mood.quirky.traj": {
+    "text": "öngörülemez, oyunbaz",
+    "from": "f85691486c"
+  },
+  "mood.magical.name": {
+    "text": "Büyülü",
+    "from": "1265b5fc7a"
+  },
+  "mood.magical.traj": {
+    "text": "hayranlığa açılan merak",
+    "from": "028b46632a"
+  },
+  "mood.happy.name": {
+    "text": "Neşeli",
+    "from": "be31a86c98"
+  },
+  "mood.happy.traj": {
+    "text": "parlak, kutlama dolu enerji, sürekli",
+    "from": "9b007e6996"
+  },
+  "mood.heroic.name": {
+    "text": "Kahramanca",
+    "from": "5b617bc29a"
+  },
+  "mood.heroic.traj": {
+    "text": "yükselen mücadele, henüz kazanılmamış çaba",
+    "from": "9971876fbf"
+  },
+  "mood.triumph.name": {
+    "text": "Zafer",
+    "from": "1f04a67e44"
+  },
+  "mood.triumph.traj": {
+    "text": "kazanılmış zafer, zirvede tutulur",
+    "from": "7c2f50ed7e"
+  },
+  "mood.epic.name": {
+    "text": "Destansı",
+    "from": "b3efd0d2dd"
+  },
+  "mood.epic.traj": {
+    "text": "uçsuz bucaksız bir varlık, süren ihtişam",
+    "from": "dfe34d52d1"
+  },
+  "lib.axis-progression.name": {
+    "text": "Dört akorlu pop döngüsü",
+    "from": "e2dea63d9e"
+  },
+  "lib.axis-progression.why": {
+    "text": "Üç majör akor tek bir minör akoru çevreler; böylece döngü tek bir gölgeyle umutlu duyulur ve herhangi bir akorundan başlayabilir.",
+    "from": "e35d93ae17"
+  },
+  "lib.fifties-progression.name": {
+    "text": "50'ler dizisi",
+    "from": "2b79ee82ac"
+  },
+  "lib.fifties-progression.why": {
+    "text": "Tonik ilgili minörüne iner ve IV ile V üzerinden geri tırmanır; 1950'lerin baladlarındaki yumuşak, sallanan döngü.",
+    "from": "d6d4c6714a"
+  },
+  "lib.i-iv-vi-v.name": {
+    "text": "50'ler dizisi, önce IV",
+    "from": "5c9f7876c9"
+  },
+  "lib.i-iv-vi-v.why": {
+    "text": "vi ile IV yer değiştirmiş 50'ler döngüsü; minör akor geç gelir ve V doğrudan toniğe çeker.",
+    "from": "1ae8b6e431"
+  },
+  "lib.sleep-walk-changes.name": {
+    "text": "50'ler dizisi, minör iv",
+    "from": "2ba2d9cc3a"
+  },
+  "lib.sleep-walk-changes.why": {
+    "text": "IV akoru minöre dönmüş 50'ler döngüsü; dominanttan önce rüya gibi, acı tatlı bir iç çekiş ekler.",
+    "from": "e1b49d7d0d"
+  },
+  "lib.three-chord-i-iv-v.name": {
+    "text": "I-IV-V (üç akorlu şarkı)",
+    "from": "c28a0cbdd8"
+  },
+  "lib.three-chord-i-iv-v.why": {
+    "text": "Tonik, subdominant ve dominant en yalın sıralarıyla; rock and roll, folk ve country müziğin üç akorlu motoru.",
+    "from": "23c7ef5115"
+  },
+  "lib.sonics-i-biii-iv-biii.name": {
+    "text": "Garaj rock döngüsü, bIII ile",
+    "from": "01007ba3c4"
+  },
+  "lib.sonics-i-biii-iv-biii.why": {
+    "text": "Louie Louie döngüsündeki V yerine ödünç bir bIII koymak, garaj rock riffine daha karanlık, daha çok blues kokan bir sertlik katar.",
+    "from": "dbbee64467"
+  },
+  "lib.double-plagal.name": {
+    "text": "I-bVII-IV (çifte plagal)",
+    "from": "f9f9ffe63c"
+  },
+  "lib.double-plagal.why": {
+    "text": "bVII bir dörtlü inerek IV akoruna, IV de bir dörtlü inerek I akoruna gider; art arda iki plagal adım, bu yüzden döngü çözülmüş değil, açık ve marş gibi duyulur.",
+    "from": "9b00a69049"
+  },
+  "lib.mixolydian-i-bvii-iv-v.name": {
+    "text": "Miksolidyen döngü, V'ye dönen",
+    "from": "b5d26a00ed"
+  },
+  "lib.mixolydian-i-bvii-iv-v.why": {
+    "text": "bVII ve IV üzerinden inip yeniden V'ye çıkan Miksolidyen bir iniş; rock kabadayılığını gerçek bir kadansla birleştirir.",
+    "from": "934ec5c835"
+  },
+  "lib.chromatic-descending-5-6.name": {
+    "text": "Çifte plagal, V ile",
+    "from": "95e78e647a"
+  },
+  "lib.chromatic-descending-5-6.why": {
+    "text": "Aralarında beşli olan iki akor çifti, ikinci çift birincinin bir tam ses altında; böylece döngü rahat, açık bir sesle aşağı kayar.",
+    "from": "c2a3680ce8"
+  },
+  "lib.aeolian-shuttle.name": {
+    "text": "i-bVII-bVI-bVII (Eolyen salınım)",
+    "from": "8d86ae59ac"
+  },
+  "lib.aeolian-shuttle.why": {
+    "text": "Minör tonik iki tam ses iner ve geri çıkar; yeden içermeyen, karamsar bir rock döngüsü.",
+    "from": "f88f2d5b23"
+  },
+  "lib.aeolian-descent.name": {
+    "text": "i-bVII-bVI (Eolyen iniş)",
+    "from": "396bb72bd0"
+  },
+  "lib.aeolian-descent.why": {
+    "text": "Üç akor doğal minör gamda doğrudan aşağı yürür; ağır, kaderci bir düşüş ve ardından toniğe geri dönüş.",
+    "from": "34fa27ca2b"
+  },
+  "lib.creep-progression.name": {
+    "text": "Mediant tırmanışı, majör III",
+    "from": "a555e2e5ff"
+  },
+  "lib.creep-progression.why": {
+    "text": "Majör bir III döngüyü aydınlatır, ardından IV minöre döner; böylece umut ve hayal kırıklığı her ölçüde yer değiştirir.",
+    "from": "dd1e16ba01"
+  },
+  "lib.major-line-cliche.name": {
+    "text": "Majör klişe",
+    "from": "4f99f70e30"
+  },
+  "lib.major-line-cliche.why": {
+    "text": "Tutulan bir tonik bas üzerinde bir iç ses beşliden altılıya çıkıp geri döner; tek bir akora hareket duygusu verir.",
+    "from": "1c5f1d44f3"
+  },
+  "lib.extended-plagal.name": {
+    "text": "bVI-bIII-bVII-IV-I (genişletilmiş plagal)",
+    "from": "98baa0c1d9"
+  },
+  "lib.extended-plagal.why": {
+    "text": "Aralarında dörtlü olan beş majör akor plagal adımları ta toniğe kadar zincirler; toniğe uzun, yuvarlanan bir düşüş.",
+    "from": "ac6355d679"
+  },
+  "lib.hotel-california.name": {
+    "text": "İnen dörtlülerle minör döngü",
+    "from": "9e8023ee35"
+  },
+  "lib.hotel-california.why": {
+    "text": "Her akor çifti bir dörtlü iner; minör döngü parlak majör akorlar arasında süzülür, ta ki dominant onu geri çekene kadar.",
+    "from": "c7311cd189"
+  },
+  "lib.bvii-v7-i-cadence.name": {
+    "text": "bVII-V7-I kadansı",
+    "from": "9ba709df36"
+  },
+  "lib.bvii-v7-i-cadence.why": {
+    "text": "Ödünç bir bVII, toniğe dönmeden önce dominant yediliye yaslanır; 1960'ların rock müziğinin ve western filmlerinin twang sesli kadansı.",
+    "from": "c1a793a2e8"
+  },
+  "lib.biii-v7-i-cadence.name": {
+    "text": "bIII-V7-I kadansı",
+    "from": "596c0ac0e4"
+  },
+  "lib.biii-v7-i-cadence.why": {
+    "text": "Ödünç bir bIII, dominantı çözülmeden önce şaşırtıcı, hafif karanlık bir yükselişle hazırlar.",
+    "from": "bb78b595bf"
+  },
+  "lib.plagal-sigh.name": {
+    "text": "IV-iv-I (plagal iç çekiş)",
+    "from": "40c7babc17"
+  },
+  "lib.plagal-sigh.why": {
+    "text": "IV akoru iv akoruna kararır; gamın altıncı derecesi yarım ses inip toniğin beşlisine oturur; toniğe dönmeden önce duygusal bir iç çekiş.",
+    "from": "f463de6578"
+  },
+  "lib.i-i7-iv-iv.name": {
+    "text": "I7'den plagal iç çekiş",
+    "from": "936dc17cbf"
+  },
+  "lib.i-i7-iv-iv.why": {
+    "text": "Tonik, onu IV akoruna çeken bir yedili kazanır, ardından IV minöre döner; başa dönmenin kilise havalı, acı tatlı bir yolu.",
+    "from": "b44d3b88aa"
+  },
+  "lib.puff.name": {
+    "text": "Mediant tırmanışı",
+    "from": "1ed9567346"
+  },
+  "lib.puff.why": {
+    "text": "Mediant üzerindeki üç sesli akor tonik ile subdominant arasına girer; IV akoruna yükselişi geciktiren yumuşak, folk tadında bir adım.",
+    "from": "399c4c2145"
+  },
+  "lib.minor-puff.name": {
+    "text": "Minör mediant tırmanışı",
+    "from": "98c1325d6a"
+  },
+  "lib.minor-puff.why": {
+    "text": "Minör tonik ilgili majörüne ve oradan iv akoruna yükselir; aynı anda hem sıcak hem kaderci duyulan bir balad kalıbı.",
+    "from": "8afa4da5e3"
+  },
+  "lib.aeolian-lament.name": {
+    "text": "i-bVII-bVI-v (Eolyen ağıt)",
+    "from": "4c6e0ea057"
+  },
+  "lib.aeolian-lament.why": {
+    "text": "Minör bir v ile biten Endülüs inişi; böylece kadans modal kalır ve hiçbir zaman yedene yükselmez.",
+    "from": "d10892bb60"
+  },
+  "lib.comfortably-numb-descent.name": {
+    "text": "Eolyen iniş, iv'e varan",
+    "from": "5317b1bb7c"
+  },
+  "lib.comfortably-numb-descent.why": {
+    "text": "Ağıt inişi dominantı atlayıp iv akoruna konar; böylece döngü toniğe hiçbir çekim olmadan batar.",
+    "from": "84a57d6582"
+  },
+  "lib.pentatonic-minor-ascent.name": {
+    "text": "Minör mediant tırmanışı, majör IV",
+    "from": "059a7862ba"
+  },
+  "lib.pentatonic-minor-ascent.why": {
+    "text": "Kökler i, bIII, IV, bVI diye tırmanır ve majör IV yukarı çıkarken Doryen bir parlaklık verir.",
+    "from": "07ecf72cca"
+  },
+  "lib.minor-hopscotch.name": {
+    "text": "Minör seksek döngüsü",
+    "from": "dc1318707f"
+  },
+  "lib.minor-hopscotch.why": {
+    "text": "Seksek döngüsünün gerçek bir dominantla minörde duyulan hali; toniğe tırmanış keskin bir yeden çekimi kazanır.",
+    "from": "3067d49e20"
+  },
+  "lib.major-descending-tetrachord.name": {
+    "text": "Majörde diyatonik ağıt",
+    "from": "81de7bc49d"
+  },
+  "lib.major-descending-tetrachord.why": {
+    "text": "Bas, yumuşak çevrimlerin altında 1-7-6-5 diye iner; ağıtın majördeki akrabası, yarım kadansla biter.",
+    "from": "a010f3391b"
+  },
+  "lib.magical-mystery-descent.name": {
+    "text": "Majörde kromatik ağıt",
+    "from": "d4430ba8c7"
+  },
+  "lib.magical-mystery-descent.why": {
+    "text": "IV minöre dönerken bas tonik altında kromatik olarak kayar; ağıtın majördeki hüzünlü akrabası.",
+    "from": "9757ff7af9"
+  },
+  "lib.stairway-descent.name": {
+    "text": "Kromatik bas inişi",
+    "from": "d3b12b8ca2"
+  },
+  "lib.stairway-descent.why": {
+    "text": "Bas, tutulan minör toniğin altında yarım seslerle süzülerek iner; tek bir akoru yavaş, ürkütücü bir inişe dönüştürür.",
+    "from": "054afcfa2f"
+  },
+  "lib.while-my-guitar-descent.name": {
+    "text": "Doryen bas inişi",
+    "from": "2cb0ba2b88"
+  },
+  "lib.while-my-guitar-descent.why": {
+    "text": "Bas minör tonikten Doryen bir IV7 üzerinden alçaltılmış altıncı dereceye iner; yorgun, kayan bir ağıt.",
+    "from": "718f1b3abc"
+  },
+  "lib.dream-on-descent.name": {
+    "text": "Melodik minör bas inişi",
+    "from": "3fbbe74426"
+  },
+  "lib.dream-on-descent.why": {
+    "text": "Yükseltilmiş altıncı derecedeki yarı eksik bir akor inen basın ortasına yerleşir ve aşağı inerken melodik minörün rengini ödünç alır.",
+    "from": "5e06804e0d"
+  },
+  "lib.ii-v-i-major.name": {
+    "text": "II-V-I",
+    "from": "3569df9d21"
+  },
+  "lib.ii-v-i-major.why": {
+    "text": "II. ve V. derecenin yedili akorları beşli inerek majör yedili bir toniğe varır; cazın temel kadansı.",
+    "from": "c20de0d8bb"
+  },
+  "lib.minor-ii-v-i.name": {
+    "text": "Minörde II-V-I",
+    "from": "0f52d2741d"
+  },
+  "lib.minor-ii-v-i.why": {
+    "text": "Yarı eksik bir ii ve altere bir dominant minör bir toniğe iner; majör kadanstan daha karanlık ve daha aceleci.",
+    "from": "6dd06f8b7e"
+  },
+  "lib.tritone-substitution.name": {
+    "text": "ii-bII7-I (triton ikamesi)",
+    "from": "3a5fe31ca5"
+  },
+  "lib.tritone-substitution.why": {
+    "text": "Dominant, bir triton uzaktaki dominantla değiştirilir; böylece bas yarım seslerle toniğe kayar.",
+    "from": "83d245bbd5"
+  },
+  "lib.backdoor-progression.name": {
+    "text": "Backdoor dizisi",
+    "from": "338e4a1138"
+  },
+  "lib.backdoor-progression.why": {
+    "text": "Toniğe bemollü taraftan, ödünç minör akorlar üzerinden yaklaşılır; V-I geçişinden daha yumuşak, daha hüzünlü bir varış.",
+    "from": "bb27b8aa82"
+  },
+  "lib.i-vi-ii-v.name": {
+    "text": "I-vi-ii-V turnaround",
+    "from": "e9912af844"
+  },
+  "lib.i-vi-ii-v.why": {
+    "text": "Tonikten ayrılıp dominanta geri varan iki ölçülük bir beşliler çemberi; bir parçayı dönmeye devam ettirmenin standart yolu.",
+    "from": "bcb1932c6d"
+  },
+  "lib.i-vi7-ii7-v7.name": {
+    "text": "İkincil dominantlı turnaround",
+    "from": "ea91fd2a9e"
+  },
+  "lib.i-vi7-ii7-v7.why": {
+    "text": "vi akorunu dominant yediliye çevirmek turnaround'a ii akoruna doğru ikincil dominant çekimi verir; daha parlak, daha aceleci bir swing.",
+    "from": "125b56f89e"
+  },
+  "lib.iii-vi-ii-v.name": {
+    "text": "Mediant turnaround",
+    "from": "f3d615953c"
+  },
+  "lib.iii-vi-ii-v.why": {
+    "text": "Medianttan başlatılan beşliler çemberi; turnaround en sona kadar tonikten kaçınır.",
+    "from": "bd903f625b"
+  },
+  "lib.ragtime-progression.name": {
+    "text": "Ragtime dizisi",
+    "from": "521a2c17ce"
+  },
+  "lib.ragtime-progression.why": {
+    "text": "Her biri bir beşli inerek bir sonrakine çözülen dominant yedililer zinciri, sekerek toniğe döner.",
+    "from": "69d5104338"
+  },
+  "lib.ragtime-three-chord.name": {
+    "text": "Üç akorlu ragtime dizisi",
+    "from": "a449c2085c"
+  },
+  "lib.ragtime-three-chord.why": {
+    "text": "II. derece dominant yediliye dönüşür; böylece toniğe varmadan önce ikinci bir yeden akor gibi V'ye doğru iter.",
+    "from": "a120e71202"
+  },
+  "lib.raised-four-diminished-cadence.name": {
+    "text": "Diyez dördüncü derecede eksik akorlu kadans",
+    "from": "9bf66fa47f"
+  },
+  "lib.raised-four-diminished-cadence.why": {
+    "text": "Yükseltilmiş dördüncü derecedeki eksik yedili yarım sesle dominanta yaslanır; ragtime ve salon müziği kadansı.",
+    "from": "d24a5f28b3"
+  },
+  "lib.ii-biii-aug-i.name": {
+    "text": "Artık akorlu dominant ikamesi",
+    "from": "8885669199"
+  },
+  "lib.ii-biii-aug-i.why": {
+    "text": "bIII üzerindeki artık akor dominantın yedenini paylaşır ve yükseltilmiş bir beşli ekler; V için dumanlı bir ikame.",
+    "from": "1dd3476386"
+  },
+  "lib.back-cycled-ii-v-chain.name": {
+    "text": "Geriye zincirli II-V dizisi",
+    "from": "70ee0fccb2"
+  },
+  "lib.back-cycled-ii-v-chain.why": {
+    "text": "Ragtime zincirindeki her dominant kendi ii akorunu alır; böylece akor çiftleri uzun bir sarmal halinde beşli inerek toniğe döner.",
+    "from": "cf6ec26c13"
+  },
+  "lib.chromatic-ii-v-chain.name": {
+    "text": "Triton ikameli iniş",
+    "from": "952afef15e"
+  },
+  "lib.chromatic-ii-v-chain.why": {
+    "text": "Triton ikameleri her iki akordan birini yarım ses aşağı koyar; böylece bas kromatik olarak toniğe iner.",
+    "from": "85bc6a1ef4"
+  },
+  "lib.rhythm-changes-a.name": {
+    "text": "Swing turnaround, A bölümü",
+    "from": "c5cbe9a831"
+  },
+  "lib.rhythm-changes-a.why": {
+    "text": "Hızlı, ikişer vuruşluk turnaround'lar toniğin etrafında döner; ardından bir I7-IV-iv hareketi kadanstan önce plagal iç çekişi ödünç alır.",
+    "from": "f55008175d"
+  },
+  "lib.rhythm-changes-bridge.name": {
+    "text": "Dominant zinciri köprüsü",
+    "from": "ac6f7534fd"
+  },
+  "lib.rhythm-changes-bridge.why": {
+    "text": "Her dominant yediliye ikişer ölçü; beşliler çemberinde ana tona doğru geri yürür.",
+    "from": "c6f0dd2dd9"
+  },
+  "lib.montgomery-ward-bridge.name": {
+    "text": "Yükselen II-V köprüsü",
+    "from": "0a1a80df81"
+  },
+  "lib.montgomery-ward-bridge.why": {
+    "text": "İki II-V çifti IV'ten V'ye bir tam ses tırmanır; galant Monte sekansının cazdaki torunu.",
+    "from": "3b10a4642b"
+  },
+  "lib.stomp-progression.name": {
+    "text": "Stomp dizisi",
+    "from": "58d3faf55e"
+  },
+  "lib.stomp-progression.why": {
+    "text": "IV7, yükseltilmiş dördüncü derecedeki eksik akor ve tonik 6/4 ile bir shuffle, ragtime turnaround'uyla biter; swing döneminin riff nakaratı.",
+    "from": "a0b80602df"
+  },
+  "lib.coltrane-changes.name": {
+    "text": "Büyük üçlüler döngüsü",
+    "from": "30802f18bd"
+  },
+  "lib.coltrane-changes.why": {
+    "text": "Aralarında büyük üçlü olan tonların her birine kendi dominantıyla uğranır; böylece tek bir kadans üç tonal merkez arasında döner.",
+    "from": "e54e0a7288"
+  },
+  "lib.tune-up-changes.name": {
+    "text": "İnen II-V-I sekansı",
+    "from": "6b4122084a"
+  },
+  "lib.tune-up-changes.why": {
+    "text": "Aynı II-V-I çalınır, sonra bir tam ses aşağı taşınır; böylece ton merkezi bir merdiven gibi aşağı iner.",
+    "from": "f8719a3de7"
+  },
+  "lib.tadd-dameron-turnaround.name": {
+    "text": "Bemollü taraftan turnaround",
+    "from": "24de8c220f"
+  },
+  "lib.tadd-dameron-turnaround.why": {
+    "text": "Bemollü taraftan ödünç alınan akorlar önce beşli, sonra yarım ses iner; toniğe dönmenin dolgun, kromatik bir yolu.",
+    "from": "e99b0ac5e6"
+  },
+  "lib.chromatic-turnaround.name": {
+    "text": "Kromatik turnaround",
+    "from": "6a6739d287"
+  },
+  "lib.chromatic-turnaround.why": {
+    "text": "vi ve V yerine gelen triton ikameleri, basın bIII'ten toniğe yarım seslerle kaymasını sağlar.",
+    "from": "b43e6c4cbe"
+  },
+  "lib.passing-diminished-turnaround.name": {
+    "text": "Geçit eksik akorlu turnaround",
+    "from": "949c343767"
+  },
+  "lib.passing-diminished-turnaround.why": {
+    "text": "Bir eksik yedili yarım sesle ii akoruna kayar; turnaround içinde gospel tadında bir geçit akoru.",
+    "from": "cb1b91e94c"
+  },
+  "lib.autumn-leaves-a.name": {
+    "text": "Önce majörde, sonra minörde II-V-I",
+    "from": "97749dca2b"
+  },
+  "lib.autumn-leaves-a.why": {
+    "text": "İlgili majördeki bir II-V-I geçişine minördeki bir II-V-i cevap verir; beşliler çemberiyle birbirine bağlanan iki kadans.",
+    "from": "ffce7a9609"
+  },
+  "lib.all-the-things-a.name": {
+    "text": "Beşliler çemberiyle yeni bir tona",
+    "from": "3949926f90"
+  },
+  "lib.all-the-things-a.why": {
+    "text": "Kökler vi akorundan IV akoruna beşli inerek ilerler, sonra tek bir dominant parçayı bir büyük üçlü yukarıdaki yeni bir tona taşır.",
+    "from": "08310b6745"
+  },
+  "lib.lady-bird-changes.name": {
+    "text": "On altı ölçülük backdoor formu",
+    "from": "3db6ffec5d"
+  },
+  "lib.lady-bird-changes.why": {
+    "text": "Backdoor II-V'leri bemollü tonları dolaşır ve kapanıştaki Dameron turnaround'u toniğe kayar; yumuşak kromatik renklerle dolu on altı ölçülük bir döngü.",
+    "from": "4ea2e418bb"
+  },
+  "lib.solar-changes.name": {
+    "text": "On iki ölçülük minör II-V zinciri",
+    "from": "be90604571"
+  },
+  "lib.solar-changes.why": {
+    "text": "Minör-majör yedili bir tonik, sürekli aşağı inerek yeni tonlara geçen bir II-V-I zincirini açar; ta ki minör bir II-V onu geri getirene kadar.",
+    "from": "a57fc15a48"
+  },
+  "lib.so-what-form.name": {
+    "text": "Doryen AABA, yarım ses yukarı",
+    "from": "a729f02f3b"
+  },
+  "lib.so-what-form.why": {
+    "text": "Tek bir Doryen minör yedili üzerinde on altı ölçü, ardından sekiz ölçü yarım ses yukarıda ve sekiz ölçü yeniden aşağıda; renk akor değişimlerinden değil, moddan gelir.",
+    "from": "3cdbdc5eb7"
+  },
+  "lib.maiden-voyage-changes.name": {
+    "text": "Asılı akorlarla modal form",
+    "from": "380f5c1ec7"
+  },
+  "lib.maiden-voyage-changes.why": {
+    "text": "Asılı (sus) dominant akorlar dörder ölçülük bloklarla ilerler; böylece armoni hiç kadansa varmadan süzülür.",
+    "from": "48680eeafc"
+  },
+  "lib.take-the-a-train-a.name": {
+    "text": "Swing A bölümü, II7 ile",
+    "from": "763fae735f"
+  },
+  "lib.take-the-a-train-a.why": {
+    "text": "Melodide yükseltilmiş dörtlüyle iki ölçü II7, toniğe parlak, tam sesli bir yükseliş verir; ardından bir ii-V onu toniğe getirir.",
+    "from": "4aded290f3"
+  },
+  "lib.minor-line-cliche.name": {
+    "text": "Minör klişe",
+    "from": "df42a4a5cf"
+  },
+  "lib.minor-line-cliche.why": {
+    "text": "Tutulan bir minör akorun içinde bir ses kökten yarım seslerle aşağı kayar; karamsar bir girişin klasik sesi.",
+    "from": "b154dd0017"
+  },
+  "lib.twelve-bar-blues.name": {
+    "text": "On iki ölçülük blues",
+    "from": "1d5cfac704"
+  },
+  "lib.twelve-bar-blues.why": {
+    "text": "Dört ölçü tonik, iki ölçü subdominant ve dominant-subdominant turnaround'u; blues müziğin soru-cevap çerçevesi.",
+    "from": "950f02f9dd"
+  },
+  "lib.twelve-bar-quick-change.name": {
+    "text": "On iki ölçülük blues, quick change",
+    "from": "37bbf6a26a"
+  },
+  "lib.twelve-bar-quick-change.why": {
+    "text": "2. ölçü IV akoruna sıçrayıp geri döner; böylece form daha erken hareketlenir ve slow change'den daha sert swing yapar.",
+    "from": "ea5fcd74fa"
+  },
+  "lib.bebop-blues.name": {
+    "text": "Bebop blues",
+    "from": "dbcc8e20d2"
+  },
+  "lib.bebop-blues.why": {
+    "text": "ii-V yaklaşımları, yükseltilmiş dördüncü derecedeki eksik akor ve ikincil dominantlarla on iki ölçülük form; böylece her ölçü bir sonrakini işaret eder.",
+    "from": "66703aa07c"
+  },
+  "lib.bird-blues.name": {
+    "text": "İnen II-V'lerle blues",
+    "from": "810180ec32"
+  },
+  "lib.bird-blues.why": {
+    "text": "İnen II-V çiftleri yalın blues akorlarının yerini alır ve turnaround'dan önce tam ve yarım seslerle sarmal çizerek iner.",
+    "from": "765d13c028"
+  },
+  "lib.minor-blues.name": {
+    "text": "Minör blues",
+    "from": "e734ff379b"
+  },
+  "lib.minor-blues.why": {
+    "text": "Minör tonda blues formu; daha karanlık bir turnaround için yarım ses inerek dominanta düşen bir bVI7 ile.",
+    "from": "e114b865fa"
+  },
+  "lib.eight-bar-key-to-the-highway.name": {
+    "text": "Sekiz ölçülük blues",
+    "from": "96c363ce4a"
+  },
+  "lib.eight-bar-key-to-the-highway.why": {
+    "text": "Dominant 2. ölçüde gelir; böylece kısa form hızlı, sohbet eder gibi cümlelerle I, V ve IV arasında gidip gelir.",
+    "from": "0e20380679"
+  },
+  "lib.eight-bar-worried-life.name": {
+    "text": "Sekiz ölçülük blues, 3. ölçüde IV",
+    "from": "b6788affdf"
+  },
+  "lib.eight-bar-worried-life.why": {
+    "text": "İkişer ölçü tonik ve subdominant, ardından hızlı bir I-IV, I-V turnaround'u; muhtemelen en yaygın sekiz ölçülük blues.",
+    "from": "5ed822b842"
+  },
+  "lib.eight-bar-heartbreak-hotel.name": {
+    "text": "Sekiz ölçülük blues, uzun tonik",
+    "from": "5a3267ad16"
+  },
+  "lib.eight-bar-heartbreak-hotel.why": {
+    "text": "Kısa bir IV-V-I kapanışından önce dört ölçü karamsar tonik; bütün ağırlığı başta olan yalın bir sekiz ölçülük blues.",
+    "from": "8ad811190d"
+  },
+  "lib.eight-bar-walkin-by-myself.name": {
+    "text": "Sekiz ölçülük blues, hızlı bitiş",
+    "from": "77adafd334"
+  },
+  "lib.eight-bar-walkin-by-myself.why": {
+    "text": "Dört ölçü tonik, ardından IV, V, I ve V için birer ölçü; sonu acele ettiren alışılmadık bir sekiz ölçülük biçim.",
+    "from": "b68071f8da"
+  },
+  "lib.eight-bar-trouble-in-mind.name": {
+    "text": "Sekiz ölçülük blues, minör iv, VI7",
+    "from": "f1979e67b4"
+  },
+  "lib.eight-bar-trouble-in-mind.why": {
+    "text": "Minör bir iv ve bir ikincil dominant, gospel tadındaki bu sekiz ölçülük blues'a daha tatlı, daha şarkı gibi bir dönüş verir.",
+    "from": "bc1ba36fb2"
+  },
+  "lib.eight-bar-sitting-on-top.name": {
+    "text": "Sekiz ölçülük blues, minör iv",
+    "from": "c4c52b0c3e"
+  },
+  "lib.eight-bar-sitting-on-top.why": {
+    "text": "Tonik yedili, bir dominant ve çift turnaround'dan önce IV akoruna ve ödünç bir iv akoruna gider; country blues tarzında sekiz ölçü.",
+    "from": "14af4432fc"
+  },
+  "lib.eight-bar-aint-nobodys-business.name": {
+    "text": "Sekiz ölçülük blues, majör III",
+    "from": "5f04b9047c"
+  },
+  "lib.eight-bar-aint-nobodys-business.why": {
+    "text": "Majör bir III, ödünç bir iv ve bir vi-ii-V turnaround'u sekiz ölçüye dertli bir aşk şarkısının (torch song) biçimini verir.",
+    "from": "0cdbd91b33"
+  },
+  "lib.eight-bar-twelve-minus-four.name": {
+    "text": "Sekiz ölçülük blues, IV ile başlayan",
+    "from": "eebb4df724"
+  },
+  "lib.eight-bar-twelve-minus-four.why": {
+    "text": "Subdominantla başlamak dinleyiciyi doğrudan on iki ölçülük bir blues'un ikinci satırına bırakır.",
+    "from": "dbc5e9fd74"
+  },
+  "lib.sixteen-bar-extended-tonic.name": {
+    "text": "On altı ölçülük blues, uzun tonik",
+    "from": "5c60446274"
+  },
+  "lib.sixteen-bar-extended-tonic.why": {
+    "text": "Alışılmış on iki ölçülük bitişten önce sekiz ölçü stop-time tonik; böylece gerilim tek bir akor üzerinde birikir.",
+    "from": "301e05f25a"
+  },
+  "lib.sixteen-bar-repeated-middle.name": {
+    "text": "On altı ölçülük blues, orta kısım iki kez",
+    "from": "0263596e1a"
+  },
+  "lib.sixteen-bar-repeated-middle.why": {
+    "text": "IV'ten I'e giden satır turnaround'dan önce iki kez söylenir; ortayı uzatan bir folk blues formu.",
+    "from": "dbbd59c66c"
+  },
+  "lib.sixteen-bar-repeated-turnaround.name": {
+    "text": "On altı ölçülük blues, uzun turnaround",
+    "from": "48e5d5e585"
+  },
+  "lib.sixteen-bar-repeated-turnaround.why": {
+    "text": "V-IV turnaround'u art arda üç kez çalınır; böylece formun sonu inmeden önce bir groove içinde asılı kalır.",
+    "from": "e0a65bed76"
+  },
+  "lib.i-iv-vamp.name": {
+    "text": "Plagal vamp",
+    "from": "7bbc9dd5ab"
+  },
+  "lib.i-iv-vamp.why": {
+    "text": "Tonik ve subdominant ileri geri sallanır; gospel vamp'larının ve soul kıtalarının ardındaki açık, kilise havalı groove.",
+    "from": "5a795527ae"
+  },
+  "lib.gospel-four-five-flat-six-flat-seven-one.name": {
+    "text": "Basamaklı yükselen gospel bitişi",
+    "from": "675d1adf36"
+  },
+  "lib.gospel-four-five-flat-six-flat-seven-one.why": {
+    "text": "İki diyatonik ve iki ödünç adım basamak basamak toniğe tırmanır; dramatik bir gospel bitişi.",
+    "from": "5359668631"
+  },
+  "lib.minor-three-chord.name": {
+    "text": "Üç akorlu minör şarkı",
+    "from": "398de47393"
+  },
+  "lib.minor-three-chord.why": {
+    "text": "Minör tonik ve subdominant ile majör bir dominant; slow jam'lerin de sokak gitarı şarkılarının da armonik minör motoru.",
+    "from": "27f630eab7"
+  },
+  "lib.i-vi-two-chord.name": {
+    "text": "İlgili minörle vamp",
+    "from": "0b41ad3883"
+  },
+  "lib.i-vi-two-chord.why": {
+    "text": "Tonik ve ilgili minör iki sesi paylaşır; böylece vamp parlak ile yumuşak arasında hafifçe sallanır.",
+    "from": "ae291d450e"
+  },
+  "lib.pachelbel-canon.name": {
+    "text": "Pachelbel Kanonu dizisi",
+    "from": "0d4877cc64"
+  },
+  "lib.pachelbel-canon.why": {
+    "text": "Bas, tekrar eden bir kalıpla bir dörtlü iner ve bir adım çıkar; böylece akorlar parlak kalarak zarifçe iner.",
+    "from": "b579924b0e"
+  },
+  "lib.galant-romanesca.name": {
+    "text": "Romanesca şeması",
+    "from": "f1c1e11c49"
+  },
+  "lib.galant-romanesca.why": {
+    "text": "Kök konumu ile birinci çevrim akorları dönüşümlü gelirken adım adım inen bir bas; galant üslubun asil açılış hamlesi.",
+    "from": "6318bd2f81"
+  },
+  "lib.prinner.name": {
+    "text": "Prinner şeması",
+    "from": "1dc7ef36d7"
+  },
+  "lib.prinner.why": {
+    "text": "İnen bir üst çizginin altında bas 4-3-2-1 diye iner; galant üslubun bir açılış cümlesine verdiği yumuşak cevap.",
+    "from": "d720eb3370"
+  },
+  "lib.fonte.name": {
+    "text": "Fonte şeması",
+    "from": "d9d1b97d2f"
+  },
+  "lib.fonte.why": {
+    "text": "Minör ii akoruna varan bir kadans majörde bir derece aşağıda tekrarlanır; böylece cümle bir çeşmeden akan su gibi iner.",
+    "from": "c2f31c3d75"
+  },
+  "lib.monte.name": {
+    "text": "Monte şeması",
+    "from": "582d9083b9"
+  },
+  "lib.monte.why": {
+    "text": "Her ikincil dominant bir derece yukarı çözülür; böylece cümle dominanta doğru bir dağ patikası gibi tırmanır.",
+    "from": "47e492a19f"
+  },
+  "lib.ponte.name": {
+    "text": "Ponte şeması",
+    "from": "0fe359f393"
+  },
+  "lib.ponte.why": {
+    "text": "Melodi tırmanırken dominant bir pedal gibi tutulur; toniğin dönüşüne beklenti biriktiren bir köprü.",
+    "from": "acae835bbb"
+  },
+  "lib.galant-do-re-mi.name": {
+    "text": "Do-Re-Mi şeması",
+    "from": "399e77a362"
+  },
+  "lib.galant-do-re-mi.why": {
+    "text": "Melodi tonik, dominant ve yeniden tonik üzerinde tonun 1., 2. ve 3. derecelerinden geçerek yükselir; yalın ve kendinden emin bir açılış.",
+    "from": "a822283799"
+  },
+  "lib.meyer.name": {
+    "text": "Meyer şeması",
+    "from": "eea7baf3cb"
+  },
+  "lib.meyer.why": {
+    "text": "Bas 1-2-7-1 diye ilerlerken tonik dominanta gidip geri gelir; dengeli, soru-cevap biçiminde bir açılış.",
+    "from": "0c4d6be593"
+  },
+  "lib.sol-fa-mi.name": {
+    "text": "Sol-Fa-Mi şeması",
+    "from": "3e5efd963e"
+  },
+  "lib.sol-fa-mi.why": {
+    "text": "Melodi 5-4-4-3 diye inerken bas ii akoruna çıkar ve yeden üzerinden geri döner; saraya yakışır bir açılış hamlesi.",
+    "from": "6d41c9bd6e"
+  },
+  "lib.fenaroli.name": {
+    "text": "Fenaroli şeması",
+    "from": "8fa83d8486"
+  },
+  "lib.fenaroli.why": {
+    "text": "Bas 7-1-2-3 diye tırmanırken iki dominant-tonik çifti; tonik etrafında dönüp duran döngüsel bir figür.",
+    "from": "4205fae486"
+  },
+  "lib.quiescenza.name": {
+    "text": "Quiescenza şeması",
+    "from": "95a3db525b"
+  },
+  "lib.quiescenza.why": {
+    "text": "Tonik pedal üzerinde üst çizgi alçaltılmış yedinci dereceye iner ve geri çıkar; bir kadanstan sonra sakin bir kapanış jesti.",
+    "from": "1fd5406e3f"
+  },
+  "lib.indugio.name": {
+    "text": "Indugio şeması",
+    "from": "91a752be5f"
+  },
+  "lib.indugio.why": {
+    "text": "Bas yükseltilmiş dördüncü dereceye çıkmadan önce subdominant üzerinde oyalanılır; kadanstan önce bilinçli bir gecikme.",
+    "from": "a9f94daca3"
+  },
+  "lib.cadenza-semplice.name": {
+    "text": "Cadenza semplice",
+    "from": "9371c9c3eb"
+  },
+  "lib.cadenza-semplice.why": {
+    "text": "Bas 3-4-5 diye dominanta tırmanır ve toniğe düşer; yalın galant kadansı.",
+    "from": "c3baafa3a3"
+  },
+  "lib.cadenza-composta.name": {
+    "text": "Kadans 6/4 akoru",
+    "from": "cbc2c46ab0"
+  },
+  "lib.cadenza-composta.why": {
+    "text": "Dominant bas üzerindeki tonik 6/4 akoru V7'yi geciktirir; klasik müziğin görkemli bileşik kadansı.",
+    "from": "4eeb9ddc18"
+  },
+  "lib.cadenza-doppia.name": {
+    "text": "Cadenza doppia",
+    "from": "d6c3d0482f"
+  },
+  "lib.cadenza-doppia.why": {
+    "text": "Dominant tutulurken üstünde bir 6/4 ve asılı bir dörtlü çözülür; süslü, törensel bir kadans.",
+    "from": "ec3a8b3268"
+  },
+  "lib.converging-cadence.name": {
+    "text": "Yakınsayan kadans",
+    "from": "034fef7597"
+  },
+  "lib.converging-cadence.why": {
+    "text": "Melodi inerken bas kromatik olarak 3-4-#4-5 diye yarım kadansa tırmanır; sesler dominantta buluşur.",
+    "from": "0276cd1399"
+  },
+  "lib.galant-deceptive-cadence.name": {
+    "text": "Aldatıcı kadans",
+    "from": "5c69278bf1"
+  },
+  "lib.galant-deceptive-cadence.why": {
+    "text": "Bas dominanta tırmanır, sonra I akoruna inmek yerine vi akoruna bir adım çıkar; hedefinin yanından geçen bir kadans.",
+    "from": "36555ddd1e"
+  },
+  "lib.circle-of-fifths-major.name": {
+    "text": "Diyatonik beşliler çemberi (majör)",
+    "from": "1a8e019485"
+  },
+  "lib.circle-of-fifths-major.why": {
+    "text": "Her diyatonik akora inen beşlilerle uğranır; durdurulamaz gibi gelen ve başladığı yere dönen bir sekans.",
+    "from": "5a776c849b"
+  },
+  "lib.circle-of-fifths-minor.name": {
+    "text": "Diyatonik beşliler çemberi (minör)",
+    "from": "f34cc13ecb"
+  },
+  "lib.circle-of-fifths-minor.why": {
+    "text": "Minör tondaki çember, dominant onu minör toniğe geri çekmeden önce ilgili majörden geçer.",
+    "from": "fef2fc8ec4"
+  },
+  "lib.rule-of-the-octave-ascending.name": {
+    "text": "Oktav kuralı (çıkıcı)",
+    "from": "3b9069ff1b"
+  },
+  "lib.rule-of-the-octave-ascending.why": {
+    "text": "Yükselen bir majör gam basının her basamağı kendi standart Barok akorunu alır; böylece yalın bir gam eksiksiz bir akor dizisine dönüşür.",
+    "from": "2970c752b6"
+  },
+  "lib.rule-of-the-octave-descending.name": {
+    "text": "Oktav kuralı (inici)",
+    "from": "8e5677dfd0"
+  },
+  "lib.rule-of-the-octave-descending.why": {
+    "text": "İnen gam, altıncı derecede V'nin kısa bir tonikleştirilmesiyle armonize edilir; inen her basa eşlik etmek için bir model.",
+    "from": "fee813a810"
+  },
+  "lib.lament-bass-diatonic.name": {
+    "text": "Diyatonik ağıt bası",
+    "from": "95a26c4976"
+  },
+  "lib.lament-bass-diatonic.why": {
+    "text": "Bas, yumuşak minör çevrimlerin altında tonikten dominanta dört basamak iner; Barok müziğin keder simgesi.",
+    "from": "473696fc34"
+  },
+  "lib.lament-bass-chromatic.name": {
+    "text": "Kromatik ağıt bası",
+    "from": "1c18d91759"
+  },
+  "lib.lament-bass-chromatic.why": {
+    "text": "Bas tonikten dominanta yarım seslerle batar; her kromatik adım yasa biraz daha ağırlık katar.",
+    "from": "2d67899696"
+  },
+  "lib.phrygian-half-cadence.name": {
+    "text": "Frigyen yarım kadans",
+    "from": "28144204f2"
+  },
+  "lib.phrygian-half-cadence.why": {
+    "text": "Bas alçaltılmış altıncı dereceden dominanta yarım ses iner; minörde arkaik, soru soran bir kapanış.",
+    "from": "b4a352a5e4"
+  },
+  "lib.ascending-5-6-sequence.name": {
+    "text": "Çıkıcı 5-6 sekansı",
+    "from": "dbf45fd38b"
+  },
+  "lib.ascending-5-6-sequence.why": {
+    "text": "Her akor basını bir sonrakiyle paylaşır, sonra bas bir adım çıkar; böylece müzik her seferinde bir derece tırmanır.",
+    "from": "9daa4a1ad2"
+  },
+  "lib.descending-5-6-sequence.name": {
+    "text": "İnici 5-6 sekansı",
+    "from": "ef489fe644"
+  },
+  "lib.descending-5-6-sequence.why": {
+    "text": "Adım adım inen bir bas üzerinde kök konumundaki akorlar birinci çevrimlerle dönüşümlü gelir; pürüzsüz, şarkı söyler gibi bir iniş.",
+    "from": "bba791ae33"
+  },
+  "lib.rosalia-sequence.name": {
+    "text": "Dörtlü çık, üçlü in sekansı",
+    "from": "e7bf538e6e"
+  },
+  "lib.rosalia-sequence.why": {
+    "text": "Kökler bir dörtlü çıkar ve bir üçlü iner; böylece her akor çifti bir öncekinin bir derece üstünde durur, neşeli bir tırmanış.",
+    "from": "371ee46492"
+  },
+  "lib.la-folia.name": {
+    "text": "La Folia",
+    "from": "b8621e1795"
+  },
+  "lib.la-folia.why": {
+    "text": "Minör tonik, dominant ve ilgili majör arasında gidip gelen yavaş bir sarabande ostinatosu; sonsuz çeşitleme için yapılmış.",
+    "from": "ba610929ef"
+  },
+  "lib.romanesca-ground.name": {
+    "text": "Romanesca ostinato bası",
+    "from": "47c3e86f9a"
+  },
+  "lib.romanesca-ground.why": {
+    "text": "İlgili majörde başlayıp minöre kayan ve geri dönen bir ostinato; on altıncı yüzyıl doğaçlamasının temel taşı.",
+    "from": "2154407893"
+  },
+  "lib.passamezzo-antico.name": {
+    "text": "Passamezzo antico",
+    "from": "b2852e3ab7"
+  },
+  "lib.passamezzo-antico.why": {
+    "text": "Minör tonik ile bir tam ses altındaki akor (bVII) dönüşümlü gelir, sonra ilgili majör ve dominant; sayısız dansın ardındaki Rönesans ostinatosu.",
+    "from": "35afc604aa"
+  },
+  "lib.passamezzo-moderno.name": {
+    "text": "Passamezzo moderno",
+    "from": "b22721de89"
+  },
+  "lib.passamezzo-moderno.why": {
+    "text": "Tonik, iki dengeli bölümde subdominant ve dominantla dönüşümlü gelir; halk şarkısının miras aldığı majör Rönesans ostinatosu.",
+    "from": "da9f324a26"
+  },
+  "lib.neapolitan-cadence.name": {
+    "text": "Napoliten kadans",
+    "from": "761ac51492"
+  },
+  "lib.neapolitan-cadence.why": {
+    "text": "Dördüncü derece üzerine yerleştirilmiş alçaltılmış ikinci derece akoru, dominanta yaklaşımı dokunaklı bir yarım ses inişiyle karartır.",
+    "from": "aa71238ce7"
+  },
+  "lib.italian-sixth-cadence.name": {
+    "text": "İtalyan altılısıyla kadans",
+    "from": "f7b5f83c56"
+  },
+  "lib.italian-sixth-cadence.why": {
+    "text": "Basta alçaltılmış altıncı derece ve üstünde yükseltilmiş bir dörtlü, yarım seslerle dışa doğru açılarak dominanta varır.",
+    "from": "bf09ed895d"
+  },
+  "lib.german-sixth-cadence.name": {
+    "text": "Alman altılısıyla kadans",
+    "from": "dc7aa26aa8"
+  },
+  "lib.german-sixth-cadence.why": {
+    "text": "Alçaltılmış altıncı derece üzerinde dominant yedili gibi duyulan bir akor kadans 6/4'ü üzerinden çözülür; V'ye dolgun bir yaklaşım.",
+    "from": "0c9b055c1b"
+  },
+  "lib.picardy-third.name": {
+    "text": "Pikardi üçlüsüyle kadans",
+    "from": "2951f85f2a"
+  },
+  "lib.picardy-third.why": {
+    "text": "Majör bir tonikle biten minör bir dizi; böylece son akor gölgeden sonra gelen ışık gibi gelir.",
+    "from": "f995c4a41f"
+  },
+  "lib.tristan-progression.name": {
+    "text": "Tristan akorunun çözülmesi",
+    "from": "ac01a8a41f"
+  },
+  "lib.tristan-progression.why": {
+    "text": "Yarı eksik bir akor, toniğine hiç ulaşmayan bir dominant yediliye erir; Romantik özlemin simgesi.",
+    "from": "b659818117"
+  },
+  "lib.moravian-cadence.name": {
+    "text": "Moravya kadansı",
+    "from": "8918548872"
+  },
+  "lib.moravian-cadence.why": {
+    "text": "Eklenmiş altılılı bir subdominantın dış sesleri birer tam ses içe doğru hareket ederek birinci çevrimdeki toniğe varır; yumuşak, halk müziği tadında bir kapanış.",
+    "from": "058ea68f15"
+  },
+  "lib.dorian-shuttle.name": {
+    "text": "i7-IV7 (Doryen salınım)",
+    "from": "e11a35a528"
+  },
+  "lib.dorian-shuttle.why": {
+    "text": "Majör IV, Doryen modun yükseltilmiş altıncısını taşır; böylece minör vamp hüzünlü değil, havalı ve groovy duyulur.",
+    "from": "9f6cd15512"
+  },
+  "lib.dorian-i-biii-bvii-iv.name": {
+    "text": "Doryen dört akorlu döngü",
+    "from": "a0a7bceb87"
+  },
+  "lib.dorian-i-biii-bvii-iv.why": {
+    "text": "Minör bir toniğe sonda majör bir IV cevap verir; böylece döngü minör kasvet ile Doryen parlaklık arasında asılı kalır.",
+    "from": "97aa6f2952"
+  },
+  "lib.aeolian-i-bvi-shuttle.name": {
+    "text": "Minör bVI salınımı",
+    "from": "26377a9f9e"
+  },
+  "lib.aeolian-i-bvi-shuttle.why": {
+    "text": "Minör tonik ve alçaltılmış altıncı derecedeki majör akor iki sesi paylaşır; iki akor arasında yalın, kederli bir sallanma.",
+    "from": "803045c7e7"
+  },
+  "lib.mixolydian-subtonic-shuttle.name": {
+    "text": "I-bVII (bVII salınımı)",
+    "from": "f7936da18a"
+  },
+  "lib.mixolydian-subtonic-shuttle.why": {
+    "text": "Tonik ve bir tam ses altındaki majör akor dominant olmadan dönüşümlü gelir; Miksolidyen rock müziğin gevşek, kabadayı sesi.",
+    "from": "255c078a83"
+  },
+  "lib.lydian-shuttle.name": {
+    "text": "I-II (Lidyen salınım)",
+    "from": "95fc20d0ad"
+  },
+  "lib.lydian-shuttle.why": {
+    "text": "Majör II yükseltilmiş dörtlüyü getirir; böylece tonik hayranlıkla yukarı doğru süzülüyor gibi olur.",
+    "from": "a08503bdd6"
+  },
+  "lib.lydian-cadence.name": {
+    "text": "II-IV-I (Lidyen kadans)",
+    "from": "469d221122"
+  },
+  "lib.lydian-cadence.why": {
+    "text": "Lidyen II, IV akoruna ve oradan toniğe iner; dominanttan tamamen kaçınan güneşli bir kadans.",
+    "from": "f2d7c65cf4"
+  },
+  "lib.phrygian-vamp.name": {
+    "text": "i-bII (Frigyen vamp)",
+    "from": "a0a6675be7"
+  },
+  "lib.phrygian-vamp.why": {
+    "text": "Minör toniğin yarım ses üstü tehditkâr, egzotik bir çekim yaratır; Frigyen metal rifflerinin özü.",
+    "from": "d0ced3e5a3"
+  },
+  "lib.phrygian-i-bii-biii.name": {
+    "text": "i-bII-bIII (Frigyen tırmanış)",
+    "from": "f9e2722ec9"
+  },
+  "lib.phrygian-i-bii-biii.why": {
+    "text": "Riff minör tonikten önce yarım ses, sonra tam ses tırmanır; karanlık, ağır ağır kabaran bir Frigyen figür.",
+    "from": "9c62067e71"
+  },
+  "lib.aeolian-i-bvi-iv-bvii.name": {
+    "text": "Eolyen metal döngüsü",
+    "from": "57e700a933"
+  },
+  "lib.aeolian-i-bvi-iv-bvii.why": {
+    "text": "Minör tonik bVI akoruna iner ve iv ile bVII üzerinden geri tırmanır; yeden içermeyen modal bir döngü.",
+    "from": "ddcacba351"
+  },
+  "lib.aeolian-cadence.name": {
+    "text": "bVI-bVII-i (Eolyen kadans)",
+    "from": "4ce22e6a15"
+  },
+  "lib.aeolian-cadence.why": {
+    "text": "İki majör akor tam seslerle minör bir toniğe tırmanır; kahramanca ama kasvetli bir varış.",
+    "from": "b746d630d4"
+  },
+  "lib.chromatic-mediant-bvi.name": {
+    "text": "Kromatik mediant, büyük üçlü",
+    "from": "d179b8fd1e"
+  },
+  "lib.chromatic-mediant-bvi.why": {
+    "text": "Bir büyük üçlü aşağıdaki majör akor tonikle bir sesi paylaşır; ani, ışıl ışıl bir renk değişimi.",
+    "from": "48532bb08d"
+  },
+  "lib.chromatic-mediant-biii.name": {
+    "text": "Kromatik mediant, küçük üçlü",
+    "from": "f2653aebf2"
+  },
+  "lib.chromatic-mediant-biii.why": {
+    "text": "Toniğin bir küçük üçlü üstündeki majör akor onunla bir sesi paylaşır; cesur, sinematik bir sarsılma.",
+    "from": "b29658ecdc"
+  },
+  "lib.hexatonic-pole.name": {
+    "text": "Heksatonik kutup",
+    "from": "1a6d1c30a6"
+  },
+  "lib.hexatonic-pole.why": {
+    "text": "Majör toniğin bir büyük üçlü altındaki minör akor onunla hiçbir sesi paylaşmaz; tekinsiz, başka bir dünyadan gelen bir geçiş.",
+    "from": "b829e42759"
+  },
+  "lib.doubly-chromatic-biii.name": {
+    "text": "I-biii (çift kromatik mediant)",
+    "from": "f44d4dc006"
+  },
+  "lib.doubly-chromatic-biii.why": {
+    "text": "Majör toniğin bir küçük üçlü üstündeki minör akorla hiç ortak ses yoktur; karanlık, yön şaşırtan bir sarsıntı.",
+    "from": "73a486e227"
+  },
+  "lib.imperial-march-mediant.name": {
+    "text": "i-bvi (minör kromatik mediant)",
+    "from": "d0c1d7a446"
+  },
+  "lib.imperial-march-mediant.why": {
+    "text": "Aralarında büyük üçlü olan iki minör akor bir sesi paylaşır; film müziğinin kötülük, güç ve tehdit için kullandığı bir dizi.",
+    "from": "872ee7f430"
+  },
+  "lib.minor-plagal-shuttle.name": {
+    "text": "Minör plagal kadans",
+    "from": "98c1225723"
+  },
+  "lib.minor-plagal-shuttle.why": {
+    "text": "Sürdürülen bir tonik üzerinde ödünç minör iv acı tatlı, özlem dolu bir parıltı verir.",
+    "from": "d1895ed87d"
+  },
+  "lib.man-of-steel-progression.name": {
+    "text": "Kahramanca bVI döngüsü",
+    "from": "b4f49bb943"
+  },
+  "lib.man-of-steel-progression.why": {
+    "text": "Tonik ile IV arasındaki ödünç bVI kahramanca bir majör tonun üzerine gölge düşürür; altında bir tehdit taşıyan kahramanlık.",
+    "from": "5c96701354"
+  },
+  "lib.interstellar-progression.name": {
+    "text": "Ambient minör döngü",
+    "from": "2e352db010"
+  },
+  "lib.interstellar-progression.why": {
+    "text": "Majör yedili bir bVI ve minör bir v minör tonu yumuşatır; böylece döngü uçsuz bucaksız ve daha az yalnız hissettirir.",
+    "from": "5212f45dd2"
+  },
+  "lib.mario-cadence.name": {
+    "text": "Eolyen kadans, majör bitiş",
+    "from": "8fb900c0f7"
+  },
+  "lib.mario-cadence.why": {
+    "text": "Minörden ödünç alınmış iki akor tam seslerle majör bir toniğe tırmanır; muzaffer bir fanfar bitişi.",
+    "from": "6a02d21b77"
+  },
+  "lib.andalusian-cadence.name": {
+    "text": "Endülüs kadansı",
+    "from": "5f7443024e"
+  },
+  "lib.andalusian-cadence.why": {
+    "text": "Dört akor minör tetrakordu adım adım inerek beşinci derecedeki majör akora varır; flamenko bu akoru Frigyen bir yuva olarak duyar.",
+    "from": "591c628118"
+  },
+  "lib.andalusian-minor-bvii.name": {
+    "text": "i-bvii-bVI-V7 (Endülüs, minör bvii ile)",
+    "from": "a342e4641c"
+  },
+  "lib.andalusian-minor-bvii.why": {
+    "text": "İkinci akoru minör yapmak inişi yumuşatır ve kadansa daha karanlık, daha modal bir renk verir.",
+    "from": "e233f6a61b"
+  },
+  "lib.solea-por-arriba-letra.name": {
+    "text": "Solea letra",
+    "from": "4de29b138f"
+  },
+  "lib.solea-por-arriba-letra.why": {
+    "text": "On iki vuruşluk iki compás boyunca tonik yedilisi üzerinden iv akoruna yükselir ve Frigyen tetrakordu boyunca geri iner; flamenkonun ağırbaşlı kalbi.",
+    "from": "3c9c4496f7"
+  },
+  "lib.flamenco-cambio.name": {
+    "text": "Flamenko cambio",
+    "from": "7b2c25e22f"
+  },
+  "lib.flamenco-cambio.why": {
+    "text": "bII akorundan bVI akoruna geçmek, Frigyen toniğe yarım ses geri inmeden önce kısa bir an ilgili majör gibi duyulur.",
+    "from": "04264cbb8d"
+  },
+  "lib.farruca-compas.name": {
+    "text": "Farruca compas",
+    "from": "74b57d8af7"
+  },
+  "lib.farruca-compas.why": {
+    "text": "Dominant yedili ve minör tonik dört vuruşluk ölçülerde dönüşümlü gelir; sert, gururlu bir minör nabız.",
+    "from": "06d2ce4436"
+  },
+  "lib.farruca-llamada.name": {
+    "text": "Farruca llamada",
+    "from": "644b886e29"
+  },
+  "lib.farruca-llamada.why": {
+    "text": "Subdominant yalın bir minör kadansa götürür; farruca cümlelerini bitiren La minör kapanışı.",
+    "from": "10d9d3e947"
+  },
+  "lib.fandango-de-huelva-copla.name": {
+    "text": "Fandango de Huelva copla",
+    "from": "fef76387a4"
+  },
+  "lib.fandango-de-huelva-copla.why": {
+    "text": "Söylenen copla Frigyen tonikten ilgili majör bölgesine gider ve bII üzerinden geri düşer; klasik fandango biçimi.",
+    "from": "d87e58d890"
+  },
+  "lib.flamenco-guajira.name": {
+    "text": "Flamenko guajira letra",
+    "from": "55efa4bf4f"
+  },
+  "lib.flamenco-guajira.why": {
+    "text": "Flamenkonun on iki vuruşluk compás'ında Küba tadında majör bir şarkı formu; bir vi-ii dönüşüyle tonik ile dominant arasında sallanır.",
+    "from": "71f152f047"
+  },
+  "lib.girl-from-ipanema-a.name": {
+    "text": "Bossa A bölümü, II7 ile",
+    "from": "a33fd76aa2"
+  },
+  "lib.girl-from-ipanema-a.why": {
+    "text": "Lidyen renkli bir II7 toniğin üzerinde süzülür; ardından bir ii ve triton ikamesi bir dominant yarım sesle toniğe kayar.",
+    "from": "dfd28517f1"
+  },
+  "lib.blue-bossa-changes.name": {
+    "text": "On altı ölçülük minör bossa",
+    "from": "a1bd709712"
+  },
+  "lib.blue-bossa-changes.why": {
+    "text": "Minör II-V-i kadansları yarım ses yukarıdaki kısa bir II-V-I geçişini çerçeveler; serin, güneşli bir minör bossa.",
+    "from": "43ea0dcbf0"
+  },
+  "lib.i-iv-v-iv.name": {
+    "text": "Üç akorlu dans döngüsü",
+    "from": "8b9a78f38d"
+  },
+  "lib.i-iv-v-iv.why": {
+    "text": "V çözülmek yerine IV akoruna geri düşer; böylece döngü sonsuzca döner, bir dans groove'u ya da montuno için ideal.",
+    "from": "6f418571f6"
+  },
+  "lib.double-tonic.name": {
+    "text": "i-bVII (çifte tonik)",
+    "from": "9849f26184"
+  },
+  "lib.double-tonic.why": {
+    "text": "Ezgi minör bir tonik ile bir tam ses altındaki akor arasında gidip gelir; İngiliz, İskoç ve İrlanda şarkılarının modal kalp atışı.",
+    "from": "b419be09aa"
+  },
+  "lib.double-tonic-with-dominant.name": {
+    "text": "Dominantla kapanan çifte tonik",
+    "from": "e16261dd1f"
+  },
+  "lib.double-tonic-with-dominant.why": {
+    "text": "Çifte tonik salınımı gerçek bir dominantla kapanır; doğrudan passamezzo antico'ya giden bir ezgi biçimi.",
+    "from": "ed96ac3e49"
+  },
+  "lib.tonic-dominant-vamp.name": {
+    "text": "Tonik-dominant vamp",
+    "from": "88c5e928b8"
+  },
+  "lib.tonic-dominant-vamp.why": {
+    "text": "Sadece tonik ve dominant yedili; halk danslarının, polkaların, country müziğin ve alegrías compás'ının en basit armonik salınımı.",
+    "from": "85a7e5994b"
+  },
+  "lib.freygish-vamp.name": {
+    "text": "Freygish vamp",
+    "from": "0437432feb"
+  },
+  "lib.freygish-vamp.why": {
+    "text": "Freygish'in majör toniği bir tam ses altındaki minör akorla dönüşümlü gelir; bu akorun üçlüsü toniğe yarım seslik bir çekim verir.",
+    "from": "bb00c6ad68"
+  },
+  "lib.hijaz-vamp.name": {
+    "text": "Hicaz vamp",
+    "from": "3ed9ee61f7"
+  },
+  "lib.hijaz-vamp.why": {
+    "text": "Majör tonik üzerindeki bII, Hicaz'ın artık ikilisini çizer; hipnotik, egzotik bir salınım.",
+    "from": "e6e3777ba7"
+  },
+  "lib.royal-road.name": {
+    "text": "Kraliyet yolu dizisi",
+    "from": "b903656b58"
+  },
+  "lib.royal-road.why": {
+    "text": "Subdominant ve dominant tırmanır, sonra beklenen tonik yerine iii ve vi gelir; J-pop nakaratlarının bayıldığı acı tatlı bir yükseliş.",
+    "from": "4dd9783781"
+  },
+  "lib.royal-road-cadence.name": {
+    "text": "Kraliyet yolu, II-V-I ile",
+    "from": "6ebab98bf1"
+  },
+  "lib.royal-road-cadence.why": {
+    "text": "Kraliyet yolu vi akorundan sonra da toniğe ulaşana kadar beşli inmeye devam eder ve döngüyü tam bir kadansa çevirir.",
+    "from": "368ae297a9"
+  },
+  "lib.royal-road-secondary-dominants.name": {
+    "text": "İkincil dominantlı kraliyet yolu",
+    "from": "e404ff49bf"
+  },
+  "lib.royal-road-secondary-dominants.why": {
+    "text": "iii ve vi akorlarını dominant yedililere çevirmek kraliyet yolunu daha parlak, daha ısrarlı bir gerilimle ileri iter.",
+    "from": "bffa7357cb"
+  },
+  "lib.just-the-two-of-us.name": {
+    "text": "Soul-caz III7 döngüsü",
+    "from": "c7ac912ad9"
+  },
+  "lib.just-the-two-of-us.why": {
+    "text": "İkincil dominant III7 tonu ilgili minörüne doğru eğer, sonra v7-I7 geri yukarı kayar; dumanlı, kentsel bir döngü.",
+    "from": "f82f6c75b9"
+  },
+  "lib.four-five-six-one.name": {
+    "text": "Seksek döngüsü",
+    "from": "43f7724dd5"
+  },
+  "lib.four-five-six-one.why": {
+    "text": "IV ve V toniğe değil vi akoruna yükselir ve tonik bir ölçü geç gelir; sürekli yukarı adım atan umutlu bir döngü.",
+    "from": "8101271eef"
+  },
+  "lib.interstate-love-song-descent.name": {
+    "text": "Yarı eksikli kromatik ağıt",
+    "from": "f6312a1bbd"
+  },
+  "lib.interstate-love-song-descent.why": {
+    "text": "Kromatik ağıt bası, alçaltılmış altıncı dereceye konmadan önce yükseltilmiş altıncı derecedeki yarı eksik bir akordan geçirilir.",
+    "from": "8710768310"
+  },
+  "lib.andalusian-secondary-dominant.name": {
+    "text": "i-bVII7-bIII-bVI-V (Endülüs, ikincil dominantla)",
+    "from": "cd0571af72"
+  },
+  "lib.andalusian-secondary-dominant.why": {
+    "text": "bVII üzerindeki dominant yedili ilgili majörü tonikleştirir; böylece ağıt, Frigyen kapanıştan önce parlak akorlardan dolanır.",
+    "from": "4c4c4dad6b"
+  },
+  "lib.fandango-estribillo-circle.name": {
+    "text": "Beşlilerle fandango estribillo",
+    "from": "907dba3d38"
+  },
+  "lib.fandango-estribillo-circle.why": {
+    "text": "iv akorundan sonra armoni bir dominant yedililer zinciriyle beşliler çemberinde iner ve bII üzerinden Frigyen toniğe düşer.",
+    "from": "1cab8d552d"
+  },
+  "lib.farruca-letra-close.name": {
+    "text": "i-bVI-V7-i (farruca letra kapanışı)",
+    "from": "6c819bf281"
+  },
+  "lib.farruca-letra-close.why": {
+    "text": "Alçaltılmış altıncı derece yarım ses kayarak dominant yediliye iner; yalın bir İspanyol minör kadansı.",
+    "from": "8bfc8f63f6"
+  },
+  "lib.royal-road-minor-form.name": {
+    "text": "Kraliyet yolu, minör biçimi",
+    "from": "ca003c953b"
+  },
+  "lib.royal-road-minor-form.why": {
+    "text": "Kraliyet yolu yükselişinin minöre taşınmış hali: iv ve v akorlarından ilgili majöre tırmanır ve bVI üzerinde durur.",
+    "from": "c581ac046a"
+  },
+  "lib.beethoven-lament-german-sixth.name": {
+    "text": "Alman altılısıyla kromatik ağıt",
+    "from": "44d1b23ea1"
+  },
+  "lib.beethoven-lament-german-sixth.why": {
+    "text": "Kromatik bas alçaltılmış altıncı dereceye iner; orada bir Alman altılısı ve kadans 6/4'ü dominanta güçlü biçimde ilerler.",
+    "from": "d30b0f2fd5"
+  },
+  "lib.jupiter.name": {
+    "text": "Jüpiter şeması",
+    "from": "4fc996ca41"
+  },
+  "lib.jupiter.why": {
+    "text": "Melodi 1-2 diye tırmanıp 4. dereceye sıçrar ve 3. derecede durur; bu sırada bas 7. dereceye inip 5. dereceye düşer; parlak ve kendinden emin bir açılış.",
+    "from": "85b7ddcfb1"
+  },
+  "lib.pastorella.name": {
+    "text": "Pastorella şeması",
+    "from": "d19a438d4f"
+  },
+  "lib.pastorella.why": {
+    "text": "1. dereceden 5. dereceye düşüp orada kalan bir bas üzerinde melodi 3-2, sonra 4-3 diye sallanır; tonik ile dominant arasında salınan yumuşak, kırsal bir açılış.",
+    "from": "73289c5982"
+  },
+  "lib.modulating-prinner.name": {
+    "text": "Modüle eden Prinner şeması",
+    "from": "c49c4aac14"
+  },
+  "lib.modulating-prinner.why": {
+    "text": "Prinner'in inen çizgisi bir beşli yukarı taşınır; böylece bas 1-7-6-5 diye iner ve yükseltilmiş bir dörtlü dominantı yeni toniğe çevirir.",
+    "from": "e0618697c1"
+  },
+  "lib.passo-indietro.name": {
+    "text": "Passo indietro şeması",
+    "from": "6f1df905bb"
+  },
+  "lib.passo-indietro.why": {
+    "text": "Bas bir dominant yedilinin altında 4. dereceden 3. dereceye bir adım geri atar; güçlü bir kadanstan hemen önce cümleyi yeniden kuran küçük bir geri hareket.",
+    "from": "ae9233fb44"
+  },
+  "lib.galant-comma.name": {
+    "text": "Virgül şeması",
+    "from": "23c29ffbba"
+  },
+  "lib.galant-comma.why": {
+    "text": "Bas 7. dereceden 1. dereceye çıkarken melodi 4-3 diye iner; en küçük galant kapanış, kısa bir cümlenin sonunda nokta değil hafif bir virgül.",
+    "from": "07ec7ee31b"
+  },
+  "lib.galant-evaded-cadence.name": {
+    "text": "Kaçınılmış kadans",
+    "from": "557165d07c"
+  },
+  "lib.galant-evaded-cadence.why": {
+    "text": "Standart bir kadans yaklaşımı V'ye ulaşır, ama bas birinci çevrimdeki bir toniğin altında 3. dereceye geri kayar; böylece cümle kapanıştan kaçıp devam eder.",
+    "from": "9a1210ac4a"
+  },
+  "lib.chan-chan-son-vamp.name": {
+    "text": "Küba son minör döngüsü",
+    "from": "dd453b83ff"
+  },
+  "lib.chan-chan-son-vamp.why": {
+    "text": "Minör tonik ilgili majörüne ve minör subdominanta yükselir, sonra majör bir dominant geri çeker; tres ve ses için acelesiz, hüzünlü bir son döngüsü.",
+    "from": "636aaf16f8"
+  },
+  "lib.salsa-minor-montuno.name": {
+    "text": "Minör salsa montuno",
+    "from": "70293c434e"
+  },
+  "lib.salsa-minor-montuno.why": {
+    "text": "Montuno döngüsünün minör biçimi: majör dominant çözülmek yerine minör subdominanta geri düşer; böylece piyano vamp'ı hiçbir zaman tam dinlenmez.",
+    "from": "1abc543cdc"
+  },
+  "lib.how-insensitive-descent.name": {
+    "text": "Bossa minör kromatik iniş",
+    "from": "d920310382"
+  },
+  "lib.how-insensitive-descent.why": {
+    "text": "Yarım seslerle batan bir bas üzerinde minör tonik bir eksik yedili ve bir minör altılı akordan geçerek parlak majör yedililere ulaşır, ardından minör bir II-V kapatır.",
+    "from": "768cc30e48"
+  },
+  "lib.wave-a-section.name": {
+    "text": "Bossa A bölümü, minör iv ile",
+    "from": "774ac1b7a2"
+  },
+  "lib.wave-a-section.why": {
+    "text": "bVI üzerindeki eksik akor v7 ve I7 akorlarına kayarak IV akorunu tonikleştirir; IV minöre döner, ardından bir dominantlar zinciri ve minör plagal bir dönüş toniğe götürür.",
+    "from": "8d7f2d2e4f"
+  },
+  "lib.choro-iv-iio-i-cadence.name": {
+    "text": "Choro kadansı",
+    "from": "28b31b2c98"
+  },
+  "lib.choro-iv-iio-i-cadence.why": {
+    "text": "Minör subdominant yarı eksik II. dereceye geçer ve hiç dominant olmadan minör toniğe yerleşir; choro'nun bölüm sonlarında kullandığı yumuşak, iç çeken bir kapanış.",
+    "from": "665d9a0b5f"
+  },
+  "lib.tsyganochka-circle.name": {
+    "text": "Tsyganochka çemberi",
+    "from": "51673667e9"
+  },
+  "lib.tsyganochka-circle.why": {
+    "text": "Minör subdominant toniğe düşer ve dominant yedili, doğrudan iv akoruna geri çeken majör tonik yediliye konar; böylece çember döner ve hızlanır.",
+    "from": "8d4c6c913a"
+  },
+  "lib.vengerka-dve-gitary-verse.name": {
+    "text": "Vengerka kıtası",
+    "from": "b11969d537"
+  },
+  "lib.vengerka-dve-gitary-verse.why": {
+    "text": "Her yarı minör subdominantla açılır; ilk dominant aldatıcı biçimde bVI akoruna kayar, ikincisi toniğe çözülür, ardından majör tonik yedili kıtayı yeniden başlatır.",
+    "from": "ff44126caa"
+  },
+  "lib.marabi-cycle.name": {
+    "text": "Marabi döngüsü",
+    "from": "9608c43799"
+  },
+  "lib.marabi-cycle.why": {
+    "text": "Tonik ve subdominant, beşlisi basta olan toniğe götürür; o da doğrudan dominanta yaslanır; insanlar dans ettiği sürece tekrarlanmak için yapılmış dört ölçülük bir döngü.",
+    "from": "27151d416f"
+  },
+  "lib.freygish-i-iv-bvii-cadence.name": {
+    "text": "Freygish kadansı",
+    "from": "ff1c96ff67"
+  },
+  "lib.freygish-i-iv-bvii-cadence.why": {
+    "text": "Majör freygish toniği dördüncü derecedeki minör akora, sonra toniğin bir tam ses altındaki minör akora gider; bu akordaki alçaltılmış ikinci derece yarım sesle toniğe düşer.",
+    "from": "38b0427b7f"
+  },
+  "lib.freygish-iv-i-bvii-i.name": {
+    "text": "Freygish bulgar dönüşü",
+    "from": "acac28f5b4"
+  },
+  "lib.freygish-iv-i-bvii-i.why": {
+    "text": "Dördüncü derecedeki minör akor üzerinde uzun bir bekleyiş majör toniğe yerini bırakır ve bir tam ses altındaki minör akor yarım sesle ona geri çeker.",
+    "from": "3f1228ef9a"
+  },
+  "lib.mi-sheberakh-bulgar-turn.name": {
+    "text": "Mi sheberakh dönüşü",
+    "from": "58ff9018b7"
+  },
+  "lib.mi-sheberakh-bulgar-turn.why": {
+    "text": "İkinci derecedeki dominant yedili modun yükseltilmiş dördüncü derecesini taşır, minör v akoruna yaslanır ve minör toniğe geri düşer; ardından armonik minörün V7 akoru cümleyi kapatır.",
+    "from": "98fd62ba41"
+  },
+  "lib.mogen-ovos-bvii-return.name": {
+    "text": "Klezmer minör dönüşü",
+    "from": "4ca6346dbd"
+  },
+  "lib.mogen-ovos-bvii-return.why": {
+    "text": "İlgili majörde bir pasajdan sonra, yedinci derecedeki minör bir akor alçaltılmış ikinci dereceyi getirir; bu ses yarım sesle minör toniğe düşer.",
+    "from": "bc1102095f"
+  },
+  "lib.omnibus-progression.name": {
+    "text": "Omnibus dizisi",
+    "from": "9ca9e98169"
+  },
+  "lib.omnibus-progression.why": {
+    "text": "Bas yarım seslerle kayarken bir üst ses ona karşı tırmanır; böylece dominant yedili ikinci bir dominanttan ve minör bir 6/4 akorundan geçerek erir ve geri döner, sanki tutulan bir akorun altında zemin kaymış gibi.",
+    "from": "95a60183b8"
+  },
+  "lib.common-tone-diminished-seventh.name": {
+    "text": "Ortak sesli eksik yedili",
+    "from": "2ec14b6ac9"
+  },
+  "lib.common-tone-diminished-seventh.why": {
+    "text": "Tutulan tonik sesin üzerine bir eksik yedili sızar ve diğer her ses yarım sesle aynı akora geri döner; işlev değiştirmeyen bir renk parlaması.",
+    "from": "899aad3522"
+  },
+  "lib.ciaccona.name": {
+    "text": "Ciaccona",
+    "from": "ea4905d9e1"
+  },
+  "lib.ciaccona.why": {
+    "text": "Tonik ve dominant, ilgili minöre bir inişi ve dominanta dönüşü çerçeveler; hiç kapanmayan, bu yüzden doğrudan bir sonraki tekrarına akan kısa, üç zamanlı bir döngü.",
+    "from": "8f65b3488e"
+  },
+  "lib.bergamasca.name": {
+    "text": "Bergamasca",
+    "from": "fc35ff3b9d"
+  },
+  "lib.bergamasca.why": {
+    "text": "İki ölçüde tonik, subdominant, dominant ve dönüş; var olan en yalın tam kadans, dansçıların ve çalgıcıların istedikleri kadar tekrarlayabildiği bir ostinatoya dönüşmüş.",
+    "from": "f75184dcf3"
+  },
+  "lib.fantasy-fifth.name": {
+    "text": "Fantasy Fifth",
+    "from": "c6bd1ebb3c"
+  },
+  "lib.fantasy-fifth.why": {
+    "text": "Yükseltilmiş altıncı derece, minör tonun dördüncü derece akorunu majöre çevirir; böylece karanlık bir tonik bir dörtlü yukarıdaki parlak bir akora açılır, başka bir dünyaya açılan bir kapının sesi.",
+    "from": "c1a7ee1cee"
+  },
+  "lib.hexatonic-cycle.name": {
+    "text": "Heksatonik döngü",
+    "from": "bdbcfde0f7"
+  },
+  "lib.hexatonic-cycle.why": {
+    "text": "Her adım bir sesi yarım ses değiştirir, majör ve minör dönüşümlü gelir; böylece altı üç sesli akor, hiçbir ton yerleşmeden başa döner.",
+    "from": "bc9ba9a820"
+  },
+  "lib.shona-mbira-cycle.name": {
+    "text": "Shona mbira döngüsü",
+    "from": "e615d520de"
+  },
+  "lib.shona-mbira-cycle.why": {
+    "text": "Üç akorlu dört cümlenin her biri bir kökü bir derece yükseltir; böylece döngü gam boyunca yavaşça tırmanır ve başa düşer; güçlü bir kadansı olmayan, saatlerce dönebilen bir döngü.",
+    "from": "8decf66a5b"
+  },
+  "lib.tritone-sub-two-turnaround.name": {
+    "text": "Triton ikameli turnaround",
+    "from": "3558c76169"
+  },
+  "lib.tritone-sub-two-turnaround.why": {
+    "text": "İkincil dominant II7, bir triton uzaktaki dominantla değiştirilir; böylece bas vi akorundan V'ye yarım seslerle iner ve turnaround kromatik olarak toniğe kayar.",
+    "from": "8c53c0383c"
+  },
+  "lib.ascending-passing-diminished-turnaround.name": {
+    "text": "Yükselen eksik akorlu turnaround",
+    "from": "cfeb1c03f9"
+  },
+  "lib.ascending-passing-diminished-turnaround.why": {
+    "text": "Yükseltilmiş tonik üzerindeki eksik yedili VI7'nin yerini alır ve basın ii akoruna yarım ses çıkmasını sağlar; ikincil dominant çekimi, daha pürüzsüz bir çizgiyle.",
+    "from": "95bd9a347d"
+  },
+  "lib.minor-i-vi-ii-v-turnaround.name": {
+    "text": "Minör yarı eksik turnaround",
+    "from": "ffa951fc30"
+  },
+  "lib.minor-i-vi-ii-v-turnaround.why": {
+    "text": "I-vi-ii-V döngüsünün minör biçimi: yükseltilmiş altıncı ve ikinci derecedeki yarı eksik akorlar beşli inerek dominanta varır; karanlık ama dönmeye devam eden.",
+    "from": "d4fd773848"
+  },
+  "lib.gospel-walk-up-to-five.name": {
+    "text": "Gospel yürüyüşü, V'ye",
+    "from": "11fb00991e"
+  },
+  "lib.gospel-walk-up-to-five.why": {
+    "text": "Bas akorların altında 3, 4, yükseltilmiş 4, 5 diye tırmanır; her adım çekimi artırır ve dominant tırmanışın tepesine konar.",
+    "from": "3be60a3822"
+  },
+  "lib.le-sol-fi-sol.name": {
+    "text": "Le-Sol-Fi-Sol",
+    "from": "ad040609b1"
+  },
+  "lib.le-sol-fi-sol.why": {
+    "text": "Bas alçaltılmış altıncı dereceden beşinciye iner, yükseltilmiş dördüncüye kayar ve geri tırmanır; böylece ilk üç akor dominantı gölgeye saran bir artık altılı yaklaşımı gibi davranır.",
+    "from": "107ca17024"
+  }
+}

@@ -1,0 +1,3642 @@
+{
+  "meta.title": {
+    "text": "Keymood - 五度圏",
+    "from": "ff5c49b98c"
+  },
+  "app.getProAria": {
+    "text": "Keymood Proを入手",
+    "from": "7b795cfcbe"
+  },
+  "app.getPro": {
+    "text": "Proを入手",
+    "from": "c3a96fb818"
+  },
+  "app.quizTip": {
+    "text": "イヤートレーニング・クイズ",
+    "from": "e9ebab2b71"
+  },
+  "app.quiz": {
+    "text": "クイズ",
+    "from": "25c86f6a92"
+  },
+  "app.shareTip": {
+    "text": "このキーへのリンクをコピー",
+    "from": "328c81a29c"
+  },
+  "app.share": {
+    "text": "共有",
+    "from": "09ca55ca52"
+  },
+  "app.themeTip": {
+    "text": "ライト/ダークを切り替え",
+    "from": "4a6e11dc55"
+  },
+  "app.theme": {
+    "text": "テーマ",
+    "from": "a797e30923"
+  },
+  "app.settings": {
+    "text": "設定",
+    "from": "c7f73bb54d"
+  },
+  "set.language": {
+    "text": "言語",
+    "from": "89b86ab0e6"
+  },
+  "set.noteNames": {
+    "text": "音名",
+    "from": "8c110f6b8a"
+  },
+  "set.chordSymbols": {
+    "text": "コードネーム",
+    "from": "016784427f"
+  },
+  "set.notation": {
+    "text": "表記",
+    "from": "9f3163ffda"
+  },
+  "set.notesTip": {
+    "text": "標準の音名",
+    "from": "3936b1d7b0"
+  },
+  "set.notes": {
+    "text": "音名",
+    "from": "70440046a3"
+  },
+  "set.camelotTip": {
+    "text": "DJ向けのCamelot表記",
+    "from": "0ade680d0a"
+  },
+  "set.camelot": {
+    "text": "Camelot",
+    "from": "b856282cad"
+  },
+  "set.keySigs": {
+    "text": "調号",
+    "from": "5b9874ad31"
+  },
+  "set.keySigsAria": {
+    "text": "調号のリング",
+    "from": "634830228b"
+  },
+  "set.showTip": {
+    "text": "内側のリングに各キーの調号の数を表示",
+    "from": "a39e42873f"
+  },
+  "set.show": {
+    "text": "表示",
+    "from": "d97d1ee339"
+  },
+  "set.hideTip": {
+    "text": "ホイールにキーだけを表示",
+    "from": "0a1a2e492f"
+  },
+  "set.hide": {
+    "text": "非表示",
+    "from": "34d8b60fe2"
+  },
+  "set.awake": {
+    "text": "画面を常にオン",
+    "from": "d984efac3b"
+  },
+  "set.awakeAria": {
+    "text": "Keymoodを開いている間、画面をオンのままにする",
+    "from": "2db78d1167"
+  },
+  "set.on": {
+    "text": "オン",
+    "from": "e0049a6651"
+  },
+  "set.off": {
+    "text": "オフ",
+    "from": "e3de5ab0ca"
+  },
+  "set.version": {
+    "text": "バージョン",
+    "from": "2da600bf94"
+  },
+  "set.madeBy": {
+    "text": "制作",
+    "from": "eae192773b"
+  },
+  "set.piano": {
+    "text": "ピアノ",
+    "from": "71e5b1f872"
+  },
+  "set.pianoCredit": {
+    "text": "Alexander Holm作 Salamander Grand Piano、",
+    "from": "7697064188"
+  },
+  "set.progSources": {
+    "text": "コード進行の出典",
+    "from": "ef998388eb"
+  },
+  "set.palette": {
+    "text": "配色",
+    "from": "bd6f1035d2"
+  },
+  "pal.ittenTip": {
+    "text": "デフォルト - 真の補色：向かい合う色はトライトーン離れています",
+    "from": "32aafe91bd"
+  },
+  "pal.itten": {
+    "text": "イッテン",
+    "from": "39d7a50fb9"
+  },
+  "pal.pastelTip": {
+    "text": "穏やか - 色が五度圏に沿って変わるので、5度の差は小さな色相の差になります",
+    "from": "70150615c8"
+  },
+  "pal.pastel": {
+    "text": "パステル",
+    "from": "5beab5ad64"
+  },
+  "pal.scriabinTip": {
+    "text": "スクリャービン自身が各調に当てた色（1910年）- 幾何学ではなく歴史的な配色",
+    "from": "02acd691e6"
+  },
+  "pal.scriabin": {
+    "text": "スクリャービン",
+    "from": "df35531cbb"
+  },
+  "pal.zodiacTip": {
+    "text": "長3度で結ばれるグループごとに1色 - 同じ色のキーは増三和音（C-E-A♭）をなします",
+    "from": "0394d096b3"
+  },
+  "pal.zodiac": {
+    "text": "ゾディアック",
+    "from": "d1628e5e6e"
+  },
+  "pal.zebraTip": {
+    "text": "グレースケール - ラベルのコントラストが最大、色分けなし",
+    "from": "1c56c20b92"
+  },
+  "pal.zebra": {
+    "text": "ゼブラ",
+    "from": "b2d43dc84d"
+  },
+  "pro.close": {
+    "text": "閉じる",
+    "from": "bbfa773e5a"
+  },
+  "pro.sub": {
+    "text": "マンネリ知らずの練習。",
+    "from": "7373344777"
+  },
+  "pro.libText": {
+    "text": "ジャズ、バロックとギャラント、ブルース、モーダル、フラメンコ、映画、フォークなど。それぞれがなぜ効くのか、解説付き。",
+    "from": "15d899d608"
+  },
+  "pro.loop": {
+    "text": "ループとクリック",
+    "from": "88469d7e99"
+  },
+  "pro.loopText": {
+    "text": "コード進行やサイコロの結果をリピート再生し、好きなテンポで一緒に演奏できます。",
+    "from": "29a583c753"
+  },
+  "pro.drone": {
+    "text": "ドローン",
+    "from": "7816c4fc58"
+  },
+  "pro.droneText": {
+    "text": "ホイールで選んだキーの主音を、そのモード本来の5度とともに鳴らし続けます。",
+    "from": "e98767c407"
+  },
+  "pro.twist": {
+    "text": "ツイスト",
+    "from": "737f29e4fc"
+  },
+  "pro.twistText": {
+    "text": "同じコード進行を、思いがけないひねりを加えてもう一度。",
+    "from": "7e0dbde6d7"
+  },
+  "pro.oneOff": {
+    "text": "Appleアカウントで一度購入すれば、ずっと使えます。",
+    "from": "eba3596f91"
+  },
+  "pro.restore": {
+    "text": "購入を復元",
+    "from": "deed233450"
+  },
+  "pro.notOnSale": {
+    "text": "まだ販売していません。",
+    "from": "f9598699bb"
+  },
+  "pro.tellMe": {
+    "text": "発売時に知らせる",
+    "from": "0e5ac630d8"
+  },
+  "pro.opensEmail": {
+    "text": "hello@dafaspace.com宛てのメールが開きます。",
+    "from": "59dff5384f"
+  },
+  "pro.haveCode": {
+    "text": "コードをお持ちですか？",
+    "from": "740c0cbac1"
+  },
+  "pro.codePlaceholder": {
+    "text": "コードまたはリンクを貼り付け",
+    "from": "cf101beb39"
+  },
+  "pro.use": {
+    "text": "適用",
+    "from": "1d4d43cc6f"
+  },
+  "tab.view": {
+    "text": "表示",
+    "from": "69bd4ef9fb"
+  },
+  "tab.tonal": {
+    "text": "調性",
+    "from": "db35de686a"
+  },
+  "tab.modal": {
+    "text": "モード",
+    "from": "d44c2c5216"
+  },
+  "tab.assist": {
+    "text": "アシスト",
+    "from": "04503968ec"
+  },
+  "app.loadingPiano": {
+    "text": "ピアノを読み込み中",
+    "from": "cb48801922"
+  },
+  "panel.info": {
+    "text": "情報",
+    "from": "4b631f6984"
+  },
+  "panel.clickKey": {
+    "text": "五度圏のキーをクリックしてください",
+    "from": "df82c36ef3"
+  },
+  "key.major": {
+    "text": "{note}メジャー",
+    "from": "8f5ce3343a"
+  },
+  "key.minor": {
+    "text": "{note}マイナー",
+    "from": "017a843e3c"
+  },
+  "key.mode": {
+    "text": "{note}{mode}",
+    "from": "2b99ba4d31"
+  },
+  "key.shortMinor": {
+    "text": "{note}m",
+    "from": "b2ca0b7495"
+  },
+  "mode.ionian": {
+    "text": "アイオニアン",
+    "from": "4af4ab5a56"
+  },
+  "mode.ionian.mood": {
+    "text": "明るい",
+    "from": "8d87070201"
+  },
+  "mode.lydian": {
+    "text": "リディアン",
+    "from": "253fa34d4b"
+  },
+  "mode.lydian.mood": {
+    "text": "夢見心地",
+    "from": "130b1227d5"
+  },
+  "mode.mixolydian": {
+    "text": "ミクソリディアン",
+    "from": "5ff73f848c"
+  },
+  "mode.mixolydian.mood": {
+    "text": "グルーヴィー",
+    "from": "9c53c00c11"
+  },
+  "mode.dorian": {
+    "text": "ドリアン",
+    "from": "53f03649fc"
+  },
+  "mode.dorian.mood": {
+    "text": "ソウルフル",
+    "from": "f32927e094"
+  },
+  "mode.aeolian": {
+    "text": "エオリアン",
+    "from": "ab27162fc1"
+  },
+  "mode.aeolian.mood": {
+    "text": "悲しい",
+    "from": "8057f8b2a5"
+  },
+  "mode.phrygian": {
+    "text": "フリジアン",
+    "from": "5b7d43cee6"
+  },
+  "mode.phrygian.mood": {
+    "text": "暗い",
+    "from": "ae1ef01432"
+  },
+  "mode.locrian": {
+    "text": "ロクリアン",
+    "from": "316f7fdda8"
+  },
+  "mode.locrian.mood": {
+    "text": "不安定",
+    "from": "ef59cb131d"
+  },
+  "pmode.major": {
+    "text": "メジャー",
+    "from": "18c9d4621e"
+  },
+  "pmode.minor": {
+    "text": "マイナー",
+    "from": "fee63d97ca"
+  },
+  "pmode.dorian": {
+    "text": "ドリアン",
+    "from": "53f03649fc"
+  },
+  "pmode.mixolydian": {
+    "text": "ミクソリディアン",
+    "from": "5ff73f848c"
+  },
+  "pmode.lydian": {
+    "text": "リディアン",
+    "from": "253fa34d4b"
+  },
+  "pmode.phrygian": {
+    "text": "フリジアン",
+    "from": "5b7d43cee6"
+  },
+  "pmode.phrygian-dominant": {
+    "text": "フリジアン・ドミナント",
+    "from": "2337c2e1b8"
+  },
+  "pmode.harmonic-minor": {
+    "text": "ハーモニック・マイナー",
+    "from": "7540a39e22"
+  },
+  "pmode.locrian": {
+    "text": "ロクリアン",
+    "from": "316f7fdda8"
+  },
+  "pmode.blues": {
+    "text": "ブルース",
+    "from": "2e00f41599"
+  },
+  "num.flat": {
+    "text": "フラット{num}",
+    "from": "32dabf51c4"
+  },
+  "num.sharp": {
+    "text": "シャープ{num}",
+    "from": "5eb36e42f7"
+  },
+  "wheel.aria": {
+    "text": "五度圏。選択中：{key}（{mode}）。左右の矢印キーでキーを変更、上下でメジャーとマイナーを切り替え、Enterでもう一度再生します。",
+    "from": "1acd3727ac"
+  },
+  "wheel.ariaNone": {
+    "text": "五度圏。キーは選択されていません。左右の矢印キーでキーを変更、上下でメジャーとマイナーを切り替え、Enterでもう一度再生します。",
+    "from": "b1092d17cc"
+  },
+  "say.accShown": {
+    "text": "調号を表示しました",
+    "from": "0216e4ac1d"
+  },
+  "say.accHidden": {
+    "text": "調号を非表示にしました",
+    "from": "cf8f6bde31"
+  },
+  "say.key": {
+    "text": "{key}、{acc}",
+    "from": "bb7adf8131"
+  },
+  "say.noAcc": {
+    "text": "調号なし",
+    "from": "9d4ea1e6ef"
+  },
+  "say.nothing": {
+    "text": "選択なし",
+    "from": "3d95f46c04"
+  },
+  "say.dice.other": {
+    "text": "{key}、毎分{n}拍",
+    "from": "4360d0a2b6"
+  },
+  "say.proOn": {
+    "text": "Keymood Proはオンです",
+    "from": "d63524cfe9"
+  },
+  "say.proOnDevice": {
+    "text": "このデバイスでKeymood Proはオンです",
+    "from": "5cc4a536f7"
+  },
+  "say.proOnUntil": {
+    "text": "このデバイスで{date}までKeymood Proはオンです",
+    "from": "e98bb27a89"
+  },
+  "say.proEnded": {
+    "text": "このKeymood Proのテストコードは{date}に終了しました",
+    "from": "d336d2b544"
+  },
+  "say.moodCleared": {
+    "text": "ムードを解除しました",
+    "from": "a58ec47d23"
+  },
+  "say.moodPicked": {
+    "text": "{mood}を選択しました。候補を更新しました。",
+    "from": "f2f7b76f8a"
+  },
+  "say.backTo": {
+    "text": "{key}に戻りました",
+    "from": "106e700cb3"
+  },
+  "say.twistMax": {
+    "text": "ツイストは4つまでです。取り消すと最初からやり直せます",
+    "from": "68ce5b4793"
+  },
+  "say.twistAll": {
+    "text": "この進行に加えられるツイストはこれで全部です。取り消すと最初からやり直せます",
+    "from": "4c75dfc666"
+  },
+  "say.twistNone": {
+    "text": "ここには、狙ったように聞こえるツイストがありません",
+    "from": "2d61615232"
+  },
+  "app.mute": {
+    "text": "ミュート",
+    "from": "0f0973483d"
+  },
+  "app.unmuteTip": {
+    "text": "サウンドはオフです - タップでミュート解除",
+    "from": "c4c3ee4cb6"
+  },
+  "app.unmute": {
+    "text": "サウンドはオフです。タップでミュート解除",
+    "from": "4d3400a98f"
+  },
+  "share.copied": {
+    "text": "コピー済",
+    "from": "b7c3ca0ee3"
+  },
+  "share.failed": {
+    "text": "コピー失敗",
+    "from": "bd5acbff63"
+  },
+  "set.solfege": {
+    "text": "階名",
+    "from": "620c639942"
+  },
+  "set.solfegeTip": {
+    "text": "移動ド：主音をドとして、ホイールとスケールに階名を表示します",
+    "from": "90d59e251b"
+  },
+  "set.degrees": {
+    "text": "度数",
+    "from": "f36756a237"
+  },
+  "set.degreesTip": {
+    "text": "度数：主音を1として、ホイールとスケールに度数を表示します",
+    "from": "52088e70b2"
+  },
+  "set.awakeNo": {
+    "text": "このブラウザでは画面をオンのままにできません。iPhoneの場合は「設定」>「画面表示と明るさ」>「自動ロック」で変更できます。",
+    "from": "4daf15588b"
+  },
+  "panel.tapKey": {
+    "text": "五度圏のキーをタップしてください",
+    "from": "751a509713"
+  },
+  "panel.keyParen": {
+    "text": "{key}（{mode}）",
+    "from": "301cb3e622"
+  },
+  "panel.modeOf": {
+    "text": "<strong>{key}</strong>の第{num}モード",
+    "from": "6983306db5"
+  },
+  "panel.sig": {
+    "text": "{acc}（{notes}）· {mood}",
+    "from": "cc7acba469"
+  },
+  "panel.minorRing": {
+    "text": "マイナーのリング",
+    "from": "d828c5d20e"
+  },
+  "panel.minorRingTip": {
+    "text": "マイナー（内側）のリングを表示",
+    "from": "96bfe4f21a"
+  },
+  "panel.scale": {
+    "text": "スケール",
+    "from": "a29f025627"
+  },
+  "panel.chords": {
+    "text": "ダイアトニック・コード",
+    "from": "a2994de29d"
+  },
+  "panel.more": {
+    "text": "もっと見る",
+    "from": "4bab2d8fe1"
+  },
+  "panel.less": {
+    "text": "閉じる",
+    "from": "526cb7425a"
+  },
+  "panel.quickNav": {
+    "text": "クイックナビ",
+    "from": "23988645f6"
+  },
+  "panel.parMinor": {
+    "text": "同主短調",
+    "from": "0dd839dc20"
+  },
+  "panel.parMajor": {
+    "text": "同主長調",
+    "from": "1884318273"
+  },
+  "panel.dominant": {
+    "text": "属調",
+    "from": "afa7e9c38b"
+  },
+  "panel.subdominant": {
+    "text": "下属調",
+    "from": "44cdfdb0f7"
+  },
+  "panel.secDoms": {
+    "text": "セカンダリー・ドミナント",
+    "from": "471ca3f083"
+  },
+  "panel.playNote": {
+    "text": "{note}を再生",
+    "from": "25ddaac0e2"
+  },
+  "panel.playNoteRole": {
+    "text": "{note}（{role}）を再生",
+    "from": "ff9c016b0c"
+  },
+  "panel.roleTonic": {
+    "text": "主音",
+    "from": "6887711caa"
+  },
+  "panel.roleThird": {
+    "text": "主和音の第3音",
+    "from": "6b5ef4d877"
+  },
+  "panel.roleFifth": {
+    "text": "主和音の第5音",
+    "from": "b8dea759f9"
+  },
+  "panel.playChord": {
+    "text": "{chord}（{num}のコード）を再生",
+    "from": "6a9dd006fa"
+  },
+  "panel.playSecDom": {
+    "text": "{chord}（{num}）を再生、{target}へ解決",
+    "from": "94818a70b1"
+  },
+  "panel.transpose": {
+    "text": "移調",
+    "from": "fa257429d8"
+  },
+  "panel.transposeUp": {
+    "text": "半音上へ移調",
+    "from": "9dfd503788"
+  },
+  "panel.transposeDown": {
+    "text": "半音下へ移調",
+    "from": "9e1acb2585"
+  },
+  "quiz.title": {
+    "text": "クイズ",
+    "from": "25c86f6a92"
+  },
+  "quiz.exit": {
+    "text": "終了",
+    "from": "f83b6fe3ae"
+  },
+  "quiz.exitAria": {
+    "text": "クイズを終了",
+    "from": "819f4555e6"
+  },
+  "quiz.next": {
+    "text": "次へ",
+    "from": "bc981983e7"
+  },
+  "quiz.right": {
+    "text": "正解！",
+    "from": "d7a7079239"
+  },
+  "quiz.shownAbove": {
+    "text": "正解を上に表示しています",
+    "from": "a780575e86"
+  },
+  "quiz.onWheel": {
+    "text": "正解をホイール上で強調しています",
+    "from": "6e70bb4223"
+  },
+  "quiz.saidRight": {
+    "text": "正解です。スコアは{total}問中{score}問。",
+    "from": "4f2949734e"
+  },
+  "quiz.saidWrong": {
+    "text": "惜しい。正解は{answer}です。スコアは{total}問中{score}問。",
+    "from": "72603a51ee"
+  },
+  "quiz.accCount": {
+    "text": "{key}の調号はいくつ？",
+    "from": "1452ff737d"
+  },
+  "quiz.none": {
+    "text": "なし",
+    "from": "71f8e7976e"
+  },
+  "quiz.dominant": {
+    "text": "{key}の属調は？",
+    "from": "ba9fc428fe"
+  },
+  "quiz.subdominant": {
+    "text": "{key}の下属調は？",
+    "from": "133aca4e66"
+  },
+  "quiz.relMinor": {
+    "text": "{key}の平行短調は？",
+    "from": "1ec1ebec5d"
+  },
+  "quiz.dorian": {
+    "text": "{key}は、どのメジャーキーの第IIモード？",
+    "from": "5c58919b7f"
+  },
+  "quiz.mixolydian": {
+    "text": "{key}は、どのメジャーキーの第Vモード？",
+    "from": "abeb0ab464"
+  },
+  "quiz.aeolian": {
+    "text": "{key}は、どのメジャーキーの第VIモード？",
+    "from": "36d2de723b"
+  },
+  "quiz.tritone": {
+    "text": "{key}からトライトーン離れたキーは？",
+    "from": "f84503321e"
+  },
+  "quiz.fifthChord": {
+    "text": "{key}のダイアトニック・コードで、Vのコードは？",
+    "from": "fdcacea613"
+  },
+  "quiz.parMinor": {
+    "text": "{key}の同主短調は？",
+    "from": "45019f9aad"
+  },
+  "quiz.parMajor": {
+    "text": "{key}の同主長調は？",
+    "from": "dac908adbf"
+  },
+  "quiz.relMajor": {
+    "text": "{key}の平行長調は？",
+    "from": "23b2df0f9a"
+  },
+  "quiz.lydian": {
+    "text": "リディアンでメジャーより半音高くなる音度は？",
+    "from": "02ef557e2b"
+  },
+  "quiz.mixoLow": {
+    "text": "ミクソリディアンでメジャーより半音低くなる音度は？",
+    "from": "4539b2b433"
+  },
+  "quiz.phrygian": {
+    "text": "フリジアンがエオリアンより暗く響く理由は？",
+    "from": "03f3a6af86"
+  },
+  "quiz.low2": {
+    "text": "2度が半音低い (b2)",
+    "from": "d062c68e2c"
+  },
+  "quiz.low4": {
+    "text": "4度が半音低い (b4)",
+    "from": "783f351ef9"
+  },
+  "quiz.low5": {
+    "text": "5度が半音低い (b5)",
+    "from": "017985b05f"
+  },
+  "quiz.low6": {
+    "text": "6度が半音低い (b6)",
+    "from": "c12e6ed9fb"
+  },
+  "quiz.neapolitan": {
+    "text": "{key}のナポリの和音 (bII) は？",
+    "from": "0a6e9c2463"
+  },
+  "pro.paste": {
+    "text": "受け取ったコードまたはリンクを貼り付けてください。",
+    "from": "0baf847711"
+  },
+  "pro.ended": {
+    "text": "このコードは{date}に終了しました。",
+    "from": "e136676ca7"
+  },
+  "pro.invalid": {
+    "text": "このコードは無効です。",
+    "from": "03530aade5"
+  },
+  "pro.label": {
+    "text": "Pro",
+    "from": "66d0c5e6b1"
+  },
+  "pro.on": {
+    "text": "オン",
+    "from": "e0049a6651"
+  },
+  "pro.onUntil": {
+    "text": "{date}までオン",
+    "from": "26b5033ec3"
+  },
+  "pro.see": {
+    "text": "Keymood Proを見る",
+    "from": "5de9b02fbc"
+  },
+  "pro.count.other": {
+    "text": "どのキーでも使える{n}種のコード進行",
+    "from": "09325d2ca3"
+  },
+  "pro.get": {
+    "text": "Keymood Proを入手",
+    "from": "7b795cfcbe"
+  },
+  "pro.buyFor": {
+    "text": "{price}で購入",
+    "from": "b3ad466711"
+  },
+  "pro.pending": {
+    "text": "承認待ちです。購入が完了すると、Proは自動的にオンになります。",
+    "from": "fd6cd6328d"
+  },
+  "pro.unverified": {
+    "text": "App Storeでこの購入を確認できませんでした。「購入を復元」をお試しください。",
+    "from": "57eafca921"
+  },
+  "pro.noAnswer": {
+    "text": "App Storeから応答がありません。接続を確認して、もう一度お試しください。",
+    "from": "b1bd8308bc"
+  },
+  "pro.checking": {
+    "text": "App Storeで確認中…",
+    "from": "29b5560450"
+  },
+  "pro.noPurchase": {
+    "text": "このAppleアカウントにはKeymood Proの購入がありません。",
+    "from": "d8685e4633"
+  },
+  "tools.aria": {
+    "text": "ツール",
+    "from": "4fa8cc860c"
+  },
+  "tools.dice": {
+    "text": "サイコロ",
+    "from": "7927f13871"
+  },
+  "tools.metro": {
+    "text": "メトロノーム",
+    "from": "470aedded4"
+  },
+  "tools.prog": {
+    "text": "コード進行",
+    "from": "3cb48ad52b"
+  },
+  "tools.progLocked": {
+    "text": "コード進行（Keymood Pro）",
+    "from": "3567fb3cf3"
+  },
+  "tools.slower": {
+    "text": "遅く",
+    "from": "cf606d0913"
+  },
+  "tools.faster": {
+    "text": "速く",
+    "from": "adc7ac2ae5"
+  },
+  "unit.bpm": {
+    "text": "bpm",
+    "from": "46e490cac4"
+  },
+  "unit.nbpm": {
+    "text": "{n} bpm",
+    "from": "ff82795a08"
+  },
+  "ctl.loop": {
+    "text": "ループ",
+    "from": "dc7f77b4cc"
+  },
+  "ctl.roll": {
+    "text": "振る",
+    "from": "03d4b05666"
+  },
+  "ctl.tap": {
+    "text": "タップ",
+    "from": "6aeb017fb9"
+  },
+  "ctl.drone": {
+    "text": "ドローン",
+    "from": "7816c4fc58"
+  },
+  "ctl.twist": {
+    "text": "ツイスト",
+    "from": "737f29e4fc"
+  },
+  "ctl.loopDiceAria": {
+    "text": "コード進行をループ",
+    "from": "4c3581f989"
+  },
+  "ctl.rollAria": {
+    "text": "サイコロを振る",
+    "from": "a255233a00"
+  },
+  "ctl.tapAria": {
+    "text": "タップテンポ",
+    "from": "bee03e8bbf"
+  },
+  "ctl.droneAria": {
+    "text": "主音のドローン",
+    "from": "02779b5fb0"
+  },
+  "ctl.loopAria": {
+    "text": "ループ",
+    "from": "dc7f77b4cc"
+  },
+  "ctl.twistAria": {
+    "text": "ツイスト：思いがけない変化を加えてもう一度再生",
+    "from": "00cd03fa3c"
+  },
+  "grip.more": {
+    "text": "リストをもっと表示",
+    "from": "baf591e149"
+  },
+  "grip.less": {
+    "text": "ホイール全体を表示",
+    "from": "22298b45e2"
+  },
+  "hub.tapRoll": {
+    "text": "タップで振る",
+    "from": "0069d10fe7"
+  },
+  "hub.diceSub": {
+    "text": "{mode} · {n} bpm",
+    "from": "249c27e786"
+  },
+  "hub.pick": {
+    "text": "進行を選ぶ",
+    "from": "29a91fd865"
+  },
+  "hub.metroSub": {
+    "text": "BPM · {meter}",
+    "from": "77fe875e1c"
+  },
+  "dice.changeOnRoll": {
+    "text": "振るたびに変える",
+    "from": "8213b11d2c"
+  },
+  "dice.key": {
+    "text": "キー",
+    "from": "c67dd20ee8"
+  },
+  "dice.majmin": {
+    "text": "長/短",
+    "from": "8e3e8e34fc"
+  },
+  "dice.majminName": {
+    "text": "メジャーかマイナー",
+    "from": "6072adde6d"
+  },
+  "dice.mode": {
+    "text": "モード",
+    "from": "a7b93d2128"
+  },
+  "dice.chords": {
+    "text": "コード",
+    "from": "34ec58a8e1"
+  },
+  "dice.tempo": {
+    "text": "テンポ",
+    "from": "899658e27a"
+  },
+  "dice.changes": {
+    "text": "次に振ると変わります",
+    "from": "8c331928fe"
+  },
+  "dice.stays": {
+    "text": "このまま",
+    "from": "2f853d9cca"
+  },
+  "dice.chipOn": {
+    "text": "{name}：次に振ると変わります",
+    "from": "f52901526c"
+  },
+  "dice.chipOff": {
+    "text": "{name}：このまま",
+    "from": "ac083877b9"
+  },
+  "dice.roll": {
+    "text": "振る",
+    "from": "03d4b05666"
+  },
+  "dice.stop": {
+    "text": "停止",
+    "from": "9e253470c8"
+  },
+  "dice.again": {
+    "text": "もう一度再生",
+    "from": "576766d387"
+  },
+  "dice.continue": {
+    "text": "続ける",
+    "from": "2e02623966"
+  },
+  "dice.help": {
+    "text": "キー、モード、4つのコード、テンポ。最近弾いていないものが出やすくなっています。「振る」かホイールの中央をタップしてください。",
+    "from": "f41bb19b9f"
+  },
+  "metro.tempoAria": {
+    "text": "テンポ（1分あたりの拍数）",
+    "from": "c8a51f596e"
+  },
+  "metro.meter": {
+    "text": "拍子",
+    "from": "df8fad2cc2"
+  },
+  "metro.groupedAria": {
+    "text": "{meter}、{full}のグループ分け。タップで別のグループ分けに切り替え",
+    "from": "ded0b40887"
+  },
+  "metro.groupingsAria": {
+    "text": "{meter}、複数のグループ分け",
+    "from": "3cca2cfde9"
+  },
+  "metro.placeholder": {
+    "text": "3+3+2/8、6/8 3/4など",
+    "from": "5af6a8bee3"
+  },
+  "metro.anyAria": {
+    "text": "任意の拍子（例：3+3+2/8、6/8 3/4）",
+    "from": "9f85762ff3"
+  },
+  "metro.invalid": {
+    "text": "7/8、2+2+3/8、6/8 3/4のように入力してください。パルスは合計64までです。",
+    "from": "b40837104e"
+  },
+  "metro.start": {
+    "text": "開始",
+    "from": "952f375412"
+  },
+  "metro.stop": {
+    "text": "停止",
+    "from": "9e253470c8"
+  },
+  "metro.tapTempo": {
+    "text": "タップテンポ",
+    "from": "bee03e8bbf"
+  },
+  "metro.counts.1": {
+    "text": "テンポは全音符で数えます。",
+    "from": "6a703b37b1"
+  },
+  "metro.counts.2": {
+    "text": "テンポは2分音符で数えます。",
+    "from": "b0faaf8bdc"
+  },
+  "metro.counts.4": {
+    "text": "テンポは4分音符で数えます。",
+    "from": "e55b1f9626"
+  },
+  "metro.counts.8": {
+    "text": "テンポは8分音符で数えます。",
+    "from": "60284e6bd1"
+  },
+  "metro.counts.16": {
+    "text": "テンポは16分音符で数えます。",
+    "from": "8cade84d38"
+  },
+  "metro.counts.32": {
+    "text": "テンポは32分音符で数えます。",
+    "from": "8e56667b75"
+  },
+  "metro.counts.64": {
+    "text": "テンポは64分音符で数えます。",
+    "from": "d3cda7f3e0"
+  },
+  "metro.dotted.1": {
+    "text": "テンポは付点全音符で数えます。",
+    "from": "42ef600399"
+  },
+  "metro.dotted.2": {
+    "text": "テンポは付点2分音符で数えます。",
+    "from": "bf35a42ee9"
+  },
+  "metro.dotted.4": {
+    "text": "テンポは付点4分音符で数えます。",
+    "from": "109d70a25a"
+  },
+  "metro.dotted.8": {
+    "text": "テンポは付点8分音符で数えます。",
+    "from": "6db67f6435"
+  },
+  "metro.dotted.16": {
+    "text": "テンポは付点16分音符で数えます。",
+    "from": "6c7942f224"
+  },
+  "metro.dotted.32": {
+    "text": "テンポは付点32分音符で数えます。",
+    "from": "d416a980e8"
+  },
+  "metro.dotted.64": {
+    "text": "テンポは付点64分音符で数えます。",
+    "from": "81c0b0bf2c"
+  },
+  "metro.tuplet": {
+    "text": "テンポは1/{n}音符で数えます。",
+    "from": "0b26683508"
+  },
+  "metro.beats": {
+    "text": "テンポは拍で数えます。",
+    "from": "581ed27fc0"
+  },
+  "drone.label": {
+    "text": "ドローン",
+    "from": "7816c4fc58"
+  },
+  "drone.on": {
+    "text": "オン",
+    "from": "e0049a6651"
+  },
+  "drone.off": {
+    "text": "オフ",
+    "from": "e3de5ab0ca"
+  },
+  "drone.fifth": {
+    "text": "5度を加える",
+    "from": "1a54d1be5d"
+  },
+  "drone.note": {
+    "text": "{key}の主音{note}を鳴らし続けます。ホイールで別のキーを選ぶと、それに合わせて変わります。",
+    "from": "105988ad16"
+  },
+  "pg.style": {
+    "text": "スタイル",
+    "from": "99a0efc6cf"
+  },
+  "pg.fam.pop": {
+    "text": "ポップス・ロック",
+    "from": "eb99377fcf"
+  },
+  "pg.fam.jazz": {
+    "text": "ジャズ",
+    "from": "0f940a4107"
+  },
+  "pg.fam.blues": {
+    "text": "ブルース・ソウル",
+    "from": "832c0c6049"
+  },
+  "pg.fam.classical": {
+    "text": "クラシック",
+    "from": "1dd4129242"
+  },
+  "pg.fam.modal": {
+    "text": "モーダル",
+    "from": "d44c2c5216"
+  },
+  "pg.fam.flamenco": {
+    "text": "フラメンコ・ラテン",
+    "from": "78703fa0ea"
+  },
+  "pg.fam.film": {
+    "text": "映画",
+    "from": "b9aec11128"
+  },
+  "pg.fam.folk": {
+    "text": "フォーク・ワールド",
+    "from": "f190bc40c3"
+  },
+  "pg.fam.jpop": {
+    "text": "J-POP",
+    "from": "873152e5dc"
+  },
+  "pg.bars.other": {
+    "text": "{n}小節",
+    "from": "c254146c32"
+  },
+  "pg.beats.other": {
+    "text": "{n}拍",
+    "from": "44b77191a0"
+  },
+  "pg.playFrom": {
+    "text": "{chord}（{label}）から再生",
+    "from": "eb19b49324"
+  },
+  "pg.playFromTwist": {
+    "text": "{chord}（{label}）から再生、{twist}",
+    "from": "c1f75898fd"
+  },
+  "pg.secondTime": {
+    "text": "2回目：{list}",
+    "from": "effd5724bc"
+  },
+  "pg.twistIn": {
+    "text": "{bar}小節目に{name}",
+    "from": "8bfd15fb1d"
+  },
+  "pg.undo": {
+    "text": "ツイスト解除",
+    "from": "1d5cfb0c38"
+  },
+  "pg.common.3": {
+    "text": "定番",
+    "from": "3ed1117a78"
+  },
+  "pg.common.2": {
+    "text": "よくある",
+    "from": "7de90a6524"
+  },
+  "pg.common.1": {
+    "text": "まれ",
+    "from": "cce370d2f9"
+  },
+  "pg.commonMid.3": {
+    "text": "定番",
+    "from": "9be1509ba1"
+  },
+  "pg.commonMid.2": {
+    "text": "よくある",
+    "from": "94c8c21d08"
+  },
+  "pg.commonMid.1": {
+    "text": "まれ",
+    "from": "d5e62fc1fc"
+  },
+  "pg.dots": {
+    "text": "ドットは、そのコード進行が同じスタイルの他の進行と比べてどのくらいよく使われるかの目安です。約28,000曲のコード分析に基づいています（出典は設定にあります）。ドットのない進行は、分析データが少なすぎて判断できません。",
+    "from": "acf08f1c54"
+  },
+  "pg.noDots": {
+    "text": "このスタイルにはドットがありません。元になるコード分析に、このスタイル自体の曲が少なすぎるためです。",
+    "from": "54518321ea"
+  },
+  "pg.click": {
+    "text": "拍にクリック音",
+    "from": "863ad5e970"
+  },
+  "pg.help": {
+    "text": "コード進行をタップすると再生、コードをタップするとそこから再生します。ホイールの中央で再生と停止。右上のツイストを押すと、思いがけない変化を加えてもう一度再生します。押すたびに変化が1つ増えます。ホイールで選んだキーで鳴り、キーを変えるとそれに合わせて変わります。",
+    "from": "eb7f8eb506"
+  },
+  "tw.seventh": {
+    "text": "セブンス",
+    "from": "4716f06a93"
+  },
+  "tw.seventh.in": {
+    "text": "セブンス",
+    "from": "11aee24917"
+  },
+  "tw.seventh.tag": {
+    "text": "セブンス",
+    "from": "4716f06a93"
+  },
+  "tw.ext": {
+    "text": "ナインス",
+    "from": "77fce1a6ed"
+  },
+  "tw.ext.in": {
+    "text": "ナインス",
+    "from": "a511b41abd"
+  },
+  "tw.ext.tag": {
+    "text": "ナインス",
+    "from": "77fce1a6ed"
+  },
+  "tw.flat9": {
+    "text": "フラットナインス",
+    "from": "aa39568fa2"
+  },
+  "tw.flat9.in": {
+    "text": "フラットナインス",
+    "from": "4a0b5d7066"
+  },
+  "tw.flat9.tag": {
+    "text": "♭9",
+    "from": "aa39568fa2"
+  },
+  "tw.add9": {
+    "text": "アドナインス",
+    "from": "e35c390c04"
+  },
+  "tw.add9.in": {
+    "text": "アドナインス",
+    "from": "e182c75aa2"
+  },
+  "tw.add9.tag": {
+    "text": "add9",
+    "from": "dfa971bbd1"
+  },
+  "tw.sixth": {
+    "text": "シックス",
+    "from": "212e6bf39f"
+  },
+  "tw.sixth.in": {
+    "text": "シックス",
+    "from": "04053a7b8a"
+  },
+  "tw.sixth.tag": {
+    "text": "シックス",
+    "from": "212e6bf39f"
+  },
+  "tw.sub": {
+    "text": "ダイアトニック代理コード",
+    "from": "7bffab85b4"
+  },
+  "tw.sub.in": {
+    "text": "ダイアトニック代理コード",
+    "from": "cff52093e5"
+  },
+  "tw.sub.tag": {
+    "text": "代理コード",
+    "from": "8017bd7de9"
+  },
+  "tw.sus": {
+    "text": "掛留",
+    "from": "1e88c1effb"
+  },
+  "tw.sus.in": {
+    "text": "掛留",
+    "from": "066b4eb7b4"
+  },
+  "tw.sus.tag": {
+    "text": "sus4",
+    "from": "ea0cac7774"
+  },
+  "tw.susdom": {
+    "text": "サス・ドミナント",
+    "from": "73fabd18b4"
+  },
+  "tw.susdom.in": {
+    "text": "サス・ドミナント",
+    "from": "c6c3d3de4b"
+  },
+  "tw.susdom.tag": {
+    "text": "サスV",
+    "from": "af33489f54"
+  },
+  "tw.inv": {
+    "text": "転回形",
+    "from": "9cd2bd97c2"
+  },
+  "tw.inv.in": {
+    "text": "転回形",
+    "from": "6b348594e0"
+  },
+  "tw.inv.tag": {
+    "text": "転回形",
+    "from": "9cd2bd97c2"
+  },
+  "tw.borrow": {
+    "text": "借用和音",
+    "from": "99c2063db4"
+  },
+  "tw.borrow.in": {
+    "text": "借用和音",
+    "from": "5a757f2c31"
+  },
+  "tw.borrow.tag": {
+    "text": "借用",
+    "from": "50d58ef5d0"
+  },
+  "tw.borrowMajor": {
+    "text": "メジャーからの借用",
+    "from": "eae11badfc"
+  },
+  "tw.borrowMajor.in": {
+    "text": "メジャーからの借用",
+    "from": "e69fef7096"
+  },
+  "tw.borrowHarm": {
+    "text": "ハーモニック・マイナーからの借用",
+    "from": "a49b3cc139"
+  },
+  "tw.borrowHarm.in": {
+    "text": "ハーモニック・マイナーからの借用",
+    "from": "ae14d6068e"
+  },
+  "tw.borrowPhryg": {
+    "text": "フリジアンからの借用",
+    "from": "8e0daaeb97"
+  },
+  "tw.borrowPhryg.in": {
+    "text": "フリジアンからの借用",
+    "from": "b762930544"
+  },
+  "tw.borrowLyd": {
+    "text": "リディアンからの借用",
+    "from": "1f0c72a603"
+  },
+  "tw.borrowLyd.in": {
+    "text": "リディアンからの借用",
+    "from": "57da84eedd"
+  },
+  "tw.borrowMinor": {
+    "text": "マイナーからの借用",
+    "from": "1144cbc3b6"
+  },
+  "tw.borrowMinor.in": {
+    "text": "マイナーからの借用",
+    "from": "cb2faafa20"
+  },
+  "tw.picardy": {
+    "text": "ピカルディの三度",
+    "from": "1533d6e2dd"
+  },
+  "tw.picardy.in": {
+    "text": "ピカルディの三度",
+    "from": "1533d6e2dd"
+  },
+  "tw.picardy.tag": {
+    "text": "ピカルディ",
+    "from": "a1f48e0606"
+  },
+  "tw.lyddom": {
+    "text": "リディアン・セブンス",
+    "from": "30b25d3992"
+  },
+  "tw.lyddom.in": {
+    "text": "リディアン・セブンス",
+    "from": "30b25d3992"
+  },
+  "tw.lyddom.tag": {
+    "text": "リディアン7",
+    "from": "015737eb19"
+  },
+  "tw.appl": {
+    "text": "セカンダリー・ドミナント",
+    "from": "647d464591"
+  },
+  "tw.appl.in": {
+    "text": "セカンダリー・ドミナント",
+    "from": "7327a90020"
+  },
+  "tw.appl.tag": {
+    "text": "セカンダリー",
+    "from": "3016ec8728"
+  },
+  "tw.twofive": {
+    "text": "ツーファイブ",
+    "from": "44e15973c8"
+  },
+  "tw.twofive.in": {
+    "text": "ツーファイブ",
+    "from": "9a930ee56d"
+  },
+  "tw.twofive.tag": {
+    "text": "ツーファイブ",
+    "from": "44e15973c8"
+  },
+  "tw.deceptive": {
+    "text": "偽終止",
+    "from": "5c69278bf1"
+  },
+  "tw.deceptive.in": {
+    "text": "偽終止",
+    "from": "e0dac405da"
+  },
+  "tw.deceptive.tag": {
+    "text": "偽終止",
+    "from": "1476e6f86b"
+  },
+  "tw.pedal": {
+    "text": "ペダルポイント",
+    "from": "b346b135eb"
+  },
+  "tw.pedal.in": {
+    "text": "ペダルポイント",
+    "from": "9aaee1c834"
+  },
+  "tw.pedal.tag": {
+    "text": "ペダル",
+    "from": "40744d6322"
+  },
+  "tw.tritone": {
+    "text": "裏コード",
+    "from": "a6dd1e8fad"
+  },
+  "tw.tritone.in": {
+    "text": "裏コード",
+    "from": "1cdf1d07ac"
+  },
+  "tw.tritone.tag": {
+    "text": "裏コード",
+    "from": "0570384e43"
+  },
+  "tw.extdom": {
+    "text": "ドミナント・チェーン",
+    "from": "cf392b0f4e"
+  },
+  "tw.extdom.in": {
+    "text": "ドミナント・チェーン",
+    "from": "28ae0ddbb1"
+  },
+  "tw.extdom.tag": {
+    "text": "ドミナント連鎖",
+    "from": "3da1fc7cfa"
+  },
+  "tw.ltdim": {
+    "text": "ドミナント・ディミニッシュ",
+    "from": "5fc94db3f7"
+  },
+  "tw.ltdim.in": {
+    "text": "ドミナント・ディミニッシュ",
+    "from": "8dfbe848cb"
+  },
+  "tw.ltdim.tag": {
+    "text": "ディミニッシュ",
+    "from": "2e7d43d0bf"
+  },
+  "tw.ctdim": {
+    "text": "コモントーン・ディミニッシュ",
+    "from": "a57474861c"
+  },
+  "tw.ctdim.in": {
+    "text": "コモントーン・ディミニッシュ",
+    "from": "13714d822c"
+  },
+  "tw.ctdim.tag": {
+    "text": "CTディム",
+    "from": "ad5a374bbb"
+  },
+  "tw.passdim": {
+    "text": "パッシング・ディミニッシュ",
+    "from": "c72cc23211"
+  },
+  "tw.passdim.in": {
+    "text": "パッシング・ディミニッシュ",
+    "from": "7ce2b1712a"
+  },
+  "tw.passdim.tag": {
+    "text": "パッシング",
+    "from": "369debe7c2"
+  },
+  "tw.backdoor": {
+    "text": "バックドア",
+    "from": "0a67ce5c67"
+  },
+  "tw.backdoor.in": {
+    "text": "バックドア",
+    "from": "21bf21f8a9"
+  },
+  "tw.backdoor.tag": {
+    "text": "バックドア",
+    "from": "0a67ce5c67"
+  },
+  "tw.neap": {
+    "text": "ナポリの六度",
+    "from": "60e2f095e9"
+  },
+  "tw.neap.in": {
+    "text": "ナポリの六度",
+    "from": "60e2f095e9"
+  },
+  "tw.neap.tag": {
+    "text": "ナポリ",
+    "from": "1aba4bbde1"
+  },
+  "tw.cliche": {
+    "text": "クリシェ",
+    "from": "d406f82760"
+  },
+  "tw.cliche.in": {
+    "text": "クリシェ",
+    "from": "ddca75ef7f"
+  },
+  "tw.cliche.tag": {
+    "text": "クリシェ",
+    "from": "45fa30ca74"
+  },
+  "tw.mediant": {
+    "text": "クロマチック・メディアント",
+    "from": "ed59388483"
+  },
+  "tw.mediant.in": {
+    "text": "クロマチック・メディアント",
+    "from": "171d2dbecb"
+  },
+  "tw.mediant.tag": {
+    "text": "メディアント",
+    "from": "fa288d1bbc"
+  },
+  "tw.aug6": {
+    "text": "増六の和音",
+    "from": "67b8b12784"
+  },
+  "tw.aug6.in": {
+    "text": "増六の和音",
+    "from": "0ab6441d6c"
+  },
+  "tw.aug6.tag": {
+    "text": "増六",
+    "from": "b9589f3df9"
+  },
+  "tw.it6": {
+    "text": "イタリアの増六",
+    "from": "f90e358931"
+  },
+  "tw.it6.in": {
+    "text": "イタリアの増六",
+    "from": "f90e358931"
+  },
+  "tw.it6.tag": {
+    "text": "It+6",
+    "from": "93a323fd6e"
+  },
+  "tw.ger6": {
+    "text": "ドイツの増六",
+    "from": "5c3094ad75"
+  },
+  "tw.ger6.in": {
+    "text": "ドイツの増六",
+    "from": "5c3094ad75"
+  },
+  "tw.ger6.tag": {
+    "text": "Ger+6",
+    "from": "c838d71758"
+  },
+  "tw.fr6": {
+    "text": "フランスの増六",
+    "from": "ad5c6eeb2d"
+  },
+  "tw.fr6.in": {
+    "text": "フランスの増六",
+    "from": "ad5c6eeb2d"
+  },
+  "tw.fr6.tag": {
+    "text": "Fr+6",
+    "from": "490fb0d8bf"
+  },
+  "tw.planing": {
+    "text": "クロマチック・プレーニング",
+    "from": "751c5990f0"
+  },
+  "tw.planing.in": {
+    "text": "クロマチック・プレーニング",
+    "from": "55bdc7ef4e"
+  },
+  "tw.planing.tag": {
+    "text": "プレーニング",
+    "from": "f8ab3e921c"
+  },
+  "tw.tt25": {
+    "text": "裏ツーファイブ",
+    "from": "feb9924ec7"
+  },
+  "tw.tt25.in": {
+    "text": "裏ツーファイブ",
+    "from": "e659c9b1eb"
+  },
+  "tw.tt25.tag": {
+    "text": "裏ii-V",
+    "from": "dd6ab058ac"
+  },
+  "tw.slide": {
+    "text": "スライド",
+    "from": "a5d5b46a77"
+  },
+  "tw.slide.in": {
+    "text": "スライド",
+    "from": "e75e1be665"
+  },
+  "tw.slide.tag": {
+    "text": "スライド",
+    "from": "a5d5b46a77"
+  },
+  "tw.coltrane": {
+    "text": "コルトレーン・チェンジ",
+    "from": "778bfb4027"
+  },
+  "tw.coltrane.in": {
+    "text": "コルトレーン・チェンジ",
+    "from": "778bfb4027"
+  },
+  "tw.coltrane.tag": {
+    "text": "コルトレーン",
+    "from": "d8fcbb6b36"
+  },
+  "tw.hexpole": {
+    "text": "ヘキサトニック・ポール",
+    "from": "1a6d1c30a6"
+  },
+  "tw.hexpole.in": {
+    "text": "ヘキサトニック・ポール",
+    "from": "605b9f55ab"
+  },
+  "tw.hexpole.tag": {
+    "text": "ヘキサ・ポール",
+    "from": "d47c99f2d3"
+  },
+  "assist.title": {
+    "text": "転調アシスタント",
+    "from": "b9e50dd471"
+  },
+  "assist.moods": {
+    "text": "ムード",
+    "from": "ba8c0defc9"
+  },
+  "assist.moodsTip": {
+    "text": "ムードのタグ - 映像制作や、楽器を弾かない人向け",
+    "from": "1ef386fd52"
+  },
+  "assist.relations": {
+    "text": "関係",
+    "from": "6519fe11ef"
+  },
+  "assist.relationsTip": {
+    "text": "名前のある調の関係 - 作曲家向け",
+    "from": "e48ae295c5"
+  },
+  "assist.dj": {
+    "text": "DJ",
+    "from": "9f46ca3ef6"
+  },
+  "assist.djTip": {
+    "text": "Camelotのミックス手法 - DJ向け",
+    "from": "2e17474b2f"
+  },
+  "assist.empty": {
+    "text": "五度圏のキーをタップしてください。それが今流れているキーです。",
+    "from": "afb68d1eea"
+  },
+  "assist.nowPlaying": {
+    "text": "再生中",
+    "from": "1c388f146f"
+  },
+  "assist.backTo": {
+    "text": "{key}に戻る",
+    "from": "e0139cf7d0"
+  },
+  "assist.relation": {
+    "text": "関係",
+    "from": "33a5a7571b"
+  },
+  "assist.move": {
+    "text": "ミックス手法",
+    "from": "efeb941e06"
+  },
+  "assist.pickMood": {
+    "text": "ムードを選択…",
+    "from": "7cf77a3496"
+  },
+  "assist.close": {
+    "text": "閉じる",
+    "from": "bbfa773e5a"
+  },
+  "assist.change": {
+    "text": "変更",
+    "from": "64fbd995d3"
+  },
+  "assist.choose": {
+    "text": "選択",
+    "from": "78b7c9f6d6"
+  },
+  "assist.intense": {
+    "text": "激しい",
+    "from": "42b74e4d07"
+  },
+  "assist.calm": {
+    "text": "穏やか",
+    "from": "7930bf9fc2"
+  },
+  "assist.dark": {
+    "text": "暗い",
+    "from": "ae1ef01432"
+  },
+  "assist.bright": {
+    "text": "明るい",
+    "from": "8d87070201"
+  },
+  "assist.sound": {
+    "text": "サウンド",
+    "from": "3a4d00fdf6"
+  },
+  "assist.tempoTip": {
+    "text": "タップしてこのムードのテンポを聴く",
+    "from": "543c136940"
+  },
+  "assist.bpmRange": {
+    "text": "{lo}-{hi} BPM",
+    "from": "de37661ac6"
+  },
+  "assist.pickMove": {
+    "text": "上で手法を選ぶと、次の行き先が表示されます。",
+    "from": "cad8f861d0"
+  },
+  "assist.nextKey": {
+    "text": "次のキー",
+    "from": "3d880772f1"
+  },
+  "assist.legend": {
+    "text": "明るく/暗く = 響きの明暗 &nbsp;·&nbsp; シームレス{arrow}カット = 移行の大きさ",
+    "from": "6298d93295"
+  },
+  "assist.moreBolder": {
+    "text": "さらに表示 - 大胆なキー",
+    "from": "0f079ec47a"
+  },
+  "assist.less": {
+    "text": "少なく",
+    "from": "526cb7425a"
+  },
+  "move.muchBrighter": {
+    "text": "ずっと明るく",
+    "from": "da921c44a2"
+  },
+  "move.brighter": {
+    "text": "明るく",
+    "from": "f545eda98f"
+  },
+  "move.same": {
+    "text": "同じ明るさ",
+    "from": "059518684c"
+  },
+  "move.darker": {
+    "text": "暗く",
+    "from": "520f62c5b9"
+  },
+  "move.muchDarker": {
+    "text": "ずっと暗く",
+    "from": "84e98b9fec"
+  },
+  "hard.0": {
+    "text": "シームレス",
+    "from": "662a2c3a94"
+  },
+  "hard.1": {
+    "text": "ソフト",
+    "from": "968c009e49"
+  },
+  "hard.2": {
+    "text": "ミディアム",
+    "from": "d404968ea9"
+  },
+  "hard.3": {
+    "text": "ハード",
+    "from": "20a89915f1"
+  },
+  "hard.4": {
+    "text": "超ハード",
+    "from": "4008178087"
+  },
+  "hard.5": {
+    "text": "カット",
+    "from": "38d13bda5c"
+  },
+  "tip.relMinor": {
+    "text": "平行短調 - 調号が同じ",
+    "from": "1c988d7075"
+  },
+  "tip.relMajor": {
+    "text": "平行長調 - 調号が同じ",
+    "from": "e829a2c024"
+  },
+  "tip.dominant": {
+    "text": "属調 - 調号が1つ違い",
+    "from": "bb6768ce87"
+  },
+  "tip.subdominant": {
+    "text": "下属調 - 調号が1つ違い",
+    "from": "40952ffd27"
+  },
+  "tip.two": {
+    "text": "五度圏で2つ隣",
+    "from": "3c220d0d41"
+  },
+  "tip.three": {
+    "text": "遠め - はっきりした色の変化",
+    "from": "533f636e3d"
+  },
+  "tip.far": {
+    "text": "遠い - 大胆な跳躍",
+    "from": "779f53cd8e"
+  },
+  "tip.samePitch": {
+    "text": "同じ高さ",
+    "from": "f61b871485"
+  },
+  "tip.pitch.other": {
+    "text": "音高 {n}半音",
+    "from": "6dc979e91c"
+  },
+  "tip.colour": {
+    "text": "{mode}の色合い",
+    "from": "9aa871b815"
+  },
+  "rel.neighbours": {
+    "text": "属調・下属調",
+    "from": "4788fa9e4a"
+  },
+  "rel.neighbours.text": {
+    "text": "ドミナントとサブドミナント - 5度離れたキー（VとIV）。最も基本的な移動で、ブルースにもポップスのサビの盛り上げにも必ず使われます。Cからなら、GとF。",
+    "from": "ccb00a76de"
+  },
+  "rel.minmed": {
+    "text": "短3度関係",
+    "from": "1c2d5b5889"
+  },
+  "rel.minmed.text": {
+    "text": "短3度離れたキー（C↔E♭ / C↔A）。ドミナントなしで、なめらかなのに意外性のある転換ができ、驚きや壮大さを出せます。映画的 - 最後のサビで短3度上げる転調。",
+    "from": "aca4dd4e55"
+  },
+  "rel.majmed": {
+    "text": "長3度関係",
+    "from": "00154126e8"
+  },
+  "rel.majmed.text": {
+    "text": "長3度離れたキー（C↔E / C↔A♭）。壮大なクロマチック・メディアント - 舞い上がるような、この世ならぬ響き。スター・ウォーズの劇伴。コルトレーンのGiant Stepsはこの関係を巡ります。",
+    "from": "b0c347c111"
+  },
+  "rel.tritone": {
+    "text": "トライトーン",
+    "from": "2903321f3c"
+  },
+  "rel.tritone.text": {
+    "text": "トライトーン離れたキー（C↔F♯）。ジャズの裏コード：ii-V-IでG7の代わりにD♭7を使うと、ベースが半音で下行します。不穏さを表す定番の色でもあります。",
+    "from": "514c85b805"
+  },
+  "rel.dim7": {
+    "text": "減七による転調",
+    "from": "c7f72e85fa"
+  },
+  "rel.dim7.text": {
+    "text": "対称的な減七の和音は複数の調に同時に属します。これを置けば、ほぼどこへでも転調できます。ロマン派のテレポート、サイレント映画で危機を告げる一撃。",
+    "from": "f91c2fc15b"
+  },
+  "rel.neapolitan": {
+    "text": "ナポリの和音",
+    "from": "1aba4bbde1"
+  },
+  "rel.neapolitan.text": {
+    "text": "♭II、主音の半音上（C→D♭）。ふつうは終止の前に置かれます。暗く劇的な重み - ベートーヴェン、そしてフラメンコのスペインらしい響き。",
+    "from": "824770512d"
+  },
+  "rel.nrlP": {
+    "text": "同主調 (P)",
+    "from": "66ebbec453"
+  },
+  "rel.nrlP.text": {
+    "text": "同じルートでメジャー ↔ マイナー（C↔Cm）。最も直接的にムードを反転させる移動：主人公が倒れると、そのテーマがマイナーに変わる。同じメロディーで、正反対の感情。",
+    "from": "387966d138"
+  },
+  "rel.nrlR": {
+    "text": "平行調 (R)",
+    "from": "80bd66a3a7"
+  },
+  "rel.nrlR.text": {
+    "text": "調号が同じ平行調のメジャー/マイナー（C↔Am）。最もなめらかな移動 - 7つの音すべてが共通。数えきれないAメロとサビの組み合わせ。",
+    "from": "94252ce315"
+  },
+  "rel.nrlL": {
+    "text": "導音交換 (L)",
+    "from": "d2c7f1c4c5"
+  },
+  "rel.nrlL.text": {
+    "text": "C↔Em - 2つの音（EとG）を共有。ほろ苦く、無駄のないボイスリーディングの移動。P-L-Rの連鎖で、映画音楽のなめらかなクロマチック和声が生まれます。",
+    "from": "61d9a5e809"
+  },
+  "dj.lift": {
+    "text": "エネルギーを上げる",
+    "from": "ac87cd240a"
+  },
+  "dj.lift.sub": {
+    "text": "+1ステップ · なめらか",
+    "from": "3291ed567d"
+  },
+  "dj.drop": {
+    "text": "エネルギーを下げる",
+    "from": "2e34b7a0a6"
+  },
+  "dj.drop.sub": {
+    "text": "-1ステップ · なめらか",
+    "from": "ca519720d1"
+  },
+  "dj.bigLift": {
+    "text": "大きく上げる",
+    "from": "ff156f6d3d"
+  },
+  "dj.bigLift.sub": {
+    "text": "+2ステップ · 大胆",
+    "from": "f4db918e97"
+  },
+  "dj.bigDrop": {
+    "text": "大きく下げる",
+    "from": "a90a77ca8c"
+  },
+  "dj.bigDrop.sub": {
+    "text": "-2ステップ · 大胆",
+    "from": "df5aeff7c2"
+  },
+  "dj.switch": {
+    "text": "ムードを切り替え",
+    "from": "d55aac765a"
+  },
+  "dj.switch.sub": {
+    "text": "メジャー/マイナーの反転",
+    "from": "8e7a892962"
+  },
+  "mood.action.name": {
+    "text": "アクション",
+    "from": "97c89a4d66"
+  },
+  "mood.action.traj": {
+    "text": "最大級のエネルギーが爆発",
+    "from": "a1963da9dd"
+  },
+  "mood.tension.name": {
+    "text": "緊張",
+    "from": "471e1c6039"
+  },
+  "mood.tension.traj": {
+    "text": "頂点で張りつめたまま、解放されない",
+    "from": "5ee8937147"
+  },
+  "mood.suspense.name": {
+    "text": "サスペンス",
+    "from": "abd40b2a3a"
+  },
+  "mood.suspense.traj": {
+    "text": "ドラマチックな頂点へ、ゆっくり高まる",
+    "from": "f46e62a0d9"
+  },
+  "mood.horror.name": {
+    "text": "ホラー",
+    "from": "cf80dcfced"
+  },
+  "mood.horror.traj": {
+    "text": "突然の恐怖、予測できない",
+    "from": "31186772c5"
+  },
+  "mood.detective.name": {
+    "text": "探偵もの",
+    "from": "4306cdbf11"
+  },
+  "mood.detective.traj": {
+    "text": "積極的な捜索 - 劇的な真相",
+    "from": "2578513514"
+  },
+  "mood.sneaky.name": {
+    "text": "こっそり",
+    "from": "809395b6dc"
+  },
+  "mood.sneaky.traj": {
+    "text": "慎重に忍び寄る、クライマックスなし",
+    "from": "6a96c04493"
+  },
+  "mood.mysterious.name": {
+    "text": "ミステリアス",
+    "from": "89f329e471"
+  },
+  "mood.mysterious.traj": {
+    "text": "答えのない問いが静止したまま",
+    "from": "93073a2d1c"
+  },
+  "mood.sad.name": {
+    "text": "悲しい",
+    "from": "8057f8b2a5"
+  },
+  "mood.sad.traj": {
+    "text": "続く悲しみ、下降していく弧",
+    "from": "88dddad656"
+  },
+  "mood.nostalgic.name": {
+    "text": "ノスタルジック",
+    "from": "07f3547aef"
+  },
+  "mood.nostalgic.traj": {
+    "text": "内省的で、満たされない郷愁",
+    "from": "ae0cf60ec3"
+  },
+  "mood.running.name": {
+    "text": "疾走感",
+    "from": "73989d9c59"
+  },
+  "mood.running.traj": {
+    "text": "一定の中立的なエネルギー、物語の山場なし",
+    "from": "a3fda677e0"
+  },
+  "mood.peaceful.name": {
+    "text": "穏やか",
+    "from": "049d15a482"
+  },
+  "mood.peaceful.traj": {
+    "text": "安らかな静けさ、盛り上がりなし",
+    "from": "b6baa11a1d"
+  },
+  "mood.romantic.name": {
+    "text": "ロマンティック",
+    "from": "b0c22e56bf"
+  },
+  "mood.romantic.traj": {
+    "text": "高まっては静まる憧れ、優しく",
+    "from": "270a485cdb"
+  },
+  "mood.hopeful.name": {
+    "text": "希望",
+    "from": "2fc428d1a5"
+  },
+  "mood.hopeful.traj": {
+    "text": "前向きで、光へと高まっていく",
+    "from": "01b747d7ff"
+  },
+  "mood.quirky.name": {
+    "text": "コミカル",
+    "from": "735224ad8a"
+  },
+  "mood.quirky.traj": {
+    "text": "予測できず、遊び心がある",
+    "from": "f85691486c"
+  },
+  "mood.magical.name": {
+    "text": "幻想的",
+    "from": "1265b5fc7a"
+  },
+  "mood.magical.traj": {
+    "text": "好奇心が驚きへと開いていく",
+    "from": "028b46632a"
+  },
+  "mood.happy.name": {
+    "text": "楽しい",
+    "from": "be31a86c98"
+  },
+  "mood.happy.traj": {
+    "text": "明るく祝祭的なエネルギーが続く",
+    "from": "9b007e6996"
+  },
+  "mood.heroic.name": {
+    "text": "英雄的",
+    "from": "5b617bc29a"
+  },
+  "mood.heroic.traj": {
+    "text": "苦闘が高まる、勝利はまだ遠い",
+    "from": "9971876fbf"
+  },
+  "mood.triumph.name": {
+    "text": "勝利",
+    "from": "1f04a67e44"
+  },
+  "mood.triumph.traj": {
+    "text": "勝利をつかみ、頂上にとどまる",
+    "from": "7c2f50ed7e"
+  },
+  "mood.epic.name": {
+    "text": "壮大",
+    "from": "b3efd0d2dd"
+  },
+  "mood.epic.traj": {
+    "text": "広大な存在感、壮大さが続く",
+    "from": "dfe34d52d1"
+  },
+  "lib.axis-progression.name": {
+    "text": "4コードのポップ・ループ",
+    "from": "e2dea63d9e"
+  },
+  "lib.axis-progression.why": {
+    "text": "3つのメジャー・コードが1つのマイナー・コードを囲むので、希望に満ちた響きに影がひとつ差すだけ。どのコードから回し始めても成り立ちます。",
+    "from": "e35d93ae17"
+  },
+  "lib.fifties-progression.name": {
+    "text": "50年代進行",
+    "from": "2b79ee82ac"
+  },
+  "lib.fifties-progression.why": {
+    "text": "トニックが平行短調へ下がり、IVとVを経て戻る、1950年代のバラードの穏やかに揺れるループ。",
+    "from": "d6d4c6714a"
+  },
+  "lib.i-iv-vi-v.name": {
+    "text": "50年代進行、IVが先",
+    "from": "5c9f7876c9"
+  },
+  "lib.i-iv-vi-v.why": {
+    "text": "50年代進行のviとIVを入れ替えたもの。マイナー・コードが遅れて現れ、Vがまっすぐトニックへ引き戻します。",
+    "from": "1ae8b6e431"
+  },
+  "lib.sleep-walk-changes.name": {
+    "text": "50年代進行、マイナーのiv",
+    "from": "2ba2d9cc3a"
+  },
+  "lib.sleep-walk-changes.why": {
+    "text": "50年代進行のIVをマイナーにしたもの。ドミナントの前に、夢見るようなほろ苦いため息が加わります。",
+    "from": "e1b49d7d0d"
+  },
+  "lib.three-chord-i-iv-v.name": {
+    "text": "I-IV-V (スリーコード)",
+    "from": "c28a0cbdd8"
+  },
+  "lib.three-chord-i-iv-v.why": {
+    "text": "トニック、サブドミナント、ドミナントを最も素直な順に並べた、ロックンロール、フォーク、カントリーを動かすスリーコードのエンジン。",
+    "from": "23c7ef5115"
+  },
+  "lib.sonics-i-biii-iv-biii.name": {
+    "text": "bIIIを使ったガレージロックのループ",
+    "from": "01007ba3c4"
+  },
+  "lib.sonics-i-biii-iv-biii.why": {
+    "text": "Louie LouieのループのVを借用のbIIIに替えると、ガレージロックのリフが暗くブルージーな鋭さを帯びます。",
+    "from": "dbbee64467"
+  },
+  "lib.double-plagal.name": {
+    "text": "I-bVII-IV (ダブル・プラガル)",
+    "from": "f9f9ffe63c"
+  },
+  "lib.double-plagal.why": {
+    "text": "bVIIが4度下のIVへ、IVが4度下のIへと、変終止の動きが2回続くので、ループは解決するというより開放的でアンセムのように響きます。",
+    "from": "9b00a69049"
+  },
+  "lib.mixolydian-i-bvii-iv-v.name": {
+    "text": "Vへ向かうミクソリディアンのループ",
+    "from": "b5d26a00ed"
+  },
+  "lib.mixolydian-i-bvii-iv-v.why": {
+    "text": "bVIIとIVを経て下り、Vへ折り返すミクソリディアンの流れ。ロックの威勢のよさと本物の終止感を併せ持ちます。",
+    "from": "934ec5c835"
+  },
+  "lib.chromatic-descending-5-6.name": {
+    "text": "Vを加えたダブル・プラガル",
+    "from": "95e78e647a"
+  },
+  "lib.chromatic-descending-5-6.why": {
+    "text": "5度離れたコードのペアが2組あり、2組目は1組目より全音低いので、ループはリラックスした開放的な響きで滑り降りていきます。",
+    "from": "c2a3680ce8"
+  },
+  "lib.aeolian-shuttle.name": {
+    "text": "i-bVII-bVI-bVII (エオリアンの往復)",
+    "from": "8d86ae59ac"
+  },
+  "lib.aeolian-shuttle.why": {
+    "text": "マイナーのトニックから全音ずつ2回下がって戻る、導音のない陰鬱なロックのループ。",
+    "from": "f88f2d5b23"
+  },
+  "lib.aeolian-descent.name": {
+    "text": "i-bVII-bVI (エオリアンの下行)",
+    "from": "396bb72bd0"
+  },
+  "lib.aeolian-descent.why": {
+    "text": "3つのコードがナチュラル・マイナーのスケールをまっすぐ下る、重く宿命的な下降。ループでトニックへ戻ります。",
+    "from": "34fa27ca2b"
+  },
+  "lib.creep-progression.name": {
+    "text": "メディアント上昇、メジャーのIII",
+    "from": "a555e2e5ff"
+  },
+  "lib.creep-progression.why": {
+    "text": "メジャーのIIIがループを明るくし、続いてIVがマイナーに変わるので、希望と失望が小節ごとに入れ替わります。",
+    "from": "dd1e16ba01"
+  },
+  "lib.major-line-cliche.name": {
+    "text": "メジャーのライン・クリシェ",
+    "from": "4f99f70e30"
+  },
+  "lib.major-line-cliche.why": {
+    "text": "保たれたトニックのベースの上で、内声の1つが5度から6度へ忍び上がっては戻り、1つのコードに動きを感じさせます。",
+    "from": "1c5f1d44f3"
+  },
+  "lib.extended-plagal.name": {
+    "text": "bVI-bIII-bVII-IV-I (拡張プラガル)",
+    "from": "98baa0c1d9"
+  },
+  "lib.extended-plagal.why": {
+    "text": "4度ずつ離れた5つのメジャー・コードが変終止の動きを連ねてトニックまで帰る、長くうねるような下降。",
+    "from": "ac6355d679"
+  },
+  "lib.hotel-california.name": {
+    "text": "4度ずつ下がるマイナー・ループ",
+    "from": "9e8023ee35"
+  },
+  "lib.hotel-california.why": {
+    "text": "コードのペアごとに4度下がるので、マイナーのループが明るいメジャー・コードの間を漂い、最後にドミナントが引き戻します。",
+    "from": "c7311cd189"
+  },
+  "lib.bvii-v7-i-cadence.name": {
+    "text": "bVII-V7-Iの終止",
+    "from": "9ba709df36"
+  },
+  "lib.bvii-v7-i-cadence.why": {
+    "text": "借用のbVIIがドミナント・セブンスに寄りかかってからトニックへ。1960年代のロックや西部劇の音楽で聴ける、トワンギーな終止。",
+    "from": "c1a793a2e8"
+  },
+  "lib.biii-v7-i-cadence.name": {
+    "text": "bIII-V7-Iの終止",
+    "from": "596c0ac0e4"
+  },
+  "lib.biii-v7-i-cadence.why": {
+    "text": "借用のbIIIが、意外でやや暗い持ち上げでドミナントを準備してから解決します。",
+    "from": "bb78b595bf"
+  },
+  "lib.plagal-sigh.name": {
+    "text": "IV-iv-I (プラガルのため息)",
+    "from": "40c7babc17"
+  },
+  "lib.plagal-sigh.why": {
+    "text": "IVがivへと暗くなり、スケールの第6音が半音下がってトニックの5度の音へ沈む、トニックの前の感傷的なため息。",
+    "from": "f463de6578"
+  },
+  "lib.i-i7-iv-iv.name": {
+    "text": "I7からのプラガルのため息",
+    "from": "936dc17cbf"
+  },
+  "lib.i-i7-iv-iv.why": {
+    "text": "トニックにセブンスが加わってIVへ引かれ、そのIVがマイナーに変わる。教会音楽のような、ほろ苦い戻り方。",
+    "from": "b44d3b88aa"
+  },
+  "lib.puff.name": {
+    "text": "メディアント上昇",
+    "from": "1ed9567346"
+  },
+  "lib.puff.why": {
+    "text": "トニックとサブドミナントの間にメディアントの三和音が滑り込む、柔らかくフォーク調の一歩。IVへの盛り上がりを遅らせます。",
+    "from": "399c4c2145"
+  },
+  "lib.minor-puff.name": {
+    "text": "マイナーのメディアント上昇",
+    "from": "98c1325d6a"
+  },
+  "lib.minor-puff.why": {
+    "text": "マイナーのトニックが平行長調へ、さらにivへと上がる。温かさと宿命感が同時に響くバラードの形。",
+    "from": "8afa4da5e3"
+  },
+  "lib.aeolian-lament.name": {
+    "text": "i-bVII-bVI-v (エオリアンのラメント)",
+    "from": "4c6e0ea057"
+  },
+  "lib.aeolian-lament.why": {
+    "text": "アンダルシアの下行をマイナーのvで終えるので、終止はモーダルなままで、導音が生まれません。",
+    "from": "d10892bb60"
+  },
+  "lib.comfortably-numb-descent.name": {
+    "text": "ivへ向かうエオリアンの下行",
+    "from": "5317b1bb7c"
+  },
+  "lib.comfortably-numb-descent.why": {
+    "text": "ラメントの下行がドミナントを飛ばしてivに着地するので、ループはトニックへ引き戻されることなく沈んでいきます。",
+    "from": "84a57d6582"
+  },
+  "lib.pentatonic-minor-ascent.name": {
+    "text": "マイナーのメディアント上昇、メジャーのIV",
+    "from": "059a7862ba"
+  },
+  "lib.pentatonic-minor-ascent.why": {
+    "text": "ルートがi、bIII、IV、bVIと上がり、メジャーのIVが上昇の途中でドリアンの明るさを添えます。",
+    "from": "07ecf72cca"
+  },
+  "lib.minor-hopscotch.name": {
+    "text": "マイナーのホップスコッチ・ループ",
+    "from": "dc1318707f"
+  },
+  "lib.minor-hopscotch.why": {
+    "text": "ホップスコッチ・ループをマイナーで、本物のドミナントとともに。トニックへの上昇に導音の鋭い引力が加わります。",
+    "from": "3067d49e20"
+  },
+  "lib.major-descending-tetrachord.name": {
+    "text": "メジャーのダイアトニック・ラメント",
+    "from": "81de7bc49d"
+  },
+  "lib.major-descending-tetrachord.why": {
+    "text": "穏やかな転回形の下でベースが1-7-6-5と下がる、ラメントのメジャー版のいとこ。半終止に着地します。",
+    "from": "a010f3391b"
+  },
+  "lib.magical-mystery-descent.name": {
+    "text": "メジャーのクロマチック・ラメント",
+    "from": "d4430ba8c7"
+  },
+  "lib.magical-mystery-descent.why": {
+    "text": "トニックの下でベースが半音ずつ下がり、IVがマイナーに変わる、物憂げなメジャー版のラメント。",
+    "from": "9757ff7af9"
+  },
+  "lib.stairway-descent.name": {
+    "text": "クロマチックなベースの下行",
+    "from": "d3b12b8ca2"
+  },
+  "lib.stairway-descent.why": {
+    "text": "保たれたマイナーのトニックの下でベースが半音ずつ忍び下がり、1つのコードがゆっくりとした不気味な下降になります。",
+    "from": "054afcfa2f"
+  },
+  "lib.while-my-guitar-descent.name": {
+    "text": "ドリアンのベース下行",
+    "from": "2cb0ba2b88"
+  },
+  "lib.while-my-guitar-descent.why": {
+    "text": "ベースがマイナーのトニックからドリアンのIV7を経て♭6へと下がる、疲れたように滑り落ちるラメント。",
+    "from": "718f1b3abc"
+  },
+  "lib.dream-on-descent.name": {
+    "text": "メロディック・マイナーのベース下行",
+    "from": "3fbbe74426"
+  },
+  "lib.dream-on-descent.why": {
+    "text": "下がっていくベースの途中、♯6の上にハーフディミニッシュが置かれ、下行の途中でメロディック・マイナーの色を借ります。",
+    "from": "5e06804e0d"
+  },
+  "lib.ii-v-i-major.name": {
+    "text": "ii-V-I (ツーファイブワン)",
+    "from": "3569df9d21"
+  },
+  "lib.ii-v-i-major.why": {
+    "text": "IIとVのセブンス・コードが5度ずつ下がってメジャー・セブンスのトニックへ。ジャズの基本の終止。",
+    "from": "c20de0d8bb"
+  },
+  "lib.minor-ii-v-i.name": {
+    "text": "マイナーのツーファイブワン",
+    "from": "0f52d2741d"
+  },
+  "lib.minor-ii-v-i.why": {
+    "text": "ハーフディミニッシュのiiとオルタードのドミナントがマイナーのトニックへ。メジャーの終止より暗く、切迫した響き。",
+    "from": "6dd06f8b7e"
+  },
+  "lib.tritone-substitution.name": {
+    "text": "ii-bII7-I (裏コード)",
+    "from": "3a5fe31ca5"
+  },
+  "lib.tritone-substitution.why": {
+    "text": "ドミナントをトライトーン離れたドミナントに置き換えるので、ベースが半音ずつ滑り降りてトニックへ。",
+    "from": "83d245bbd5"
+  },
+  "lib.backdoor-progression.name": {
+    "text": "バックドア進行",
+    "from": "338e4a1138"
+  },
+  "lib.backdoor-progression.why": {
+    "text": "マイナー側から借りたコードを通ってフラット側からトニックへ近づく。V-Iより柔らかく、物憂げな到着。",
+    "from": "bb27b8aa82"
+  },
+  "lib.i-vi-ii-v.name": {
+    "text": "I-vi-ii-Vのターンアラウンド",
+    "from": "e9912af844"
+  },
+  "lib.i-vi-ii-v.why": {
+    "text": "トニックを離れてドミナントに戻ってくる2小節の5度圏の流れ。曲を回し続ける定番の方法です。",
+    "from": "bcb1932c6d"
+  },
+  "lib.i-vi7-ii7-v7.name": {
+    "text": "セカンダリー・ドミナントのターンアラウンド",
+    "from": "ea91fd2a9e"
+  },
+  "lib.i-vi7-ii7-v7.why": {
+    "text": "viをドミナント・セブンスに変えると、iiへ向かうセカンダリー・ドミナントの引力が生まれ、より明るく切迫したスウィングになります。",
+    "from": "125b56f89e"
+  },
+  "lib.iii-vi-ii-v.name": {
+    "text": "メディアントからのターンアラウンド",
+    "from": "f3d615953c"
+  },
+  "lib.iii-vi-ii-v.why": {
+    "text": "5度圏の流れをメディアントから始めるので、ターンアラウンドは最後の最後までトニックを避けます。",
+    "from": "bd903f625b"
+  },
+  "lib.ragtime-progression.name": {
+    "text": "ラグタイム進行",
+    "from": "521a2c17ce"
+  },
+  "lib.ragtime-progression.why": {
+    "text": "ドミナント・セブンスが連なり、それぞれが5度下の次のコードへ解決しながら、弾むようにトニックへ戻ります。",
+    "from": "69d5104338"
+  },
+  "lib.ragtime-three-chord.name": {
+    "text": "3コードのラグタイム進行",
+    "from": "a449c2085c"
+  },
+  "lib.ragtime-three-chord.why": {
+    "text": "IIがドミナント・セブンスになり、トニックの前にもう1つの導くコードのようにVへ押し込みます。",
+    "from": "a120e71202"
+  },
+  "lib.raised-four-diminished-cadence.name": {
+    "text": "♯4のディミニッシュ終止",
+    "from": "9bf66fa47f"
+  },
+  "lib.raised-four-diminished-cadence.why": {
+    "text": "♯4の上の減七の和音が半音でドミナントへ寄りかかる、ラグタイムやパーラー音楽の終止。",
+    "from": "d24a5f28b3"
+  },
+  "lib.ii-biii-aug-i.name": {
+    "text": "オーギュメントのドミナント代理",
+    "from": "8885669199"
+  },
+  "lib.ii-biii-aug-i.why": {
+    "text": "bIIIのオーギュメント・コードはドミナントの導音を共有し、さらに増5度を加える、Vのスモーキーな代理。",
+    "from": "1dd3476386"
+  },
+  "lib.back-cycled-ii-v-chain.name": {
+    "text": "さかのぼるii-Vの連鎖",
+    "from": "70ee0fccb2"
+  },
+  "lib.back-cycled-ii-v-chain.why": {
+    "text": "ラグタイムの連鎖のドミナントそれぞれに専用のiiがつき、コードのペアが5度ずつ下がって、長い螺旋を描いてトニックへ帰ります。",
+    "from": "cf6ec26c13"
+  },
+  "lib.chromatic-ii-v-chain.name": {
+    "text": "裏コードで下るウォークダウン",
+    "from": "952afef15e"
+  },
+  "lib.chromatic-ii-v-chain.why": {
+    "text": "1つおきのコードを裏コードにして半音低くするので、ベースが半音階でトニックまで歩いて下ります。",
+    "from": "85bc6a1ef4"
+  },
+  "lib.rhythm-changes-a.name": {
+    "text": "スウィングのターンアラウンド、Aセクション",
+    "from": "c5cbe9a831"
+  },
+  "lib.rhythm-changes-a.why": {
+    "text": "2拍ずつの速いターンアラウンドがトニックの周りを巡り、終止の前にI7-IV-ivの動きがプラガルのため息を借ります。",
+    "from": "f55008175d"
+  },
+  "lib.rhythm-changes-bridge.name": {
+    "text": "ドミナント連鎖のブリッジ",
+    "from": "ac6f7534fd"
+  },
+  "lib.rhythm-changes-bridge.why": {
+    "text": "ドミナント・セブンスが2小節ずつ、5度圏をたどって主調へ戻ります。",
+    "from": "c6f0dd2dd9"
+  },
+  "lib.montgomery-ward-bridge.name": {
+    "text": "上行するii-Vのブリッジ",
+    "from": "0a1a80df81"
+  },
+  "lib.montgomery-ward-bridge.why": {
+    "text": "2組のii-VがIVからVへ全音上がる、ギャラント様式のモンテ・ゼクエンツのジャズの子孫。",
+    "from": "3b10a4642b"
+  },
+  "lib.stomp-progression.name": {
+    "text": "ストンプ進行",
+    "from": "58d3faf55e"
+  },
+  "lib.stomp-progression.why": {
+    "text": "IV7、♯4のディミニッシュ、トニックの四六の和音のシャッフルが、ラグタイムのターンアラウンドで締めくくられる、スウィング時代のリフ・コーラス。",
+    "from": "a0b80602df"
+  },
+  "lib.coltrane-changes.name": {
+    "text": "長3度サイクル",
+    "from": "30802f18bd"
+  },
+  "lib.coltrane-changes.why": {
+    "text": "長3度ずつ離れたキーをそれぞれのドミナントで経由するので、1つの終止が3つの調の中心を巡ります。",
+    "from": "e54e0a7288"
+  },
+  "lib.tune-up-changes.name": {
+    "text": "下降するii-V-Iのゼクエンツ",
+    "from": "6b4122084a"
+  },
+  "lib.tune-up-changes.why": {
+    "text": "同じii-V-Iを弾いてから全音下に移すので、調の中心が階段のように沈んでいきます。",
+    "from": "f8719a3de7"
+  },
+  "lib.tadd-dameron-turnaround.name": {
+    "text": "フラット側のターンアラウンド",
+    "from": "24de8c220f"
+  },
+  "lib.tadd-dameron-turnaround.why": {
+    "text": "フラット側から借りたコードが5度ずつ、続いて半音ずつ下がる、豊かでクロマチックなトニックへの帰り道。",
+    "from": "e99b0ac5e6"
+  },
+  "lib.chromatic-turnaround.name": {
+    "text": "クロマチック・ターンアラウンド",
+    "from": "6a6739d287"
+  },
+  "lib.chromatic-turnaround.why": {
+    "text": "viとVを裏コードに替えると、ベースがbIIIからトニックへ半音ずつ滑り降ります。",
+    "from": "b43e6c4cbe"
+  },
+  "lib.passing-diminished-turnaround.name": {
+    "text": "パッシング・ディミニッシュのターンアラウンド",
+    "from": "949c343767"
+  },
+  "lib.passing-diminished-turnaround.why": {
+    "text": "減七の和音が半音下のiiへ滑り込む、ターンアラウンドの中のゴスペル風の経過和音。",
+    "from": "cb1b91e94c"
+  },
+  "lib.autumn-leaves-a.name": {
+    "text": "メジャーからマイナーのii-V-I",
+    "from": "97749dca2b"
+  },
+  "lib.autumn-leaves-a.why": {
+    "text": "平行長調のii-V-Iに、マイナーのii-V-iが応える。5度圏でつながった2つの終止。",
+    "from": "ffce7a9609"
+  },
+  "lib.all-the-things-a.name": {
+    "text": "5度圏から新しいキーへ",
+    "from": "3949926f90"
+  },
+  "lib.all-the-things-a.why": {
+    "text": "ルートがviからIVまで5度ずつ下がり、そこで1つのドミナントが曲を長3度上の新しいキーへ運びます。",
+    "from": "08310b6745"
+  },
+  "lib.lady-bird-changes.name": {
+    "text": "16小節のバックドア形式",
+    "from": "3db6ffec5d"
+  },
+  "lib.lady-bird-changes.why": {
+    "text": "バックドアのii-Vがフラット系のキーを訪ね、最後にダメロン・ターンアラウンドが滑るように帰る、柔らかなクロマチックの色に満ちた16小節のループ。",
+    "from": "4ea2e418bb"
+  },
+  "lib.solar-changes.name": {
+    "text": "マイナーの12小節ii-V連鎖",
+    "from": "be90604571"
+  },
+  "lib.solar-changes.why": {
+    "text": "マイナー・メジャーのトニックで始まるii-V-Iの連鎖が新しいキーへと下がり続け、最後にマイナーのii-Vが元に戻します。",
+    "from": "a57fc15a48"
+  },
+  "lib.so-what-form.name": {
+    "text": "ドリアンのAABA、半音上へ",
+    "from": "a729f02f3b"
+  },
+  "lib.so-what-form.why": {
+    "text": "1つのドリアンのマイナー・セブンスで16小節、8小節は半音上、8小節は元に戻る。色彩はコードの変化ではなくモードから生まれます。",
+    "from": "3cdbdc5eb7"
+  },
+  "lib.maiden-voyage-changes.name": {
+    "text": "サスペンデッド・コードのモード形式",
+    "from": "380f5c1ec7"
+  },
+  "lib.maiden-voyage-changes.why": {
+    "text": "サス・ドミナントが4小節単位で動き、ハーモニーは一度も終止せずに漂います。",
+    "from": "48680eeafc"
+  },
+  "lib.take-the-a-train-a.name": {
+    "text": "II7を含むスウィングのAセクション",
+    "from": "763fae735f"
+  },
+  "lib.take-the-a-train-a.why": {
+    "text": "メロディーに♯4を含むII7の2小節が、トニックに明るいホールトーン風の持ち上げを与え、ii-Vで帰ります。",
+    "from": "4aded290f3"
+  },
+  "lib.minor-line-cliche.name": {
+    "text": "マイナーのライン・クリシェ",
+    "from": "df42a4a5cf"
+  },
+  "lib.minor-line-cliche.why": {
+    "text": "保たれたマイナー・コードの中で1つの声部がルートから半音ずつ下がる、陰鬱なイントロの定番サウンド。",
+    "from": "b154dd0017"
+  },
+  "lib.twelve-bar-blues.name": {
+    "text": "12小節ブルース",
+    "from": "1d5cfac704"
+  },
+  "lib.twelve-bar-blues.why": {
+    "text": "トニック4小節、サブドミナント2小節、そしてドミナントとサブドミナントのターンアラウンド。ブルースのコール・アンド・レスポンスの枠組み。",
+    "from": "950f02f9dd"
+  },
+  "lib.twelve-bar-quick-change.name": {
+    "text": "12小節ブルース、クイック・チェンジ",
+    "from": "37bbf6a26a"
+  },
+  "lib.twelve-bar-quick-change.why": {
+    "text": "2小節目でIVへ跳んで戻るので、スロー・チェンジより早く動き、強くスウィングします。",
+    "from": "ea5fcd74fa"
+  },
+  "lib.bebop-blues.name": {
+    "text": "ビバップ・ブルース",
+    "from": "dbcc8e20d2"
+  },
+  "lib.bebop-blues.why": {
+    "text": "ii-Vのアプローチ、♯4のディミニッシュ、セカンダリー・ドミナントを加えた12小節形式。どの小節も次の小節を指し示します。",
+    "from": "66703aa07c"
+  },
+  "lib.bird-blues.name": {
+    "text": "下降するii-Vのブルース",
+    "from": "810180ec32"
+  },
+  "lib.bird-blues.why": {
+    "text": "素朴なブルースのコードを下降するii-Vのペアに置き換え、全音と半音で螺旋状に下りてターンアラウンドへ。",
+    "from": "765d13c028"
+  },
+  "lib.minor-blues.name": {
+    "text": "マイナー・ブルース",
+    "from": "e734ff379b"
+  },
+  "lib.minor-blues.why": {
+    "text": "マイナー・キーのブルース形式。bVI7が半音下のドミナントへ落ち、暗めのターンアラウンドになります。",
+    "from": "e114b865fa"
+  },
+  "lib.eight-bar-key-to-the-highway.name": {
+    "text": "8小節ブルース",
+    "from": "96c363ce4a"
+  },
+  "lib.eight-bar-key-to-the-highway.why": {
+    "text": "2小節目でドミナントが来るので、短い形式がI、V、IVの間を会話のような短いフレーズで行き来します。",
+    "from": "0e20380679"
+  },
+  "lib.eight-bar-worried-life.name": {
+    "text": "8小節ブルース、3小節目にIV",
+    "from": "b6788affdf"
+  },
+  "lib.eight-bar-worried-life.why": {
+    "text": "トニックとサブドミナントを2小節ずつ、その後に素早いI-IV、I-Vのターンアラウンド。おそらく最も一般的な8小節ブルース。",
+    "from": "5ed822b842"
+  },
+  "lib.eight-bar-heartbreak-hotel.name": {
+    "text": "8小節ブルース、長いトニック",
+    "from": "5a3267ad16"
+  },
+  "lib.eight-bar-heartbreak-hotel.why": {
+    "text": "陰鬱なトニック4小節のあとに短いIV-V-Iの締め。重さをすべて前半に置いた、飾り気のない8小節ブルース。",
+    "from": "8ad811190d"
+  },
+  "lib.eight-bar-walkin-by-myself.name": {
+    "text": "8小節ブルース、駆け足の結び",
+    "from": "77adafd334"
+  },
+  "lib.eight-bar-walkin-by-myself.why": {
+    "text": "トニック4小節のあと、IV、V、I、Vを1小節ずつ。結びを急ぐ型破りな8小節。",
+    "from": "b68071f8da"
+  },
+  "lib.eight-bar-trouble-in-mind.name": {
+    "text": "8小節ブルース、マイナーのiv、VI7",
+    "from": "f1979e67b4"
+  },
+  "lib.eight-bar-trouble-in-mind.why": {
+    "text": "マイナーのivとセカンダリー・ドミナントが、ゴスペル風の8小節ブルースに甘く歌らしい展開を与えます。",
+    "from": "bc1ba36fb2"
+  },
+  "lib.eight-bar-sitting-on-top.name": {
+    "text": "8小節ブルース、マイナーのiv",
+    "from": "c4c52b0c3e"
+  },
+  "lib.eight-bar-sitting-on-top.why": {
+    "text": "トニックのセブンスがIVと借用のivへ導き、ドミナントとダブル・ターンアラウンドへ。カントリー・ブルースの8小節。",
+    "from": "14af4432fc"
+  },
+  "lib.eight-bar-aint-nobodys-business.name": {
+    "text": "8小節ブルース、メジャーのIII",
+    "from": "5f04b9047c"
+  },
+  "lib.eight-bar-aint-nobodys-business.why": {
+    "text": "メジャーのIII、借用のiv、vi-ii-Vのターンアラウンドが、8小節にトーチソングの形を与えます。",
+    "from": "0cdbd91b33"
+  },
+  "lib.eight-bar-twelve-minus-four.name": {
+    "text": "8小節ブルース、IVから始まる",
+    "from": "eebb4df724"
+  },
+  "lib.eight-bar-twelve-minus-four.why": {
+    "text": "サブドミナントから始めることで、聴き手を12小節ブルースの2行目にいきなり連れていきます。",
+    "from": "dbc5e9fd74"
+  },
+  "lib.sixteen-bar-extended-tonic.name": {
+    "text": "16小節ブルース、長いトニック",
+    "from": "5c60446274"
+  },
+  "lib.sixteen-bar-extended-tonic.why": {
+    "text": "ストップタイムのトニックが8小節続いてから通常の12小節の結びへ。緊張が1つのコードの上で高まります。",
+    "from": "301e05f25a"
+  },
+  "lib.sixteen-bar-repeated-middle.name": {
+    "text": "16小節ブルース、中間を2回",
+    "from": "0263596e1a"
+  },
+  "lib.sixteen-bar-repeated-middle.why": {
+    "text": "IVからIへの行がターンアラウンドの前に2回歌われる、中間を引き伸ばしたフォーク・ブルースの形式。",
+    "from": "dbbd59c66c"
+  },
+  "lib.sixteen-bar-repeated-turnaround.name": {
+    "text": "16小節ブルース、長いターンアラウンド",
+    "from": "48e5d5e585"
+  },
+  "lib.sixteen-bar-repeated-turnaround.why": {
+    "text": "V-IVのターンアラウンドを3回続けて弾くので、形式の終わりが着地する前にグルーヴの中で宙に浮きます。",
+    "from": "e0a65bed76"
+  },
+  "lib.i-iv-vamp.name": {
+    "text": "プラガル・ヴァンプ",
+    "from": "7bbc9dd5ab"
+  },
+  "lib.i-iv-vamp.why": {
+    "text": "トニックとサブドミナントが行き来する、ゴスペルのヴァンプやソウルのヴァースを支える、開放的で教会音楽のようなグルーヴ。",
+    "from": "5a795527ae"
+  },
+  "lib.gospel-four-five-flat-six-flat-seven-one.name": {
+    "text": "ゴスペルのステップアップ・エンディング",
+    "from": "675d1adf36"
+  },
+  "lib.gospel-four-five-flat-six-flat-seven-one.why": {
+    "text": "ダイアトニックの2歩と借用の2歩で順次トニックへ上がる、ドラマチックなゴスペルのエンディング。",
+    "from": "5359668631"
+  },
+  "lib.minor-three-chord.name": {
+    "text": "マイナーのスリーコード",
+    "from": "398de47393"
+  },
+  "lib.minor-three-chord.why": {
+    "text": "マイナーのトニックとサブドミナントにメジャーのドミナント。スロー・ジャムにも路上のギターの歌にも共通する、ハーモニック・マイナーのエンジン。",
+    "from": "27f630eab7"
+  },
+  "lib.i-vi-two-chord.name": {
+    "text": "平行短調とのヴァンプ",
+    "from": "0b41ad3883"
+  },
+  "lib.i-vi-two-chord.why": {
+    "text": "トニックと平行短調は2つの音を共有するので、ヴァンプは明るさと柔らかさの間を穏やかに揺れます。",
+    "from": "ae291d450e"
+  },
+  "lib.pachelbel-canon.name": {
+    "text": "カノン進行",
+    "from": "0d4877cc64"
+  },
+  "lib.pachelbel-canon.why": {
+    "text": "ベースが4度下がって2度上がる型を繰り返すので、コードは明るさを保ったまま優雅に下っていきます。",
+    "from": "b579924b0e"
+  },
+  "lib.galant-romanesca.name": {
+    "text": "ロマネスカ・スキーマ",
+    "from": "f1c1e11c49"
+  },
+  "lib.galant-romanesca.why": {
+    "text": "基本形と第1転回形が交互に並ぶ下で、ベースが順次下行する。ギャラント様式の気品ある開始の定石。",
+    "from": "6318bd2f81"
+  },
+  "lib.prinner.name": {
+    "text": "プリンナー・スキーマ",
+    "from": "1dc7ef36d7"
+  },
+  "lib.prinner.why": {
+    "text": "下行する上声の下でベースが4-3-2-1と下がる、冒頭のフレーズへのギャラント様式の穏やかな応答。",
+    "from": "d720eb3370"
+  },
+  "lib.fonte.name": {
+    "text": "フォンテ・スキーマ",
+    "from": "d9d1b97d2f"
+  },
+  "lib.fonte.why": {
+    "text": "まずマイナーのiiへ終止し、それを1音下のメジャー（I）で繰り返すので、フレーズは泉の水のように下っていきます。",
+    "from": "c2f31c3d75"
+  },
+  "lib.monte.name": {
+    "text": "モンテ・スキーマ",
+    "from": "582d9083b9"
+  },
+  "lib.monte.why": {
+    "text": "セカンダリー・ドミナントがそれぞれ1音上へ解決し、フレーズは山道のようにドミナントへ向かって登っていきます。",
+    "from": "47e492a19f"
+  },
+  "lib.ponte.name": {
+    "text": "ポンテ・スキーマ",
+    "from": "0fe359f393"
+  },
+  "lib.ponte.why": {
+    "text": "メロディーが上がる間、ドミナントがペダルのように保たれる、トニックの回帰への期待を高める橋。",
+    "from": "acae835bbb"
+  },
+  "lib.galant-do-re-mi.name": {
+    "text": "ド・レ・ミ・スキーマ",
+    "from": "399e77a362"
+  },
+  "lib.galant-do-re-mi.why": {
+    "text": "トニック、ドミナント、再びトニックの上でメロディーがド-レ-ミと上がる、シンプルで自信に満ちた開始。",
+    "from": "a822283799"
+  },
+  "lib.meyer.name": {
+    "text": "マイヤー・スキーマ",
+    "from": "eea7baf3cb"
+  },
+  "lib.meyer.why": {
+    "text": "ベースが1-2-7-1と動く間にトニックがドミナントへ行って戻る、問いと答えの均整がとれた開始。",
+    "from": "0c4d6be593"
+  },
+  "lib.sol-fa-mi.name": {
+    "text": "ソ・ファ・ミ・スキーマ",
+    "from": "3e5efd963e"
+  },
+  "lib.sol-fa-mi.why": {
+    "text": "メロディーが5-4-4-3と下がる間、ベースはiiへ上がり、導音を経て戻る、宮廷風の開始の定石。",
+    "from": "6d41c9bd6e"
+  },
+  "lib.fenaroli.name": {
+    "text": "フェナローリ・スキーマ",
+    "from": "8fa83d8486"
+  },
+  "lib.fenaroli.why": {
+    "text": "ベースが7-1-2-3と上がる上で、ドミナントとトニックのペアが2組。トニックの周りを回り続ける循環的な型。",
+    "from": "4205fae486"
+  },
+  "lib.quiescenza.name": {
+    "text": "クイエッシェンツァ・スキーマ",
+    "from": "95a3db525b"
+  },
+  "lib.quiescenza.why": {
+    "text": "トニックのペダルの上で、上声が♭7へ沈んでまた上がる、終止の後の穏やかな結びの身振り。",
+    "from": "1fd5406e3f"
+  },
+  "lib.indugio.name": {
+    "text": "インドゥージョ・スキーマ",
+    "from": "91a752be5f"
+  },
+  "lib.indugio.why": {
+    "text": "サブドミナントにとどまってからベースが♯4へ上がる、終止の前の意図的な引き延ばし。",
+    "from": "a9f94daca3"
+  },
+  "lib.cadenza-semplice.name": {
+    "text": "カデンツァ・センプリチェ",
+    "from": "9371c9c3eb"
+  },
+  "lib.cadenza-semplice.why": {
+    "text": "ベースが3-4-5とドミナントへ上がってトニックへ下りる、素朴なギャラントの終止。",
+    "from": "c3baafa3a3"
+  },
+  "lib.cadenza-composta.name": {
+    "text": "終止四六",
+    "from": "cbc2c46ab0"
+  },
+  "lib.cadenza-composta.why": {
+    "text": "ドミナントのベースの上のトニックの四六の和音がV7を遅らせる、古典派音楽の壮大な複合終止。",
+    "from": "4eeb9ddc18"
+  },
+  "lib.cadenza-doppia.name": {
+    "text": "カデンツァ・ドッピア",
+    "from": "d6c3d0482f"
+  },
+  "lib.cadenza-doppia.why": {
+    "text": "ドミナントが保たれ、その上で四六の和音と4度の掛留が解決する、華やかで儀式的な終止。",
+    "from": "ec3a8b3268"
+  },
+  "lib.converging-cadence.name": {
+    "text": "収束する終止",
+    "from": "034fef7597"
+  },
+  "lib.converging-cadence.why": {
+    "text": "メロディーが下がる間、ベースが3-4-♯4-5と半音階で上がって半終止へ。声部がドミナントに向かって収束します。",
+    "from": "0276cd1399"
+  },
+  "lib.galant-deceptive-cadence.name": {
+    "text": "偽終止",
+    "from": "5c69278bf1"
+  },
+  "lib.galant-deceptive-cadence.why": {
+    "text": "ベースがドミナントへ上がり、Iへ下がる代わりにviへ1音上がる、目標をかわす終止。",
+    "from": "36555ddd1e"
+  },
+  "lib.circle-of-fifths-major.name": {
+    "text": "ダイアトニックの五度進行（メジャー）",
+    "from": "1a8e019485"
+  },
+  "lib.circle-of-fifths-major.why": {
+    "text": "すべてのダイアトニック・コードを5度下行でめぐる、止まらない感覚の反復進行。最初のコードへ戻ります。",
+    "from": "5a776c849b"
+  },
+  "lib.circle-of-fifths-minor.name": {
+    "text": "ダイアトニックの五度進行（マイナー）",
+    "from": "f34cc13ecb"
+  },
+  "lib.circle-of-fifths-minor.why": {
+    "text": "マイナー・キーの五度進行は平行長調を通り、最後にドミナントがマイナーのトニックへ引き戻します。",
+    "from": "fef2fc8ec4"
+  },
+  "lib.rule-of-the-octave-ascending.name": {
+    "text": "オクターヴの規則（上行）",
+    "from": "3b9069ff1b"
+  },
+  "lib.rule-of-the-octave-ascending.why": {
+    "text": "上行するメジャー・スケールのベースの各音にバロックの標準的な和音をつけるので、ただの音階が完全なコード進行になります。",
+    "from": "2970c752b6"
+  },
+  "lib.rule-of-the-octave-descending.name": {
+    "text": "オクターヴの規則（下行）",
+    "from": "8e5677dfd0"
+  },
+  "lib.rule-of-the-octave-descending.why": {
+    "text": "下行する音階を、第6音でVへ一時的に転調しつつ和声づけする、どんな下行ベースの伴奏にも使える手本。",
+    "from": "fee813a810"
+  },
+  "lib.lament-bass-diatonic.name": {
+    "text": "ダイアトニックのラメント・バス",
+    "from": "95a26c4976"
+  },
+  "lib.lament-bass-diatonic.why": {
+    "text": "柔らかなマイナーの転回形の下で、ベースがトニックからドミナントまで4つ下がる、バロックにおける悲嘆の象徴。",
+    "from": "473696fc34"
+  },
+  "lib.lament-bass-chromatic.name": {
+    "text": "クロマチックのラメント・バス",
+    "from": "1c18d91759"
+  },
+  "lib.lament-bass-chromatic.why": {
+    "text": "ベースがトニックからドミナントへ半音ずつ沈み、半音進むごとに嘆きが重みを増します。",
+    "from": "2d67899696"
+  },
+  "lib.phrygian-half-cadence.name": {
+    "text": "フリギア半終止",
+    "from": "28144204f2"
+  },
+  "lib.phrygian-half-cadence.why": {
+    "text": "ベースが♭6からドミナントへ半音下がる、マイナーにおける古風で問いかけるような結び。",
+    "from": "b4a352a5e4"
+  },
+  "lib.ascending-5-6-sequence.name": {
+    "text": "上行5-6ゼクエンツ",
+    "from": "dbf45fd38b"
+  },
+  "lib.ascending-5-6-sequence.why": {
+    "text": "各コードがベースを次のコードと共有してからベースが上がるので、音楽は1音ずつ上っていきます。",
+    "from": "9daa4a1ad2"
+  },
+  "lib.descending-5-6-sequence.name": {
+    "text": "下行5-6ゼクエンツ",
+    "from": "ef489fe644"
+  },
+  "lib.descending-5-6-sequence.why": {
+    "text": "順次下行するベースの上で基本形と第1転回形が交互に並ぶ、なめらかで歌うような下降。",
+    "from": "bba791ae33"
+  },
+  "lib.rosalia-sequence.name": {
+    "text": "4度上がって3度下がるゼクエンツ",
+    "from": "e7bf538e6e"
+  },
+  "lib.rosalia-sequence.why": {
+    "text": "ルートが4度上がって3度下がるので、コードのペアが前のペアより1音ずつ高くなる、快活な上昇。",
+    "from": "371ee46492"
+  },
+  "lib.la-folia.name": {
+    "text": "ラ・フォリア",
+    "from": "b8621e1795"
+  },
+  "lib.la-folia.why": {
+    "text": "マイナーのトニック、ドミナント、平行長調の間を揺れる、ゆっくりしたサラバンドのグラウンド。限りない変奏のために作られています。",
+    "from": "ba610929ef"
+  },
+  "lib.romanesca-ground.name": {
+    "text": "ロマネスカのグラウンド",
+    "from": "47c3e86f9a"
+  },
+  "lib.romanesca-ground.why": {
+    "text": "平行長調で始まり、マイナーへ滑り込んでまた戻るグラウンド。16世紀の即興演奏の定番。",
+    "from": "2154407893"
+  },
+  "lib.passamezzo-antico.name": {
+    "text": "パッサメッツォ・アンティコ",
+    "from": "b2852e3ab7"
+  },
+  "lib.passamezzo-antico.why": {
+    "text": "マイナーのトニックと下主音が交互に現れ、続いて平行長調とドミナント。数えきれない舞曲を支えたルネサンスのグラウンド。",
+    "from": "35afc604aa"
+  },
+  "lib.passamezzo-moderno.name": {
+    "text": "パッサメッツォ・モデルノ",
+    "from": "b22721de89"
+  },
+  "lib.passamezzo-moderno.why": {
+    "text": "トニックがサブドミナント、ドミナントと交互に現れる均整のとれた2つの部分からなる、民謡に受け継がれたメジャーのルネサンスのグラウンド。",
+    "from": "da9f324a26"
+  },
+  "lib.neapolitan-cadence.name": {
+    "text": "ナポリの終止",
+    "from": "761ac51492"
+  },
+  "lib.neapolitan-cadence.why": {
+    "text": "第4音をベースにした♭IIの和音が、痛切な半音の下降でドミナントへの道を暗く彩ります。",
+    "from": "aa71238ce7"
+  },
+  "lib.italian-sixth-cadence.name": {
+    "text": "イタリアの増六の終止",
+    "from": "f7b5f83c56"
+  },
+  "lib.italian-sixth-cadence.why": {
+    "text": "ベースの♭6とその上の♯4が、半音ずつ外側へ広がってドミナントに着きます。",
+    "from": "bf09ed895d"
+  },
+  "lib.german-sixth-cadence.name": {
+    "text": "ドイツの増六の終止",
+    "from": "dc7aa26aa8"
+  },
+  "lib.german-sixth-cadence.why": {
+    "text": "♭6の上でドミナント・セブンスのように響く和音が、終止四六を経て解決する、Vへの豊かなアプローチ。",
+    "from": "0c9b055c1b"
+  },
+  "lib.picardy-third.name": {
+    "text": "ピカルディの三度の終止",
+    "from": "2951f85f2a"
+  },
+  "lib.picardy-third.why": {
+    "text": "マイナーの進行がメジャーのトニックで終わるので、最後の和音が影の後の光のように訪れます。",
+    "from": "f995c4a41f"
+  },
+  "lib.tristan-progression.name": {
+    "text": "トリスタン和音の解決",
+    "from": "ac01a8a41f"
+  },
+  "lib.tristan-progression.why": {
+    "text": "ハーフディミニッシュの和音が、トニックに届かないドミナント・セブンスへと溶けていく、ロマン派の憧れの象徴。",
+    "from": "b659818117"
+  },
+  "lib.moravian-cadence.name": {
+    "text": "モラヴィアの終止",
+    "from": "8918548872"
+  },
+  "lib.moravian-cadence.why": {
+    "text": "付加六のサブドミナントの外声が全音ずつ内側へ動き、第1転回形のトニックに収まる、柔らかな民謡風の結び。",
+    "from": "058ea68f15"
+  },
+  "lib.dorian-shuttle.name": {
+    "text": "i7-IV7 (ドリアンの往復)",
+    "from": "e11a35a528"
+  },
+  "lib.dorian-shuttle.why": {
+    "text": "メジャーのIVがドリアン特有の長6度を含むので、マイナーのヴァンプが悲しげではなく、クールでグルーヴィーに響きます。",
+    "from": "9f6cd15512"
+  },
+  "lib.dorian-i-biii-bvii-iv.name": {
+    "text": "ドリアンの4コード・ループ",
+    "from": "a0a7bceb87"
+  },
+  "lib.dorian-i-biii-bvii-iv.why": {
+    "text": "マイナーのトニックに最後でメジャーのIVが応えるので、ループはマイナーの陰りとドリアンの明るさの間を漂います。",
+    "from": "97aa6f2952"
+  },
+  "lib.aeolian-i-bvi-shuttle.name": {
+    "text": "マイナーのbVI往復",
+    "from": "26377a9f9e"
+  },
+  "lib.aeolian-i-bvi-shuttle.why": {
+    "text": "マイナーのトニックと♭6上のメジャー・コードは2つの音を共有する。荒涼として悲しげな、2コードの揺れ。",
+    "from": "803045c7e7"
+  },
+  "lib.mixolydian-subtonic-shuttle.name": {
+    "text": "I-bVII (下主音との往復)",
+    "from": "f7936da18a"
+  },
+  "lib.mixolydian-subtonic-shuttle.why": {
+    "text": "トニックと全音下のメジャー・コードがドミナントなしで交互に鳴る、ミクソリディアン・ロックのゆるく威勢のいいサウンド。",
+    "from": "255c078a83"
+  },
+  "lib.lydian-shuttle.name": {
+    "text": "I-II (リディアンの往復)",
+    "from": "95fc20d0ad"
+  },
+  "lib.lydian-shuttle.why": {
+    "text": "メジャーのIIが♯4をもたらし、トニックが驚きとともに浮き上がるように感じられます。",
+    "from": "a08503bdd6"
+  },
+  "lib.lydian-cadence.name": {
+    "text": "II-IV-I (リディアンの終止)",
+    "from": "469d221122"
+  },
+  "lib.lydian-cadence.why": {
+    "text": "リディアンのIIがIVへ下りてからトニックへ。ドミナントを完全に避ける、晴れやかな終止。",
+    "from": "f2d7c65cf4"
+  },
+  "lib.phrygian-vamp.name": {
+    "text": "i-bII (フリジアンのヴァンプ)",
+    "from": "a0a6675be7"
+  },
+  "lib.phrygian-vamp.why": {
+    "text": "マイナーのトニックの半音上が、威圧的でエキゾチックな引力を生む。フリジアン・メタルのリフの核心。",
+    "from": "d0ced3e5a3"
+  },
+  "lib.phrygian-i-bii-biii.name": {
+    "text": "i-bII-bIII (フリジアンの上昇)",
+    "from": "f9e2722ec9"
+  },
+  "lib.phrygian-i-bii-biii.why": {
+    "text": "リフがマイナーのトニックから半音、続いて全音上がる、暗くうねるフリジアンの型。",
+    "from": "9c62067e71"
+  },
+  "lib.aeolian-i-bvi-iv-bvii.name": {
+    "text": "エオリアンのメタル・ループ",
+    "from": "57e700a933"
+  },
+  "lib.aeolian-i-bvi-iv-bvii.why": {
+    "text": "マイナーのトニックがbVIへ下がり、ivとbVIIを経て上がって戻る、導音のないモーダルなループ。",
+    "from": "ddcacba351"
+  },
+  "lib.aeolian-cadence.name": {
+    "text": "bVI-bVII-i (エオリアン終止)",
+    "from": "4ce22e6a15"
+  },
+  "lib.aeolian-cadence.why": {
+    "text": "2つのメジャー・コードが全音ずつ上ってマイナーのトニックへ。英雄的でありながら沈んだ到着。",
+    "from": "b746d630d4"
+  },
+  "lib.chromatic-mediant-bvi.name": {
+    "text": "クロマチック・メディアント、長3度",
+    "from": "d179b8fd1e"
+  },
+  "lib.chromatic-mediant-bvi.why": {
+    "text": "長3度下のメジャー・コードはトニックと1音だけ共有する。突然、輝くように色が変わります。",
+    "from": "48532bb08d"
+  },
+  "lib.chromatic-mediant-biii.name": {
+    "text": "クロマチック・メディアント、短3度",
+    "from": "f2653aebf2"
+  },
+  "lib.chromatic-mediant-biii.why": {
+    "text": "トニックの短3度上のメジャー・コードは、トニックと1音を共有する。大胆で映画的な揺さぶり。",
+    "from": "b29658ecdc"
+  },
+  "lib.hexatonic-pole.name": {
+    "text": "ヘキサトニック・ポール",
+    "from": "1a6d1c30a6"
+  },
+  "lib.hexatonic-pole.why": {
+    "text": "メジャーのトニックの長3度下のマイナー・コードは、トニックと共通音を持たない。不気味で、この世ならぬ転換。",
+    "from": "b829e42759"
+  },
+  "lib.doubly-chromatic-biii.name": {
+    "text": "I-biii (二重クロマチック・メディアント)",
+    "from": "f44d4dc006"
+  },
+  "lib.doubly-chromatic-biii.why": {
+    "text": "メジャーのトニックの短3度上のマイナー・コードには共通音がない。暗く、方向感覚を失わせる衝撃。",
+    "from": "73a486e227"
+  },
+  "lib.imperial-march-mediant.name": {
+    "text": "i-bvi (マイナーのクロマチック・メディアント)",
+    "from": "d0c1d7a446"
+  },
+  "lib.imperial-march-mediant.why": {
+    "text": "長3度離れた2つのマイナー・コードは1音を共有する。映画音楽が悪や力や脅威を描くのに使う進行。",
+    "from": "872ee7f430"
+  },
+  "lib.minor-plagal-shuttle.name": {
+    "text": "マイナーの変終止",
+    "from": "98c1225723"
+  },
+  "lib.minor-plagal-shuttle.why": {
+    "text": "保たれたトニックの上の借用のマイナーiv。ほろ苦く、憧れを帯びた輝き。",
+    "from": "d1895ed87d"
+  },
+  "lib.man-of-steel-progression.name": {
+    "text": "英雄的なbVIループ",
+    "from": "b4f49bb943"
+  },
+  "lib.man-of-steel-progression.why": {
+    "text": "トニックとIVの間の借用のbVIが英雄的なメジャー・キーに影を落とす、底に脅威を秘めたヒロイズム。",
+    "from": "5c96701354"
+  },
+  "lib.interstellar-progression.name": {
+    "text": "アンビエントなマイナー・ループ",
+    "from": "2e352db010"
+  },
+  "lib.interstellar-progression.why": {
+    "text": "メジャー・セブンスのbVIとマイナーのvがマイナー・キーを和らげ、ループは広大で、孤独さの薄れた響きになります。",
+    "from": "5212f45dd2"
+  },
+  "lib.mario-cadence.name": {
+    "text": "エオリアン終止、メジャーで終わる",
+    "from": "8fb900c0f7"
+  },
+  "lib.mario-cadence.why": {
+    "text": "マイナーから借りた2つのコードが全音ずつ上ってメジャーのトニックへ。勝利のファンファーレのような結び。",
+    "from": "6a02d21b77"
+  },
+  "lib.andalusian-cadence.name": {
+    "text": "アンダルシア終止",
+    "from": "5f7443024e"
+  },
+  "lib.andalusian-cadence.why": {
+    "text": "4つのコードがマイナーのテトラコードを下って第5音上のメジャー・コードに至る。フラメンコはこれをフリジアンの主音として聴きます。",
+    "from": "591c628118"
+  },
+  "lib.andalusian-minor-bvii.name": {
+    "text": "i-bvii-bVI-V7 (マイナーのbviiを使うアンダルシア終止)",
+    "from": "a342e4641c"
+  },
+  "lib.andalusian-minor-bvii.why": {
+    "text": "2番目のコードをマイナーにすると下行がなめらかになり、終止がより暗くモーダルな色を帯びます。",
+    "from": "e233f6a61b"
+  },
+  "lib.solea-por-arriba-letra.name": {
+    "text": "ソレアのレトラ",
+    "from": "4de29b138f"
+  },
+  "lib.solea-por-arriba-letra.why": {
+    "text": "12拍のコンパス2つにわたって、トニックがセブンスを経てivへ上がり、フリジアンのテトラコードを下って戻る、フラメンコの荘重な心臓部。",
+    "from": "3c9c4496f7"
+  },
+  "lib.flamenco-cambio.name": {
+    "text": "フラメンコのカンビオ",
+    "from": "7b2c25e22f"
+  },
+  "lib.flamenco-cambio.why": {
+    "text": "bIIからbVIへ動くと一瞬平行長調のように響き、そこから半音下のフリジアンのトニックへ戻ります。",
+    "from": "04264cbb8d"
+  },
+  "lib.farruca-compas.name": {
+    "text": "ファルーカのコンパス",
+    "from": "74b57d8af7"
+  },
+  "lib.farruca-compas.why": {
+    "text": "ドミナント・セブンスとマイナーのトニックが4拍の小節で交互に鳴る、厳しく誇り高いマイナーの脈動。",
+    "from": "06d2ce4436"
+  },
+  "lib.farruca-llamada.name": {
+    "text": "ファルーカのジャマーダ",
+    "from": "644b886e29"
+  },
+  "lib.farruca-llamada.why": {
+    "text": "サブドミナントが簡素なマイナーの終止へ導く、ファルーカのフレーズを締めくくるAマイナーの結び。",
+    "from": "10d9d3e947"
+  },
+  "lib.fandango-de-huelva-copla.name": {
+    "text": "ファンダンゴ・デ・ウエルバのコプラ",
+    "from": "fef76387a4"
+  },
+  "lib.fandango-de-huelva-copla.why": {
+    "text": "歌われるコプラはフリジアンのトニックを離れて平行長調の領域へ向かい、bIIを経て戻る、典型的なファンダンゴの形。",
+    "from": "d87e58d890"
+  },
+  "lib.flamenco-guajira.name": {
+    "text": "フラメンコのグアヒーラのレトラ",
+    "from": "55efa4bf4f"
+  },
+  "lib.flamenco-guajira.why": {
+    "text": "フラメンコの12拍のコンパスに乗せたキューバ風のメジャーの歌の形式。トニックとドミナントの間を揺れ、vi-iiの展開を挟みます。",
+    "from": "71f152f047"
+  },
+  "lib.girl-from-ipanema-a.name": {
+    "text": "II7を含むボサノヴァのAセクション",
+    "from": "a33fd76aa2"
+  },
+  "lib.girl-from-ipanema-a.why": {
+    "text": "リディアン風のII7がトニックの上に漂い、続いてiiと裏コードのドミナントが半音ずつ滑ってトニックへ帰ります。",
+    "from": "dfd28517f1"
+  },
+  "lib.blue-bossa-changes.name": {
+    "text": "16小節のマイナー・ボサノヴァ",
+    "from": "a1bd709712"
+  },
+  "lib.blue-bossa-changes.why": {
+    "text": "マイナーのii-V-iが、半音上の短いii-V-Iを挟み込む、クールで陽光に満ちたマイナーのボサノヴァ。",
+    "from": "43ea0dcbf0"
+  },
+  "lib.i-iv-v-iv.name": {
+    "text": "3コードのダンス・ループ",
+    "from": "8b9a78f38d"
+  },
+  "lib.i-iv-v-iv.why": {
+    "text": "Vが解決せずにIVへ戻るので、ループは終わりなく回り続ける。ダンスのグルーヴやモントゥーノに最適。",
+    "from": "6f418571f6"
+  },
+  "lib.double-tonic.name": {
+    "text": "i-bVII (ダブル・トニック)",
+    "from": "9849f26184"
+  },
+  "lib.double-tonic.why": {
+    "text": "マイナーのトニックと全音下のコードの間を旋律が揺れる、イングランド、スコットランド、アイルランドの歌のモーダルな鼓動。",
+    "from": "b419be09aa"
+  },
+  "lib.double-tonic-with-dominant.name": {
+    "text": "ドミナントで閉じるダブル・トニック",
+    "from": "e16261dd1f"
+  },
+  "lib.double-tonic-with-dominant.why": {
+    "text": "ダブル・トニックの往復を本物のドミナントで閉じる、パッサメッツォ・アンティコへそのままつながる旋律の形。",
+    "from": "ed96ac3e49"
+  },
+  "lib.tonic-dominant-vamp.name": {
+    "text": "トニックとドミナントのヴァンプ",
+    "from": "88c5e928b8"
+  },
+  "lib.tonic-dominant-vamp.why": {
+    "text": "トニックとドミナント・セブンスだけ。民俗舞曲、ポルカ、カントリー、アレグリアスのコンパスに共通する、最も単純な和声の揺れ。",
+    "from": "85a7e5994b"
+  },
+  "lib.freygish-vamp.name": {
+    "text": "フライギッシュのヴァンプ",
+    "from": "0437432feb"
+  },
+  "lib.freygish-vamp.why": {
+    "text": "フライギッシュのメジャーのトニックが全音下のマイナー・コードと交互に鳴り、その3度の音が半音でトニックへ引き戻します。",
+    "from": "bb00c6ad68"
+  },
+  "lib.hijaz-vamp.name": {
+    "text": "ヒジャーズのヴァンプ",
+    "from": "3ed9ee61f7"
+  },
+  "lib.hijaz-vamp.why": {
+    "text": "メジャーのトニックの上の♭2がヒジャーズの増2度を描く、催眠的でエキゾチックな揺れ。",
+    "from": "e6e3777ba7"
+  },
+  "lib.royal-road.name": {
+    "text": "王道進行",
+    "from": "b903656b58"
+  },
+  "lib.royal-road.why": {
+    "text": "サブドミナントとドミナントが上がり、期待されたトニックの代わりにiiiとviが来る、J-POPのサビが愛するほろ苦い盛り上がり。",
+    "from": "4dd9783781"
+  },
+  "lib.royal-road-cadence.name": {
+    "text": "王道進行からii-V-Iへ",
+    "from": "6ebab98bf1"
+  },
+  "lib.royal-road-cadence.why": {
+    "text": "王道進行がviの後も5度ずつ下がり続けてトニックに至り、ループが完全な終止になります。",
+    "from": "368ae297a9"
+  },
+  "lib.royal-road-secondary-dominants.name": {
+    "text": "セカンダリー・ドミナントを使った王道進行",
+    "from": "e404ff49bf"
+  },
+  "lib.royal-road-secondary-dominants.why": {
+    "text": "iiiとviをドミナント・セブンスにすると、王道進行がより明るく、せき立てるような緊張で前へ進みます。",
+    "from": "bffa7357cb"
+  },
+  "lib.just-the-two-of-us.name": {
+    "text": "ソウル・ジャズのIII7ループ",
+    "from": "c7ac912ad9"
+  },
+  "lib.just-the-two-of-us.why": {
+    "text": "セカンダリー・ドミナントのIII7がキーを平行短調へ傾け、続いてv7-I7で滑るように戻る、スモーキーで都会的なループ。",
+    "from": "f82f6c75b9"
+  },
+  "lib.four-five-six-one.name": {
+    "text": "ホップスコッチ・ループ",
+    "from": "43f7724dd5"
+  },
+  "lib.four-five-six-one.why": {
+    "text": "IVとVがトニックではなくviへ上がり、トニックは1小節遅れて来る、上へ上へと進み続ける希望に満ちたループ。",
+    "from": "8101271eef"
+  },
+  "lib.interstate-love-song-descent.name": {
+    "text": "ハーフディミニッシュのクロマチック・ラメント",
+    "from": "f6312a1bbd"
+  },
+  "lib.interstate-love-song-descent.why": {
+    "text": "クロマチックのラメント・バスが、♯6上のハーフディミニッシュを通って曲げられ、♭6に着地します。",
+    "from": "8710768310"
+  },
+  "lib.andalusian-secondary-dominant.name": {
+    "text": "i-bVII7-bIII-bVI-V (セカンダリー・ドミナントを使うアンダルシア終止)",
+    "from": "cd0571af72"
+  },
+  "lib.andalusian-secondary-dominant.why": {
+    "text": "bVIIのドミナント・セブンスが平行長調を一時的な主調にするので、ラメントは明るいコードへ寄り道してからフリジアンの結びに至ります。",
+    "from": "4c4c4dad6b"
+  },
+  "lib.fandango-estribillo-circle.name": {
+    "text": "5度で巡るファンダンゴのエストリビージョ",
+    "from": "907dba3d38"
+  },
+  "lib.fandango-estribillo-circle.why": {
+    "text": "ivの後、和声はドミナント・セブンスの連鎖で5度圏を下り、bIIを経てフリジアンのトニックへ落ちます。",
+    "from": "1cab8d552d"
+  },
+  "lib.farruca-letra-close.name": {
+    "text": "i-bVI-V7-i (ファルーカのレトラの結び)",
+    "from": "6c819bf281"
+  },
+  "lib.farruca-letra-close.why": {
+    "text": "♭6が半音下のドミナント・セブンスへ滑り落ちる、峻厳なスペインのマイナー終止。",
+    "from": "8bfc8f63f6"
+  },
+  "lib.royal-road-minor-form.name": {
+    "text": "王道進行、マイナー・キー版",
+    "from": "ca003c953b"
+  },
+  "lib.royal-road-minor-form.why": {
+    "text": "王道進行の上昇をマイナーに移したもの。ivとvから平行長調へ上がり、bVIに落ち着きます。",
+    "from": "c581ac046a"
+  },
+  "lib.beethoven-lament-german-sixth.name": {
+    "text": "ドイツの増六を伴うクロマチック・ラメント",
+    "from": "44d1b23ea1"
+  },
+  "lib.beethoven-lament-german-sixth.why": {
+    "text": "クロマチックのベースが♭6まで下がり、そこでドイツの増六と終止四六がドミナントへ力強く押し進めます。",
+    "from": "d30b0f2fd5"
+  },
+  "lib.jupiter.name": {
+    "text": "ジュピター・スキーマ",
+    "from": "4fc996ca41"
+  },
+  "lib.jupiter.why": {
+    "text": "メロディーがド-レと上がってファへ跳躍してからミに落ち着き、ベースはシへ下りてソへ落ちる、明るく自信に満ちた開始。",
+    "from": "85b7ddcfb1"
+  },
+  "lib.pastorella.name": {
+    "text": "パストレッラ・スキーマ",
+    "from": "d19a438d4f"
+  },
+  "lib.pastorella.why": {
+    "text": "ドからソへ下りてとどまるベースの上で、メロディーがミ-レ、続いてファ-ミと揺れる、トニックとドミナントの間を揺れる素朴で穏やかな開始。",
+    "from": "73289c5982"
+  },
+  "lib.modulating-prinner.name": {
+    "text": "転調するプリンナー・スキーマ",
+    "from": "c49c4aac14"
+  },
+  "lib.modulating-prinner.why": {
+    "text": "プリンナーの下行ラインを5度上に移すので、ベースがド-シ-ラ-ソと下り、♯4がドミナントを新しいトニックに変えます。",
+    "from": "e0618697c1"
+  },
+  "lib.passo-indietro.name": {
+    "text": "パッソ・インディエトロ・スキーマ",
+    "from": "6f1df905bb"
+  },
+  "lib.passo-indietro.why": {
+    "text": "ドミナント・セブンスの下でベースがファからミへ1歩戻る、力強い終止の直前にフレーズを仕切り直す小さな後退。",
+    "from": "ae9233fb44"
+  },
+  "lib.galant-comma.name": {
+    "text": "コンマ・スキーマ",
+    "from": "23c29ffbba"
+  },
+  "lib.galant-comma.why": {
+    "text": "メロディーがファ-ミと下がる間にベースがシ-ドと上がる、ギャラント様式で最小の結び。短いフレーズの終わりの、句点ではなく軽い読点。",
+    "from": "07ec7ee31b"
+  },
+  "lib.galant-evaded-cadence.name": {
+    "text": "回避終止",
+    "from": "557165d07c"
+  },
+  "lib.galant-evaded-cadence.why": {
+    "text": "標準的な終止の流れでVまで来るが、ベースがミへ戻って第1転回形のトニックになるので、フレーズは結びをかわして先へ続きます。",
+    "from": "9a1210ac4a"
+  },
+  "lib.chan-chan-son-vamp.name": {
+    "text": "キューバのソンのマイナー・ループ",
+    "from": "dd453b83ff"
+  },
+  "lib.chan-chan-son-vamp.why": {
+    "text": "マイナーのトニックが平行長調とマイナーのサブドミナントへ上がり、メジャーのドミナントが引き戻す。トレスと歌のための、ゆったりと物憂げなソンのループ。",
+    "from": "636aaf16f8"
+  },
+  "lib.salsa-minor-montuno.name": {
+    "text": "マイナーのサルサ・モントゥーノ",
+    "from": "70293c434e"
+  },
+  "lib.salsa-minor-montuno.why": {
+    "text": "モントゥーノのループのマイナー版：メジャーのドミナントが解決せずマイナーのサブドミナントへ戻るので、ピアノのヴァンプはいつまでも落ち着きません。",
+    "from": "1abc543cdc"
+  },
+  "lib.how-insensitive-descent.name": {
+    "text": "ボサノヴァのマイナー・クロマチック下行",
+    "from": "d920310382"
+  },
+  "lib.how-insensitive-descent.why": {
+    "text": "半音ずつ沈むベースの上で、マイナーのトニックが減七の和音とマイナー・シックスを通って明るいメジャー・セブンスへ移り、最後にマイナーのii-Vが閉じます。",
+    "from": "768cc30e48"
+  },
+  "lib.wave-a-section.name": {
+    "text": "マイナーのivを含むボサノヴァのAセクション",
+    "from": "774ac1b7a2"
+  },
+  "lib.wave-a-section.why": {
+    "text": "♭6上のディミニッシュがv7とI7へ滑り込んでIVを一時的な主調にし、そのIVがマイナーに変わった後、ドミナントの連鎖とマイナーの変終止の動きがトニックへ導きます。",
+    "from": "8d7f2d2e4f"
+  },
+  "lib.choro-iv-iio-i-cadence.name": {
+    "text": "ショーロの終止",
+    "from": "28b31b2c98"
+  },
+  "lib.choro-iv-iio-i-cadence.why": {
+    "text": "マイナーのサブドミナントがハーフディミニッシュのIIを経て、ドミナントなしでマイナーのトニックに落ち着く、ショーロがセクションの終わりに使う柔らかなため息のような結び。",
+    "from": "665d9a0b5f"
+  },
+  "lib.tsyganochka-circle.name": {
+    "text": "ツィガノチカの循環",
+    "from": "51673667e9"
+  },
+  "lib.tsyganochka-circle.why": {
+    "text": "マイナーのサブドミナントがトニックへ下り、ドミナント・セブンスがメジャーのトニック・セブンスに着地して、そのままivへ引き戻す。循環は回りながら加速していきます。",
+    "from": "8d4c6c913a"
+  },
+  "lib.vengerka-dve-gitary-verse.name": {
+    "text": "ヴェンゲルカのヴァース",
+    "from": "b11969d537"
+  },
+  "lib.vengerka-dve-gitary-verse.why": {
+    "text": "前半も後半もマイナーのサブドミナントで始まり、最初のドミナントは偽終止のようにbVIへ上がり、2度目は主調に解決して、メジャーのトニック・セブンスがヴァースを再始動させます。",
+    "from": "ff44126caa"
+  },
+  "lib.marabi-cycle.name": {
+    "text": "マラビの循環",
+    "from": "9608c43799"
+  },
+  "lib.marabi-cycle.why": {
+    "text": "トニックとサブドミナントが5度ベースのトニックへ導き、それがそのままドミナントへ寄りかかる。人々が踊り続ける限り繰り返せるように作られた4小節の循環。",
+    "from": "27151d416f"
+  },
+  "lib.freygish-i-iv-bvii-cadence.name": {
+    "text": "フライギッシュの終止",
+    "from": "ff1c96ff67"
+  },
+  "lib.freygish-i-iv-bvii-cadence.why": {
+    "text": "フライギッシュのメジャーのトニックが4度上のマイナー・コードへ、さらにトニックの全音下のマイナー・コードへ動き、その中の♭2の音が半音下がってトニックへ帰ります。",
+    "from": "38b0427b7f"
+  },
+  "lib.freygish-iv-i-bvii-i.name": {
+    "text": "フライギッシュのブルガールのターン",
+    "from": "acac28f5b4"
+  },
+  "lib.freygish-iv-i-bvii-i.why": {
+    "text": "4度上のマイナー・コードに長くとどまった後、メジャーのトニックへ移り、全音下のマイナー・コードが半音の動きでトニックへ引き戻します。",
+    "from": "3f1228ef9a"
+  },
+  "lib.mi-sheberakh-bulgar-turn.name": {
+    "text": "ミ・シェベラフのターン",
+    "from": "58ff9018b7"
+  },
+  "lib.mi-sheberakh-bulgar-turn.why": {
+    "text": "第2音上のドミナント・セブンスがこのモードの♯4を含み、マイナーのvに寄りかかってからマイナーのトニックへ戻り、最後にハーモニック・マイナーのV7がフレーズを閉じます。",
+    "from": "98fd62ba41"
+  },
+  "lib.mogen-ovos-bvii-return.name": {
+    "text": "クレズマーのマイナーへの回帰",
+    "from": "4ca6346dbd"
+  },
+  "lib.mogen-ovos-bvii-return.why": {
+    "text": "平行長調の部分の後、下主音上のマイナー・コードが♭2を持ち込み、それが半音下がってマイナーのトニックに落ちます。",
+    "from": "bc1102095f"
+  },
+  "lib.omnibus-progression.name": {
+    "text": "オムニバス進行",
+    "from": "9ca9e98169"
+  },
+  "lib.omnibus-progression.why": {
+    "text": "ベースが半音ずつ下がり、上声がそれに逆らって上がるので、ドミナント・セブンスが2つ目のドミナントとマイナーの四六の和音を通って溶けるように元へ戻る。保たれた和音の下で床が動いたかのようです。",
+    "from": "95a60183b8"
+  },
+  "lib.common-tone-diminished-seventh.name": {
+    "text": "コモントーン・ディミニッシュ・セブンス",
+    "from": "2ec14b6ac9"
+  },
+  "lib.common-tone-diminished-seventh.why": {
+    "text": "保たれたトニックの音の上に減七の和音が滑り込み、他の声部はすべて半音で同じ和音に戻る。機能を変えずに色を一瞬きらめかせます。",
+    "from": "899aad3522"
+  },
+  "lib.ciaccona.name": {
+    "text": "チャッコーナ",
+    "from": "ea4905d9e1"
+  },
+  "lib.ciaccona.why": {
+    "text": "トニックとドミナントが、平行短調への寄り道とドミナントへの回帰を挟む、決して閉じない3拍子の短いループ。そのまま次の繰り返しへ流れ込みます。",
+    "from": "8f65b3488e"
+  },
+  "lib.bergamasca.name": {
+    "text": "ベルガマスカ",
+    "from": "fc35ff3b9d"
+  },
+  "lib.bergamasca.why": {
+    "text": "トニック、サブドミナント、ドミナント、トニックを2小節で。これ以上ない素朴な完全終止を、踊り手や奏者が好きなだけ繰り返せるグラウンドにしたもの。",
+    "from": "f75184dcf3"
+  },
+  "lib.fantasy-fifth.name": {
+    "text": "ファンタジー・フィフス",
+    "from": "c6bd1ebb3c"
+  },
+  "lib.fantasy-fifth.why": {
+    "text": "♯6がマイナー・キーのIVのコードをメジャーにするので、暗いトニックが4度上の明るいコードへ開ける、別世界への扉のような響き。",
+    "from": "c1a7ee1cee"
+  },
+  "lib.hexatonic-cycle.name": {
+    "text": "ヘキサトニック・サイクル",
+    "from": "bdbcfde0f7"
+  },
+  "lib.hexatonic-cycle.why": {
+    "text": "各ステップで1つの音が半音動き、メジャーとマイナーが交互になるので、6つの三和音がどのキーにも定まらずに最初へ戻ります。",
+    "from": "bc9ba9a820"
+  },
+  "lib.shona-mbira-cycle.name": {
+    "text": "ショナのムビラ・サイクル",
+    "from": "e615d520de"
+  },
+  "lib.shona-mbira-cycle.why": {
+    "text": "3コードのフレーズが4つあり、それぞれルートの1つを1音上げるので、サイクルはスケールを穏やかに上ってから最初へ戻る。強い終止のない、何時間でも回り続けるループ。",
+    "from": "8decf66a5b"
+  },
+  "lib.tritone-sub-two-turnaround.name": {
+    "text": "裏コードのターンアラウンド",
+    "from": "3558c76169"
+  },
+  "lib.tritone-sub-two-turnaround.why": {
+    "text": "セカンダリー・ドミナントのII7をトライトーン離れたドミナントに替えるので、ベースがviからVへ半音ずつ下がり、ターンアラウンドがクロマチックに滑ってトニックへ帰ります。",
+    "from": "8c53c0383c"
+  },
+  "lib.ascending-passing-diminished-turnaround.name": {
+    "text": "上行するディミニッシュのターンアラウンド",
+    "from": "cfeb1c03f9"
+  },
+  "lib.ascending-passing-diminished-turnaround.why": {
+    "text": "半音上げた主音の上の減七の和音がVI7の代わりになり、ベースを半音上のiiへ押し上げる。よりなめらかなラインで得るセカンダリー・ドミナントの引力。",
+    "from": "95bd9a347d"
+  },
+  "lib.minor-i-vi-ii-v-turnaround.name": {
+    "text": "マイナーのハーフディミニッシュ・ターンアラウンド",
+    "from": "ffa951fc30"
+  },
+  "lib.minor-i-vi-ii-v-turnaround.why": {
+    "text": "I-vi-ii-Vの循環のマイナー版：♯6と第2音の上のハーフディミニッシュが5度ずつ下がってドミナントへ。暗いけれど、回り続けます。",
+    "from": "d4fd773848"
+  },
+  "lib.gospel-walk-up-to-five.name": {
+    "text": "Vへのゴスペル・ウォークアップ",
+    "from": "11fb00991e"
+  },
+  "lib.gospel-walk-up-to-five.why": {
+    "text": "コードの下でベースが3、4、♯4、5と上がるので、1歩ごとに引力が強まり、上りきったところにドミナントが着地します。",
+    "from": "3be60a3822"
+  },
+  "lib.le-sol-fi-sol.name": {
+    "text": "Le-Sol-Fi-Sol",
+    "from": "ad040609b1"
+  },
+  "lib.le-sol-fi-sol.why": {
+    "text": "ベースが♭6から5へ下がり、♯4へ滑ってまた上がるので、最初の3つのコードが増六のようなアプローチとなり、ドミナントを影で包みます。",
+    "from": "107ca17024"
+  }
+}

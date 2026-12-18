@@ -1,0 +1,3702 @@
+{
+  "meta.title": {
+    "text": "Keymood - квінтове коло",
+    "from": "ff5c49b98c"
+  },
+  "app.getProAria": {
+    "text": "Отримати Keymood Pro",
+    "from": "7b795cfcbe"
+  },
+  "app.getPro": {
+    "text": "Отримати Pro",
+    "from": "c3a96fb818"
+  },
+  "app.quizTip": {
+    "text": "Вікторина: тренування слуху",
+    "from": "e9ebab2b71"
+  },
+  "app.quiz": {
+    "text": "Вікторина",
+    "from": "25c86f6a92"
+  },
+  "app.shareTip": {
+    "text": "Скопіювати посилання на цю тональність",
+    "from": "328c81a29c"
+  },
+  "app.share": {
+    "text": "Поділитися",
+    "from": "09ca55ca52"
+  },
+  "app.themeTip": {
+    "text": "Світла/темна тема",
+    "from": "4a6e11dc55"
+  },
+  "app.theme": {
+    "text": "Тема",
+    "from": "a797e30923"
+  },
+  "app.settings": {
+    "text": "Налаштування",
+    "from": "c7f73bb54d"
+  },
+  "set.language": {
+    "text": "Мова",
+    "from": "89b86ab0e6"
+  },
+  "set.noteNames": {
+    "text": "Назви нот",
+    "from": "8c110f6b8a"
+  },
+  "set.chordSymbols": {
+    "text": "Позначення акордів",
+    "from": "016784427f"
+  },
+  "set.notation": {
+    "text": "Нотація",
+    "from": "9f3163ffda"
+  },
+  "set.notesTip": {
+    "text": "Звичайні назви нот",
+    "from": "3936b1d7b0"
+  },
+  "set.notes": {
+    "text": "Ноти",
+    "from": "70440046a3"
+  },
+  "set.camelotTip": {
+    "text": "Нотація Camelot для діджеїв",
+    "from": "0ade680d0a"
+  },
+  "set.camelot": {
+    "text": "Camelot",
+    "from": "b856282cad"
+  },
+  "set.keySigs": {
+    "text": "Ключові знаки",
+    "from": "5b9874ad31"
+  },
+  "set.keySigsAria": {
+    "text": "Кільце ключових знаків",
+    "from": "634830228b"
+  },
+  "set.showTip": {
+    "text": "Показувати кількість ключових знаків кожної тональності на внутрішньому кільці",
+    "from": "a39e42873f"
+  },
+  "set.show": {
+    "text": "Показати",
+    "from": "d97d1ee339"
+  },
+  "set.hideTip": {
+    "text": "Залишити на колі лише тональності",
+    "from": "0a1a2e492f"
+  },
+  "set.hide": {
+    "text": "Сховати",
+    "from": "34d8b60fe2"
+  },
+  "set.awake": {
+    "text": "Не вимикати екран",
+    "from": "d984efac3b"
+  },
+  "set.awakeAria": {
+    "text": "Не вимикати екран, поки відкрито Keymood",
+    "from": "2db78d1167"
+  },
+  "set.on": {
+    "text": "Увімк.",
+    "from": "e0049a6651"
+  },
+  "set.off": {
+    "text": "Вимк.",
+    "from": "e3de5ab0ca"
+  },
+  "set.version": {
+    "text": "Версія",
+    "from": "2da600bf94"
+  },
+  "set.madeBy": {
+    "text": "Автор",
+    "from": "eae192773b"
+  },
+  "set.piano": {
+    "text": "Фортепіано",
+    "from": "71e5b1f872"
+  },
+  "set.pianoCredit": {
+    "text": "Salamander Grand Piano (Alexander Holm),",
+    "from": "7697064188"
+  },
+  "set.progSources": {
+    "text": "Джерела послідовностей",
+    "from": "ef998388eb"
+  },
+  "set.palette": {
+    "text": "Палітра",
+    "from": "bd6f1035d2"
+  },
+  "pal.ittenTip": {
+    "text": "За замовчуванням - справжні додаткові кольори: протилежні кольори віддалені на тритон",
+    "from": "32aafe91bd"
+  },
+  "pal.itten": {
+    "text": "Іттен",
+    "from": "39d7a50fb9"
+  },
+  "pal.pastelTip": {
+    "text": "Спокійна - колір іде по колу, тож квінта дає лише невеликий зсув відтінку",
+    "from": "70150615c8"
+  },
+  "pal.pastel": {
+    "text": "Пастель",
+    "from": "5beab5ad64"
+  },
+  "pal.scriabinTip": {
+    "text": "Кольори тональностей за самим Скрябіним (1910) - історична палітра, а не геометрія",
+    "from": "02acd691e6"
+  },
+  "pal.scriabin": {
+    "text": "Скрябін",
+    "from": "df35531cbb"
+  },
+  "pal.zodiacTip": {
+    "text": "Один колір на групу тональностей через велику терцію - кожен відтінок утворює збільшений тризвук (C-E-A♭)",
+    "from": "0394d096b3"
+  },
+  "pal.zodiac": {
+    "text": "Зодіак",
+    "from": "d1628e5e6e"
+  },
+  "pal.zebraTip": {
+    "text": "Відтінки сірого - максимальний контраст підписів, без колірного кодування",
+    "from": "1c56c20b92"
+  },
+  "pal.zebra": {
+    "text": "Зебра",
+    "from": "b2d43dc84d"
+  },
+  "pro.close": {
+    "text": "Закрити",
+    "from": "bbfa773e5a"
+  },
+  "pro.sub": {
+    "text": "Практика без рутини.",
+    "from": "7373344777"
+  },
+  "pro.libText": {
+    "text": "Джаз, бароко й галантний стиль, блюз, модальна музика, фламенко, кіно, фолк і багато іншого - з поясненням, чому кожна працює.",
+    "from": "15d899d608"
+  },
+  "pro.loop": {
+    "text": "Повтор і метроном",
+    "from": "88469d7e99"
+  },
+  "pro.loopText": {
+    "text": "Грайте разом із послідовністю або кубиками по колу, у своєму темпі.",
+    "from": "29a583c753"
+  },
+  "pro.drone": {
+    "text": "Бурдон",
+    "from": "7816c4fc58"
+  },
+  "pro.droneText": {
+    "text": "Витримана тоніка з квінтою самого ладу під тональністю, яку ви вибрали на колі.",
+    "from": "e98767c407"
+  },
+  "pro.twist": {
+    "text": "Фінт",
+    "from": "737f29e4fc"
+  },
+  "pro.twistText": {
+    "text": "Та сама послідовність ще раз, але з несподіваним поворотом.",
+    "from": "7e0dbde6d7"
+  },
+  "pro.oneOff": {
+    "text": "Одна покупка назавжди, прив’язана до вашого облікового запису Apple.",
+    "from": "eba3596f91"
+  },
+  "pro.restore": {
+    "text": "Відновити покупку",
+    "from": "deed233450"
+  },
+  "pro.notOnSale": {
+    "text": "Поки що не в продажу.",
+    "from": "f9598699bb"
+  },
+  "pro.tellMe": {
+    "text": "Повідомте, коли з’явиться",
+    "from": "0e5ac630d8"
+  },
+  "pro.opensEmail": {
+    "text": "Відкриється лист на hello@dafaspace.com.",
+    "from": "59dff5384f"
+  },
+  "pro.haveCode": {
+    "text": "Маєте код?",
+    "from": "740c0cbac1"
+  },
+  "pro.codePlaceholder": {
+    "text": "Вставте код або посилання",
+    "from": "cf101beb39"
+  },
+  "pro.use": {
+    "text": "Застосувати",
+    "from": "1d4d43cc6f"
+  },
+  "tab.view": {
+    "text": "Вигляд",
+    "from": "69bd4ef9fb"
+  },
+  "tab.tonal": {
+    "text": "Тональності",
+    "from": "db35de686a"
+  },
+  "tab.modal": {
+    "text": "Лади",
+    "from": "d44c2c5216"
+  },
+  "tab.assist": {
+    "text": "Помічник",
+    "from": "04503968ec"
+  },
+  "app.loadingPiano": {
+    "text": "Завантаження фортепіано",
+    "from": "cb48801922"
+  },
+  "panel.info": {
+    "text": "Інфо",
+    "from": "4b631f6984"
+  },
+  "panel.clickKey": {
+    "text": "Клацніть тональність на колі",
+    "from": "df82c36ef3"
+  },
+  "key.major": {
+    "text": "{note} мажор",
+    "from": "8f5ce3343a"
+  },
+  "key.minor": {
+    "text": "{note} мінор",
+    "from": "017a843e3c"
+  },
+  "key.mode": {
+    "text": "{note} {mode}",
+    "from": "2b99ba4d31"
+  },
+  "key.shortMinor": {
+    "text": "{note} m",
+    "from": "b2ca0b7495"
+  },
+  "mode.ionian": {
+    "text": "іонійський",
+    "from": "4af4ab5a56"
+  },
+  "mode.ionian.mood": {
+    "text": "Світлий",
+    "from": "8d87070201"
+  },
+  "mode.lydian": {
+    "text": "лідійський",
+    "from": "253fa34d4b"
+  },
+  "mode.lydian.mood": {
+    "text": "Мрійливий",
+    "from": "130b1227d5"
+  },
+  "mode.mixolydian": {
+    "text": "міксолідійський",
+    "from": "5ff73f848c"
+  },
+  "mode.mixolydian.mood": {
+    "text": "Запальний",
+    "from": "9c53c00c11"
+  },
+  "mode.dorian": {
+    "text": "дорійський",
+    "from": "53f03649fc"
+  },
+  "mode.dorian.mood": {
+    "text": "Душевний",
+    "from": "f32927e094"
+  },
+  "mode.aeolian": {
+    "text": "еолійський",
+    "from": "ab27162fc1"
+  },
+  "mode.aeolian.mood": {
+    "text": "Сумний",
+    "from": "8057f8b2a5"
+  },
+  "mode.phrygian": {
+    "text": "фригійський",
+    "from": "5b7d43cee6"
+  },
+  "mode.phrygian.mood": {
+    "text": "Темний",
+    "from": "ae1ef01432"
+  },
+  "mode.locrian": {
+    "text": "локрійський",
+    "from": "316f7fdda8"
+  },
+  "mode.locrian.mood": {
+    "text": "Нестійкий",
+    "from": "ef59cb131d"
+  },
+  "pmode.major": {
+    "text": "мажор",
+    "from": "18c9d4621e"
+  },
+  "pmode.minor": {
+    "text": "мінор",
+    "from": "fee63d97ca"
+  },
+  "pmode.dorian": {
+    "text": "дорійський",
+    "from": "53f03649fc"
+  },
+  "pmode.mixolydian": {
+    "text": "міксолідійський",
+    "from": "5ff73f848c"
+  },
+  "pmode.lydian": {
+    "text": "лідійський",
+    "from": "253fa34d4b"
+  },
+  "pmode.phrygian": {
+    "text": "фригійський",
+    "from": "5b7d43cee6"
+  },
+  "pmode.phrygian-dominant": {
+    "text": "фригійський домінантовий",
+    "from": "2337c2e1b8"
+  },
+  "pmode.harmonic-minor": {
+    "text": "гармонічний мінор",
+    "from": "7540a39e22"
+  },
+  "pmode.locrian": {
+    "text": "локрійський",
+    "from": "316f7fdda8"
+  },
+  "pmode.blues": {
+    "text": "блюзовий",
+    "from": "2e00f41599"
+  },
+  "num.flat": {
+    "text": "бемоль {num}",
+    "from": "32dabf51c4"
+  },
+  "num.sharp": {
+    "text": "дієз {num}",
+    "from": "5eb36e42f7"
+  },
+  "wheel.aria": {
+    "text": "Квінтове коло. Вибрано: {key} {mode}. Стрілки вліво і вправо змінюють тональність, угору і вниз перемикають мажор і мінор, Enter грає її знову.",
+    "from": "1acd3727ac"
+  },
+  "wheel.ariaNone": {
+    "text": "Квінтове коло. Тональність не вибрано. Стрілки вліво і вправо змінюють тональність, угору і вниз перемикають мажор і мінор, Enter грає її знову.",
+    "from": "b1092d17cc"
+  },
+  "say.accShown": {
+    "text": "Ключові знаки показано",
+    "from": "0216e4ac1d"
+  },
+  "say.accHidden": {
+    "text": "Ключові знаки сховано",
+    "from": "cf8f6bde31"
+  },
+  "say.key": {
+    "text": "{key}, {acc}",
+    "from": "bb7adf8131"
+  },
+  "say.noAcc": {
+    "text": "без знаків",
+    "from": "9d4ea1e6ef"
+  },
+  "say.nothing": {
+    "text": "Нічого не вибрано",
+    "from": "3d95f46c04"
+  },
+  "say.dice.one": {
+    "text": "{key}, {n} удар на хвилину",
+    "from": "4360d0a2b6"
+  },
+  "say.dice.few": {
+    "text": "{key}, {n} удари на хвилину",
+    "from": "4360d0a2b6"
+  },
+  "say.dice.many": {
+    "text": "{key}, {n} ударів на хвилину",
+    "from": "4360d0a2b6"
+  },
+  "say.dice.other": {
+    "text": "{key}, {n} удару на хвилину",
+    "from": "4360d0a2b6"
+  },
+  "say.proOn": {
+    "text": "Keymood Pro увімкнено",
+    "from": "d63524cfe9"
+  },
+  "say.proOnDevice": {
+    "text": "Keymood Pro увімкнено на цьому пристрої",
+    "from": "5cc4a536f7"
+  },
+  "say.proOnUntil": {
+    "text": "Keymood Pro увімкнено на цьому пристрої до {date}",
+    "from": "e98bb27a89"
+  },
+  "say.proEnded": {
+    "text": "Термін дії цього тестового коду Keymood Pro закінчився {date}",
+    "from": "d336d2b544"
+  },
+  "say.moodCleared": {
+    "text": "Настрій скинуто",
+    "from": "a58ec47d23"
+  },
+  "say.moodPicked": {
+    "text": "Вибрано: {mood}. Підказки оновлено.",
+    "from": "f2f7b76f8a"
+  },
+  "say.backTo": {
+    "text": "Назад: {key}",
+    "from": "106e700cb3"
+  },
+  "say.twistMax": {
+    "text": "Не більше чотирьох фінтів; «Скасувати фінти» почне спочатку",
+    "from": "68ce5b4793"
+  },
+  "say.twistAll": {
+    "text": "Більше фінтів тут не вміститься; «Скасувати фінти» почне спочатку",
+    "from": "4c75dfc666"
+  },
+  "say.twistNone": {
+    "text": "Тут жоден фінт не прозвучить як задуманий",
+    "from": "2d61615232"
+  },
+  "app.mute": {
+    "text": "Вимкнути звук",
+    "from": "0f0973483d"
+  },
+  "app.unmuteTip": {
+    "text": "Звук ВИМКНЕНО - торкніться, щоб увімкнути",
+    "from": "c4c3ee4cb6"
+  },
+  "app.unmute": {
+    "text": "Звук вимкнено, торкніться, щоб увімкнути",
+    "from": "4d3400a98f"
+  },
+  "share.copied": {
+    "text": "Готово!",
+    "from": "b7c3ca0ee3"
+  },
+  "share.failed": {
+    "text": "Не вдалося",
+    "from": "bd5acbff63"
+  },
+  "set.solfege": {
+    "text": "Сольфеджіо",
+    "from": "620c639942"
+  },
+  "set.solfegeTip": {
+    "text": "Відносна сольмізація: до - це тоніка, тому коло й гама показують ступені",
+    "from": "90d59e251b"
+  },
+  "set.degrees": {
+    "text": "Ступені",
+    "from": "f36756a237"
+  },
+  "set.degreesTip": {
+    "text": "Ступені ладу: 1 - це тоніка, тому коло й гама показують ступені",
+    "from": "52088e70b2"
+  },
+  "set.awakeNo": {
+    "text": "Цей браузер не може тримати екран увімкненим. На iPhone: «Параметри» → «Екран і яскравість» → «Автоблокування».",
+    "from": "4daf15588b"
+  },
+  "panel.tapKey": {
+    "text": "Торкніться тональності на колі",
+    "from": "751a509713"
+  },
+  "panel.keyParen": {
+    "text": "{key} ({mode})",
+    "from": "301cb3e622"
+  },
+  "panel.modeOf": {
+    "text": "Лад від {num} ступеня: <strong>{key}</strong>",
+    "from": "6983306db5"
+  },
+  "panel.sig": {
+    "text": "{acc} ({notes}) · {mood}",
+    "from": "cc7acba469"
+  },
+  "panel.minorRing": {
+    "text": "Мінорне кільце",
+    "from": "d828c5d20e"
+  },
+  "panel.minorRingTip": {
+    "text": "Показати мінорне (внутрішнє) кільце",
+    "from": "96bfe4f21a"
+  },
+  "panel.scale": {
+    "text": "Гама",
+    "from": "a29f025627"
+  },
+  "panel.chords": {
+    "text": "Діатонічні акорди",
+    "from": "a2994de29d"
+  },
+  "panel.more": {
+    "text": "Ще",
+    "from": "4bab2d8fe1"
+  },
+  "panel.less": {
+    "text": "Згорнути",
+    "from": "526cb7425a"
+  },
+  "panel.quickNav": {
+    "text": "Швидкий перехід",
+    "from": "23988645f6"
+  },
+  "panel.parMinor": {
+    "text": "Однойменний мінор",
+    "from": "0dd839dc20"
+  },
+  "panel.parMajor": {
+    "text": "Однойменний мажор",
+    "from": "1884318273"
+  },
+  "panel.dominant": {
+    "text": "Домінанта",
+    "from": "afa7e9c38b"
+  },
+  "panel.subdominant": {
+    "text": "Субдомінанта",
+    "from": "44cdfdb0f7"
+  },
+  "panel.secDoms": {
+    "text": "Побічні домінанти",
+    "from": "471ca3f083"
+  },
+  "panel.playNote": {
+    "text": "Зіграти {note}",
+    "from": "25ddaac0e2"
+  },
+  "panel.playNoteRole": {
+    "text": "Зіграти {note}, {role}",
+    "from": "ff9c016b0c"
+  },
+  "panel.roleTonic": {
+    "text": "тоніка",
+    "from": "6887711caa"
+  },
+  "panel.roleThird": {
+    "text": "терція тонічного тризвуку",
+    "from": "6b5ef4d877"
+  },
+  "panel.roleFifth": {
+    "text": "квінта тонічного тризвуку",
+    "from": "b8dea759f9"
+  },
+  "panel.playChord": {
+    "text": "Зіграти {chord}, акорд {num}",
+    "from": "6a9dd006fa"
+  },
+  "panel.playSecDom": {
+    "text": "Зіграти {chord}, {num}, розв’язується в {target}",
+    "from": "94818a70b1"
+  },
+  "panel.transpose": {
+    "text": "Транспозиція",
+    "from": "fa257429d8"
+  },
+  "panel.transposeUp": {
+    "text": "Транспонувати на півтон угору",
+    "from": "9dfd503788"
+  },
+  "panel.transposeDown": {
+    "text": "Транспонувати на півтон униз",
+    "from": "9e1acb2585"
+  },
+  "quiz.title": {
+    "text": "Вікторина",
+    "from": "25c86f6a92"
+  },
+  "quiz.exit": {
+    "text": "Вийти",
+    "from": "f83b6fe3ae"
+  },
+  "quiz.exitAria": {
+    "text": "Вийти з вікторини",
+    "from": "819f4555e6"
+  },
+  "quiz.next": {
+    "text": "Далі",
+    "from": "bc981983e7"
+  },
+  "quiz.right": {
+    "text": "Правильно!",
+    "from": "d7a7079239"
+  },
+  "quiz.shownAbove": {
+    "text": "Правильну відповідь показано вище",
+    "from": "a780575e86"
+  },
+  "quiz.onWheel": {
+    "text": "Правильну відповідь підсвічено на колі",
+    "from": "6e70bb4223"
+  },
+  "quiz.saidRight": {
+    "text": "Правильно. Рахунок: {score} з {total}.",
+    "from": "4f2949734e"
+  },
+  "quiz.saidWrong": {
+    "text": "Не зовсім. Правильна відповідь: {answer}. Рахунок: {score} з {total}.",
+    "from": "72603a51ee"
+  },
+  "quiz.accCount": {
+    "text": "Скільки ключових знаків у тональності {key}?",
+    "from": "1452ff737d"
+  },
+  "quiz.none": {
+    "text": "немає",
+    "from": "71f8e7976e"
+  },
+  "quiz.dominant": {
+    "text": "Яка тональність домінанти в тональності {key}?",
+    "from": "ba9fc428fe"
+  },
+  "quiz.subdominant": {
+    "text": "Яка тональність субдомінанти в тональності {key}?",
+    "from": "133aca4e66"
+  },
+  "quiz.relMinor": {
+    "text": "Який паралельний мінор у тональності {key}?",
+    "from": "1ec1ebec5d"
+  },
+  "quiz.dorian": {
+    "text": "Лад {key} будується від II ступеня якого мажору?",
+    "from": "5c58919b7f"
+  },
+  "quiz.mixolydian": {
+    "text": "Лад {key} будується від V ступеня якого мажору?",
+    "from": "abeb0ab464"
+  },
+  "quiz.aeolian": {
+    "text": "Лад {key} будується від VI ступеня якого мажору?",
+    "from": "36d2de723b"
+  },
+  "quiz.tritone": {
+    "text": "Яка тональність віддалена на тритон від тональності {key}?",
+    "from": "f84503321e"
+  },
+  "quiz.fifthChord": {
+    "text": "Назвіть діатонічний акорд V ступеня в тональності {key}.",
+    "from": "fdcacea613"
+  },
+  "quiz.parMinor": {
+    "text": "Який однойменний мінор у тональності {key}?",
+    "from": "45019f9aad"
+  },
+  "quiz.parMajor": {
+    "text": "Який однойменний мажор у тональності {key}?",
+    "from": "dac908adbf"
+  },
+  "quiz.relMajor": {
+    "text": "Паралельний мажор для тональності {key}?",
+    "from": "23b2df0f9a"
+  },
+  "quiz.lydian": {
+    "text": "Який ступінь підвищений у лідійському ладі порівняно з мажором?",
+    "from": "02ef557e2b"
+  },
+  "quiz.mixoLow": {
+    "text": "Який ступінь знижений у міксолідійському ладі порівняно з мажором?",
+    "from": "4539b2b433"
+  },
+  "quiz.phrygian": {
+    "text": "Що робить фригійський лад темнішим за еолійський?",
+    "from": "03f3a6af86"
+  },
+  "quiz.low2": {
+    "text": "Знижений II (b2)",
+    "from": "d062c68e2c"
+  },
+  "quiz.low4": {
+    "text": "Знижений IV (b4)",
+    "from": "783f351ef9"
+  },
+  "quiz.low5": {
+    "text": "Знижений V (b5)",
+    "from": "017985b05f"
+  },
+  "quiz.low6": {
+    "text": "Знижений VI (b6)",
+    "from": "c12e6ed9fb"
+  },
+  "quiz.neapolitan": {
+    "text": "Який неаполітанський акорд (bII) у тональності {key}?",
+    "from": "0a6e9c2463"
+  },
+  "pro.paste": {
+    "text": "Вставте код або посилання, які ви отримали.",
+    "from": "0baf847711"
+  },
+  "pro.ended": {
+    "text": "Термін дії цього коду закінчився {date}.",
+    "from": "e136676ca7"
+  },
+  "pro.invalid": {
+    "text": "Цей код недійсний.",
+    "from": "03530aade5"
+  },
+  "pro.label": {
+    "text": "Pro",
+    "from": "66d0c5e6b1"
+  },
+  "pro.on": {
+    "text": "Увімкнено",
+    "from": "e0049a6651"
+  },
+  "pro.onUntil": {
+    "text": "Увімкнено до {date}",
+    "from": "26b5033ec3"
+  },
+  "pro.see": {
+    "text": "Докладніше про Keymood Pro",
+    "from": "5de9b02fbc"
+  },
+  "pro.count.one": {
+    "text": "{n} послідовність у будь-якій тональності",
+    "from": "09325d2ca3"
+  },
+  "pro.count.few": {
+    "text": "{n} послідовності в будь-якій тональності",
+    "from": "09325d2ca3"
+  },
+  "pro.count.many": {
+    "text": "{n} послідовностей у будь-якій тональності",
+    "from": "09325d2ca3"
+  },
+  "pro.count.other": {
+    "text": "{n} послідовності в будь-якій тональності",
+    "from": "09325d2ca3"
+  },
+  "pro.get": {
+    "text": "Отримати Keymood Pro",
+    "from": "7b795cfcbe"
+  },
+  "pro.buyFor": {
+    "text": "Купити за {price}",
+    "from": "b3ad466711"
+  },
+  "pro.pending": {
+    "text": "Очікує схвалення. Pro увімкнеться сам, щойно покупку буде завершено.",
+    "from": "fd6cd6328d"
+  },
+  "pro.unverified": {
+    "text": "App Store не підтвердив цю покупку. Спробуйте «Відновити покупку».",
+    "from": "57eafca921"
+  },
+  "pro.noAnswer": {
+    "text": "App Store не відповів. Перевірте з’єднання і спробуйте ще раз.",
+    "from": "b1bd8308bc"
+  },
+  "pro.checking": {
+    "text": "Перевірка в App Store...",
+    "from": "29b5560450"
+  },
+  "pro.noPurchase": {
+    "text": "У цьому обліковому записі Apple немає покупки Keymood Pro.",
+    "from": "d8685e4633"
+  },
+  "tools.aria": {
+    "text": "Інструменти",
+    "from": "4fa8cc860c"
+  },
+  "tools.dice": {
+    "text": "Кубики",
+    "from": "7927f13871"
+  },
+  "tools.metro": {
+    "text": "Метроном",
+    "from": "470aedded4"
+  },
+  "tools.prog": {
+    "text": "Послідовності",
+    "from": "3cb48ad52b"
+  },
+  "tools.progLocked": {
+    "text": "Послідовності, Keymood Pro",
+    "from": "3567fb3cf3"
+  },
+  "tools.slower": {
+    "text": "Повільніше",
+    "from": "cf606d0913"
+  },
+  "tools.faster": {
+    "text": "Швидше",
+    "from": "adc7ac2ae5"
+  },
+  "unit.bpm": {
+    "text": "уд/хв",
+    "from": "46e490cac4"
+  },
+  "unit.nbpm": {
+    "text": "{n} уд/хв",
+    "from": "ff82795a08"
+  },
+  "ctl.loop": {
+    "text": "Повтор",
+    "from": "dc7f77b4cc"
+  },
+  "ctl.roll": {
+    "text": "Кинути",
+    "from": "03d4b05666"
+  },
+  "ctl.tap": {
+    "text": "Тап",
+    "from": "6aeb017fb9"
+  },
+  "ctl.drone": {
+    "text": "Бурдон",
+    "from": "7816c4fc58"
+  },
+  "ctl.twist": {
+    "text": "Фінт",
+    "from": "737f29e4fc"
+  },
+  "ctl.loopDiceAria": {
+    "text": "Повторювати послідовність",
+    "from": "4c3581f989"
+  },
+  "ctl.rollAria": {
+    "text": "Кинути кубики",
+    "from": "a255233a00"
+  },
+  "ctl.tapAria": {
+    "text": "Задати темп натисканнями",
+    "from": "bee03e8bbf"
+  },
+  "ctl.droneAria": {
+    "text": "Бурдон на тоніці",
+    "from": "02779b5fb0"
+  },
+  "ctl.loopAria": {
+    "text": "Повтор",
+    "from": "dc7f77b4cc"
+  },
+  "ctl.twistAria": {
+    "text": "Фінт: зіграти ще раз із несподіваним поворотом",
+    "from": "00cd03fa3c"
+  },
+  "grip.more": {
+    "text": "Показати більше списку",
+    "from": "baf591e149"
+  },
+  "grip.less": {
+    "text": "Показати все коло",
+    "from": "22298b45e2"
+  },
+  "hub.tapRoll": {
+    "text": "Кинути кубики",
+    "from": "0069d10fe7"
+  },
+  "hub.diceSub": {
+    "text": "{mode} · {n} уд/хв",
+    "from": "249c27e786"
+  },
+  "hub.pick": {
+    "text": "Виберіть зі списку",
+    "from": "29a91fd865"
+  },
+  "hub.metroSub": {
+    "text": "уд/хв · {meter}",
+    "from": "77fe875e1c"
+  },
+  "dice.changeOnRoll": {
+    "text": "Змінювати під час кидка",
+    "from": "8213b11d2c"
+  },
+  "dice.key": {
+    "text": "Тоніка",
+    "from": "c67dd20ee8"
+  },
+  "dice.majmin": {
+    "text": "Маж/мін",
+    "from": "8e3e8e34fc"
+  },
+  "dice.majminName": {
+    "text": "Мажор чи мінор",
+    "from": "6072adde6d"
+  },
+  "dice.mode": {
+    "text": "Лад",
+    "from": "a7b93d2128"
+  },
+  "dice.chords": {
+    "text": "Акорди",
+    "from": "34ec58a8e1"
+  },
+  "dice.tempo": {
+    "text": "Темп",
+    "from": "899658e27a"
+  },
+  "dice.changes": {
+    "text": "Зміниться під час наступного кидка",
+    "from": "8c331928fe"
+  },
+  "dice.stays": {
+    "text": "Залишиться як є",
+    "from": "2f853d9cca"
+  },
+  "dice.chipOn": {
+    "text": "{name}: зміниться під час наступного кидка",
+    "from": "f52901526c"
+  },
+  "dice.chipOff": {
+    "text": "{name}: залишиться як є",
+    "from": "ac083877b9"
+  },
+  "dice.roll": {
+    "text": "Кинути",
+    "from": "03d4b05666"
+  },
+  "dice.stop": {
+    "text": "Стоп",
+    "from": "9e253470c8"
+  },
+  "dice.again": {
+    "text": "Ще раз",
+    "from": "576766d387"
+  },
+  "dice.continue": {
+    "text": "Продовжити",
+    "from": "2e02623966"
+  },
+  "dice.help": {
+    "text": "Тональність, лад, чотири акорди й темп - частіше ті, які ви давно не грали. Натисніть «Кинути» або центр кола.",
+    "from": "f41bb19b9f"
+  },
+  "metro.tempoAria": {
+    "text": "Темп в ударах на хвилину",
+    "from": "c8a51f596e"
+  },
+  "metro.meter": {
+    "text": "Розмір",
+    "from": "df8fad2cc2"
+  },
+  "metro.groupedAria": {
+    "text": "{meter}, групування {full}, натисніть для іншого групування",
+    "from": "ded0b40887"
+  },
+  "metro.groupingsAria": {
+    "text": "{meter}, кілька групувань",
+    "from": "3cca2cfde9"
+  },
+  "metro.placeholder": {
+    "text": "3+3+2/8 або 6/8 3/4",
+    "from": "5af6a8bee3"
+  },
+  "metro.anyAria": {
+    "text": "Будь-який розмір, наприклад 3+3+2/8 або 6/8 3/4",
+    "from": "9f85762ff3"
+  },
+  "metro.invalid": {
+    "text": "Запишіть розмір як 7/8, 2+2+3/8 або 6/8 3/4 - загалом не більше 64 доль.",
+    "from": "b40837104e"
+  },
+  "metro.start": {
+    "text": "Старт",
+    "from": "952f375412"
+  },
+  "metro.stop": {
+    "text": "Стоп",
+    "from": "9e253470c8"
+  },
+  "metro.tapTempo": {
+    "text": "Тап-темп",
+    "from": "bee03e8bbf"
+  },
+  "metro.counts.1": {
+    "text": "Темп рахується в цілих нотах.",
+    "from": "6a703b37b1"
+  },
+  "metro.counts.2": {
+    "text": "Темп рахується в половинних.",
+    "from": "b0faaf8bdc"
+  },
+  "metro.counts.4": {
+    "text": "Темп рахується в четвертних.",
+    "from": "e55b1f9626"
+  },
+  "metro.counts.8": {
+    "text": "Темп рахується у восьмих.",
+    "from": "60284e6bd1"
+  },
+  "metro.counts.16": {
+    "text": "Темп рахується в шістнадцятих.",
+    "from": "8cade84d38"
+  },
+  "metro.counts.32": {
+    "text": "Темп рахується в тридцять других.",
+    "from": "8e56667b75"
+  },
+  "metro.counts.64": {
+    "text": "Темп рахується в шістдесят четвертих.",
+    "from": "d3cda7f3e0"
+  },
+  "metro.dotted.1": {
+    "text": "Темп рахується в цілих нотах із крапкою.",
+    "from": "42ef600399"
+  },
+  "metro.dotted.2": {
+    "text": "Темп рахується в половинних із крапкою.",
+    "from": "bf35a42ee9"
+  },
+  "metro.dotted.4": {
+    "text": "Темп рахується в четвертних із крапкою.",
+    "from": "109d70a25a"
+  },
+  "metro.dotted.8": {
+    "text": "Темп рахується у восьмих із крапкою.",
+    "from": "6db67f6435"
+  },
+  "metro.dotted.16": {
+    "text": "Темп рахується в шістнадцятих із крапкою.",
+    "from": "6c7942f224"
+  },
+  "metro.dotted.32": {
+    "text": "Темп рахується в тридцять других із крапкою.",
+    "from": "d416a980e8"
+  },
+  "metro.dotted.64": {
+    "text": "Темп рахується в шістдесят четвертих із крапкою.",
+    "from": "81c0b0bf2c"
+  },
+  "metro.tuplet": {
+    "text": "Темп рахується в нотах 1/{n}.",
+    "from": "0b26683508"
+  },
+  "metro.beats": {
+    "text": "Темп рахується в долях.",
+    "from": "581ed27fc0"
+  },
+  "drone.label": {
+    "text": "Бурдон",
+    "from": "7816c4fc58"
+  },
+  "drone.on": {
+    "text": "Увімк.",
+    "from": "e0049a6651"
+  },
+  "drone.off": {
+    "text": "Вимк.",
+    "from": "e3de5ab0ca"
+  },
+  "drone.fifth": {
+    "text": "З квінтою",
+    "from": "1a54d1be5d"
+  },
+  "drone.note": {
+    "text": "Тримає {note}, тоніку тональності {key}. Виберіть на колі іншу тональність, і бурдон перейде за нею.",
+    "from": "105988ad16"
+  },
+  "pg.style": {
+    "text": "Стиль",
+    "from": "99a0efc6cf"
+  },
+  "pg.fam.pop": {
+    "text": "Поп і рок",
+    "from": "eb99377fcf"
+  },
+  "pg.fam.jazz": {
+    "text": "Джаз",
+    "from": "0f940a4107"
+  },
+  "pg.fam.blues": {
+    "text": "Блюз і соул",
+    "from": "832c0c6049"
+  },
+  "pg.fam.classical": {
+    "text": "Класика",
+    "from": "1dd4129242"
+  },
+  "pg.fam.modal": {
+    "text": "Модальна",
+    "from": "d44c2c5216"
+  },
+  "pg.fam.flamenco": {
+    "text": "Фламенко і латина",
+    "from": "78703fa0ea"
+  },
+  "pg.fam.film": {
+    "text": "Кіно",
+    "from": "b9aec11128"
+  },
+  "pg.fam.folk": {
+    "text": "Фолк і світ",
+    "from": "f190bc40c3"
+  },
+  "pg.fam.jpop": {
+    "text": "J-pop",
+    "from": "873152e5dc"
+  },
+  "pg.bars.one": {
+    "text": "{n} такт",
+    "from": "c254146c32"
+  },
+  "pg.bars.few": {
+    "text": "{n} такти",
+    "from": "c254146c32"
+  },
+  "pg.bars.many": {
+    "text": "{n} тактів",
+    "from": "c254146c32"
+  },
+  "pg.bars.other": {
+    "text": "{n} такту",
+    "from": "c254146c32"
+  },
+  "pg.beats.one": {
+    "text": "{n} доля",
+    "from": "44b77191a0"
+  },
+  "pg.beats.few": {
+    "text": "{n} долі",
+    "from": "44b77191a0"
+  },
+  "pg.beats.many": {
+    "text": "{n} доль",
+    "from": "44b77191a0"
+  },
+  "pg.beats.other": {
+    "text": "{n} долі",
+    "from": "44b77191a0"
+  },
+  "pg.playFrom": {
+    "text": "Грати з {chord} ({label})",
+    "from": "eb19b49324"
+  },
+  "pg.playFromTwist": {
+    "text": "Грати з {chord} ({label}), {twist}",
+    "from": "c1f75898fd"
+  },
+  "pg.secondTime": {
+    "text": "Удруге: {list}",
+    "from": "effd5724bc"
+  },
+  "pg.twistIn": {
+    "text": "{name} у такті {bar}",
+    "from": "8bfd15fb1d"
+  },
+  "pg.undo": {
+    "text": "Скасувати фінти",
+    "from": "1d5cfb0c38"
+  },
+  "pg.common.3": {
+    "text": "Дуже часто",
+    "from": "3ed1117a78"
+  },
+  "pg.common.2": {
+    "text": "Часто",
+    "from": "7de90a6524"
+  },
+  "pg.common.1": {
+    "text": "Рідко",
+    "from": "cce370d2f9"
+  },
+  "pg.commonMid.3": {
+    "text": "дуже часто",
+    "from": "9be1509ba1"
+  },
+  "pg.commonMid.2": {
+    "text": "часто",
+    "from": "94c8c21d08"
+  },
+  "pg.commonMid.1": {
+    "text": "рідко",
+    "from": "d5e62fc1fc"
+  },
+  "pg.dots": {
+    "text": "Крапки приблизно показують, наскільки часто трапляється послідовність порівняно з іншими в її стилі, за гармонічним аналізом близько 28 000 пісень і п’єс (джерела в налаштуваннях). Якщо крапок немає, у цих аналізах про неї замало даних.",
+    "from": "acf08f1c54"
+  },
+  "pg.noDots": {
+    "text": "У цьому стилі крапок немає: в аналізах, на яких вони ґрунтуються, замало його власної музики.",
+    "from": "54518321ea"
+  },
+  "pg.click": {
+    "text": "Клік на долях",
+    "from": "863ad5e970"
+  },
+  "pg.help": {
+    "text": "Натисніть на послідовність, щоб зіграти її, або на будь-який її акорд, щоб грати з нього; центр кола запускає й зупиняє. «Фінт» праворуч угорі грає її ще раз із несподіваним поворотом, і кожне натискання додає ще один. Вона звучить у тональності, вибраній на колі, і йде за нею, коли тональність змінюється.",
+    "from": "eb7f8eb506"
+  },
+  "tw.seventh": {
+    "text": "Септима",
+    "from": "4716f06a93"
+  },
+  "tw.seventh.in": {
+    "text": "септима",
+    "from": "11aee24917"
+  },
+  "tw.seventh.tag": {
+    "text": "Септима",
+    "from": "4716f06a93"
+  },
+  "tw.ext": {
+    "text": "Нона",
+    "from": "77fce1a6ed"
+  },
+  "tw.ext.in": {
+    "text": "нона",
+    "from": "a511b41abd"
+  },
+  "tw.ext.tag": {
+    "text": "Нона",
+    "from": "77fce1a6ed"
+  },
+  "tw.flat9": {
+    "text": "Мала нона (♭9)",
+    "from": "aa39568fa2"
+  },
+  "tw.flat9.in": {
+    "text": "мала нона (♭9)",
+    "from": "4a0b5d7066"
+  },
+  "tw.flat9.tag": {
+    "text": "Мала нона",
+    "from": "aa39568fa2"
+  },
+  "tw.add9": {
+    "text": "Додана нона",
+    "from": "e35c390c04"
+  },
+  "tw.add9.in": {
+    "text": "додана нона",
+    "from": "e182c75aa2"
+  },
+  "tw.add9.tag": {
+    "text": "add9",
+    "from": "dfa971bbd1"
+  },
+  "tw.sixth": {
+    "text": "Додана секста",
+    "from": "212e6bf39f"
+  },
+  "tw.sixth.in": {
+    "text": "додана секста",
+    "from": "04053a7b8a"
+  },
+  "tw.sixth.tag": {
+    "text": "Секста",
+    "from": "212e6bf39f"
+  },
+  "tw.sub": {
+    "text": "Діатонічна заміна",
+    "from": "7bffab85b4"
+  },
+  "tw.sub.in": {
+    "text": "діатонічна заміна",
+    "from": "cff52093e5"
+  },
+  "tw.sub.tag": {
+    "text": "Заміна",
+    "from": "8017bd7de9"
+  },
+  "tw.sus": {
+    "text": "Затримання",
+    "from": "1e88c1effb"
+  },
+  "tw.sus.in": {
+    "text": "затримання",
+    "from": "066b4eb7b4"
+  },
+  "tw.sus.tag": {
+    "text": "Sus4",
+    "from": "ea0cac7774"
+  },
+  "tw.susdom": {
+    "text": "Домінанта з квартою (V7sus4)",
+    "from": "73fabd18b4"
+  },
+  "tw.susdom.in": {
+    "text": "домінанта з квартою",
+    "from": "c6c3d3de4b"
+  },
+  "tw.susdom.tag": {
+    "text": "Vsus4",
+    "from": "af33489f54"
+  },
+  "tw.inv": {
+    "text": "Обернення",
+    "from": "9cd2bd97c2"
+  },
+  "tw.inv.in": {
+    "text": "обернення",
+    "from": "6b348594e0"
+  },
+  "tw.inv.tag": {
+    "text": "Обернення",
+    "from": "9cd2bd97c2"
+  },
+  "tw.borrow": {
+    "text": "Запозичений акорд",
+    "from": "99c2063db4"
+  },
+  "tw.borrow.in": {
+    "text": "запозичений акорд",
+    "from": "5a757f2c31"
+  },
+  "tw.borrow.tag": {
+    "text": "Запозичення",
+    "from": "50d58ef5d0"
+  },
+  "tw.borrowMajor": {
+    "text": "Запозичення з мажору",
+    "from": "eae11badfc"
+  },
+  "tw.borrowMajor.in": {
+    "text": "запозичення з мажору",
+    "from": "e69fef7096"
+  },
+  "tw.borrowHarm": {
+    "text": "Запозичення з гармонічного мінору",
+    "from": "a49b3cc139"
+  },
+  "tw.borrowHarm.in": {
+    "text": "запозичення з гармонічного мінору",
+    "from": "ae14d6068e"
+  },
+  "tw.borrowPhryg": {
+    "text": "Запозичення з фригійського",
+    "from": "8e0daaeb97"
+  },
+  "tw.borrowPhryg.in": {
+    "text": "запозичення з фригійського",
+    "from": "b762930544"
+  },
+  "tw.borrowLyd": {
+    "text": "Запозичення з лідійського",
+    "from": "1f0c72a603"
+  },
+  "tw.borrowLyd.in": {
+    "text": "запозичення з лідійського",
+    "from": "57da84eedd"
+  },
+  "tw.borrowMinor": {
+    "text": "Запозичення з мінору",
+    "from": "1144cbc3b6"
+  },
+  "tw.borrowMinor.in": {
+    "text": "запозичення з мінору",
+    "from": "cb2faafa20"
+  },
+  "tw.picardy": {
+    "text": "Пікардійська терція",
+    "from": "1533d6e2dd"
+  },
+  "tw.picardy.in": {
+    "text": "пікардійська терція",
+    "from": "1533d6e2dd"
+  },
+  "tw.picardy.tag": {
+    "text": "Пікардійська",
+    "from": "a1f48e0606"
+  },
+  "tw.lyddom": {
+    "text": "Лідійська домінанта",
+    "from": "30b25d3992"
+  },
+  "tw.lyddom.in": {
+    "text": "лідійська домінанта",
+    "from": "30b25d3992"
+  },
+  "tw.lyddom.tag": {
+    "text": "7♯11",
+    "from": "015737eb19"
+  },
+  "tw.appl": {
+    "text": "Побічна домінанта",
+    "from": "647d464591"
+  },
+  "tw.appl.in": {
+    "text": "побічна домінанта",
+    "from": "7327a90020"
+  },
+  "tw.appl.tag": {
+    "text": "Побічна",
+    "from": "3016ec8728"
+  },
+  "tw.twofive": {
+    "text": "Два-п’ять (II-V)",
+    "from": "44e15973c8"
+  },
+  "tw.twofive.in": {
+    "text": "два-п’ять",
+    "from": "9a930ee56d"
+  },
+  "tw.twofive.tag": {
+    "text": "Два-п’ять",
+    "from": "44e15973c8"
+  },
+  "tw.deceptive": {
+    "text": "Перервана каденція",
+    "from": "5c69278bf1"
+  },
+  "tw.deceptive.in": {
+    "text": "перервана каденція",
+    "from": "e0dac405da"
+  },
+  "tw.deceptive.tag": {
+    "text": "Перервана",
+    "from": "1476e6f86b"
+  },
+  "tw.pedal": {
+    "text": "Органний пункт",
+    "from": "b346b135eb"
+  },
+  "tw.pedal.in": {
+    "text": "органний пункт",
+    "from": "9aaee1c834"
+  },
+  "tw.pedal.tag": {
+    "text": "Педаль",
+    "from": "40744d6322"
+  },
+  "tw.tritone": {
+    "text": "Тритонова заміна",
+    "from": "a6dd1e8fad"
+  },
+  "tw.tritone.in": {
+    "text": "тритонова заміна",
+    "from": "1cdf1d07ac"
+  },
+  "tw.tritone.tag": {
+    "text": "SubV",
+    "from": "0570384e43"
+  },
+  "tw.extdom": {
+    "text": "Ланцюжок домінант",
+    "from": "cf392b0f4e"
+  },
+  "tw.extdom.in": {
+    "text": "ланцюжок домінант",
+    "from": "28ae0ddbb1"
+  },
+  "tw.extdom.tag": {
+    "text": "Ланцюг домінант",
+    "from": "3da1fc7cfa"
+  },
+  "tw.ltdim": {
+    "text": "Вступний зменшений септакорд",
+    "from": "5fc94db3f7"
+  },
+  "tw.ltdim.in": {
+    "text": "вступний зменшений септакорд",
+    "from": "8dfbe848cb"
+  },
+  "tw.ltdim.tag": {
+    "text": "Зменшений",
+    "from": "2e7d43d0bf"
+  },
+  "tw.ctdim": {
+    "text": "Зменшений септакорд на спільному звуці",
+    "from": "a57474861c"
+  },
+  "tw.ctdim.in": {
+    "text": "зменшений септакорд на спільному звуці",
+    "from": "13714d822c"
+  },
+  "tw.ctdim.tag": {
+    "text": "Зм7 на спільному",
+    "from": "ad5a374bbb"
+  },
+  "tw.passdim": {
+    "text": "Прохідний зменшений",
+    "from": "c72cc23211"
+  },
+  "tw.passdim.in": {
+    "text": "прохідний зменшений",
+    "from": "7ce2b1712a"
+  },
+  "tw.passdim.tag": {
+    "text": "Прохідний",
+    "from": "369debe7c2"
+  },
+  "tw.backdoor": {
+    "text": "Backdoor (♭VII7-I)",
+    "from": "0a67ce5c67"
+  },
+  "tw.backdoor.in": {
+    "text": "backdoor",
+    "from": "21bf21f8a9"
+  },
+  "tw.backdoor.tag": {
+    "text": "Backdoor",
+    "from": "0a67ce5c67"
+  },
+  "tw.neap": {
+    "text": "Неаполітанський секстакорд",
+    "from": "60e2f095e9"
+  },
+  "tw.neap.in": {
+    "text": "неаполітанський секстакорд",
+    "from": "60e2f095e9"
+  },
+  "tw.neap.tag": {
+    "text": "Неаполітанський",
+    "from": "1aba4bbde1"
+  },
+  "tw.cliche": {
+    "text": "Кліше",
+    "from": "d406f82760"
+  },
+  "tw.cliche.in": {
+    "text": "кліше",
+    "from": "ddca75ef7f"
+  },
+  "tw.cliche.tag": {
+    "text": "Кліше",
+    "from": "45fa30ca74"
+  },
+  "tw.mediant": {
+    "text": "Хроматична медіанта",
+    "from": "ed59388483"
+  },
+  "tw.mediant.in": {
+    "text": "хроматична медіанта",
+    "from": "171d2dbecb"
+  },
+  "tw.mediant.tag": {
+    "text": "Медіанта",
+    "from": "fa288d1bbc"
+  },
+  "tw.aug6": {
+    "text": "Акорд зі збільшеною секстою",
+    "from": "67b8b12784"
+  },
+  "tw.aug6.in": {
+    "text": "акорд зі збільшеною секстою",
+    "from": "0ab6441d6c"
+  },
+  "tw.aug6.tag": {
+    "text": "Зб. секста",
+    "from": "b9589f3df9"
+  },
+  "tw.it6": {
+    "text": "Італійська секста",
+    "from": "f90e358931"
+  },
+  "tw.it6.in": {
+    "text": "італійська секста",
+    "from": "f90e358931"
+  },
+  "tw.it6.tag": {
+    "text": "It+6",
+    "from": "93a323fd6e"
+  },
+  "tw.ger6": {
+    "text": "Німецька секста",
+    "from": "5c3094ad75"
+  },
+  "tw.ger6.in": {
+    "text": "німецька секста",
+    "from": "5c3094ad75"
+  },
+  "tw.ger6.tag": {
+    "text": "Ger+6",
+    "from": "c838d71758"
+  },
+  "tw.fr6": {
+    "text": "Французька секста",
+    "from": "ad5c6eeb2d"
+  },
+  "tw.fr6.in": {
+    "text": "французька секста",
+    "from": "ad5c6eeb2d"
+  },
+  "tw.fr6.tag": {
+    "text": "Fr+6",
+    "from": "490fb0d8bf"
+  },
+  "tw.planing": {
+    "text": "Хроматичний паралелізм",
+    "from": "751c5990f0"
+  },
+  "tw.planing.in": {
+    "text": "хроматичний паралелізм",
+    "from": "55bdc7ef4e"
+  },
+  "tw.planing.tag": {
+    "text": "Паралелізм",
+    "from": "f8ab3e921c"
+  },
+  "tw.tt25": {
+    "text": "II-V з тритоновою заміною",
+    "from": "feb9924ec7"
+  },
+  "tw.tt25.in": {
+    "text": "II-V з тритоновою заміною",
+    "from": "e659c9b1eb"
+  },
+  "tw.tt25.tag": {
+    "text": "ii-SubV",
+    "from": "dd6ab058ac"
+  },
+  "tw.slide": {
+    "text": "Slide (S)",
+    "from": "a5d5b46a77"
+  },
+  "tw.slide.in": {
+    "text": "slide (S)",
+    "from": "e75e1be665"
+  },
+  "tw.slide.tag": {
+    "text": "Slide",
+    "from": "a5d5b46a77"
+  },
+  "tw.coltrane": {
+    "text": "Coltrane changes",
+    "from": "778bfb4027"
+  },
+  "tw.coltrane.in": {
+    "text": "Coltrane changes",
+    "from": "778bfb4027"
+  },
+  "tw.coltrane.tag": {
+    "text": "Coltrane",
+    "from": "d8fcbb6b36"
+  },
+  "tw.hexpole": {
+    "text": "Гексатонний полюс",
+    "from": "1a6d1c30a6"
+  },
+  "tw.hexpole.in": {
+    "text": "гексатонний полюс",
+    "from": "605b9f55ab"
+  },
+  "tw.hexpole.tag": {
+    "text": "Гекс. полюс",
+    "from": "d47c99f2d3"
+  },
+  "assist.title": {
+    "text": "Помічник переходів",
+    "from": "b9e50dd471"
+  },
+  "assist.moods": {
+    "text": "Настрої",
+    "from": "ba8c0defc9"
+  },
+  "assist.moodsTip": {
+    "text": "Теги настроїв - для відео й тих, хто не музикант",
+    "from": "1ef386fd52"
+  },
+  "assist.relations": {
+    "text": "Зв’язки",
+    "from": "6519fe11ef"
+  },
+  "assist.relationsTip": {
+    "text": "Гармонічні зв’язки з назвами - для композиторів",
+    "from": "e48ae295c5"
+  },
+  "assist.dj": {
+    "text": "DJ",
+    "from": "9f46ca3ef6"
+  },
+  "assist.djTip": {
+    "text": "Ходи зведення за Camelot - для діджеїв",
+    "from": "2e17474b2f"
+  },
+  "assist.empty": {
+    "text": "Торкніться тональності на колі - це те, що звучить зараз.",
+    "from": "afb68d1eea"
+  },
+  "assist.nowPlaying": {
+    "text": "Зараз звучить",
+    "from": "1c388f146f"
+  },
+  "assist.backTo": {
+    "text": "Повернутися: {key}",
+    "from": "e0139cf7d0"
+  },
+  "assist.relation": {
+    "text": "Зв’язок",
+    "from": "33a5a7571b"
+  },
+  "assist.move": {
+    "text": "Хід зведення",
+    "from": "efeb941e06"
+  },
+  "assist.pickMood": {
+    "text": "Виберіть настрій…",
+    "from": "7cf77a3496"
+  },
+  "assist.close": {
+    "text": "Закрити",
+    "from": "bbfa773e5a"
+  },
+  "assist.change": {
+    "text": "Змінити",
+    "from": "64fbd995d3"
+  },
+  "assist.choose": {
+    "text": "Вибрати",
+    "from": "78b7c9f6d6"
+  },
+  "assist.intense": {
+    "text": "Напружено",
+    "from": "42b74e4d07"
+  },
+  "assist.calm": {
+    "text": "Спокійно",
+    "from": "7930bf9fc2"
+  },
+  "assist.dark": {
+    "text": "Темно",
+    "from": "ae1ef01432"
+  },
+  "assist.bright": {
+    "text": "Світло",
+    "from": "8d87070201"
+  },
+  "assist.sound": {
+    "text": "Звучання",
+    "from": "3a4d00fdf6"
+  },
+  "assist.tempoTip": {
+    "text": "Натисніть, щоб почути темп цього настрою",
+    "from": "543c136940"
+  },
+  "assist.bpmRange": {
+    "text": "{lo}-{hi} уд/хв",
+    "from": "de37661ac6"
+  },
+  "assist.pickMove": {
+    "text": "Виберіть хід вище, щоб побачити, куди йти далі.",
+    "from": "cad8f861d0"
+  },
+  "assist.nextKey": {
+    "text": "Наступна тональність",
+    "from": "3d880772f1"
+  },
+  "assist.legend": {
+    "text": "світліше/темніше = зсув забарвлення &nbsp;·&nbsp; Безшовно{arrow}Склейка = величина стрибка",
+    "from": "6298d93295"
+  },
+  "assist.moreBolder": {
+    "text": "Ще - сміливіші тональності",
+    "from": "0f079ec47a"
+  },
+  "assist.less": {
+    "text": "Згорнути",
+    "from": "526cb7425a"
+  },
+  "move.muchBrighter": {
+    "text": "набагато світліше",
+    "from": "da921c44a2"
+  },
+  "move.brighter": {
+    "text": "світліше",
+    "from": "f545eda98f"
+  },
+  "move.same": {
+    "text": "та сама яскравість",
+    "from": "059518684c"
+  },
+  "move.darker": {
+    "text": "темніше",
+    "from": "520f62c5b9"
+  },
+  "move.muchDarker": {
+    "text": "набагато темніше",
+    "from": "84e98b9fec"
+  },
+  "hard.0": {
+    "text": "Безшовно",
+    "from": "662a2c3a94"
+  },
+  "hard.1": {
+    "text": "М’яко",
+    "from": "968c009e49"
+  },
+  "hard.2": {
+    "text": "Помірно",
+    "from": "d404968ea9"
+  },
+  "hard.3": {
+    "text": "Різко",
+    "from": "20a89915f1"
+  },
+  "hard.4": {
+    "text": "Дуже різко",
+    "from": "4008178087"
+  },
+  "hard.5": {
+    "text": "Склейка",
+    "from": "38d13bda5c"
+  },
+  "tip.relMinor": {
+    "text": "паралельний мінор - ті самі ключові знаки",
+    "from": "1c988d7075"
+  },
+  "tip.relMajor": {
+    "text": "паралельний мажор - ті самі ключові знаки",
+    "from": "e829a2c024"
+  },
+  "tip.dominant": {
+    "text": "домінанта - різниця в один знак",
+    "from": "bb6768ce87"
+  },
+  "tip.subdominant": {
+    "text": "субдомінанта - різниця в один знак",
+    "from": "40952ffd27"
+  },
+  "tip.two": {
+    "text": "два кроки по колу",
+    "from": "3c220d0d41"
+  },
+  "tip.three": {
+    "text": "віддалено - помітна зміна забарвлення",
+    "from": "533f636e3d"
+  },
+  "tip.far": {
+    "text": "далеко - сміливий стрибок",
+    "from": "779f53cd8e"
+  },
+  "tip.samePitch": {
+    "text": "та сама висота",
+    "from": "f61b871485"
+  },
+  "tip.pitch.one": {
+    "text": "висота {n} півтон",
+    "from": "6dc979e91c"
+  },
+  "tip.pitch.few": {
+    "text": "висота {n} півтони",
+    "from": "6dc979e91c"
+  },
+  "tip.pitch.many": {
+    "text": "висота {n} півтонів",
+    "from": "6dc979e91c"
+  },
+  "tip.pitch.other": {
+    "text": "висота {n} півтону",
+    "from": "6dc979e91c"
+  },
+  "tip.colour": {
+    "text": "{mode} колорит",
+    "from": "9aa871b815"
+  },
+  "rel.neighbours": {
+    "text": "Сусідні за квінтою",
+    "from": "4788fa9e4a"
+  },
+  "rel.neighbours.text": {
+    "text": "Домінанта й субдомінанта - тональності на квінту вбік (V і IV). Найпростіший хід: на ньому тримаються будь-який блюз і будь-яке піднесення до приспіву в попмузиці. Від C: G і F.",
+    "from": "ccb00a76de"
+  },
+  "rel.minmed": {
+    "text": "Малотерцієва спорідненість",
+    "from": "1c2d5b5889"
+  },
+  "rel.minmed.text": {
+    "text": "На малу терцію (C↔E♭ / C↔A). Плавний, але несподіваний зсув для відчуття дива або масштабу, домінанта не потрібна. Кінематографічно: так піднімають останній приспів на малу терцію.",
+    "from": "aca4dd4e55"
+  },
+  "rel.majmed": {
+    "text": "Великотерцієва спорідненість",
+    "from": "00154126e8"
+  },
+  "rel.majmed.text": {
+    "text": "На велику терцію (C↔E / C↔A♭). Епічна хроматична медіанта - піднесена, неземна. Музика «Зоряних війн»; «Giant Steps» Колтрейна проходить такими тональностями по колу.",
+    "from": "b0c347c111"
+  },
+  "rel.tritone": {
+    "text": "Тритон",
+    "from": "2903321f3c"
+  },
+  "rel.tritone.text": {
+    "text": "На тритон (C↔F♯). Джазова тритонова заміна: G7 замінюють на D♭7 у ii-V-I, і бас іде хроматично. А ще класична барва загрози.",
+    "from": "514c85b805"
+  },
+  "rel.dim7": {
+    "text": "Зменшений септакорд як міст",
+    "from": "c7f72e85fa"
+  },
+  "rel.dim7.text": {
+    "text": "Симетричний зменшений септакорд належить одразу кільком тональностям: через нього можна модулювати майже будь-куди. Телепорт доби романтизму; тривожні акценти німого кіно.",
+    "from": "f91c2fc15b"
+  },
+  "rel.neapolitan": {
+    "text": "Неаполітанська (♭II)",
+    "from": "1aba4bbde1"
+  },
+  "rel.neapolitan.text": {
+    "text": "♭II, на півтону вище від тоніки (C→D♭), зазвичай перед каденцією. Темна, драматична вага - Бетховен; іспанське звучання фламенко.",
+    "from": "824770512d"
+  },
+  "rel.nrlP": {
+    "text": "Однойменна (P)",
+    "from": "66ebbec453"
+  },
+  "rel.nrlP.text": {
+    "text": "Той самий основний тон, мажор ↔ мінор (C↔Cm). Найпряміша зміна настрою: тема героя переходить у мінор, коли він падає. Та сама мелодія, протилежне почуття.",
+    "from": "387966d138"
+  },
+  "rel.nrlR": {
+    "text": "Паралельна (R)",
+    "from": "80bd66a3a7"
+  },
+  "rel.nrlR.text": {
+    "text": "Паралельні мажор і мінор, ті самі ключові знаки (C↔Am). Найплавніший хід - усі сім нот спільні. Безліч пар куплет/приспів.",
+    "from": "94252ce315"
+  },
+  "rel.nrlL": {
+    "text": "Вступнотонова заміна (L)",
+    "from": "d2c7f1c4c5"
+  },
+  "rel.nrlL.text": {
+    "text": "C↔Em - два спільні звуки (E і G). Гірко-солодкий, ощадний хід голосоведення; ланцюжки P-L-R дають плавну хроматичну гармонію в кіно.",
+    "from": "61d9a5e809"
+  },
+  "dj.lift": {
+    "text": "Підняти енергію",
+    "from": "ac87cd240a"
+  },
+  "dj.lift.sub": {
+    "text": "+1 крок · плавно",
+    "from": "3291ed567d"
+  },
+  "dj.drop": {
+    "text": "Знизити енергію",
+    "from": "2e34b7a0a6"
+  },
+  "dj.drop.sub": {
+    "text": "-1 крок · плавно",
+    "from": "ca519720d1"
+  },
+  "dj.bigLift": {
+    "text": "Підняти сильніше",
+    "from": "ff156f6d3d"
+  },
+  "dj.bigLift.sub": {
+    "text": "+2 кроки · сміливіше",
+    "from": "f4db918e97"
+  },
+  "dj.bigDrop": {
+    "text": "Знизити сильніше",
+    "from": "a90a77ca8c"
+  },
+  "dj.bigDrop.sub": {
+    "text": "-2 кроки · сміливіше",
+    "from": "df5aeff7c2"
+  },
+  "dj.switch": {
+    "text": "Змінити настрій",
+    "from": "d55aac765a"
+  },
+  "dj.switch.sub": {
+    "text": "мажор / мінор",
+    "from": "8e7a892962"
+  },
+  "mood.action.name": {
+    "text": "Екшн",
+    "from": "97c89a4d66"
+  },
+  "mood.action.traj": {
+    "text": "вибух енергії на максимумі",
+    "from": "a1963da9dd"
+  },
+  "mood.tension.name": {
+    "text": "Напруга",
+    "from": "471e1c6039"
+  },
+  "mood.tension.traj": {
+    "text": "тримається на піку, без розрядки",
+    "from": "5ee8937147"
+  },
+  "mood.suspense.name": {
+    "text": "Саспенс",
+    "from": "abd40b2a3a"
+  },
+  "mood.suspense.traj": {
+    "text": "повільно наростає до драматичної кульмінації",
+    "from": "f46e62a0d9"
+  },
+  "mood.horror.name": {
+    "text": "Горор",
+    "from": "cf80dcfced"
+  },
+  "mood.horror.traj": {
+    "text": "раптовий жах, непередбачувано",
+    "from": "31186772c5"
+  },
+  "mood.detective.name": {
+    "text": "Детектив",
+    "from": "4306cdbf11"
+  },
+  "mood.detective.traj": {
+    "text": "активний пошук - ефектна розв’язка",
+    "from": "2578513514"
+  },
+  "mood.sneaky.name": {
+    "text": "Крадькома",
+    "from": "809395b6dc"
+  },
+  "mood.sneaky.traj": {
+    "text": "обережна потайність, без кульмінації",
+    "from": "6a96c04493"
+  },
+  "mood.mysterious.name": {
+    "text": "Загадковість",
+    "from": "89f329e471"
+  },
+  "mood.mysterious.traj": {
+    "text": "застигле питання без відповіді",
+    "from": "93073a2d1c"
+  },
+  "mood.sad.name": {
+    "text": "Смуток",
+    "from": "8057f8b2a5"
+  },
+  "mood.sad.traj": {
+    "text": "тривала скорбота, низхідна дуга",
+    "from": "88dddad656"
+  },
+  "mood.nostalgic.name": {
+    "text": "Ностальгія",
+    "from": "07f3547aef"
+  },
+  "mood.nostalgic.traj": {
+    "text": "задумлива, нерозв’язана туга",
+    "from": "ae0cf60ec3"
+  },
+  "mood.running.name": {
+    "text": "Погоня",
+    "from": "73989d9c59"
+  },
+  "mood.running.traj": {
+    "text": "рівна нейтральна енергія, без сюжетної кульмінації",
+    "from": "a3fda677e0"
+  },
+  "mood.peaceful.name": {
+    "text": "Спокій",
+    "from": "049d15a482"
+  },
+  "mood.peaceful.traj": {
+    "text": "безтурботна тиша, без наростання",
+    "from": "b6baa11a1d"
+  },
+  "mood.romantic.name": {
+    "text": "Романтика",
+    "from": "b0c22e56bf"
+  },
+  "mood.romantic.traj": {
+    "text": "томливі злети й спади, ніжно",
+    "from": "270a485cdb"
+  },
+  "mood.hopeful.name": {
+    "text": "Надія",
+    "from": "2fc428d1a5"
+  },
+  "mood.hopeful.traj": {
+    "text": "спрямованість уперед, наростання до світла",
+    "from": "01b747d7ff"
+  },
+  "mood.quirky.name": {
+    "text": "Дивакуватість",
+    "from": "735224ad8a"
+  },
+  "mood.quirky.traj": {
+    "text": "непередбачувано, грайливо",
+    "from": "f85691486c"
+  },
+  "mood.magical.name": {
+    "text": "Чарівність",
+    "from": "1265b5fc7a"
+  },
+  "mood.magical.traj": {
+    "text": "цікавість, що переходить у захват",
+    "from": "028b46632a"
+  },
+  "mood.happy.name": {
+    "text": "Радість",
+    "from": "be31a86c98"
+  },
+  "mood.happy.traj": {
+    "text": "яскрава святкова енергія без спаду",
+    "from": "9b007e6996"
+  },
+  "mood.heroic.name": {
+    "text": "Героїка",
+    "from": "5b617bc29a"
+  },
+  "mood.heroic.traj": {
+    "text": "наростає боротьба, перемога ще попереду",
+    "from": "9971876fbf"
+  },
+  "mood.triumph.name": {
+    "text": "Тріумф",
+    "from": "1f04a67e44"
+  },
+  "mood.triumph.traj": {
+    "text": "перемогу здобуто й утримано на вершині",
+    "from": "7c2f50ed7e"
+  },
+  "mood.epic.name": {
+    "text": "Епічність",
+    "from": "b3efd0d2dd"
+  },
+  "mood.epic.traj": {
+    "text": "величезний масштаб, незмінна велич",
+    "from": "dfe34d52d1"
+  },
+  "lib.axis-progression.name": {
+    "text": "Поп-луп із чотирьох акордів",
+    "from": "e2dea63d9e"
+  },
+  "lib.axis-progression.why": {
+    "text": "Три мажорні акорди обрамлюють один мінорний, тож луп звучить із надією і лише однією тінню, а почати його можна з будь-якого акорду.",
+    "from": "e35d93ae17"
+  },
+  "lib.fifties-progression.name": {
+    "text": "Послідовність 50-х",
+    "from": "2b79ee82ac"
+  },
+  "lib.fifties-progression.why": {
+    "text": "Тоніка спускається до паралельного мінору й повертається через IV і V - м’яко гойдливий луп балад 1950-х.",
+    "from": "d6d4c6714a"
+  },
+  "lib.i-iv-vi-v.name": {
+    "text": "Послідовність 50-х, спершу IV",
+    "from": "5c9f7876c9"
+  },
+  "lib.i-iv-vi-v.why": {
+    "text": "Луп 50-х, де vi і IV помінялися місцями: мінорний акорд приходить пізно, а V одразу тягне додому.",
+    "from": "1ae8b6e431"
+  },
+  "lib.sleep-walk-changes.name": {
+    "text": "Послідовність 50-х із мінорною iv",
+    "from": "2ba2d9cc3a"
+  },
+  "lib.sleep-walk-changes.why": {
+    "text": "Луп 50-х, у якому IV стає мінорною: перед домінантою з’являється мрійливе, гірко-солодке зітхання.",
+    "from": "e1b49d7d0d"
+  },
+  "lib.three-chord-i-iv-v.name": {
+    "text": "I-IV-V (пісня на трьох акордах)",
+    "from": "c28a0cbdd8"
+  },
+  "lib.three-chord-i-iv-v.why": {
+    "text": "Тоніка, субдомінанта й домінанта в найпростішому порядку - триакордовий мотор рок-н-ролу, фолку й кантрі.",
+    "from": "23c7ef5115"
+  },
+  "lib.sonics-i-biii-iv-biii.name": {
+    "text": "Гаражний рок-луп із bIII",
+    "from": "01007ba3c4"
+  },
+  "lib.sonics-i-biii-iv-biii.why": {
+    "text": "Якщо в лупі «Louie Louie» замінити V на запозичену bIII, гаражний риф набуває темнішого, блюзовішого відтінку.",
+    "from": "dbbee64467"
+  },
+  "lib.double-plagal.name": {
+    "text": "I-bVII-IV (подвійний плагальний зворот)",
+    "from": "f9f9ffe63c"
+  },
+  "lib.double-plagal.why": {
+    "text": "bVII опускається на кварту до IV, а IV на кварту до I - два плагальні кроки поспіль, тож луп звучить відкрито й гімнічно, а не завершено.",
+    "from": "9b00a69049"
+  },
+  "lib.mixolydian-i-bvii-iv-v.name": {
+    "text": "Міксолідійський луп із виходом на V",
+    "from": "b5d26a00ed"
+  },
+  "lib.mixolydian-i-bvii-iv-v.why": {
+    "text": "Міксолідійський спуск через bVII і IV, що повертає вгору до V: роковий кураж і справжня каденція разом.",
+    "from": "934ec5c835"
+  },
+  "lib.chromatic-descending-5-6.name": {
+    "text": "Подвійний плагальний зворот із V",
+    "from": "95e78e647a"
+  },
+  "lib.chromatic-descending-5-6.why": {
+    "text": "Дві пари акордів на відстані квінти, друга пара на тон нижче за першу, тож луп сповзає вниз із розслабленим, відкритим звучанням.",
+    "from": "c2a3680ce8"
+  },
+  "lib.aeolian-shuttle.name": {
+    "text": "i-bVII-bVI-bVII (еолійська гойдалка)",
+    "from": "8d86ae59ac"
+  },
+  "lib.aeolian-shuttle.why": {
+    "text": "Мінорна тоніка двічі спускається на тон і повертається назад - похмурий рок-луп без вступного тону.",
+    "from": "f88f2d5b23"
+  },
+  "lib.aeolian-descent.name": {
+    "text": "i-bVII-bVI (еолійський спуск)",
+    "from": "396bb72bd0"
+  },
+  "lib.aeolian-descent.why": {
+    "text": "Три акорди йдуть просто вниз натуральним мінором - важке, фатальне падіння, після якого луп повертається до тоніки.",
+    "from": "34fa27ca2b"
+  },
+  "lib.creep-progression.name": {
+    "text": "Підйом через медіанту, мажорна III",
+    "from": "a555e2e5ff"
+  },
+  "lib.creep-progression.why": {
+    "text": "Мажорна III освітлює луп, а потім IV стає мінорною, тож надія й розчарування щотакту міняються місцями.",
+    "from": "dd1e16ba01"
+  },
+  "lib.major-line-cliche.name": {
+    "text": "Мажорне кліше",
+    "from": "4f99f70e30"
+  },
+  "lib.major-line-cliche.why": {
+    "text": "Один середній голос піднімається від квінти до сексти й назад над витриманою тонікою в басу, і єдиний акорд набуває руху.",
+    "from": "1c5f1d44f3"
+  },
+  "lib.extended-plagal.name": {
+    "text": "bVI-bIII-bVII-IV-I (розширений плагальний зворот)",
+    "from": "98baa0c1d9"
+  },
+  "lib.extended-plagal.why": {
+    "text": "П’ять мажорних акордів на відстані кварти зчіплюють плагальні кроки аж до дому - довге, котке падіння в тоніку.",
+    "from": "ac6355d679"
+  },
+  "lib.hotel-california.name": {
+    "text": "Мінорний луп низхідними квартами",
+    "from": "9e8023ee35"
+  },
+  "lib.hotel-california.why": {
+    "text": "Кожна пара акордів опускається на кварту, тож мінорний луп дрейфує крізь яскраві мажорні акорди, доки домінанта не поверне його назад.",
+    "from": "c7311cd189"
+  },
+  "lib.bvii-v7-i-cadence.name": {
+    "text": "Каденція bVII-V7-I",
+    "from": "9ba709df36"
+  },
+  "lib.bvii-v7-i-cadence.why": {
+    "text": "Запозичена bVII спирається на домінантсептакорд перед поверненням додому - дзвінка каденція року 1960-х і музики до вестернів.",
+    "from": "c1a793a2e8"
+  },
+  "lib.biii-v7-i-cadence.name": {
+    "text": "Каденція bIII-V7-I",
+    "from": "596c0ac0e4"
+  },
+  "lib.biii-v7-i-cadence.why": {
+    "text": "Запозичена bIII підводить до домінанти несподіваним, трохи темним підйомом перед розв’язанням.",
+    "from": "bb78b595bf"
+  },
+  "lib.plagal-sigh.name": {
+    "text": "IV-iv-I (плагальне зітхання)",
+    "from": "40c7babc17"
+  },
+  "lib.plagal-sigh.why": {
+    "text": "IV темнішає до iv: шостий ступінь осідає на півтону до квінти тоніки - сентиментальне зітхання перед поверненням додому.",
+    "from": "f463de6578"
+  },
+  "lib.i-i7-iv-iv.name": {
+    "text": "Плагальне зітхання від I7",
+    "from": "936dc17cbf"
+  },
+  "lib.i-i7-iv-iv.why": {
+    "text": "У тоніки з’являється септима, яка тягне її до IV, а потім IV стає мінорною - церковний, гірко-солодкий шлях назад до початку.",
+    "from": "b44d3b88aa"
+  },
+  "lib.puff.name": {
+    "text": "Підйом через медіанту",
+    "from": "1ed9567346"
+  },
+  "lib.puff.why": {
+    "text": "Тризвук медіанти прослизає між тонікою і субдомінантою - м’який фолковий крок, що відтягує підйом до IV.",
+    "from": "399c4c2145"
+  },
+  "lib.minor-puff.name": {
+    "text": "Мінорний підйом через медіанту",
+    "from": "98c1325d6a"
+  },
+  "lib.minor-puff.why": {
+    "text": "Мінорна тоніка піднімається до паралельного мажору й далі до iv - баладний хід, теплий і фатальний водночас.",
+    "from": "8afa4da5e3"
+  },
+  "lib.aeolian-lament.name": {
+    "text": "i-bVII-bVI-v (еолійське ламенто)",
+    "from": "4c6e0ea057"
+  },
+  "lib.aeolian-lament.why": {
+    "text": "Андалузький спуск, що закінчується на мінорній v, тож каденція лишається модальною і вступний тон так і не з’являється.",
+    "from": "d10892bb60"
+  },
+  "lib.comfortably-numb-descent.name": {
+    "text": "Еолійський спуск до iv",
+    "from": "5317b1bb7c"
+  },
+  "lib.comfortably-numb-descent.why": {
+    "text": "Спуск ламенто оминає домінанту й приходить на iv, тож луп осідає, ніяк не тягнучись назад до тоніки.",
+    "from": "84a57d6582"
+  },
+  "lib.pentatonic-minor-ascent.name": {
+    "text": "Мінорний підйом через медіанту, мажорна IV",
+    "from": "059a7862ba"
+  },
+  "lib.pentatonic-minor-ascent.why": {
+    "text": "Основні тони йдуть угору: i, bIII, IV, bVI, і мажорна IV дорогою дає дорійську світлість.",
+    "from": "07ecf72cca"
+  },
+  "lib.minor-hopscotch.name": {
+    "text": "Мінорний луп «класики»",
+    "from": "dc1318707f"
+  },
+  "lib.minor-hopscotch.why": {
+    "text": "Луп «класики» в мінорі зі справжньою домінантою, тож підйом до тоніки отримує гостре тяжіння вступного тону.",
+    "from": "3067d49e20"
+  },
+  "lib.major-descending-tetrachord.name": {
+    "text": "Діатонічне ламенто в мажорі",
+    "from": "81de7bc49d"
+  },
+  "lib.major-descending-tetrachord.why": {
+    "text": "Бас спускається 1-7-6-5 під м’якими оберненнями - мажорний родич ламенто, що приходить до половинної каденції.",
+    "from": "a010f3391b"
+  },
+  "lib.magical-mystery-descent.name": {
+    "text": "Хроматичне ламенто в мажорі",
+    "from": "d4430ba8c7"
+  },
+  "lib.magical-mystery-descent.why": {
+    "text": "Бас хроматично сповзає вниз під тонікою, а IV стає мінорною - щемкий мажорний родич ламенто.",
+    "from": "9757ff7af9"
+  },
+  "lib.stairway-descent.name": {
+    "text": "Хроматичний спуск баса",
+    "from": "d3b12b8ca2"
+  },
+  "lib.stairway-descent.why": {
+    "text": "Бас повзе вниз півтонами під витриманою мінорною тонікою, і один акорд перетворюється на повільний, примарний спуск.",
+    "from": "054afcfa2f"
+  },
+  "lib.while-my-guitar-descent.name": {
+    "text": "Дорійський спуск баса",
+    "from": "2cb0ba2b88"
+  },
+  "lib.while-my-guitar-descent.why": {
+    "text": "Бас спускається від мінорної тоніки через дорійський IV7 до зниженого VI ступеня - втомлене, ковзне ламенто.",
+    "from": "718f1b3abc"
+  },
+  "lib.dream-on-descent.name": {
+    "text": "Спуск баса в мелодичному мінорі",
+    "from": "3fbbe74426"
+  },
+  "lib.dream-on-descent.why": {
+    "text": "Малий зменшений септакорд на підвищеному VI ступені стоїть посеред низхідного баса й дорогою вниз позичає барву мелодичного мінору.",
+    "from": "5e06804e0d"
+  },
+  "lib.ii-v-i-major.name": {
+    "text": "ii-V-I",
+    "from": "3569df9d21"
+  },
+  "lib.ii-v-i-major.why": {
+    "text": "Септакорди II ступеня й домінанти йдуть квінтами вниз до тоніки з великою септимою - основна каденція джазу.",
+    "from": "c20de0d8bb"
+  },
+  "lib.minor-ii-v-i.name": {
+    "text": "Мінорний ii-V-i",
+    "from": "0f52d2741d"
+  },
+  "lib.minor-ii-v-i.why": {
+    "text": "Малий зменшений ii та альтерована домінанта приходять у мінорну тоніку - темніше й наполегливіше, ніж мажорна каденція.",
+    "from": "6dd06f8b7e"
+  },
+  "lib.tritone-substitution.name": {
+    "text": "ii-bII7-I (тритонова заміна)",
+    "from": "3a5fe31ca5"
+  },
+  "lib.tritone-substitution.why": {
+    "text": "Домінанту замінюють домінантою на тритон від неї, тож бас сповзає півтонами в тоніку.",
+    "from": "83d245bbd5"
+  },
+  "lib.backdoor-progression.name": {
+    "text": "Послідовність backdoor",
+    "from": "338e4a1138"
+  },
+  "lib.backdoor-progression.why": {
+    "text": "До тоніки підходять із бемольного боку через акорди, запозичені з мінору, - прихід м’якший і щемкіший, ніж V-I.",
+    "from": "bb27b8aa82"
+  },
+  "lib.i-vi-ii-v.name": {
+    "text": "Турнараунд I-vi-ii-V",
+    "from": "e9912af844"
+  },
+  "lib.i-vi-ii-v.why": {
+    "text": "Двотактове коло квінтами, що відходить від тоніки й повертається на домінанту, - стандартний спосіб тримати п’єсу в русі по колу.",
+    "from": "bcb1932c6d"
+  },
+  "lib.i-vi7-ii7-v7.name": {
+    "text": "Турнараунд із побічною домінантою",
+    "from": "ea91fd2a9e"
+  },
+  "lib.i-vi7-ii7-v7.why": {
+    "text": "Якщо зробити vi домінантсептакордом, турнараунд отримує тяжіння побічної домінанти до ii - свінг стає яскравішим і наполегливішим.",
+    "from": "125b56f89e"
+  },
+  "lib.iii-vi-ii-v.name": {
+    "text": "Турнараунд від медіанти",
+    "from": "f3d615953c"
+  },
+  "lib.iii-vi-ii-v.why": {
+    "text": "Коло квінтами починається з медіанти, тож турнараунд оминає тоніку до самого кінця.",
+    "from": "bd903f625b"
+  },
+  "lib.ragtime-progression.name": {
+    "text": "Регтаймова послідовність",
+    "from": "521a2c17ce"
+  },
+  "lib.ragtime-progression.why": {
+    "text": "Ланцюжок домінантсептакордів, кожен із яких розв’язується на квінту вниз у наступний, пружно повертається до тоніки.",
+    "from": "69d5104338"
+  },
+  "lib.ragtime-three-chord.name": {
+    "text": "Регтайм на трьох акордах",
+    "from": "a449c2085c"
+  },
+  "lib.ragtime-three-chord.why": {
+    "text": "Акорд II ступеня стає домінантсептакордом і штовхає до V, як ще одна домінанта перед поверненням додому.",
+    "from": "a120e71202"
+  },
+  "lib.raised-four-diminished-cadence.name": {
+    "text": "Каденція зі зменшеним на #IV",
+    "from": "9bf66fa47f"
+  },
+  "lib.raised-four-diminished-cadence.why": {
+    "text": "Зменшений септакорд на підвищеному IV ступені переходить у домінанту ходом на півтону - каденція регтайму й салонної музики.",
+    "from": "d24a5f28b3"
+  },
+  "lib.ii-biii-aug-i.name": {
+    "text": "Збільшена заміна домінанти",
+    "from": "8885669199"
+  },
+  "lib.ii-biii-aug-i.why": {
+    "text": "Збільшений тризвук на bIII ділить із домінантою вступний тон і додає підвищену квінту - димчаста заміна V.",
+    "from": "1dd3476386"
+  },
+  "lib.back-cycled-ii-v-chain.name": {
+    "text": "Ланцюжок ii-V квінтовим колом",
+    "from": "70ee0fccb2"
+  },
+  "lib.back-cycled-ii-v-chain.why": {
+    "text": "Кожна домінанта регтаймового ланцюжка отримує свою ii, і пари акордів ідуть квінтами вниз довгою спіраллю додому.",
+    "from": "cf6ec26c13"
+  },
+  "lib.chromatic-ii-v-chain.name": {
+    "text": "Спуск із тритоновими замінами",
+    "from": "952afef15e"
+  },
+  "lib.chromatic-ii-v-chain.why": {
+    "text": "Тритонові заміни ставлять кожен другий акорд на півтону нижче, тож бас хроматично спускається до тоніки.",
+    "from": "85bc6a1ef4"
+  },
+  "lib.rhythm-changes-a.name": {
+    "text": "Свінговий турнараунд, частина A",
+    "from": "c5cbe9a831"
+  },
+  "lib.rhythm-changes-a.why": {
+    "text": "Швидкі турнараунди по дві долі на акорд кружляють довкола тоніки, а хід I7-IV-iv перед каденцією запозичує плагальне зітхання.",
+    "from": "f55008175d"
+  },
+  "lib.rhythm-changes-bridge.name": {
+    "text": "Брідж на ланцюжку домінант",
+    "from": "ac6f7534fd"
+  },
+  "lib.rhythm-changes-bridge.why": {
+    "text": "По два такти на кожен домінантсептакорд - шлях квінтовим колом назад до основної тональності.",
+    "from": "c6f0dd2dd9"
+  },
+  "lib.montgomery-ward-bridge.name": {
+    "text": "Брідж із висхідними ii-V",
+    "from": "0a1a80df81"
+  },
+  "lib.montgomery-ward-bridge.why": {
+    "text": "Дві пари ii-V піднімаються на тон від IV до V - джазовий нащадок галантної моделі «Монте».",
+    "from": "3b10a4642b"
+  },
+  "lib.stomp-progression.name": {
+    "text": "Стомп-послідовність",
+    "from": "58d3faf55e"
+  },
+  "lib.stomp-progression.why": {
+    "text": "Шафл із IV7, зменшеного на підвищеному IV і тонічного квартсекстакорду закінчується регтаймовим турнараундом - риф-хорус доби свінгу.",
+    "from": "a0b80602df"
+  },
+  "lib.coltrane-changes.name": {
+    "text": "Цикл великими терціями",
+    "from": "30802f18bd"
+  },
+  "lib.coltrane-changes.why": {
+    "text": "Тональності на відстані великої терції отримують кожна свою домінанту, і одна каденція прокручується крізь три тональні центри.",
+    "from": "e54e0a7288"
+  },
+  "lib.tune-up-changes.name": {
+    "text": "Низхідна секвенція ii-V-I",
+    "from": "6b4122084a"
+  },
+  "lib.tune-up-changes.why": {
+    "text": "Той самий ii-V-I звучить, а потім зсувається на тон униз, і тональний центр опускається, наче сходинками.",
+    "from": "f8719a3de7"
+  },
+  "lib.tadd-dameron-turnaround.name": {
+    "text": "Турнараунд із бемольного боку",
+    "from": "24de8c220f"
+  },
+  "lib.tadd-dameron-turnaround.why": {
+    "text": "Акорди, запозичені з бемольного боку, ідуть униз квінтами, а потім півтонами - пишний хроматичний шлях назад до тоніки.",
+    "from": "e99b0ac5e6"
+  },
+  "lib.chromatic-turnaround.name": {
+    "text": "Хроматичний турнараунд",
+    "from": "6a6739d287"
+  },
+  "lib.chromatic-turnaround.why": {
+    "text": "Тритонові заміни vi та V змушують бас сповзати півтонами від bIII до тоніки.",
+    "from": "b43e6c4cbe"
+  },
+  "lib.passing-diminished-turnaround.name": {
+    "text": "Турнараунд із прохідним зменшеним",
+    "from": "949c343767"
+  },
+  "lib.passing-diminished-turnaround.why": {
+    "text": "Зменшений септакорд сповзає на півтону вниз до ii - прохідний акорд із відтінком госпелу всередині турнараунду.",
+    "from": "cb1b91e94c"
+  },
+  "lib.autumn-leaves-a.name": {
+    "text": "Мажорний, потім мінорний ii-V-I",
+    "from": "97749dca2b"
+  },
+  "lib.autumn-leaves-a.why": {
+    "text": "На ii-V-I в паралельному мажорі відповідає ii-V-i в мінорі - дві каденції, пов’язані квінтовим колом.",
+    "from": "ffce7a9609"
+  },
+  "lib.all-the-things-a.name": {
+    "text": "Квінтами в нову тональність",
+    "from": "3949926f90"
+  },
+  "lib.all-the-things-a.why": {
+    "text": "Основні тони йдуть квінтами вниз від vi до IV, а потім одна домінанта піднімає п’єсу на велику терцію в нову тональність.",
+    "from": "08310b6745"
+  },
+  "lib.lady-bird-changes.name": {
+    "text": "Шістнадцятитактова форма з backdoor",
+    "from": "3db6ffec5d"
+  },
+  "lib.lady-bird-changes.why": {
+    "text": "Звороти backdoor ii-V заходять у бемольні тональності, а заключний турнараунд Дамерона зісковзує додому - шістнадцятитактовий луп, повний м’якої хроматичної барви.",
+    "from": "4ea2e418bb"
+  },
+  "lib.solar-changes.name": {
+    "text": "Мінорний дванадцятитактовий ланцюжок ii-V",
+    "from": "be90604571"
+  },
+  "lib.solar-changes.why": {
+    "text": "Мінорна тоніка з великою септимою відкриває ланцюжок каденцій ii-V-I, що дедалі спускається в нові тональності, доки мінорний ii-V не поверне її назад.",
+    "from": "a57fc15a48"
+  },
+  "lib.so-what-form.name": {
+    "text": "Дорійська AABA з підйомом на півтону",
+    "from": "a729f02f3b"
+  },
+  "lib.so-what-form.why": {
+    "text": "Шістнадцять тактів на одному дорійському мінорному септакорді, вісім на півтону вище й вісім знову на місці: барва йде від ладу, а не від зміни акордів.",
+    "from": "3cdbdc5eb7"
+  },
+  "lib.maiden-voyage-changes.name": {
+    "text": "Модальна форма на sus-акордах",
+    "from": "380f5c1ec7"
+  },
+  "lib.maiden-voyage-changes.why": {
+    "text": "Домінантові акорди з затриманням (sus) рухаються блоками по чотири такти, тож гармонія ширяє, так і не доходячи до каденції.",
+    "from": "48680eeafc"
+  },
+  "lib.take-the-a-train-a.name": {
+    "text": "Свінгова частина A з II7",
+    "from": "763fae735f"
+  },
+  "lib.take-the-a-train-a.why": {
+    "text": "Два такти II7 з підвищеним IV ступенем у мелодії дають тоніці яскравий, цілотоновий підйом, перш ніж ii-V поверне її додому.",
+    "from": "4aded290f3"
+  },
+  "lib.minor-line-cliche.name": {
+    "text": "Мінорне кліше",
+    "from": "df42a4a5cf"
+  },
+  "lib.minor-line-cliche.why": {
+    "text": "Один голос сповзає півтонами вниз від основного тону всередині витриманого мінорного акорду - класичне звучання похмурого вступу.",
+    "from": "b154dd0017"
+  },
+  "lib.twelve-bar-blues.name": {
+    "text": "Дванадцятитактовий блюз",
+    "from": "1d5cfac704"
+  },
+  "lib.twelve-bar-blues.why": {
+    "text": "Чотири такти тоніки, два субдомінанти й турнараунд домінанта-субдомінанта - запитально-відповідна рамка блюзу.",
+    "from": "950f02f9dd"
+  },
+  "lib.twelve-bar-quick-change.name": {
+    "text": "Дванадцятитактовий блюз зі швидкою IV",
+    "from": "37bbf6a26a"
+  },
+  "lib.twelve-bar-quick-change.why": {
+    "text": "У другому такті гармонія переходить на IV і повертається, тож форма рушає раніше й свінгує сильніше, ніж із повільною зміною.",
+    "from": "ea5fcd74fa"
+  },
+  "lib.bebop-blues.name": {
+    "text": "Бібоп-блюз",
+    "from": "dbcc8e20d2"
+  },
+  "lib.bebop-blues.why": {
+    "text": "Дванадцятитактова форма з підходами ii-V, зменшеним на підвищеному IV і побічними домінантами, тож кожен такт вказує на наступний.",
+    "from": "66703aa07c"
+  },
+  "lib.bird-blues.name": {
+    "text": "Блюз із низхідними ii-V",
+    "from": "810180ec32"
+  },
+  "lib.bird-blues.why": {
+    "text": "Низхідні пари ii-V замінюють прості блюзові акорди й спіраллю спускаються тонами й півтонами до турнараунду.",
+    "from": "765d13c028"
+  },
+  "lib.minor-blues.name": {
+    "text": "Мінорний блюз",
+    "from": "e734ff379b"
+  },
+  "lib.minor-blues.why": {
+    "text": "Блюзова форма в мінорі, де bVI7 спускається на півтону до домінанти заради темнішого турнараунду.",
+    "from": "e114b865fa"
+  },
+  "lib.eight-bar-key-to-the-highway.name": {
+    "text": "Восьмитактовий блюз",
+    "from": "96c363ce4a"
+  },
+  "lib.eight-bar-key-to-the-highway.why": {
+    "text": "Домінанта приходить уже в другому такті, тож коротка форма гойдається між I, V і IV швидкими фразами, як у розмові.",
+    "from": "0e20380679"
+  },
+  "lib.eight-bar-worried-life.name": {
+    "text": "Восьмитактовий блюз, IV у третьому такті",
+    "from": "b6788affdf"
+  },
+  "lib.eight-bar-worried-life.why": {
+    "text": "По два такти тоніки й субдомінанти, потім швидкий турнараунд I-IV, I-V - мабуть, найпоширеніший восьмитактовий блюз.",
+    "from": "5ed822b842"
+  },
+  "lib.eight-bar-heartbreak-hotel.name": {
+    "text": "Восьмитактовий блюз, довга тоніка",
+    "from": "5a3267ad16"
+  },
+  "lib.eight-bar-heartbreak-hotel.why": {
+    "text": "Чотири такти похмурої тоніки перед коротким завершенням IV-V-I - суворий восьмитактовий блюз, уся вага якого на початку.",
+    "from": "8ad811190d"
+  },
+  "lib.eight-bar-walkin-by-myself.name": {
+    "text": "Восьмитактовий блюз, швидка кінцівка",
+    "from": "77adafd334"
+  },
+  "lib.eight-bar-walkin-by-myself.why": {
+    "text": "Чотири такти на тоніці, потім по такту на IV, V, I і V - незвична восьмитактова форма, що пришвидшує кінцівку.",
+    "from": "b68071f8da"
+  },
+  "lib.eight-bar-trouble-in-mind.name": {
+    "text": "Восьмитактовий блюз, мінорна iv, VI7",
+    "from": "f1979e67b4"
+  },
+  "lib.eight-bar-trouble-in-mind.why": {
+    "text": "Мінорна iv і побічна домінанта надають цьому восьмитактовому блюзу з відтінком госпелу солодшого, пісенного повороту.",
+    "from": "bc1ba36fb2"
+  },
+  "lib.eight-bar-sitting-on-top.name": {
+    "text": "Восьмитактовий блюз, мінорна iv",
+    "from": "c4c52b0c3e"
+  },
+  "lib.eight-bar-sitting-on-top.why": {
+    "text": "Тоніка із септимою веде до IV і запозиченої iv перед домінантою та подвійним турнараундом - восьмитактовий кантрі-блюз.",
+    "from": "14af4432fc"
+  },
+  "lib.eight-bar-aint-nobodys-business.name": {
+    "text": "Восьмитактовий блюз, мажорна III",
+    "from": "5f04b9047c"
+  },
+  "lib.eight-bar-aint-nobodys-business.why": {
+    "text": "Мажорна III, запозичена iv і турнараунд vi-ii-V надають восьми тактам форми балади про нещасливе кохання.",
+    "from": "0cdbd91b33"
+  },
+  "lib.eight-bar-twelve-minus-four.name": {
+    "text": "Восьмитактовий блюз, початок на IV",
+    "from": "eebb4df724"
+  },
+  "lib.eight-bar-twelve-minus-four.why": {
+    "text": "Початок на субдомінанті одразу кидає слухача в другий рядок дванадцятитактового блюзу.",
+    "from": "dbc5e9fd74"
+  },
+  "lib.sixteen-bar-extended-tonic.name": {
+    "text": "Шістнадцятитактовий блюз, довга тоніка",
+    "from": "5c60446274"
+  },
+  "lib.sixteen-bar-extended-tonic.why": {
+    "text": "Вісім тактів тоніки в стоп-таймі перед звичайною дванадцятитактовою кінцівкою, тож напруга накопичується на одному акорді.",
+    "from": "301e05f25a"
+  },
+  "lib.sixteen-bar-repeated-middle.name": {
+    "text": "Шістнадцятитактовий блюз, середина двічі",
+    "from": "0263596e1a"
+  },
+  "lib.sixteen-bar-repeated-middle.why": {
+    "text": "Рядок з IV на I співають двічі перед турнараундом - фолк-блюзова форма з розтягнутою серединою.",
+    "from": "dbbd59c66c"
+  },
+  "lib.sixteen-bar-repeated-turnaround.name": {
+    "text": "Шістнадцятитактовий блюз, довгий турнараунд",
+    "from": "48e5d5e585"
+  },
+  "lib.sixteen-bar-repeated-turnaround.why": {
+    "text": "Турнараунд V-IV звучить тричі поспіль, і кінець форми зависає в груві, перш ніж приземлитися.",
+    "from": "e0a65bed76"
+  },
+  "lib.i-iv-vamp.name": {
+    "text": "Плагальний вамп",
+    "from": "7bbc9dd5ab"
+  },
+  "lib.i-iv-vamp.why": {
+    "text": "Тоніка й субдомінанта гойдаються туди й назад - відкритий, церковний грув за госпел-вампами й куплетами соулу.",
+    "from": "5a795527ae"
+  },
+  "lib.gospel-four-five-flat-six-flat-seven-one.name": {
+    "text": "Госпел-кінцівка сходинками вгору",
+    "from": "675d1adf36"
+  },
+  "lib.gospel-four-five-flat-six-flat-seven-one.why": {
+    "text": "Два діатонічні кроки й два запозичені поступово піднімаються до тоніки - драматична госпел-кінцівка.",
+    "from": "5359668631"
+  },
+  "lib.minor-three-chord.name": {
+    "text": "Мінорна пісня на трьох акордах",
+    "from": "398de47393"
+  },
+  "lib.minor-three-chord.why": {
+    "text": "Мінорні тоніка й субдомінанта з мажорною домінантою - мотор гармонічного мінору і для повільних R&B-балад, і для дворових пісень під гітару.",
+    "from": "27f630eab7"
+  },
+  "lib.i-vi-two-chord.name": {
+    "text": "Вамп із паралельним мінором",
+    "from": "0b41ad3883"
+  },
+  "lib.i-vi-two-chord.why": {
+    "text": "Тоніка й паралельний мінор мають два спільні звуки, тож вамп м’яко гойдається між світлим і ніжним.",
+    "from": "ae291d450e"
+  },
+  "lib.pachelbel-canon.name": {
+    "text": "Канон Пахельбеля",
+    "from": "0d4877cc64"
+  },
+  "lib.pachelbel-canon.why": {
+    "text": "Бас повторює одну фігуру, униз на кварту й угору на ступінь, тож акорди граційно спускаються, лишаючись світлими.",
+    "from": "b579924b0e"
+  },
+  "lib.galant-romanesca.name": {
+    "text": "Модель «Романеска»",
+    "from": "f1c1e11c49"
+  },
+  "lib.galant-romanesca.why": {
+    "text": "Поступово низхідний бас під чергуванням акордів в основному виді й секстакордів - шляхетний дебютний хід галантного стилю.",
+    "from": "6318bd2f81"
+  },
+  "lib.prinner.name": {
+    "text": "Модель «Приннер»",
+    "from": "1dc7ef36d7"
+  },
+  "lib.prinner.why": {
+    "text": "Бас спускається 4-3-2-1 під низхідною верхньою лінією - м’яка відповідь галантного стилю на початкову фразу.",
+    "from": "d720eb3370"
+  },
+  "lib.fonte.name": {
+    "text": "Модель «Фонте»",
+    "from": "d9d1b97d2f"
+  },
+  "lib.fonte.why": {
+    "text": "Каденцію на мінорну ii повторюють на ступінь нижче в мажорі, тож фраза спускається, як вода з фонтана.",
+    "from": "c2f31c3d75"
+  },
+  "lib.monte.name": {
+    "text": "Модель «Монте»",
+    "from": "582d9083b9"
+  },
+  "lib.monte.why": {
+    "text": "Кожна побічна домінанта розв’язується на ступінь угору, тож фраза піднімається до домінанти, як гірська стежка.",
+    "from": "47e492a19f"
+  },
+  "lib.ponte.name": {
+    "text": "Модель «Понте»",
+    "from": "0fe359f393"
+  },
+  "lib.ponte.why": {
+    "text": "Домінанта тримається, як органний пункт, поки мелодія піднімається, - міст, що нагнітає очікування повернення тоніки.",
+    "from": "acae835bbb"
+  },
+  "lib.galant-do-re-mi.name": {
+    "text": "Модель «До-ре-мі»",
+    "from": "399e77a362"
+  },
+  "lib.galant-do-re-mi.why": {
+    "text": "Мелодія піднімається ступенями 1-2-3 над тонікою, домінантою й знову тонікою - простий і впевнений початок.",
+    "from": "a822283799"
+  },
+  "lib.meyer.name": {
+    "text": "Модель «Меєр»",
+    "from": "eea7baf3cb"
+  },
+  "lib.meyer.why": {
+    "text": "Тоніка переходить до домінанти й назад, поки бас іде 1-2-7-1, - урівноважений початок у дусі запитання й відповіді.",
+    "from": "0c4d6be593"
+  },
+  "lib.sol-fa-mi.name": {
+    "text": "Модель «Соль-фа-мі»",
+    "from": "3e5efd963e"
+  },
+  "lib.sol-fa-mi.why": {
+    "text": "Мелодія спускається ступенями 5-4-4-3, а бас піднімається до ii і повертається через вступний тон - вишуканий придворний дебют.",
+    "from": "6d41c9bd6e"
+  },
+  "lib.fenaroli.name": {
+    "text": "Модель «Фенаролі»",
+    "from": "8fa83d8486"
+  },
+  "lib.fenaroli.why": {
+    "text": "Дві пари домінанта-тоніка з басом, що піднімається 7-1-2-3, - колова фігура, яка все обертається довкола тоніки.",
+    "from": "4205fae486"
+  },
+  "lib.quiescenza.name": {
+    "text": "Модель «Квієшенца»",
+    "from": "95a3db525b"
+  },
+  "lib.quiescenza.why": {
+    "text": "Над тонічним органним пунктом верхній голос опускається до зниженого VII ступеня й піднімається назад - спокійний заключний жест після каденції.",
+    "from": "1fd5406e3f"
+  },
+  "lib.indugio.name": {
+    "text": "Модель «Індуджо»",
+    "from": "91a752be5f"
+  },
+  "lib.indugio.why": {
+    "text": "Гармонія затримується на субдомінанті, перш ніж бас підніметься до підвищеного IV ступеня, - навмисне зволікання перед каденцією.",
+    "from": "a9f94daca3"
+  },
+  "lib.cadenza-semplice.name": {
+    "text": "Каденція семпліче",
+    "from": "9371c9c3eb"
+  },
+  "lib.cadenza-semplice.why": {
+    "text": "Бас піднімається 3-4-5 до домінанти й падає на тоніку - проста галантна каденція.",
+    "from": "c3baafa3a3"
+  },
+  "lib.cadenza-composta.name": {
+    "text": "Кадансовий квартсекстакорд",
+    "from": "cbc2c46ab0"
+  },
+  "lib.cadenza-composta.why": {
+    "text": "Тонічний квартсекстакорд над басом домінанти відкладає V7 - велична складена каденція класичної музики.",
+    "from": "4eeb9ddc18"
+  },
+  "lib.cadenza-doppia.name": {
+    "text": "Каденція доппья",
+    "from": "d6c3d0482f"
+  },
+  "lib.cadenza-doppia.why": {
+    "text": "Домінанта тримається, поки над нею розв’язуються квартсекстакорд і затримана кварта, - пишна, церемонна каденція.",
+    "from": "ec3a8b3268"
+  },
+  "lib.converging-cadence.name": {
+    "text": "Збіжна каденція",
+    "from": "034fef7597"
+  },
+  "lib.converging-cadence.why": {
+    "text": "Бас хроматично піднімається 3-4-#4-5 до половинної каденції, поки мелодія спускається, і голоси сходяться на домінанті.",
+    "from": "0276cd1399"
+  },
+  "lib.galant-deceptive-cadence.name": {
+    "text": "Перервана каденція",
+    "from": "5c69278bf1"
+  },
+  "lib.galant-deceptive-cadence.why": {
+    "text": "Бас піднімається до домінанти, а потім крокує вгору до vi замість того, щоб упасти на I, - каденція, що оминає свою мету.",
+    "from": "36555ddd1e"
+  },
+  "lib.circle-of-fifths-major.name": {
+    "text": "Діатонічне квінтове коло (мажор)",
+    "from": "1a8e019485"
+  },
+  "lib.circle-of-fifths-major.why": {
+    "text": "Усі діатонічні акорди проходять квінтовими ходами вниз - секвенція, що здається нестримною і повертається до початку.",
+    "from": "5a776c849b"
+  },
+  "lib.circle-of-fifths-minor.name": {
+    "text": "Діатонічне квінтове коло (мінор)",
+    "from": "f34cc13ecb"
+  },
+  "lib.circle-of-fifths-minor.why": {
+    "text": "Мінорне коло проходить через паралельний мажор, перш ніж домінанта поверне його до мінорної тоніки.",
+    "from": "fef2fc8ec4"
+  },
+  "lib.rule-of-the-octave-ascending.name": {
+    "text": "Правило октави (висхідне)",
+    "from": "3b9069ff1b"
+  },
+  "lib.rule-of-the-octave-ascending.why": {
+    "text": "Кожен ступінь висхідної мажорної гами в басу отримує свій стандартний бароковий акорд, і проста гама стає повноцінною послідовністю.",
+    "from": "2970c752b6"
+  },
+  "lib.rule-of-the-octave-descending.name": {
+    "text": "Правило октави (низхідне)",
+    "from": "8e5677dfd0"
+  },
+  "lib.rule-of-the-octave-descending.why": {
+    "text": "Низхідну гаму гармонізовано з коротким відхиленням у V на VI ступені - зразок супроводу для будь-якого низхідного баса.",
+    "from": "fee813a810"
+  },
+  "lib.lament-bass-diatonic.name": {
+    "text": "Діатонічний бас ламенто",
+    "from": "95a26c4976"
+  },
+  "lib.lament-bass-diatonic.why": {
+    "text": "Бас спускається на чотири ступені від тоніки до домінанти під м’якими мінорними оберненнями - барокова емблема скорботи.",
+    "from": "473696fc34"
+  },
+  "lib.lament-bass-chromatic.name": {
+    "text": "Хроматичний бас ламенто",
+    "from": "1c18d91759"
+  },
+  "lib.lament-bass-chromatic.why": {
+    "text": "Бас опускається півтонами від тоніки до домінанти, і кожен хроматичний крок обтяжує жалобу.",
+    "from": "2d67899696"
+  },
+  "lib.phrygian-half-cadence.name": {
+    "text": "Фригійська половинна каденція",
+    "from": "28144204f2"
+  },
+  "lib.phrygian-half-cadence.why": {
+    "text": "Бас спускається на півтону від зниженого VI ступеня до домінанти - архаїчне, запитальне завершення в мінорі.",
+    "from": "b4a352a5e4"
+  },
+  "lib.ascending-5-6-sequence.name": {
+    "text": "Висхідна секвенція 5-6",
+    "from": "dbf45fd38b"
+  },
+  "lib.ascending-5-6-sequence.why": {
+    "text": "Кожен акорд ділить бас із наступним, а потім бас крокує вгору, і музика піднімається на один ступінь за раз.",
+    "from": "9daa4a1ad2"
+  },
+  "lib.descending-5-6-sequence.name": {
+    "text": "Низхідна секвенція 5-6",
+    "from": "ef489fe644"
+  },
+  "lib.descending-5-6-sequence.why": {
+    "text": "Акорди в основному виді чергуються із секстакордами над поступово низхідним басом - плавний, співучий спуск.",
+    "from": "bba791ae33"
+  },
+  "lib.rosalia-sequence.name": {
+    "text": "Секвенція: на кварту вгору, на терцію вниз",
+    "from": "e7bf538e6e"
+  },
+  "lib.rosalia-sequence.why": {
+    "text": "Основні тони піднімаються на кварту й опускаються на терцію, тож кожна пара акордів стоїть на ступінь вище за попередню - бадьорий підйом.",
+    "from": "371ee46492"
+  },
+  "lib.la-folia.name": {
+    "text": "Фолія",
+    "from": "b8621e1795"
+  },
+  "lib.la-folia.why": {
+    "text": "Повільний остинатний бас сарабанди, що гойдається між мінорною тонікою, домінантою й паралельним мажором, створений для нескінченних варіацій.",
+    "from": "ba610929ef"
+  },
+  "lib.romanesca-ground.name": {
+    "text": "Романеска (бассо остинато)",
+    "from": "47c3e86f9a"
+  },
+  "lib.romanesca-ground.why": {
+    "text": "Остинатний бас, що починається в паралельному мажорі, зісковзує в мінор і назад, - основа імпровізації XVI століття.",
+    "from": "2154407893"
+  },
+  "lib.passamezzo-antico.name": {
+    "text": "Пассамеццо антико",
+    "from": "b2852e3ab7"
+  },
+  "lib.passamezzo-antico.why": {
+    "text": "Мінорна тоніка чергується з акордом натурального VII ступеня, потім звучать паралельний мажор і домінанта - ренесансний остинатний бас безлічі танців.",
+    "from": "35afc604aa"
+  },
+  "lib.passamezzo-moderno.name": {
+    "text": "Пассамеццо модерно",
+    "from": "b22721de89"
+  },
+  "lib.passamezzo-moderno.why": {
+    "text": "Тоніка чергується із субдомінантою й домінантою у двох урівноважених половинах - мажорний ренесансний остинатний бас, який успадкувала народна пісня.",
+    "from": "da9f324a26"
+  },
+  "lib.neapolitan-cadence.name": {
+    "text": "Неаполітанська каденція",
+    "from": "761ac51492"
+  },
+  "lib.neapolitan-cadence.why": {
+    "text": "Акорд зниженого II ступеня з IV ступенем у басу затемнює підхід до домінанти щемким ходом на півтону вниз.",
+    "from": "aa71238ce7"
+  },
+  "lib.italian-sixth-cadence.name": {
+    "text": "Каденція з італійською секстою",
+    "from": "f7b5f83c56"
+  },
+  "lib.italian-sixth-cadence.why": {
+    "text": "Знижений VI ступінь у басу й підвищений IV над ним розходяться на півтону в боки, до домінанти.",
+    "from": "bf09ed895d"
+  },
+  "lib.german-sixth-cadence.name": {
+    "text": "Каденція з німецькою секстою",
+    "from": "dc7aa26aa8"
+  },
+  "lib.german-sixth-cadence.why": {
+    "text": "Акорд, що звучить як домінантсептакорд на зниженому VI ступені, розв’язується через кадансовий квартсекстакорд - насичений підхід до V.",
+    "from": "0c9b055c1b"
+  },
+  "lib.picardy-third.name": {
+    "text": "Каденція з пікардійською терцією",
+    "from": "2951f85f2a"
+  },
+  "lib.picardy-third.why": {
+    "text": "Мінорна послідовність закінчується мажорною тонікою, і останній акорд приходить як світло після тіні.",
+    "from": "f995c4a41f"
+  },
+  "lib.tristan-progression.name": {
+    "text": "Розв’язання тристан-акорду",
+    "from": "ac01a8a41f"
+  },
+  "lib.tristan-progression.why": {
+    "text": "Малий зменшений септакорд тане в домінантсептакорд, який так і не доходить до тоніки, - емблема романтичного томління.",
+    "from": "b659818117"
+  },
+  "lib.moravian-cadence.name": {
+    "text": "Моравська каденція",
+    "from": "8918548872"
+  },
+  "lib.moravian-cadence.why": {
+    "text": "Крайні звуки субдомінанти з доданою секстою сходяться всередину на тон до тонічного секстакорду - м’яке, майже народне завершення.",
+    "from": "058ea68f15"
+  },
+  "lib.dorian-shuttle.name": {
+    "text": "i7-IV7 (дорійська гойдалка)",
+    "from": "e11a35a528"
+  },
+  "lib.dorian-shuttle.why": {
+    "text": "Мажорна IV несе підвищений VI ступінь дорійського ладу, тож мінорний вамп звучить прохолодно й грувово, а не сумно.",
+    "from": "9f6cd15512"
+  },
+  "lib.dorian-i-biii-bvii-iv.name": {
+    "text": "Дорійський луп із чотирьох акордів",
+    "from": "a0a7bceb87"
+  },
+  "lib.dorian-i-biii-bvii-iv.why": {
+    "text": "Мінорній тоніці наприкінці відповідає мажорна IV, тож луп ширяє між мінорним мороком і дорійською світлістю.",
+    "from": "97aa6f2952"
+  },
+  "lib.aeolian-i-bvi-shuttle.name": {
+    "text": "Мінорна гойдалка з bVI",
+    "from": "26377a9f9e"
+  },
+  "lib.aeolian-i-bvi-shuttle.why": {
+    "text": "Мінорна тоніка й мажорний акорд на зниженому VI ступені мають два спільні звуки - суворе, скорботне гойдання двох акордів.",
+    "from": "803045c7e7"
+  },
+  "lib.mixolydian-subtonic-shuttle.name": {
+    "text": "I-bVII (гойдалка з bVII)",
+    "from": "f7936da18a"
+  },
+  "lib.mixolydian-subtonic-shuttle.why": {
+    "text": "Тоніка й мажорний акорд на тон нижче чергуються без домінанти - вільне, розв’язне звучання міксолідійського року.",
+    "from": "255c078a83"
+  },
+  "lib.lydian-shuttle.name": {
+    "text": "I-II (лідійська гойдалка)",
+    "from": "95fc20d0ad"
+  },
+  "lib.lydian-shuttle.why": {
+    "text": "Мажорна II приносить підвищений IV ступінь, і тоніка ніби з подивом спливає вгору.",
+    "from": "a08503bdd6"
+  },
+  "lib.lydian-cadence.name": {
+    "text": "II-IV-I (лідійська каденція)",
+    "from": "469d221122"
+  },
+  "lib.lydian-cadence.why": {
+    "text": "Лідійська II переходить до IV, а потім додому - сонячна каденція, яка взагалі обходиться без домінанти.",
+    "from": "f2d7c65cf4"
+  },
+  "lib.phrygian-vamp.name": {
+    "text": "i-bII (фригійський вамп)",
+    "from": "a0a6675be7"
+  },
+  "lib.phrygian-vamp.why": {
+    "text": "Півтон над мінорною тонікою дає загрозливе, екзотичне тяжіння - основа фригійських метал-рифів.",
+    "from": "d0ced3e5a3"
+  },
+  "lib.phrygian-i-bii-biii.name": {
+    "text": "i-bII-bIII (фригійський підйом)",
+    "from": "f9e2722ec9"
+  },
+  "lib.phrygian-i-bii-biii.why": {
+    "text": "Риф піднімається від мінорної тоніки на півтону, а потім на тон - темна, важко здіймана фригійська фігура.",
+    "from": "9c62067e71"
+  },
+  "lib.aeolian-i-bvi-iv-bvii.name": {
+    "text": "Еолійський метал-луп",
+    "from": "57e700a933"
+  },
+  "lib.aeolian-i-bvi-iv-bvii.why": {
+    "text": "Мінорна тоніка опускається до bVI і піднімається назад через iv та bVII - модальний луп без вступного тону.",
+    "from": "ddcacba351"
+  },
+  "lib.aeolian-cadence.name": {
+    "text": "bVI-bVII-i (еолійська каденція)",
+    "from": "4ce22e6a15"
+  },
+  "lib.aeolian-cadence.why": {
+    "text": "Два мажорні акорди піднімаються тонами до мінорної тоніки - героїчний, але сутінковий прихід.",
+    "from": "b746d630d4"
+  },
+  "lib.chromatic-mediant-bvi.name": {
+    "text": "Хроматична медіанта, велика терція",
+    "from": "d179b8fd1e"
+  },
+  "lib.chromatic-mediant-bvi.why": {
+    "text": "Мажорний акорд на велику терцію нижче має з тонікою один спільний звук - раптова, сяйна зміна барви.",
+    "from": "48532bb08d"
+  },
+  "lib.chromatic-mediant-biii.name": {
+    "text": "Хроматична медіанта, мала терція",
+    "from": "f2653aebf2"
+  },
+  "lib.chromatic-mediant-biii.why": {
+    "text": "Мажорний акорд на малу терцію вище від тоніки має з нею один спільний звук - сміливий, кінематографічний ривок.",
+    "from": "b29658ecdc"
+  },
+  "lib.hexatonic-pole.name": {
+    "text": "Гексатонний полюс",
+    "from": "1a6d1c30a6"
+  },
+  "lib.hexatonic-pole.why": {
+    "text": "Мінорний акорд на велику терцію нижче від мажорної тоніки не має з нею жодного спільного звуку - моторошний, неземний зсув.",
+    "from": "b829e42759"
+  },
+  "lib.doubly-chromatic-biii.name": {
+    "text": "I-biii (двічі хроматична медіанта)",
+    "from": "f44d4dc006"
+  },
+  "lib.doubly-chromatic-biii.why": {
+    "text": "Мінорний акорд на малу терцію вище від мажорної тоніки не має з нею спільних звуків - темний поштовх, що збиває з пантелику.",
+    "from": "73a486e227"
+  },
+  "lib.imperial-march-mediant.name": {
+    "text": "i-bvi (мінорна хроматична медіанта)",
+    "from": "d0c1d7a446"
+  },
+  "lib.imperial-march-mediant.why": {
+    "text": "Два мінорні акорди на відстані великої терції мають один спільний звук - цим ходом кіномузика зображує зло, силу й загрозу.",
+    "from": "872ee7f430"
+  },
+  "lib.minor-plagal-shuttle.name": {
+    "text": "Мінорна плагальна каденція",
+    "from": "98c1225723"
+  },
+  "lib.minor-plagal-shuttle.why": {
+    "text": "Запозичена мінорна iv над витриманою тонікою дає гірко-солодке, тужливе сяйво.",
+    "from": "d1895ed87d"
+  },
+  "lib.man-of-steel-progression.name": {
+    "text": "Героїчний луп із bVI",
+    "from": "b4f49bb943"
+  },
+  "lib.man-of-steel-progression.why": {
+    "text": "Запозичена bVI між тонікою та IV кидає тінь на героїчний мажор - героїзм, під яким причаїлася загроза.",
+    "from": "5c96701354"
+  },
+  "lib.interstellar-progression.name": {
+    "text": "Ембієнт-луп у мінорі",
+    "from": "2e352db010"
+  },
+  "lib.interstellar-progression.why": {
+    "text": "bVI з великою септимою й мінорна v пом’якшують мінор, тож луп здається величезним і не таким самотнім.",
+    "from": "5212f45dd2"
+  },
+  "lib.mario-cadence.name": {
+    "text": "Еолійська каденція з мажорним кінцем",
+    "from": "8fb900c0f7"
+  },
+  "lib.mario-cadence.why": {
+    "text": "Два акорди, запозичені з мінору, піднімаються тонами до мажорної тоніки - тріумфальний фанфарний фінал.",
+    "from": "6a02d21b77"
+  },
+  "lib.andalusian-cadence.name": {
+    "text": "Андалузька каденція",
+    "from": "5f7443024e"
+  },
+  "lib.andalusian-cadence.why": {
+    "text": "Чотири акорди спускаються мінорним тетрахордом до мажорного акорду на квінті, який фламенко чує як фригійський дім.",
+    "from": "591c628118"
+  },
+  "lib.andalusian-minor-bvii.name": {
+    "text": "i-bvii-bVI-V7 (андалузька каденція з мінорною bvii)",
+    "from": "a342e4641c"
+  },
+  "lib.andalusian-minor-bvii.why": {
+    "text": "Мінорний другий акорд згладжує спуск і надає каденції темнішого, модального забарвлення.",
+    "from": "e233f6a61b"
+  },
+  "lib.solea-por-arriba-letra.name": {
+    "text": "Летра солеа",
+    "from": "4de29b138f"
+  },
+  "lib.solea-por-arriba-letra.why": {
+    "text": "У двох компасах по дванадцять рахунків тоніка піднімається через свою септиму до iv і спускається назад фригійським тетрахордом - урочисте серце фламенко.",
+    "from": "3c9c4496f7"
+  },
+  "lib.flamenco-cambio.name": {
+    "text": "Камбіо у фламенко",
+    "from": "7b2c25e22f"
+  },
+  "lib.flamenco-cambio.why": {
+    "text": "Перехід від bII до bVI на мить звучить як паралельний мажор, перш ніж півтон униз поверне до фригійської тоніки.",
+    "from": "04264cbb8d"
+  },
+  "lib.farruca-compas.name": {
+    "text": "Компас фарруки",
+    "from": "74b57d8af7"
+  },
+  "lib.farruca-compas.why": {
+    "text": "Домінантсептакорд і мінорна тоніка чергуються в тактах на чотири рахунки - суворий, гордий мінорний пульс.",
+    "from": "06d2ce4436"
+  },
+  "lib.farruca-llamada.name": {
+    "text": "Льямада фарруки",
+    "from": "644b886e29"
+  },
+  "lib.farruca-llamada.why": {
+    "text": "Субдомінанта веде до простої мінорної каденції - завершення в ля мінорі, яким закінчуються фрази фарруки.",
+    "from": "10d9d3e947"
+  },
+  "lib.fandango-de-huelva-copla.name": {
+    "text": "Копла фанданго де Уельва",
+    "from": "fef76387a4"
+  },
+  "lib.fandango-de-huelva-copla.why": {
+    "text": "Проспівана копла відходить від фригійської тоніки в царину паралельного мажору й повертається через bII - класичний рисунок фанданго.",
+    "from": "d87e58d890"
+  },
+  "lib.flamenco-guajira.name": {
+    "text": "Летра гуахіри у фламенко",
+    "from": "55efa4bf4f"
+  },
+  "lib.flamenco-guajira.why": {
+    "text": "Мажорна пісенна форма з кубинським присмаком у дванадцятидольному компасі фламенко, що гойдається між тонікою й домінантою зі зворотом vi-ii.",
+    "from": "71f152f047"
+  },
+  "lib.girl-from-ipanema-a.name": {
+    "text": "Частина A боси з II7",
+    "from": "a33fd76aa2"
+  },
+  "lib.girl-from-ipanema-a.why": {
+    "text": "II7 з лідійським відтінком ширяє над тонікою, потім ii та домінанта в тритоновій заміні ковзають півтонами вниз додому.",
+    "from": "dfd28517f1"
+  },
+  "lib.blue-bossa-changes.name": {
+    "text": "Шістнадцятитактова мінорна боса",
+    "from": "a1bd709712"
+  },
+  "lib.blue-bossa-changes.why": {
+    "text": "Мінорні каденції ii-V-i обрамлюють короткий ii-V-I на півтону вище - прохолодна, залита сонцем мінорна боса.",
+    "from": "43ea0dcbf0"
+  },
+  "lib.i-iv-v-iv.name": {
+    "text": "Танцювальний луп із трьох акордів",
+    "from": "8b9a78f38d"
+  },
+  "lib.i-iv-v-iv.why": {
+    "text": "V повертається до IV замість розв’язання, тож луп кружляє нескінченно - ідеально для танцювального груву чи монтуно.",
+    "from": "6f418571f6"
+  },
+  "lib.double-tonic.name": {
+    "text": "i-bVII (подвійна тоніка)",
+    "from": "9849f26184"
+  },
+  "lib.double-tonic.why": {
+    "text": "Мелодія гойдається між мінорною тонікою й акордом на тон нижче - модальне серцебиття англійської, шотландської та ірландської пісні.",
+    "from": "b419be09aa"
+  },
+  "lib.double-tonic-with-dominant.name": {
+    "text": "Подвійна тоніка з домінантою наприкінці",
+    "from": "e16261dd1f"
+  },
+  "lib.double-tonic-with-dominant.why": {
+    "text": "Гойдалку подвійної тоніки замикає справжня домінанта - мелодичний рисунок, що веде просто до пассамеццо антико.",
+    "from": "ed96ac3e49"
+  },
+  "lib.tonic-dominant-vamp.name": {
+    "text": "Вамп тоніка-домінанта",
+    "from": "88c5e928b8"
+  },
+  "lib.tonic-dominant-vamp.why": {
+    "text": "Лише тоніка й домінантсептакорд - найпростіше гармонічне гойдання народних танців, польок, кантрі й компасу алегріас.",
+    "from": "85a7e5994b"
+  },
+  "lib.freygish-vamp.name": {
+    "text": "Вамп фрейгіш",
+    "from": "0437432feb"
+  },
+  "lib.freygish-vamp.why": {
+    "text": "Мажорна тоніка фрейгішу чергується з мінорним акордом на тон нижче, чия терція тягне назад до тоніки ходом на півтону.",
+    "from": "bb00c6ad68"
+  },
+  "lib.hijaz-vamp.name": {
+    "text": "Вамп хіджаз",
+    "from": "3ed9ee61f7"
+  },
+  "lib.hijaz-vamp.why": {
+    "text": "Знижений II ступінь над мажорною тонікою окреслює збільшену секунду хіджазу - гіпнотичне, екзотичне гойдання.",
+    "from": "e6e3777ba7"
+  },
+  "lib.royal-road.name": {
+    "text": "«Королівський шлях»",
+    "from": "b903656b58"
+  },
+  "lib.royal-road.why": {
+    "text": "Субдомінанта й домінанта піднімаються, а потім очікувану тоніку заміняють iii та vi - гірко-солодкий підйом, який так люблять приспіви J-pop.",
+    "from": "4dd9783781"
+  },
+  "lib.royal-road-cadence.name": {
+    "text": "«Королівський шлях» з ii-V-I",
+    "from": "6ebab98bf1"
+  },
+  "lib.royal-road-cadence.why": {
+    "text": "Після vi «королівський шлях» і далі йде квінтами вниз аж до тоніки, і луп перетворюється на повну каденцію.",
+    "from": "368ae297a9"
+  },
+  "lib.royal-road-secondary-dominants.name": {
+    "text": "«Королівський шлях» із побічними домінантами",
+    "from": "e404ff49bf"
+  },
+  "lib.royal-road-secondary-dominants.why": {
+    "text": "Якщо зробити iii та vi домінантсептакордами, «королівський шлях» рветься вперед із яскравішою й наполегливішою напругою.",
+    "from": "bffa7357cb"
+  },
+  "lib.just-the-two-of-us.name": {
+    "text": "Соул-джазовий луп з III7",
+    "from": "c7ac912ad9"
+  },
+  "lib.just-the-two-of-us.why": {
+    "text": "Побічна домінанта III7 схиляє тональність до паралельного мінору, потім v7-I7 ковзає назад угору - димчастий міський луп.",
+    "from": "f82f6c75b9"
+  },
+  "lib.four-five-six-one.name": {
+    "text": "Луп «класики»",
+    "from": "43f7724dd5"
+  },
+  "lib.four-five-six-one.why": {
+    "text": "IV і V піднімаються до vi замість тоніки, а тоніка приходить на такт пізніше - сповнений надії луп, що все крокує вгору.",
+    "from": "8101271eef"
+  },
+  "lib.interstate-love-song-descent.name": {
+    "text": "Хроматичне ламенто через малий зменшений",
+    "from": "f6312a1bbd"
+  },
+  "lib.interstate-love-song-descent.why": {
+    "text": "Хроматичний бас ламенто вигинається через малий зменшений септакорд на підвищеному VI ступені, перш ніж прийти на знижений VI.",
+    "from": "8710768310"
+  },
+  "lib.andalusian-secondary-dominant.name": {
+    "text": "i-bVII7-bIII-bVI-V (андалузька каденція з побічною домінантою)",
+    "from": "cd0571af72"
+  },
+  "lib.andalusian-secondary-dominant.why": {
+    "text": "Домінантсептакорд на bVII дає відхилення в паралельний мажор, і ламенто заходить у світлі акорди перед фригійським завершенням.",
+    "from": "4c4c4dad6b"
+  },
+  "lib.fandango-estribillo-circle.name": {
+    "text": "Естрибільйо фанданго квінтами",
+    "from": "907dba3d38"
+  },
+  "lib.fandango-estribillo-circle.why": {
+    "text": "Після iv гармонія пробігає ланцюжок домінантсептакордів униз квінтовим колом і через bII падає на фригійську тоніку.",
+    "from": "1cab8d552d"
+  },
+  "lib.farruca-letra-close.name": {
+    "text": "i-bVI-V7-i (завершення летри фарруки)",
+    "from": "6c819bf281"
+  },
+  "lib.farruca-letra-close.why": {
+    "text": "Знижений VI ступінь зісковзує на півтону вниз до домінантсептакорду - сувора іспанська мінорна каденція.",
+    "from": "8bfc8f63f6"
+  },
+  "lib.royal-road-minor-form.name": {
+    "text": "«Королівський шлях» у мінорі",
+    "from": "ca003c953b"
+  },
+  "lib.royal-road-minor-form.why": {
+    "text": "Підйом «королівського шляху», перенесений у мінор: від iv та v до паралельного мажору із зупинкою на bVI.",
+    "from": "c581ac046a"
+  },
+  "lib.beethoven-lament-german-sixth.name": {
+    "text": "Хроматичне ламенто з німецькою секстою",
+    "from": "44d1b23ea1"
+  },
+  "lib.beethoven-lament-german-sixth.why": {
+    "text": "Хроматичний бас спускається до зниженого VI ступеня, де німецька секста й кадансовий квартсекстакорд потужно ведуть до домінанти.",
+    "from": "d30b0f2fd5"
+  },
+  "lib.jupiter.name": {
+    "text": "Модель «Юпітер»",
+    "from": "4fc996ca41"
+  },
+  "lib.jupiter.why": {
+    "text": "Мелодія піднімається ступенями 1-2, стрибає до 4 й осідає на 3, а бас спускається до 7 і падає на 5 - світлий, упевнений початок.",
+    "from": "85b7ddcfb1"
+  },
+  "lib.pastorella.name": {
+    "text": "Модель «Пасторелла»",
+    "from": "d19a438d4f"
+  },
+  "lib.pastorella.why": {
+    "text": "Над басом, що падає з 1 на 5 і лишається там, мелодія гойдається ступенями 3-2, а потім 4-3 - м’який пасторальний початок, що гойдається між тонікою й домінантою.",
+    "from": "73289c5982"
+  },
+  "lib.modulating-prinner.name": {
+    "text": "Модулювальний «Приннер»",
+    "from": "c49c4aac14"
+  },
+  "lib.modulating-prinner.why": {
+    "text": "Низхідну лінію «Приннера» зсунуто на квінту вгору, тож бас іде вниз ступенями 1-7-6-5, а підвищений IV перетворює домінанту на нову тоніку.",
+    "from": "e0618697c1"
+  },
+  "lib.passo-indietro.name": {
+    "text": "Модель «Пассо індієтро»",
+    "from": "6f1df905bb"
+  },
+  "lib.passo-indietro.why": {
+    "text": "Бас робить крок назад з IV ступеня на III під домінантсептакордом - маленький відступ, що перезапускає фразу просто перед сильною каденцією.",
+    "from": "ae9233fb44"
+  },
+  "lib.galant-comma.name": {
+    "text": "Модель «Кома»",
+    "from": "23c29ffbba"
+  },
+  "lib.galant-comma.why": {
+    "text": "Мелодія спускається ступенями 4-3, а бас піднімається 7-1 - найменше галантне завершення, легка кома наприкінці короткої фрази, а не крапка.",
+    "from": "07ec7ee31b"
+  },
+  "lib.galant-evaded-cadence.name": {
+    "text": "Ухильна каденція",
+    "from": "557165d07c"
+  },
+  "lib.galant-evaded-cadence.why": {
+    "text": "Звичайний підхід до каденції доходить до V, але бас зісковзує назад на III ступінь під тонічним секстакордом, і фраза ухиляється від завершення та йде далі.",
+    "from": "9a1210ac4a"
+  },
+  "lib.chan-chan-son-vamp.name": {
+    "text": "Мінорний луп кубинського сону",
+    "from": "dd453b83ff"
+  },
+  "lib.chan-chan-son-vamp.why": {
+    "text": "Мінорна тоніка піднімається до паралельного мажору й мінорної субдомінанти, перш ніж мажорна домінанта поверне її назад, - неквапливий, щемкий луп сону для треса й голосу.",
+    "from": "636aaf16f8"
+  },
+  "lib.salsa-minor-montuno.name": {
+    "text": "Мінорне монтуно сальси",
+    "from": "70293c434e"
+  },
+  "lib.salsa-minor-montuno.why": {
+    "text": "Мінорна форма лупу монтуно: мажорна домінанта повертається до мінорної субдомінанти замість розв’язання, і фортепіанний вамп так і не заспокоюється.",
+    "from": "1abc543cdc"
+  },
+  "lib.how-insensitive-descent.name": {
+    "text": "Мінорний хроматичний спуск у босі",
+    "from": "d920310382"
+  },
+  "lib.how-insensitive-descent.why": {
+    "text": "Над басом, що опускається півтонами, мінорна тоніка проходить через зменшений септакорд і мінорний акорд із секстою до світлих акордів maj7, а потім мінорний ii-V замикає фразу.",
+    "from": "768cc30e48"
+  },
+  "lib.wave-a-section.name": {
+    "text": "Частина A боси з мінорною iv",
+    "from": "774ac1b7a2"
+  },
+  "lib.wave-a-section.why": {
+    "text": "Зменшений акорд на bVI зісковзує у v7 та I7, даючи відхилення в IV, яка стає мінорною, перш ніж ланцюжок домінант і мінорний плагальний зворот приведуть додому.",
+    "from": "8d7f2d2e4f"
+  },
+  "lib.choro-iv-iio-i-cadence.name": {
+    "text": "Каденція шоро",
+    "from": "28b31b2c98"
+  },
+  "lib.choro-iv-iio-i-cadence.why": {
+    "text": "Мінорна субдомінанта переходить до малого зменшеного септакорду II ступеня й приходить на мінорну тоніку зовсім без домінанти - м’яке, зітхальне завершення, яким шоро закінчує розділи.",
+    "from": "665d9a0b5f"
+  },
+  "lib.tsyganochka-circle.name": {
+    "text": "Коло «Циганочки»",
+    "from": "51673667e9"
+  },
+  "lib.tsyganochka-circle.why": {
+    "text": "Мінорна субдомінанта опускається до тоніки, а домінантсептакорд приходить на мажорну тоніку із септимою, яка одразу тягне назад до iv, тож коло крутиться й розганяється.",
+    "from": "8d4c6c913a"
+  },
+  "lib.vengerka-dve-gitary-verse.name": {
+    "text": "Куплет «Венгерки»",
+    "from": "b11969d537"
+  },
+  "lib.vengerka-dve-gitary-verse.why": {
+    "text": "Кожна половина відкривається мінорною субдомінантою: перша домінанта оманливо йде вгору на bVI, друга розв’язується додому, а мажорна тоніка із септимою знову запускає куплет.",
+    "from": "ff44126caa"
+  },
+  "lib.marabi-cycle.name": {
+    "text": "Цикл марабі",
+    "from": "9608c43799"
+  },
+  "lib.marabi-cycle.why": {
+    "text": "Тоніка й субдомінанта ведуть до тоніки з квінтою в басу, яка одразу спирається на домінанту, - чотиритактовий цикл, щоб повторювати його, доки люди танцюють.",
+    "from": "27151d416f"
+  },
+  "lib.freygish-i-iv-bvii-cadence.name": {
+    "text": "Каденція фрейгіш",
+    "from": "ff1c96ff67"
+  },
+  "lib.freygish-i-iv-bvii-cadence.why": {
+    "text": "Мажорна тоніка фрейгішу переходить до мінорного акорду на IV ступені, потім до мінорного акорду на тон нижче від тоніки, чий знижений II ступінь спускається на півтону назад додому.",
+    "from": "38b0427b7f"
+  },
+  "lib.freygish-iv-i-bvii-i.name": {
+    "text": "Булгарський зворот фрейгіш",
+    "from": "acac28f5b4"
+  },
+  "lib.freygish-iv-i-bvii-i.why": {
+    "text": "Довге перебування на мінорному акорді IV ступеня поступається мажорній тоніці, а мінорний акорд на тон нижче тягне назад до неї ходом на півтону.",
+    "from": "3f1228ef9a"
+  },
+  "lib.mi-sheberakh-bulgar-turn.name": {
+    "text": "Зворот «Мі шеберах»",
+    "from": "58ff9018b7"
+  },
+  "lib.mi-sheberakh-bulgar-turn.why": {
+    "text": "Домінантсептакорд на II ступені несе підвищений IV ступінь ладу, спирається на мінорну V і повертається до мінорної тоніки, перш ніж V7 гармонічного мінору замкне фразу.",
+    "from": "98fd62ba41"
+  },
+  "lib.mogen-ovos-bvii-return.name": {
+    "text": "Клезмерське повернення в мінор",
+    "from": "4ca6346dbd"
+  },
+  "lib.mogen-ovos-bvii-return.why": {
+    "text": "Після епізоду в паралельному мажорі мінорний акорд на VII ступені вносить знижений II, який спускається на півтону до мінорної тоніки.",
+    "from": "bc1102095f"
+  },
+  "lib.omnibus-progression.name": {
+    "text": "Послідовність омнібус",
+    "from": "9ca9e98169"
+  },
+  "lib.omnibus-progression.why": {
+    "text": "Бас сповзає півтонами, а верхній голос піднімається йому назустріч, тож домінантсептакорд перетікає через другу домінанту й мінорний квартсекстакорд і повертається, ніби підлога зрушила під витриманим акордом.",
+    "from": "95a60183b8"
+  },
+  "lib.common-tone-diminished-seventh.name": {
+    "text": "Зменшений септакорд на спільному звуці",
+    "from": "2ec14b6ac9"
+  },
+  "lib.common-tone-diminished-seventh.why": {
+    "text": "Зменшений септакорд прослизає над витриманим звуком тоніки, а всі інші голоси півтоновим ходом повертаються в той самий акорд - спалах барви без зміни функції.",
+    "from": "899aad3522"
+  },
+  "lib.ciaccona.name": {
+    "text": "Чакона",
+    "from": "ea4905d9e1"
+  },
+  "lib.ciaccona.why": {
+    "text": "Тоніка й домінанта обрамлюють відхід до паралельного мінору й повернення до домінанти - короткий тридольний луп, що ніколи не завершується й одразу переходить у наступний повтор.",
+    "from": "8f65b3488e"
+  },
+  "lib.bergamasca.name": {
+    "text": "Бергамаска",
+    "from": "fc35ff3b9d"
+  },
+  "lib.bergamasca.why": {
+    "text": "Тоніка, субдомінанта, домінанта й знову тоніка за два такти - найпростіша повна каденція, що стала остинатним басом, який танцюристи й музиканти повторювали скільки хотіли.",
+    "from": "f75184dcf3"
+  },
+  "lib.fantasy-fifth.name": {
+    "text": "Фентезі-квінта",
+    "from": "c6bd1ebb3c"
+  },
+  "lib.fantasy-fifth.why": {
+    "text": "Підвищений VI ступінь робить акорд IV ступеня мінору мажорним, і темна тоніка відкривається в яскравий акорд на кварту вище - звук дверей в інший світ.",
+    "from": "c1a7ee1cee"
+  },
+  "lib.hexatonic-cycle.name": {
+    "text": "Гексатонний цикл",
+    "from": "bdbcfde0f7"
+  },
+  "lib.hexatonic-cycle.why": {
+    "text": "Кожен крок змінює один звук на півтону, чергуючи мажор і мінор, тож шість тризвуків повертаються до початку, і жодна тональність не встигає утвердитися.",
+    "from": "bc9ba9a820"
+  },
+  "lib.shona-mbira-cycle.name": {
+    "text": "Цикл мбіри народу шона",
+    "from": "e615d520de"
+  },
+  "lib.shona-mbira-cycle.why": {
+    "text": "Чотири фрази по три акорди, у кожній один основний тон піднімається на ступінь, тож цикл м’яко видирається гамою й падає назад до початку - луп без сильної каденції, що може кружляти годинами.",
+    "from": "8decf66a5b"
+  },
+  "lib.tritone-sub-two-turnaround.name": {
+    "text": "Турнараунд із тритоновою заміною",
+    "from": "3558c76169"
+  },
+  "lib.tritone-sub-two-turnaround.why": {
+    "text": "Побічну домінанту II7 замінюють домінантою на тритон від неї, тож бас спускається півтонами від vi до V, і турнараунд хроматично ковзає додому.",
+    "from": "8c53c0383c"
+  },
+  "lib.ascending-passing-diminished-turnaround.name": {
+    "text": "Висхідний турнараунд зі зменшеним",
+    "from": "cfeb1c03f9"
+  },
+  "lib.ascending-passing-diminished-turnaround.why": {
+    "text": "Зменшений септакорд на підвищеній тоніці заміняє VI7 і підштовхує бас на півтону вгору до ii - тяжіння побічної домінанти при плавнішій лінії.",
+    "from": "95bd9a347d"
+  },
+  "lib.minor-i-vi-ii-v-turnaround.name": {
+    "text": "Мінорний турнараунд із малими зменшеними",
+    "from": "ffa951fc30"
+  },
+  "lib.minor-i-vi-ii-v-turnaround.why": {
+    "text": "Мінорна форма циклу I-vi-ii-V: малі зменшені септакорди на підвищеному VI і на II ступені йдуть квінтами вниз до домінанти - темно, але так само по колу.",
+    "from": "d4fd773848"
+  },
+  "lib.gospel-walk-up-to-five.name": {
+    "text": "Госпел-підйом до V",
+    "from": "11fb00991e"
+  },
+  "lib.gospel-walk-up-to-five.why": {
+    "text": "Бас піднімається ступенями 3, 4, підвищений 4, 5 під акордами, і кожен крок посилює тяжіння, доки домінанта не опиниться на вершині підйому.",
+    "from": "3be60a3822"
+  },
+  "lib.le-sol-fi-sol.name": {
+    "text": "Le-Sol-Fi-Sol (♭6-5-♯4-5)",
+    "from": "ad040609b1"
+  },
+  "lib.le-sol-fi-sol.why": {
+    "text": "Бас спускається від зниженого VI ступеня до V, зісковзує до підвищеного IV і повертається, тож перші три акорди звучать як підхід через збільшену сексту, що огортає домінанту тінню.",
+    "from": "107ca17024"
+  }
+}

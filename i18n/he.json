@@ -1,0 +1,3682 @@
+{
+  "meta.title": {
+    "text": "Keymood - מעגל הקווינטות",
+    "from": "ff5c49b98c"
+  },
+  "app.getProAria": {
+    "text": "שדרוג ל-Keymood Pro",
+    "from": "7b795cfcbe"
+  },
+  "app.getPro": {
+    "text": "שדרוג ל-Pro",
+    "from": "c3a96fb818"
+  },
+  "app.quizTip": {
+    "text": "חידון פיתוח שמיעה",
+    "from": "e9ebab2b71"
+  },
+  "app.quiz": {
+    "text": "חידון",
+    "from": "25c86f6a92"
+  },
+  "app.shareTip": {
+    "text": "העתקת קישור לסולם הזה",
+    "from": "328c81a29c"
+  },
+  "app.share": {
+    "text": "שיתוף",
+    "from": "09ca55ca52"
+  },
+  "app.themeTip": {
+    "text": "מעבר בין בהיר לכהה",
+    "from": "4a6e11dc55"
+  },
+  "app.theme": {
+    "text": "ערכת נושא",
+    "from": "a797e30923"
+  },
+  "app.settings": {
+    "text": "הגדרות",
+    "from": "c7f73bb54d"
+  },
+  "set.language": {
+    "text": "שפה",
+    "from": "89b86ab0e6"
+  },
+  "set.noteNames": {
+    "text": "שמות התווים",
+    "from": "8c110f6b8a"
+  },
+  "set.chordSymbols": {
+    "text": "סימני אקורדים",
+    "from": "016784427f"
+  },
+  "set.notation": {
+    "text": "כתיב",
+    "from": "9f3163ffda"
+  },
+  "set.notesTip": {
+    "text": "שמות תווים רגילים",
+    "from": "3936b1d7b0"
+  },
+  "set.notes": {
+    "text": "תווים",
+    "from": "70440046a3"
+  },
+  "set.camelotTip": {
+    "text": "כתיב Camelot לדי-ג׳ייז",
+    "from": "0ade680d0a"
+  },
+  "set.camelot": {
+    "text": "Camelot",
+    "from": "b856282cad"
+  },
+  "set.keySigs": {
+    "text": "סימני היתק",
+    "from": "5b9874ad31"
+  },
+  "set.keySigsAria": {
+    "text": "טבעת סימני ההיתק",
+    "from": "634830228b"
+  },
+  "set.showTip": {
+    "text": "הצגת מספר סימני ההיתק של כל סולם בטבעת הפנימית",
+    "from": "a39e42873f"
+  },
+  "set.show": {
+    "text": "הצגה",
+    "from": "d97d1ee339"
+  },
+  "set.hideTip": {
+    "text": "להשאיר בגלגל רק את הסולמות",
+    "from": "0a1a2e492f"
+  },
+  "set.hide": {
+    "text": "הסתרה",
+    "from": "34d8b60fe2"
+  },
+  "set.awake": {
+    "text": "מסך דולק",
+    "from": "d984efac3b"
+  },
+  "set.awakeAria": {
+    "text": "להשאיר את המסך דולק כל עוד Keymood פתוח",
+    "from": "2db78d1167"
+  },
+  "set.on": {
+    "text": "פועל",
+    "from": "e0049a6651"
+  },
+  "set.off": {
+    "text": "כבוי",
+    "from": "e3de5ab0ca"
+  },
+  "set.version": {
+    "text": "גרסה",
+    "from": "2da600bf94"
+  },
+  "set.madeBy": {
+    "text": "נוצר על ידי",
+    "from": "eae192773b"
+  },
+  "set.piano": {
+    "text": "פסנתר",
+    "from": "71e5b1f872"
+  },
+  "set.pianoCredit": {
+    "text": "Salamander Grand Piano מאת Alexander Holm,",
+    "from": "7697064188"
+  },
+  "set.progSources": {
+    "text": "מקורות המהלכים",
+    "from": "ef998388eb"
+  },
+  "set.palette": {
+    "text": "פלטה",
+    "from": "bd6f1035d2"
+  },
+  "pal.ittenTip": {
+    "text": "ברירת מחדל - צבעים משלימים אמיתיים: צבעים מנוגדים רחוקים זה מזה טריטון",
+    "from": "32aafe91bd"
+  },
+  "pal.itten": {
+    "text": "איטן",
+    "from": "39d7a50fb9"
+  },
+  "pal.pastelTip": {
+    "text": "רגוע - הצבע הולך עם המעגל, כך שקווינטה היא צעד קטן בגוון",
+    "from": "70150615c8"
+  },
+  "pal.pastel": {
+    "text": "פסטל",
+    "from": "5beab5ad64"
+  },
+  "pal.scriabinTip": {
+    "text": "הצבעים של סקריאבין עצמו לכל סולם (1910) - היסטורי, לא גאומטרי",
+    "from": "02acd691e6"
+  },
+  "pal.scriabin": {
+    "text": "סקריאבין",
+    "from": "df35531cbb"
+  },
+  "pal.zodiacTip": {
+    "text": "צבע אחד לכל משפחה של טרצות גדולות - כל גוון הוא אקורד מוגדל (⁦C-E-A♭⁩)",
+    "from": "0394d096b3"
+  },
+  "pal.zodiac": {
+    "text": "מזלות",
+    "from": "d1628e5e6e"
+  },
+  "pal.zebraTip": {
+    "text": "גווני אפור - ניגודיות מרבית לתוויות, בלי קידוד צבעים",
+    "from": "1c56c20b92"
+  },
+  "pal.zebra": {
+    "text": "זברה",
+    "from": "b2d43dc84d"
+  },
+  "pro.close": {
+    "text": "סגירה",
+    "from": "bbfa773e5a"
+  },
+  "pro.sub": {
+    "text": "אימון שלא נהיה שגרתי.",
+    "from": "7373344777"
+  },
+  "pro.libText": {
+    "text": "ג׳אז, בארוק וגאלאנט, בלוז, מודאלי, פלמנקו, קולנוע, פולק ועוד, ולכל מהלך הסבר למה הוא עובד.",
+    "from": "15d899d608"
+  },
+  "pro.loop": {
+    "text": "לופ וקליק",
+    "from": "88469d7e99"
+  },
+  "pro.loopText": {
+    "text": "לנגן יחד עם מהלך או עם הקוביות בלופ, בטמפו שלך.",
+    "from": "29a583c753"
+  },
+  "pro.drone": {
+    "text": "בורדון",
+    "from": "7816c4fc58"
+  },
+  "pro.droneText": {
+    "text": "טוניקה מתמשכת, עם הקווינטה של המודוס, מתחת לסולם שבוחרים בגלגל.",
+    "from": "e98767c407"
+  },
+  "pro.twist": {
+    "text": "טוויסט",
+    "from": "737f29e4fc"
+  },
+  "pro.twistText": {
+    "text": "אותו מהלך שוב, עם תפנית לא צפויה.",
+    "from": "7e0dbde6d7"
+  },
+  "pro.oneOff": {
+    "text": "רכישה אחת, לתמיד, בחשבון Apple שלך.",
+    "from": "eba3596f91"
+  },
+  "pro.restore": {
+    "text": "שחזור רכישה",
+    "from": "deed233450"
+  },
+  "pro.notOnSale": {
+    "text": "עדיין לא במכירה.",
+    "from": "f9598699bb"
+  },
+  "pro.tellMe": {
+    "text": "לקבל הודעה כשיהיה",
+    "from": "0e5ac630d8"
+  },
+  "pro.opensEmail": {
+    "text": "פותח מייל אל hello@dafaspace.com.",
+    "from": "59dff5384f"
+  },
+  "pro.haveCode": {
+    "text": "יש לך קוד?",
+    "from": "740c0cbac1"
+  },
+  "pro.codePlaceholder": {
+    "text": "הדביקו קוד או קישור",
+    "from": "cf101beb39"
+  },
+  "pro.use": {
+    "text": "הפעלה",
+    "from": "1d4d43cc6f"
+  },
+  "tab.view": {
+    "text": "תצוגה",
+    "from": "69bd4ef9fb"
+  },
+  "tab.tonal": {
+    "text": "טונלי",
+    "from": "db35de686a"
+  },
+  "tab.modal": {
+    "text": "מודאלי",
+    "from": "d44c2c5216"
+  },
+  "tab.assist": {
+    "text": "עוזר",
+    "from": "04503968ec"
+  },
+  "app.loadingPiano": {
+    "text": "הפסנתר נטען",
+    "from": "cb48801922"
+  },
+  "panel.info": {
+    "text": "מידע",
+    "from": "4b631f6984"
+  },
+  "panel.clickKey": {
+    "text": "לחצו על סולם במעגל",
+    "from": "df82c36ef3"
+  },
+  "key.major": {
+    "text": "{note} מז׳ור",
+    "from": "8f5ce3343a"
+  },
+  "key.minor": {
+    "text": "{note} מינור",
+    "from": "017a843e3c"
+  },
+  "key.mode": {
+    "text": "{note} {mode}",
+    "from": "2b99ba4d31"
+  },
+  "key.shortMinor": {
+    "text": "{note}m",
+    "from": "b2ca0b7495"
+  },
+  "mode.ionian": {
+    "text": "יוני",
+    "from": "4af4ab5a56"
+  },
+  "mode.ionian.mood": {
+    "text": "בהיר",
+    "from": "8d87070201"
+  },
+  "mode.lydian": {
+    "text": "לידי",
+    "from": "253fa34d4b"
+  },
+  "mode.lydian.mood": {
+    "text": "חלומי",
+    "from": "130b1227d5"
+  },
+  "mode.mixolydian": {
+    "text": "מיקסולידי",
+    "from": "5ff73f848c"
+  },
+  "mode.mixolydian.mood": {
+    "text": "גרובי",
+    "from": "9c53c00c11"
+  },
+  "mode.dorian": {
+    "text": "דורי",
+    "from": "53f03649fc"
+  },
+  "mode.dorian.mood": {
+    "text": "נשמתי",
+    "from": "f32927e094"
+  },
+  "mode.aeolian": {
+    "text": "איאולי",
+    "from": "ab27162fc1"
+  },
+  "mode.aeolian.mood": {
+    "text": "עצוב",
+    "from": "8057f8b2a5"
+  },
+  "mode.phrygian": {
+    "text": "פריגי",
+    "from": "5b7d43cee6"
+  },
+  "mode.phrygian.mood": {
+    "text": "אפל",
+    "from": "ae1ef01432"
+  },
+  "mode.locrian": {
+    "text": "לוקרי",
+    "from": "316f7fdda8"
+  },
+  "mode.locrian.mood": {
+    "text": "לא יציב",
+    "from": "ef59cb131d"
+  },
+  "pmode.major": {
+    "text": "מז׳ור",
+    "from": "18c9d4621e"
+  },
+  "pmode.minor": {
+    "text": "מינור",
+    "from": "fee63d97ca"
+  },
+  "pmode.dorian": {
+    "text": "דורי",
+    "from": "53f03649fc"
+  },
+  "pmode.mixolydian": {
+    "text": "מיקסולידי",
+    "from": "5ff73f848c"
+  },
+  "pmode.lydian": {
+    "text": "לידי",
+    "from": "253fa34d4b"
+  },
+  "pmode.phrygian": {
+    "text": "פריגי",
+    "from": "5b7d43cee6"
+  },
+  "pmode.phrygian-dominant": {
+    "text": "פריגיש",
+    "from": "2337c2e1b8"
+  },
+  "pmode.harmonic-minor": {
+    "text": "מינור הרמוני",
+    "from": "7540a39e22"
+  },
+  "pmode.locrian": {
+    "text": "לוקרי",
+    "from": "316f7fdda8"
+  },
+  "pmode.blues": {
+    "text": "בלוז",
+    "from": "2e00f41599"
+  },
+  "num.flat": {
+    "text": "{num} במול",
+    "from": "32dabf51c4"
+  },
+  "num.sharp": {
+    "text": "{num} דיאז",
+    "from": "5eb36e42f7"
+  },
+  "wheel.aria": {
+    "text": "מעגל הקווינטות. נבחר: {key} {mode}. מקשי החצים מחליפים סולם, למעלה ולמטה מחליפים בין מז׳ור למינור, Enter משמיע שוב.",
+    "from": "1acd3727ac"
+  },
+  "wheel.ariaNone": {
+    "text": "מעגל הקווינטות. לא נבחר סולם. מקשי החצים מחליפים סולם, למעלה ולמטה מחליפים בין מז׳ור למינור, Enter משמיע שוב.",
+    "from": "b1092d17cc"
+  },
+  "say.accShown": {
+    "text": "סימני ההיתק מוצגים",
+    "from": "0216e4ac1d"
+  },
+  "say.accHidden": {
+    "text": "סימני ההיתק מוסתרים",
+    "from": "cf8f6bde31"
+  },
+  "say.key": {
+    "text": "{key}, {acc}",
+    "from": "bb7adf8131"
+  },
+  "say.noAcc": {
+    "text": "בלי סימני היתק",
+    "from": "9d4ea1e6ef"
+  },
+  "say.nothing": {
+    "text": "שום דבר לא נבחר",
+    "from": "3d95f46c04"
+  },
+  "say.dice.one": {
+    "text": "{key}, פעמה אחת לדקה",
+    "from": "4360d0a2b6"
+  },
+  "say.dice.two": {
+    "text": "{key}, שתי פעמות לדקה",
+    "from": "4360d0a2b6"
+  },
+  "say.dice.other": {
+    "text": "{key}, {n} פעמות לדקה",
+    "from": "4360d0a2b6"
+  },
+  "say.proOn": {
+    "text": "Keymood Pro פועל",
+    "from": "d63524cfe9"
+  },
+  "say.proOnDevice": {
+    "text": "Keymood Pro פועל במכשיר הזה",
+    "from": "5cc4a536f7"
+  },
+  "say.proOnUntil": {
+    "text": "Keymood Pro פועל במכשיר הזה עד {date}",
+    "from": "e98bb27a89"
+  },
+  "say.proEnded": {
+    "text": "קוד הניסיון הזה של Keymood Pro הסתיים ב-{date}",
+    "from": "d336d2b544"
+  },
+  "say.moodCleared": {
+    "text": "מצב הרוח נוקה",
+    "from": "a58ec47d23"
+  },
+  "say.moodPicked": {
+    "text": "נבחר: {mood}. ההצעות עודכנו.",
+    "from": "f2f7b76f8a"
+  },
+  "say.backTo": {
+    "text": "חזרה אל {key}",
+    "from": "106e700cb3"
+  },
+  "say.twistMax": {
+    "text": "ארבעה טוויסטים הם המקסימום; ביטול מתחיל מחדש",
+    "from": "68ce5b4793"
+  },
+  "say.twistAll": {
+    "text": "אלה כל הטוויסטים שהמהלך הזה מקבל; ביטול מתחיל מחדש",
+    "from": "4c75dfc666"
+  },
+  "say.twistNone": {
+    "text": "אין כאן טוויסט שעדיין יישמע מכוון",
+    "from": "2d61615232"
+  },
+  "app.mute": {
+    "text": "השתקה",
+    "from": "0f0973483d"
+  },
+  "app.unmuteTip": {
+    "text": "הצליל כבוי - הקישו כדי להפעיל",
+    "from": "c4c3ee4cb6"
+  },
+  "app.unmute": {
+    "text": "הצליל כבוי, הקישו להפעלה",
+    "from": "4d3400a98f"
+  },
+  "share.copied": {
+    "text": "הועתק!",
+    "from": "b7c3ca0ee3"
+  },
+  "share.failed": {
+    "text": "ההעתקה נכשלה",
+    "from": "bd5acbff63"
+  },
+  "set.solfege": {
+    "text": "סולפג׳",
+    "from": "620c639942"
+  },
+  "set.solfegeTip": {
+    "text": "סולפג׳ נייד: דו היא הטוניקה, כך שהגלגל והסולם מראים דרגות",
+    "from": "90d59e251b"
+  },
+  "set.degrees": {
+    "text": "דרגות",
+    "from": "f36756a237"
+  },
+  "set.degreesTip": {
+    "text": "דרגות הסולם: 1 היא הטוניקה, כך שהגלגל והסולם מראים דרגות",
+    "from": "52088e70b2"
+  },
+  "set.awakeNo": {
+    "text": "הדפדפן הזה לא יכול להשאיר את המסך דולק. באייפון: הגדרות, תצוגה ובהירות, נעילה אוטומטית.",
+    "from": "4daf15588b"
+  },
+  "panel.tapKey": {
+    "text": "הקישו על סולם במעגל",
+    "from": "751a509713"
+  },
+  "panel.keyParen": {
+    "text": "{key} ({mode})",
+    "from": "301cb3e622"
+  },
+  "panel.modeOf": {
+    "text": "המודוס ה-{num} של <strong>{key}</strong>",
+    "from": "6983306db5"
+  },
+  "panel.sig": {
+    "text": "{acc} ({notes}) · {mood}",
+    "from": "cc7acba469"
+  },
+  "panel.minorRing": {
+    "text": "טבעת המינור",
+    "from": "d828c5d20e"
+  },
+  "panel.minorRingTip": {
+    "text": "הצגת טבעת המינור (הפנימית)",
+    "from": "96bfe4f21a"
+  },
+  "panel.scale": {
+    "text": "סולם",
+    "from": "a29f025627"
+  },
+  "panel.chords": {
+    "text": "אקורדים דיאטוניים",
+    "from": "a2994de29d"
+  },
+  "panel.more": {
+    "text": "עוד",
+    "from": "4bab2d8fe1"
+  },
+  "panel.less": {
+    "text": "פחות",
+    "from": "526cb7425a"
+  },
+  "panel.quickNav": {
+    "text": "ניווט מהיר",
+    "from": "23988645f6"
+  },
+  "panel.parMinor": {
+    "text": "המינור היחסי",
+    "from": "0dd839dc20"
+  },
+  "panel.parMajor": {
+    "text": "המז׳ור היחסי",
+    "from": "1884318273"
+  },
+  "panel.dominant": {
+    "text": "דומיננטה",
+    "from": "afa7e9c38b"
+  },
+  "panel.subdominant": {
+    "text": "סובדומיננטה",
+    "from": "44cdfdb0f7"
+  },
+  "panel.secDoms": {
+    "text": "דומיננטות משניות",
+    "from": "471ca3f083"
+  },
+  "panel.playNote": {
+    "text": "לנגן {note}",
+    "from": "25ddaac0e2"
+  },
+  "panel.playNoteRole": {
+    "text": "לנגן {note}, {role}",
+    "from": "ff9c016b0c"
+  },
+  "panel.roleTonic": {
+    "text": "הטוניקה",
+    "from": "6887711caa"
+  },
+  "panel.roleThird": {
+    "text": "הטרצה של אקורד הטוניקה",
+    "from": "6b5ef4d877"
+  },
+  "panel.roleFifth": {
+    "text": "הקווינטה של אקורד הטוניקה",
+    "from": "b8dea759f9"
+  },
+  "panel.playChord": {
+    "text": "לנגן {chord}, אקורד {num}",
+    "from": "6a9dd006fa"
+  },
+  "panel.playSecDom": {
+    "text": "לנגן {chord}, {num}, נפתר אל {target}",
+    "from": "94818a70b1"
+  },
+  "panel.transpose": {
+    "text": "טרנספוזיציה",
+    "from": "fa257429d8"
+  },
+  "panel.transposeUp": {
+    "text": "טרנספוזיציה חצי טון למעלה",
+    "from": "9dfd503788"
+  },
+  "panel.transposeDown": {
+    "text": "טרנספוזיציה חצי טון למטה",
+    "from": "9e1acb2585"
+  },
+  "quiz.title": {
+    "text": "חידון",
+    "from": "25c86f6a92"
+  },
+  "quiz.exit": {
+    "text": "יציאה",
+    "from": "f83b6fe3ae"
+  },
+  "quiz.exitAria": {
+    "text": "יציאה מהחידון",
+    "from": "819f4555e6"
+  },
+  "quiz.next": {
+    "text": "הבא",
+    "from": "bc981983e7"
+  },
+  "quiz.right": {
+    "text": "נכון!",
+    "from": "d7a7079239"
+  },
+  "quiz.shownAbove": {
+    "text": "התשובה הנכונה מוצגת למעלה",
+    "from": "a780575e86"
+  },
+  "quiz.onWheel": {
+    "text": "התשובה הנכונה מסומנת בגלגל",
+    "from": "6e70bb4223"
+  },
+  "quiz.saidRight": {
+    "text": "נכון. ניקוד: {score} מתוך {total}.",
+    "from": "4f2949734e"
+  },
+  "quiz.saidWrong": {
+    "text": "לא בדיוק. התשובה: {answer}. ניקוד: {score} מתוך {total}.",
+    "from": "72603a51ee"
+  },
+  "quiz.accCount": {
+    "text": "כמה סימני היתק יש ל-{key}?",
+    "from": "1452ff737d"
+  },
+  "quiz.none": {
+    "text": "אין",
+    "from": "71f8e7976e"
+  },
+  "quiz.dominant": {
+    "text": "מה סולם הדומיננטה של {key}?",
+    "from": "ba9fc428fe"
+  },
+  "quiz.subdominant": {
+    "text": "מה סולם הסובדומיננטה של {key}?",
+    "from": "133aca4e66"
+  },
+  "quiz.relMinor": {
+    "text": "מה המינור המקביל של {key}?",
+    "from": "1ec1ebec5d"
+  },
+  "quiz.dorian": {
+    "text": "{key} הוא המודוס ה-II של איזה סולם מז׳ור?",
+    "from": "5c58919b7f"
+  },
+  "quiz.mixolydian": {
+    "text": "{key} הוא המודוס ה-V של איזה סולם מז׳ור?",
+    "from": "abeb0ab464"
+  },
+  "quiz.aeolian": {
+    "text": "{key} הוא המודוס ה-VI של איזה סולם מז׳ור?",
+    "from": "36d2de723b"
+  },
+  "quiz.tritone": {
+    "text": "איזה סולם רחוק טריטון מ-{key}?",
+    "from": "f84503321e"
+  },
+  "quiz.fifthChord": {
+    "text": "מהו אקורד ה-V הדיאטוני ב-{key}?",
+    "from": "fdcacea613"
+  },
+  "quiz.parMinor": {
+    "text": "מה המינור היחסי של {key}?",
+    "from": "45019f9aad"
+  },
+  "quiz.parMajor": {
+    "text": "מה המז׳ור היחסי של {key}?",
+    "from": "dac908adbf"
+  },
+  "quiz.relMajor": {
+    "text": "המז׳ור המקביל של {key}?",
+    "from": "23b2df0f9a"
+  },
+  "quiz.lydian": {
+    "text": "איזו דרגה מוגבהת בלידי לעומת מז׳ור?",
+    "from": "02ef557e2b"
+  },
+  "quiz.mixoLow": {
+    "text": "איזו דרגה מונמכת במיקסולידי לעומת מז׳ור?",
+    "from": "4539b2b433"
+  },
+  "quiz.phrygian": {
+    "text": "מה הופך את הפריגי לאפל יותר מהאיאולי?",
+    "from": "03f3a6af86"
+  },
+  "quiz.low2": {
+    "text": "דרגה 2 מונמכת (b2)",
+    "from": "d062c68e2c"
+  },
+  "quiz.low4": {
+    "text": "דרגה 4 מונמכת (b4)",
+    "from": "783f351ef9"
+  },
+  "quiz.low5": {
+    "text": "דרגה 5 מונמכת (b5)",
+    "from": "017985b05f"
+  },
+  "quiz.low6": {
+    "text": "דרגה 6 מונמכת (b6)",
+    "from": "c12e6ed9fb"
+  },
+  "quiz.neapolitan": {
+    "text": "מהו האקורד הנפוליטני (bII) ב-{key}?",
+    "from": "0a6e9c2463"
+  },
+  "pro.paste": {
+    "text": "הדביקו את הקוד או את הקישור שהתקבל.",
+    "from": "0baf847711"
+  },
+  "pro.ended": {
+    "text": "הקוד הזה הסתיים ב-{date}.",
+    "from": "e136676ca7"
+  },
+  "pro.invalid": {
+    "text": "הקוד הזה אינו תקף.",
+    "from": "03530aade5"
+  },
+  "pro.label": {
+    "text": "Pro",
+    "from": "66d0c5e6b1"
+  },
+  "pro.on": {
+    "text": "פועל",
+    "from": "e0049a6651"
+  },
+  "pro.onUntil": {
+    "text": "פועל עד {date}",
+    "from": "26b5033ec3"
+  },
+  "pro.see": {
+    "text": "צפייה ב-Keymood Pro",
+    "from": "5de9b02fbc"
+  },
+  "pro.count.one": {
+    "text": "מהלך אחד בכל סולם",
+    "from": "09325d2ca3"
+  },
+  "pro.count.two": {
+    "text": "שני מהלכים בכל סולם",
+    "from": "09325d2ca3"
+  },
+  "pro.count.other": {
+    "text": "{n} מהלכים בכל סולם",
+    "from": "09325d2ca3"
+  },
+  "pro.get": {
+    "text": "שדרוג ל-Keymood Pro",
+    "from": "7b795cfcbe"
+  },
+  "pro.buyFor": {
+    "text": "קנייה ב-{price}",
+    "from": "b3ad466711"
+  },
+  "pro.pending": {
+    "text": "ממתין לאישור. Pro יופעל מעצמו כשהרכישה תעבור.",
+    "from": "fd6cd6328d"
+  },
+  "pro.unverified": {
+    "text": "ה-App Store לא הצליח לאשר את הרכישה. כדאי לנסות שחזור רכישה.",
+    "from": "57eafca921"
+  },
+  "pro.noAnswer": {
+    "text": "ה-App Store לא ענה. כדאי לבדוק את החיבור ולנסות שוב.",
+    "from": "b1bd8308bc"
+  },
+  "pro.checking": {
+    "text": "בודקים מול ה-App Store...",
+    "from": "29b5560450"
+  },
+  "pro.noPurchase": {
+    "text": "אין רכישה של Keymood Pro בחשבון Apple הזה.",
+    "from": "d8685e4633"
+  },
+  "tools.aria": {
+    "text": "כלים",
+    "from": "4fa8cc860c"
+  },
+  "tools.dice": {
+    "text": "קוביות",
+    "from": "7927f13871"
+  },
+  "tools.metro": {
+    "text": "מטרונום",
+    "from": "470aedded4"
+  },
+  "tools.prog": {
+    "text": "מהלכים",
+    "from": "3cb48ad52b"
+  },
+  "tools.progLocked": {
+    "text": "מהלכים, Keymood Pro",
+    "from": "3567fb3cf3"
+  },
+  "tools.slower": {
+    "text": "לאט יותר",
+    "from": "cf606d0913"
+  },
+  "tools.faster": {
+    "text": "מהר יותר",
+    "from": "adc7ac2ae5"
+  },
+  "unit.bpm": {
+    "text": "bpm",
+    "from": "46e490cac4"
+  },
+  "unit.nbpm": {
+    "text": "{n} bpm",
+    "from": "ff82795a08"
+  },
+  "ctl.loop": {
+    "text": "לופ",
+    "from": "dc7f77b4cc"
+  },
+  "ctl.roll": {
+    "text": "הטלה",
+    "from": "03d4b05666"
+  },
+  "ctl.tap": {
+    "text": "הקשה",
+    "from": "6aeb017fb9"
+  },
+  "ctl.drone": {
+    "text": "בורדון",
+    "from": "7816c4fc58"
+  },
+  "ctl.twist": {
+    "text": "טוויסט",
+    "from": "737f29e4fc"
+  },
+  "ctl.loopDiceAria": {
+    "text": "לופ על המהלך",
+    "from": "4c3581f989"
+  },
+  "ctl.rollAria": {
+    "text": "הטלת הקוביות",
+    "from": "a255233a00"
+  },
+  "ctl.tapAria": {
+    "text": "טמפו בהקשה",
+    "from": "bee03e8bbf"
+  },
+  "ctl.droneAria": {
+    "text": "בורדון על הטוניקה",
+    "from": "02779b5fb0"
+  },
+  "ctl.loopAria": {
+    "text": "לופ",
+    "from": "dc7f77b4cc"
+  },
+  "ctl.twistAria": {
+    "text": "טוויסט: לנגן שוב עם שינוי מפתיע",
+    "from": "00cd03fa3c"
+  },
+  "grip.more": {
+    "text": "להציג יותר מהרשימה",
+    "from": "baf591e149"
+  },
+  "grip.less": {
+    "text": "להציג את כל הגלגל",
+    "from": "22298b45e2"
+  },
+  "hub.tapRoll": {
+    "text": "הקישו להטלה",
+    "from": "0069d10fe7"
+  },
+  "hub.diceSub": {
+    "text": "{mode} · {n} bpm",
+    "from": "249c27e786"
+  },
+  "hub.pick": {
+    "text": "בחרו מהלך",
+    "from": "29a91fd865"
+  },
+  "hub.metroSub": {
+    "text": "BPM · {meter}",
+    "from": "77fe875e1c"
+  },
+  "dice.changeOnRoll": {
+    "text": "משתנה בהטלה",
+    "from": "8213b11d2c"
+  },
+  "dice.key": {
+    "text": "סולם",
+    "from": "c67dd20ee8"
+  },
+  "dice.majmin": {
+    "text": "מז׳/מינ׳",
+    "from": "8e3e8e34fc"
+  },
+  "dice.majminName": {
+    "text": "מז׳ור או מינור",
+    "from": "6072adde6d"
+  },
+  "dice.mode": {
+    "text": "מודוס",
+    "from": "a7b93d2128"
+  },
+  "dice.chords": {
+    "text": "אקורדים",
+    "from": "34ec58a8e1"
+  },
+  "dice.tempo": {
+    "text": "טמפו",
+    "from": "899658e27a"
+  },
+  "dice.changes": {
+    "text": "משתנה בהטלה הבאה",
+    "from": "8c331928fe"
+  },
+  "dice.stays": {
+    "text": "נשאר כמו שהוא",
+    "from": "2f853d9cca"
+  },
+  "dice.chipOn": {
+    "text": "{name}, משתנה בהטלה הבאה",
+    "from": "f52901526c"
+  },
+  "dice.chipOff": {
+    "text": "{name}, נשאר כמו שהוא",
+    "from": "ac083877b9"
+  },
+  "dice.roll": {
+    "text": "הטלה",
+    "from": "03d4b05666"
+  },
+  "dice.stop": {
+    "text": "עצירה",
+    "from": "9e253470c8"
+  },
+  "dice.again": {
+    "text": "לנגן שוב",
+    "from": "576766d387"
+  },
+  "dice.continue": {
+    "text": "המשך",
+    "from": "2e02623966"
+  },
+  "dice.help": {
+    "text": "סולם, מודוס, ארבעה אקורדים וטמפו - עם נטייה לאלה שלא נוגנו לאחרונה. הקישו על הטלה או על מרכז הגלגל.",
+    "from": "f41bb19b9f"
+  },
+  "metro.tempoAria": {
+    "text": "טמפו בפעמות לדקה",
+    "from": "c8a51f596e"
+  },
+  "metro.meter": {
+    "text": "משקל",
+    "from": "df8fad2cc2"
+  },
+  "metro.groupedAria": {
+    "text": "{meter}, בקיבוץ {full}, הקישו לקיבוץ אחר",
+    "from": "ded0b40887"
+  },
+  "metro.groupingsAria": {
+    "text": "{meter}, כמה קיבוצים",
+    "from": "3cca2cfde9"
+  },
+  "metro.placeholder": {
+    "text": "3+3+2/8 או 6/8 3/4",
+    "from": "5af6a8bee3"
+  },
+  "metro.anyAria": {
+    "text": "כל משקל, למשל 3+3+2/8 או 6/8 3/4",
+    "from": "9f85762ff3"
+  },
+  "metro.invalid": {
+    "text": "כתבו כך: 7/8, 2+2+3/8 או 6/8 3/4 - עד 64 פולסים בסך הכול.",
+    "from": "b40837104e"
+  },
+  "metro.start": {
+    "text": "התחלה",
+    "from": "952f375412"
+  },
+  "metro.stop": {
+    "text": "עצירה",
+    "from": "9e253470c8"
+  },
+  "metro.tapTempo": {
+    "text": "טמפו בהקשה",
+    "from": "bee03e8bbf"
+  },
+  "metro.counts.1": {
+    "text": "הטמפו סופר שלמים.",
+    "from": "6a703b37b1"
+  },
+  "metro.counts.2": {
+    "text": "הטמפו סופר חצאים.",
+    "from": "b0faaf8bdc"
+  },
+  "metro.counts.4": {
+    "text": "הטמפו סופר רבעים.",
+    "from": "e55b1f9626"
+  },
+  "metro.counts.8": {
+    "text": "הטמפו סופר שמיניות.",
+    "from": "60284e6bd1"
+  },
+  "metro.counts.16": {
+    "text": "הטמפו סופר שש-עשריות.",
+    "from": "8cade84d38"
+  },
+  "metro.counts.32": {
+    "text": "הטמפו סופר תווים של 1/32.",
+    "from": "8e56667b75"
+  },
+  "metro.counts.64": {
+    "text": "הטמפו סופר תווים של 1/64.",
+    "from": "d3cda7f3e0"
+  },
+  "metro.dotted.1": {
+    "text": "הטמפו סופר שלמים מנוקדים.",
+    "from": "42ef600399"
+  },
+  "metro.dotted.2": {
+    "text": "הטמפו סופר חצאים מנוקדים.",
+    "from": "bf35a42ee9"
+  },
+  "metro.dotted.4": {
+    "text": "הטמפו סופר רבעים מנוקדים.",
+    "from": "109d70a25a"
+  },
+  "metro.dotted.8": {
+    "text": "הטמפו סופר שמיניות מנוקדות.",
+    "from": "6db67f6435"
+  },
+  "metro.dotted.16": {
+    "text": "הטמפו סופר שש-עשריות מנוקדות.",
+    "from": "6c7942f224"
+  },
+  "metro.dotted.32": {
+    "text": "הטמפו סופר תווים מנוקדים של 1/32.",
+    "from": "d416a980e8"
+  },
+  "metro.dotted.64": {
+    "text": "הטמפו סופר תווים מנוקדים של 1/64.",
+    "from": "81c0b0bf2c"
+  },
+  "metro.tuplet": {
+    "text": "הטמפו סופר תווים של 1/{n}.",
+    "from": "0b26683508"
+  },
+  "metro.beats": {
+    "text": "הטמפו סופר פעמות.",
+    "from": "581ed27fc0"
+  },
+  "drone.label": {
+    "text": "בורדון",
+    "from": "7816c4fc58"
+  },
+  "drone.on": {
+    "text": "פועל",
+    "from": "e0049a6651"
+  },
+  "drone.off": {
+    "text": "כבוי",
+    "from": "e3de5ab0ca"
+  },
+  "drone.fifth": {
+    "text": "עם הקווינטה",
+    "from": "1a54d1be5d"
+  },
+  "drone.note": {
+    "text": "מחזיק את {note}, הטוניקה של {key}. בוחרים סולם אחר בגלגל והוא עובר אליו.",
+    "from": "105988ad16"
+  },
+  "pg.style": {
+    "text": "סגנון",
+    "from": "99a0efc6cf"
+  },
+  "pg.fam.pop": {
+    "text": "פופ ורוק",
+    "from": "eb99377fcf"
+  },
+  "pg.fam.jazz": {
+    "text": "ג׳אז",
+    "from": "0f940a4107"
+  },
+  "pg.fam.blues": {
+    "text": "בלוז וסול",
+    "from": "832c0c6049"
+  },
+  "pg.fam.classical": {
+    "text": "קלאסי",
+    "from": "1dd4129242"
+  },
+  "pg.fam.modal": {
+    "text": "מודאלי",
+    "from": "d44c2c5216"
+  },
+  "pg.fam.flamenco": {
+    "text": "פלמנקו ולטיני",
+    "from": "78703fa0ea"
+  },
+  "pg.fam.film": {
+    "text": "קולנוע",
+    "from": "b9aec11128"
+  },
+  "pg.fam.folk": {
+    "text": "פולק ועולם",
+    "from": "f190bc40c3"
+  },
+  "pg.fam.jpop": {
+    "text": "J-pop",
+    "from": "873152e5dc"
+  },
+  "pg.bars.one": {
+    "text": "תיבה אחת",
+    "from": "c254146c32"
+  },
+  "pg.bars.two": {
+    "text": "שתי תיבות",
+    "from": "c254146c32"
+  },
+  "pg.bars.other": {
+    "text": "{n} תיבות",
+    "from": "c254146c32"
+  },
+  "pg.beats.one": {
+    "text": "פעמה אחת",
+    "from": "44b77191a0"
+  },
+  "pg.beats.two": {
+    "text": "שתי פעמות",
+    "from": "44b77191a0"
+  },
+  "pg.beats.other": {
+    "text": "{n} פעמות",
+    "from": "44b77191a0"
+  },
+  "pg.playFrom": {
+    "text": "לנגן מ-{chord} ({label})",
+    "from": "eb19b49324"
+  },
+  "pg.playFromTwist": {
+    "text": "לנגן מ-{chord} ({label}), {twist}",
+    "from": "c1f75898fd"
+  },
+  "pg.secondTime": {
+    "text": "בסיבוב השני: {list}",
+    "from": "effd5724bc"
+  },
+  "pg.twistIn": {
+    "text": "{name} בתיבה {bar}",
+    "from": "8bfd15fb1d"
+  },
+  "pg.undo": {
+    "text": "ביטול הטוויסטים",
+    "from": "1d5cfb0c38"
+  },
+  "pg.common.3": {
+    "text": "נפוץ מאוד",
+    "from": "3ed1117a78"
+  },
+  "pg.common.2": {
+    "text": "נפוץ",
+    "from": "7de90a6524"
+  },
+  "pg.common.1": {
+    "text": "נדיר",
+    "from": "cce370d2f9"
+  },
+  "pg.commonMid.3": {
+    "text": "נפוץ מאוד",
+    "from": "9be1509ba1"
+  },
+  "pg.commonMid.2": {
+    "text": "נפוץ",
+    "from": "94c8c21d08"
+  },
+  "pg.commonMid.1": {
+    "text": "נדיר",
+    "from": "d5e62fc1fc"
+  },
+  "pg.dots": {
+    "text": "הנקודות מראות בערך עד כמה מהלך נפוץ ביחס לאחרים בסגנון שלו, לפי ניתוחי אקורדים של כ-28,000 שירים ולחנים (המקורות בהגדרות). מהלך בלי נקודות מופיע בניתוחים האלה מעט מדי כדי לקבוע.",
+    "from": "acf08f1c54"
+  },
+  "pg.noDots": {
+    "text": "אין נקודות בסגנון הזה: בניתוחי האקורדים שמאחוריהן יש מעט מדי מהמוזיקה שלו.",
+    "from": "54518321ea"
+  },
+  "pg.click": {
+    "text": "קליק על הפעמות",
+    "from": "863ad5e970"
+  },
+  "pg.help": {
+    "text": "הקישו על מהלך כדי לנגן אותו, או על אחד האקורדים שלו כדי לנגן משם; מרכז הגלגל מנגן ועוצר. טוויסט, בפינה הימנית העליונה, מנגן אותו שוב עם שינוי מפתיע - כל לחיצה מוסיפה עוד אחד. המהלך מתנגן בסולם שבוחרים בגלגל, ועובר איתו כשמחליפים סולם.",
+    "from": "eb7f8eb506"
+  },
+  "tw.seventh": {
+    "text": "ספטימה",
+    "from": "4716f06a93"
+  },
+  "tw.seventh.in": {
+    "text": "ספטימה",
+    "from": "11aee24917"
+  },
+  "tw.seventh.tag": {
+    "text": "ספטימה",
+    "from": "4716f06a93"
+  },
+  "tw.ext": {
+    "text": "נונה",
+    "from": "77fce1a6ed"
+  },
+  "tw.ext.in": {
+    "text": "נונה",
+    "from": "a511b41abd"
+  },
+  "tw.ext.tag": {
+    "text": "נונה",
+    "from": "77fce1a6ed"
+  },
+  "tw.flat9": {
+    "text": "נונה קטנה",
+    "from": "aa39568fa2"
+  },
+  "tw.flat9.in": {
+    "text": "נונה קטנה",
+    "from": "4a0b5d7066"
+  },
+  "tw.flat9.tag": {
+    "text": "נונה קטנה",
+    "from": "aa39568fa2"
+  },
+  "tw.add9": {
+    "text": "נונה מוספת",
+    "from": "e35c390c04"
+  },
+  "tw.add9.in": {
+    "text": "נונה מוספת",
+    "from": "e182c75aa2"
+  },
+  "tw.add9.tag": {
+    "text": "add9",
+    "from": "dfa971bbd1"
+  },
+  "tw.sixth": {
+    "text": "סקסטה מוספת",
+    "from": "212e6bf39f"
+  },
+  "tw.sixth.in": {
+    "text": "סקסטה מוספת",
+    "from": "04053a7b8a"
+  },
+  "tw.sixth.tag": {
+    "text": "סקסטה",
+    "from": "212e6bf39f"
+  },
+  "tw.sub": {
+    "text": "תחליף דיאטוני",
+    "from": "7bffab85b4"
+  },
+  "tw.sub.in": {
+    "text": "תחליף דיאטוני",
+    "from": "cff52093e5"
+  },
+  "tw.sub.tag": {
+    "text": "תחליף",
+    "from": "8017bd7de9"
+  },
+  "tw.sus": {
+    "text": "השהיה",
+    "from": "1e88c1effb"
+  },
+  "tw.sus.in": {
+    "text": "השהיה",
+    "from": "066b4eb7b4"
+  },
+  "tw.sus.tag": {
+    "text": "Sus4",
+    "from": "ea0cac7774"
+  },
+  "tw.susdom": {
+    "text": "דומיננטה עם sus4",
+    "from": "73fabd18b4"
+  },
+  "tw.susdom.in": {
+    "text": "דומיננטה עם sus4",
+    "from": "c6c3d3de4b"
+  },
+  "tw.susdom.tag": {
+    "text": "Sus V",
+    "from": "af33489f54"
+  },
+  "tw.inv": {
+    "text": "היפוך",
+    "from": "9cd2bd97c2"
+  },
+  "tw.inv.in": {
+    "text": "היפוך",
+    "from": "6b348594e0"
+  },
+  "tw.inv.tag": {
+    "text": "היפוך",
+    "from": "9cd2bd97c2"
+  },
+  "tw.borrow": {
+    "text": "אקורד שאול",
+    "from": "99c2063db4"
+  },
+  "tw.borrow.in": {
+    "text": "אקורד שאול",
+    "from": "5a757f2c31"
+  },
+  "tw.borrow.tag": {
+    "text": "שאול",
+    "from": "50d58ef5d0"
+  },
+  "tw.borrowMajor": {
+    "text": "שאול מהמז׳ור",
+    "from": "eae11badfc"
+  },
+  "tw.borrowMajor.in": {
+    "text": "שאול מהמז׳ור",
+    "from": "e69fef7096"
+  },
+  "tw.borrowHarm": {
+    "text": "שאול מהמינור ההרמוני",
+    "from": "a49b3cc139"
+  },
+  "tw.borrowHarm.in": {
+    "text": "שאול מהמינור ההרמוני",
+    "from": "ae14d6068e"
+  },
+  "tw.borrowPhryg": {
+    "text": "שאול מהפריגי",
+    "from": "8e0daaeb97"
+  },
+  "tw.borrowPhryg.in": {
+    "text": "שאול מהפריגי",
+    "from": "b762930544"
+  },
+  "tw.borrowLyd": {
+    "text": "שאול מהלידי",
+    "from": "1f0c72a603"
+  },
+  "tw.borrowLyd.in": {
+    "text": "שאול מהלידי",
+    "from": "57da84eedd"
+  },
+  "tw.borrowMinor": {
+    "text": "שאול מהמינור",
+    "from": "1144cbc3b6"
+  },
+  "tw.borrowMinor.in": {
+    "text": "שאול מהמינור",
+    "from": "cb2faafa20"
+  },
+  "tw.picardy": {
+    "text": "טרצה פיקרדית",
+    "from": "1533d6e2dd"
+  },
+  "tw.picardy.in": {
+    "text": "טרצה פיקרדית",
+    "from": "1533d6e2dd"
+  },
+  "tw.picardy.tag": {
+    "text": "פיקרדית",
+    "from": "a1f48e0606"
+  },
+  "tw.lyddom": {
+    "text": "לידי דומיננטי",
+    "from": "30b25d3992"
+  },
+  "tw.lyddom.in": {
+    "text": "לידי דומיננטי",
+    "from": "30b25d3992"
+  },
+  "tw.lyddom.tag": {
+    "text": "לידי 7",
+    "from": "015737eb19"
+  },
+  "tw.appl": {
+    "text": "דומיננטה משנית",
+    "from": "647d464591"
+  },
+  "tw.appl.in": {
+    "text": "דומיננטה משנית",
+    "from": "7327a90020"
+  },
+  "tw.appl.tag": {
+    "text": "V משני",
+    "from": "3016ec8728"
+  },
+  "tw.twofive": {
+    "text": "II-V",
+    "from": "44e15973c8"
+  },
+  "tw.twofive.in": {
+    "text": "II-V",
+    "from": "9a930ee56d"
+  },
+  "tw.twofive.tag": {
+    "text": "II-V",
+    "from": "44e15973c8"
+  },
+  "tw.deceptive": {
+    "text": "קדנצה מדומה",
+    "from": "5c69278bf1"
+  },
+  "tw.deceptive.in": {
+    "text": "קדנצה מדומה",
+    "from": "e0dac405da"
+  },
+  "tw.deceptive.tag": {
+    "text": "מדומה",
+    "from": "1476e6f86b"
+  },
+  "tw.pedal": {
+    "text": "נקודת עוגב",
+    "from": "b346b135eb"
+  },
+  "tw.pedal.in": {
+    "text": "נקודת עוגב",
+    "from": "9aaee1c834"
+  },
+  "tw.pedal.tag": {
+    "text": "פדאל",
+    "from": "40744d6322"
+  },
+  "tw.tritone": {
+    "text": "תחליף טריטון",
+    "from": "a6dd1e8fad"
+  },
+  "tw.tritone.in": {
+    "text": "תחליף טריטון",
+    "from": "1cdf1d07ac"
+  },
+  "tw.tritone.tag": {
+    "text": "תחליף טריטון",
+    "from": "0570384e43"
+  },
+  "tw.extdom": {
+    "text": "שרשרת דומיננטות",
+    "from": "cf392b0f4e"
+  },
+  "tw.extdom.in": {
+    "text": "שרשרת דומיננטות",
+    "from": "28ae0ddbb1"
+  },
+  "tw.extdom.tag": {
+    "text": "שרשרת דומיננטות",
+    "from": "3da1fc7cfa"
+  },
+  "tw.ltdim": {
+    "text": "מוקטן של הטון המוביל",
+    "from": "5fc94db3f7"
+  },
+  "tw.ltdim.in": {
+    "text": "מוקטן של הטון המוביל",
+    "from": "8dfbe848cb"
+  },
+  "tw.ltdim.tag": {
+    "text": "מוקטן",
+    "from": "2e7d43d0bf"
+  },
+  "tw.ctdim": {
+    "text": "מוקטן עם צליל משותף",
+    "from": "a57474861c"
+  },
+  "tw.ctdim.in": {
+    "text": "מוקטן עם צליל משותף",
+    "from": "13714d822c"
+  },
+  "tw.ctdim.tag": {
+    "text": "CT dim",
+    "from": "ad5a374bbb"
+  },
+  "tw.passdim": {
+    "text": "מוקטן מעבר",
+    "from": "c72cc23211"
+  },
+  "tw.passdim.in": {
+    "text": "מוקטן מעבר",
+    "from": "7ce2b1712a"
+  },
+  "tw.passdim.tag": {
+    "text": "מוקטן מעבר",
+    "from": "369debe7c2"
+  },
+  "tw.backdoor": {
+    "text": "Backdoor",
+    "from": "0a67ce5c67"
+  },
+  "tw.backdoor.in": {
+    "text": "Backdoor",
+    "from": "21bf21f8a9"
+  },
+  "tw.backdoor.tag": {
+    "text": "Backdoor",
+    "from": "0a67ce5c67"
+  },
+  "tw.neap": {
+    "text": "סקסטה נפוליטנית",
+    "from": "60e2f095e9"
+  },
+  "tw.neap.in": {
+    "text": "סקסטה נפוליטנית",
+    "from": "60e2f095e9"
+  },
+  "tw.neap.tag": {
+    "text": "נפוליטני",
+    "from": "1aba4bbde1"
+  },
+  "tw.cliche": {
+    "text": "קלישאה",
+    "from": "d406f82760"
+  },
+  "tw.cliche.in": {
+    "text": "קלישאה",
+    "from": "ddca75ef7f"
+  },
+  "tw.cliche.tag": {
+    "text": "קלישאה",
+    "from": "45fa30ca74"
+  },
+  "tw.mediant": {
+    "text": "מדיאנטה כרומטית",
+    "from": "ed59388483"
+  },
+  "tw.mediant.in": {
+    "text": "מדיאנטה כרומטית",
+    "from": "171d2dbecb"
+  },
+  "tw.mediant.tag": {
+    "text": "מדיאנטה",
+    "from": "fa288d1bbc"
+  },
+  "tw.aug6": {
+    "text": "סקסטה מוגדלת",
+    "from": "67b8b12784"
+  },
+  "tw.aug6.in": {
+    "text": "סקסטה מוגדלת",
+    "from": "0ab6441d6c"
+  },
+  "tw.aug6.tag": {
+    "text": "סקסטה מוגדלת",
+    "from": "b9589f3df9"
+  },
+  "tw.it6": {
+    "text": "סקסטה איטלקית",
+    "from": "f90e358931"
+  },
+  "tw.it6.in": {
+    "text": "סקסטה איטלקית",
+    "from": "f90e358931"
+  },
+  "tw.it6.tag": {
+    "text": "It+6",
+    "from": "93a323fd6e"
+  },
+  "tw.ger6": {
+    "text": "סקסטה גרמנית",
+    "from": "5c3094ad75"
+  },
+  "tw.ger6.in": {
+    "text": "סקסטה גרמנית",
+    "from": "5c3094ad75"
+  },
+  "tw.ger6.tag": {
+    "text": "Ger+6",
+    "from": "c838d71758"
+  },
+  "tw.fr6": {
+    "text": "סקסטה צרפתית",
+    "from": "ad5c6eeb2d"
+  },
+  "tw.fr6.in": {
+    "text": "סקסטה צרפתית",
+    "from": "ad5c6eeb2d"
+  },
+  "tw.fr6.tag": {
+    "text": "Fr+6",
+    "from": "490fb0d8bf"
+  },
+  "tw.planing": {
+    "text": "הזזה כרומטית מקבילה",
+    "from": "751c5990f0"
+  },
+  "tw.planing.in": {
+    "text": "הזזה כרומטית מקבילה",
+    "from": "55bdc7ef4e"
+  },
+  "tw.planing.tag": {
+    "text": "הזזה מקבילה",
+    "from": "f8ab3e921c"
+  },
+  "tw.tt25": {
+    "text": "II-V טריטוני",
+    "from": "feb9924ec7"
+  },
+  "tw.tt25.in": {
+    "text": "II-V טריטוני",
+    "from": "e659c9b1eb"
+  },
+  "tw.tt25.tag": {
+    "text": "ii-V טריטוני",
+    "from": "dd6ab058ac"
+  },
+  "tw.slide": {
+    "text": "Slide",
+    "from": "a5d5b46a77"
+  },
+  "tw.slide.in": {
+    "text": "Slide",
+    "from": "e75e1be665"
+  },
+  "tw.slide.tag": {
+    "text": "Slide",
+    "from": "a5d5b46a77"
+  },
+  "tw.coltrane": {
+    "text": "קולטריין צ׳יינג׳ס",
+    "from": "778bfb4027"
+  },
+  "tw.coltrane.in": {
+    "text": "קולטריין צ׳יינג׳ס",
+    "from": "778bfb4027"
+  },
+  "tw.coltrane.tag": {
+    "text": "קולטריין",
+    "from": "d8fcbb6b36"
+  },
+  "tw.hexpole": {
+    "text": "קוטב הקסטוני",
+    "from": "1a6d1c30a6"
+  },
+  "tw.hexpole.in": {
+    "text": "קוטב הקסטוני",
+    "from": "605b9f55ab"
+  },
+  "tw.hexpole.tag": {
+    "text": "קוטב הקסטוני",
+    "from": "d47c99f2d3"
+  },
+  "assist.title": {
+    "text": "עוזר מעברים",
+    "from": "b9e50dd471"
+  },
+  "assist.moods": {
+    "text": "מצבי רוח",
+    "from": "ba8c0defc9"
+  },
+  "assist.moodsTip": {
+    "text": "תגיות של מצב רוח - לווידאו ולמי שאינם מוזיקאים",
+    "from": "1ef386fd52"
+  },
+  "assist.relations": {
+    "text": "קשרים",
+    "from": "6519fe11ef"
+  },
+  "assist.relationsTip": {
+    "text": "קשרים הרמוניים בשמם - למלחינים",
+    "from": "e48ae295c5"
+  },
+  "assist.dj": {
+    "text": "DJ",
+    "from": "9f46ca3ef6"
+  },
+  "assist.djTip": {
+    "text": "מעברי מיקס של Camelot - לדי-ג׳ייז",
+    "from": "2e17474b2f"
+  },
+  "assist.empty": {
+    "text": "הקישו על סולם במעגל - זה מה שמתנגן עכשיו.",
+    "from": "afb68d1eea"
+  },
+  "assist.nowPlaying": {
+    "text": "מתנגן עכשיו",
+    "from": "1c388f146f"
+  },
+  "assist.backTo": {
+    "text": "חזרה אל {key}",
+    "from": "e0139cf7d0"
+  },
+  "assist.relation": {
+    "text": "קשר",
+    "from": "33a5a7571b"
+  },
+  "assist.move": {
+    "text": "מעבר מיקס",
+    "from": "efeb941e06"
+  },
+  "assist.pickMood": {
+    "text": "בחרו מצב רוח…",
+    "from": "7cf77a3496"
+  },
+  "assist.close": {
+    "text": "סגירה",
+    "from": "bbfa773e5a"
+  },
+  "assist.change": {
+    "text": "שינוי",
+    "from": "64fbd995d3"
+  },
+  "assist.choose": {
+    "text": "בחירה",
+    "from": "78b7c9f6d6"
+  },
+  "assist.intense": {
+    "text": "עוצמתי",
+    "from": "42b74e4d07"
+  },
+  "assist.calm": {
+    "text": "רגוע",
+    "from": "7930bf9fc2"
+  },
+  "assist.dark": {
+    "text": "אפל",
+    "from": "ae1ef01432"
+  },
+  "assist.bright": {
+    "text": "בהיר",
+    "from": "8d87070201"
+  },
+  "assist.sound": {
+    "text": "הצליל",
+    "from": "3a4d00fdf6"
+  },
+  "assist.tempoTip": {
+    "text": "הקישו כדי לשמוע את הטמפו של מצב הרוח הזה",
+    "from": "543c136940"
+  },
+  "assist.bpmRange": {
+    "text": "{lo}-{hi} BPM",
+    "from": "de37661ac6"
+  },
+  "assist.pickMove": {
+    "text": "בחרו מעבר למעלה כדי לראות לאן להמשיך.",
+    "from": "cad8f861d0"
+  },
+  "assist.nextKey": {
+    "text": "הסולם הבא",
+    "from": "3d880772f1"
+  },
+  "assist.legend": {
+    "text": "בהיר/כהה יותר = שינוי בגוון &nbsp;·&nbsp; ללא תפר{arrow}קאט = גודל הקפיצה",
+    "from": "6298d93295"
+  },
+  "assist.moreBolder": {
+    "text": "עוד - סולמות נועזים יותר",
+    "from": "0f079ec47a"
+  },
+  "assist.less": {
+    "text": "פחות",
+    "from": "526cb7425a"
+  },
+  "move.muchBrighter": {
+    "text": "בהיר בהרבה",
+    "from": "da921c44a2"
+  },
+  "move.brighter": {
+    "text": "בהיר יותר",
+    "from": "f545eda98f"
+  },
+  "move.same": {
+    "text": "אותו אור",
+    "from": "059518684c"
+  },
+  "move.darker": {
+    "text": "כהה יותר",
+    "from": "520f62c5b9"
+  },
+  "move.muchDarker": {
+    "text": "כהה בהרבה",
+    "from": "84e98b9fec"
+  },
+  "hard.0": {
+    "text": "ללא תפר",
+    "from": "662a2c3a94"
+  },
+  "hard.1": {
+    "text": "רך",
+    "from": "968c009e49"
+  },
+  "hard.2": {
+    "text": "בינוני",
+    "from": "d404968ea9"
+  },
+  "hard.3": {
+    "text": "חד",
+    "from": "20a89915f1"
+  },
+  "hard.4": {
+    "text": "חד מאוד",
+    "from": "4008178087"
+  },
+  "hard.5": {
+    "text": "קאט",
+    "from": "38d13bda5c"
+  },
+  "tip.relMinor": {
+    "text": "המינור המקביל - אותם סימני היתק",
+    "from": "1c988d7075"
+  },
+  "tip.relMajor": {
+    "text": "המז׳ור המקביל - אותם סימני היתק",
+    "from": "e829a2c024"
+  },
+  "tip.dominant": {
+    "text": "דומיננטה - הפרש של סימן היתק אחד",
+    "from": "bb6768ce87"
+  },
+  "tip.subdominant": {
+    "text": "סובדומיננטה - הפרש של סימן היתק אחד",
+    "from": "40952ffd27"
+  },
+  "tip.two": {
+    "text": "שני צעדים לאורך המעגל",
+    "from": "3c220d0d41"
+  },
+  "tip.three": {
+    "text": "רחוק - שינוי צבע ברור",
+    "from": "533f636e3d"
+  },
+  "tip.far": {
+    "text": "רחוק מאוד - קפיצה נועזת",
+    "from": "779f53cd8e"
+  },
+  "tip.samePitch": {
+    "text": "אותו גובה",
+    "from": "f61b871485"
+  },
+  "tip.pitch.one": {
+    "text": "גובה ⁦{n}⁩ חצי טון",
+    "from": "6dc979e91c"
+  },
+  "tip.pitch.two": {
+    "text": "גובה ⁦{n}⁩ חצאי טון",
+    "from": "6dc979e91c"
+  },
+  "tip.pitch.other": {
+    "text": "גובה ⁦{n}⁩ חצאי טון",
+    "from": "6dc979e91c"
+  },
+  "tip.colour": {
+    "text": "צבע {mode}",
+    "from": "9aa871b815"
+  },
+  "rel.neighbours": {
+    "text": "שכנים בקווינטה",
+    "from": "4788fa9e4a"
+  },
+  "rel.neighbours.text": {
+    "text": "דומיננטה וסובדומיננטה - הסולמות שבמרחק קווינטה (V ו-IV). המעבר הבסיסי ביותר; כל בלוז וכל הרמה של פזמון בפופ משתמשים בהם. למשל, מ-C אל G ואל F.",
+    "from": "ccb00a76de"
+  },
+  "rel.minmed": {
+    "text": "מדיאנטה בטרצה קטנה",
+    "from": "1c2d5b5889"
+  },
+  "rel.minmed.text": {
+    "text": "במרחק טרצה קטנה (⁦C↔E♭ / C↔A⁩). מעבר חלק אבל מפתיע, לפליאה או לתחושת גודל, בלי צורך בדומיננטה. קולנועי - ההרמה לפזמון האחרון בטרצה קטנה למעלה.",
+    "from": "aca4dd4e55"
+  },
+  "rel.majmed": {
+    "text": "מדיאנטה בטרצה גדולה",
+    "from": "00154126e8"
+  },
+  "rel.majmed.text": {
+    "text": "במרחק טרצה גדולה (⁦C↔E / C↔A♭⁩). המדיאנטה הכרומטית האפית - מרחפת, לא מהעולם הזה. רגעים ממלחמת הכוכבים; Giant Steps של קולטריין עובר ביניהן במחזוריות.",
+    "from": "b0c347c111"
+  },
+  "rel.tritone": {
+    "text": "טריטון",
+    "from": "2903321f3c"
+  },
+  "rel.tritone.text": {
+    "text": "במרחק טריטון (⁦C↔F♯⁩). תחליף טריטון בג׳אז: מחליפים את G7 ב-D♭7 בתוך ii-V-I ומקבלים בס כרומטי. וגם הצבע הקלאסי של איום.",
+    "from": "514c85b805"
+  },
+  "rel.dim7": {
+    "text": "ציר של ספטאקורד מוקטן",
+    "from": "c7f72e85fa"
+  },
+  "rel.dim7.text": {
+    "text": "הספטאקורד המוקטן הסימטרי שייך לכמה סולמות בבת אחת - מכניסים אותו ועוברים במודולציה כמעט לכל מקום. הטלפורט של התקופה הרומנטית; עקיצות הסכנה של הסרט האילם.",
+    "from": "f91c2fc15b"
+  },
+  "rel.neapolitan": {
+    "text": "נפוליטני (⁦♭II⁩)",
+    "from": "1aba4bbde1"
+  },
+  "rel.neapolitan.text": {
+    "text": "⁦♭II⁩, חצי טון מעל הטוניקה (⁦C→D♭⁩), בדרך כלל לפני קדנצה. משקל אפל ודרמטי - בטהובן; הצליל הספרדי של הפלמנקו.",
+    "from": "824770512d"
+  },
+  "rel.nrlP": {
+    "text": "יחסי (P)",
+    "from": "66ebbec453"
+  },
+  "rel.nrlP.text": {
+    "text": "אותו צליל יסוד, מז׳ור ↔ מינור (C↔Cm). ההיפוך הישיר ביותר של מצב הרוח: הנושא של הגיבור עובר למינור ברגע הנפילה. אותה מנגינה, תחושה הפוכה.",
+    "from": "387966d138"
+  },
+  "rel.nrlR": {
+    "text": "מקביל (R)",
+    "from": "80bd66a3a7"
+  },
+  "rel.nrlR.text": {
+    "text": "מז׳ור ומינור מקבילים, אותם סימני היתק (C↔Am). המעבר החלק ביותר - כל שבעת הצלילים משותפים. אינספור זוגות של בית ופזמון.",
+    "from": "94252ce315"
+  },
+  "rel.nrlL": {
+    "text": "חילוף טון מוביל (L)",
+    "from": "d2c7f1c4c5"
+  },
+  "rel.nrlL.text": {
+    "text": "C↔Em - שני צלילים משותפים (E ו-G). מהלך הולכת קולות חסכוני ומר-מתוק; שרשראות P-L-R נותנות הרמוניה קולנועית כרומטית וחלקה.",
+    "from": "61d9a5e809"
+  },
+  "dj.lift": {
+    "text": "הרמת אנרגיה",
+    "from": "ac87cd240a"
+  },
+  "dj.lift.sub": {
+    "text": "⁦+1⁩ צעד · חלק",
+    "from": "3291ed567d"
+  },
+  "dj.drop": {
+    "text": "הורדת אנרגיה",
+    "from": "2e34b7a0a6"
+  },
+  "dj.drop.sub": {
+    "text": "⁦-1⁩ צעד · חלק",
+    "from": "ca519720d1"
+  },
+  "dj.bigLift": {
+    "text": "הרמה גדולה יותר",
+    "from": "ff156f6d3d"
+  },
+  "dj.bigLift.sub": {
+    "text": "⁦+2⁩ צעדים · נועז יותר",
+    "from": "f4db918e97"
+  },
+  "dj.bigDrop": {
+    "text": "ירידה גדולה יותר",
+    "from": "a90a77ca8c"
+  },
+  "dj.bigDrop.sub": {
+    "text": "⁦-2⁩ צעדים · נועז יותר",
+    "from": "df5aeff7c2"
+  },
+  "dj.switch": {
+    "text": "החלפת מצב רוח",
+    "from": "d55aac765a"
+  },
+  "dj.switch.sub": {
+    "text": "היפוך מז׳ור / מינור",
+    "from": "8e7a892962"
+  },
+  "mood.action.name": {
+    "text": "אקשן",
+    "from": "97c89a4d66"
+  },
+  "mood.action.traj": {
+    "text": "פיצוץ של אנרגיה מרבית",
+    "from": "a1963da9dd"
+  },
+  "mood.tension.name": {
+    "text": "מתח",
+    "from": "471e1c6039"
+  },
+  "mood.tension.traj": {
+    "text": "נשאר בשיא, בלי שחרור",
+    "from": "5ee8937147"
+  },
+  "mood.suspense.name": {
+    "text": "סספנס",
+    "from": "abd40b2a3a"
+  },
+  "mood.suspense.traj": {
+    "text": "נבנה לאט אל שיא דרמטי",
+    "from": "f46e62a0d9"
+  },
+  "mood.horror.name": {
+    "text": "אימה",
+    "from": "cf80dcfced"
+  },
+  "mood.horror.traj": {
+    "text": "בעתה פתאומית, בלתי צפויה",
+    "from": "31186772c5"
+  },
+  "mood.detective.name": {
+    "text": "בלשי",
+    "from": "4306cdbf11"
+  },
+  "mood.detective.traj": {
+    "text": "חיפוש פעיל - חשיפה דרמטית",
+    "from": "2578513514"
+  },
+  "mood.sneaky.name": {
+    "text": "התגנבות",
+    "from": "809395b6dc"
+  },
+  "mood.sneaky.traj": {
+    "text": "התגנבות זהירה, בלי שיא",
+    "from": "6a96c04493"
+  },
+  "mood.mysterious.name": {
+    "text": "מסתורין",
+    "from": "89f329e471"
+  },
+  "mood.mysterious.traj": {
+    "text": "שאלה סטטית שאין לה תשובה",
+    "from": "93073a2d1c"
+  },
+  "mood.sad.name": {
+    "text": "עצב",
+    "from": "8057f8b2a5"
+  },
+  "mood.sad.traj": {
+    "text": "אבל מתמשך, קשת יורדת",
+    "from": "88dddad656"
+  },
+  "mood.nostalgic.name": {
+    "text": "נוסטלגיה",
+    "from": "07f3547aef"
+  },
+  "mood.nostalgic.traj": {
+    "text": "געגוע מהורהר שלא נפתר",
+    "from": "ae0cf60ec3"
+  },
+  "mood.running.name": {
+    "text": "מרדף",
+    "from": "73989d9c59"
+  },
+  "mood.running.traj": {
+    "text": "אנרגיה ניטרלית מתמשכת, בלי שיא עלילתי",
+    "from": "a3fda677e0"
+  },
+  "mood.peaceful.name": {
+    "text": "שלווה",
+    "from": "049d15a482"
+  },
+  "mood.peaceful.traj": {
+    "text": "שקט מרגיע, בלי בנייה",
+    "from": "b6baa11a1d"
+  },
+  "mood.romantic.name": {
+    "text": "רומנטיקה",
+    "from": "b0c22e56bf"
+  },
+  "mood.romantic.traj": {
+    "text": "עלייה וירידה של כמיהה, ברוך",
+    "from": "270a485cdb"
+  },
+  "mood.hopeful.name": {
+    "text": "תקווה",
+    "from": "2fc428d1a5"
+  },
+  "mood.hopeful.traj": {
+    "text": "מבט קדימה, נבנה לעבר האור",
+    "from": "01b747d7ff"
+  },
+  "mood.quirky.name": {
+    "text": "משונה",
+    "from": "735224ad8a"
+  },
+  "mood.quirky.traj": {
+    "text": "בלתי צפוי, שובב",
+    "from": "f85691486c"
+  },
+  "mood.magical.name": {
+    "text": "קסום",
+    "from": "1265b5fc7a"
+  },
+  "mood.magical.traj": {
+    "text": "סקרנות שנפתחת לפליאה",
+    "from": "028b46632a"
+  },
+  "mood.happy.name": {
+    "text": "שמחה",
+    "from": "be31a86c98"
+  },
+  "mood.happy.traj": {
+    "text": "אנרגיה חגיגית ובהירה, מתמשכת",
+    "from": "9b007e6996"
+  },
+  "mood.heroic.name": {
+    "text": "הרואי",
+    "from": "5b617bc29a"
+  },
+  "mood.heroic.traj": {
+    "text": "מאבק עולה, מאמץ שעוד לא הוכרע",
+    "from": "9971876fbf"
+  },
+  "mood.triumph.name": {
+    "text": "ניצחון",
+    "from": "1f04a67e44"
+  },
+  "mood.triumph.traj": {
+    "text": "הניצחון הושג, נשאר בפסגה",
+    "from": "7c2f50ed7e"
+  },
+  "mood.epic.name": {
+    "text": "אפי",
+    "from": "b3efd0d2dd"
+  },
+  "mood.epic.traj": {
+    "text": "נוכחות עצומה, הוד מתמשך",
+    "from": "dfe34d52d1"
+  },
+  "lib.axis-progression.name": {
+    "text": "לופ פופ של ארבעה אקורדים",
+    "from": "e2dea63d9e"
+  },
+  "lib.axis-progression.why": {
+    "text": "שלושה אקורדי מז׳ור מקיפים אקורד מינור אחד, כך שהלופ נשמע מלא תקווה עם צל יחיד, ואפשר להתחיל אותו מכל אחד מהאקורדים.",
+    "from": "e35d93ae17"
+  },
+  "lib.fifties-progression.name": {
+    "text": "מהלך שנות ה-50",
+    "from": "2b79ee82ac"
+  },
+  "lib.fifties-progression.why": {
+    "text": "הטוניקה יורדת אל המינור המקביל שלה ומטפסת חזרה דרך IV ו-V, הלופ המתנדנד והעדין של בלדות שנות ה-50.",
+    "from": "d6d4c6714a"
+  },
+  "lib.i-iv-vi-v.name": {
+    "text": "מהלך שנות ה-50, IV קודם",
+    "from": "5c9f7876c9"
+  },
+  "lib.i-iv-vi-v.why": {
+    "text": "הלופ של שנות ה-50 כש-vi ו-IV מתחלפים, כך שאקורד המינור מגיע מאוחר ו-V מושך ישר הביתה.",
+    "from": "1ae8b6e431"
+  },
+  "lib.sleep-walk-changes.name": {
+    "text": "מהלך שנות ה-50, iv מינורי",
+    "from": "2ba2d9cc3a"
+  },
+  "lib.sleep-walk-changes.why": {
+    "text": "הלופ של שנות ה-50 כשה-IV שלו הופך למינור, מה שמוסיף אנחה חלומית ומרירה-מתוקה לפני הדומיננטה.",
+    "from": "e1b49d7d0d"
+  },
+  "lib.three-chord-i-iv-v.name": {
+    "text": "I-IV-V (שיר של שלושה אקורדים)",
+    "from": "c28a0cbdd8"
+  },
+  "lib.three-chord-i-iv-v.why": {
+    "text": "טוניקה, סובדומיננטה ודומיננטה בסדר הפשוט ביותר, מנוע שלושת האקורדים של הרוקנרול, הפולק והקאנטרי.",
+    "from": "23c7ef5115"
+  },
+  "lib.sonics-i-biii-iv-biii.name": {
+    "text": "לופ גראז׳ רוק עם ⁦bIII⁩",
+    "from": "01007ba3c4"
+  },
+  "lib.sonics-i-biii-iv-biii.why": {
+    "text": "כשמחליפים את ה-V של הלופ מ-Louie Louie ב-bIII שאול, ריף הגראז׳ רוק מקבל קצה אפל ובלוזי יותר.",
+    "from": "dbbee64467"
+  },
+  "lib.double-plagal.name": {
+    "text": "I-bVII-IV (פלגאלי כפול)",
+    "from": "f9f9ffe63c"
+  },
+  "lib.double-plagal.why": {
+    "text": "bVII יורד קוורטה אל IV ו-IV יורד קוורטה אל I, שני צעדים פלגאליים ברצף, כך שהלופ מרגיש פתוח והמנוני ולא סגור.",
+    "from": "9b00a69049"
+  },
+  "lib.mixolydian-i-bvii-iv-v.name": {
+    "text": "לופ מיקסולידי אל V",
+    "from": "b5d26a00ed"
+  },
+  "lib.mixolydian-i-bvii-iv-v.why": {
+    "text": "ירידה מיקסולידית דרך bVII ו-IV שחוזרת ועולה אל V, ומשלבת שחצנות של רוק עם קדנצה אמיתית.",
+    "from": "934ec5c835"
+  },
+  "lib.chromatic-descending-5-6.name": {
+    "text": "פלגאלי כפול עם V",
+    "from": "95e78e647a"
+  },
+  "lib.chromatic-descending-5-6.why": {
+    "text": "שני זוגות של אקורדים במרחק קווינטה, הזוג השני טון שלם מתחת לראשון, כך שהלופ מחליק למטה בצליל רגוע ופתוח.",
+    "from": "c2a3680ce8"
+  },
+  "lib.aeolian-shuttle.name": {
+    "text": "i-bVII-bVI-bVII (נדנדה איאולית)",
+    "from": "8d86ae59ac"
+  },
+  "lib.aeolian-shuttle.why": {
+    "text": "טוניקת המינור יורדת שני טונים שלמים וחוזרת למעלה, לופ רוק קודר בלי טון מוביל.",
+    "from": "f88f2d5b23"
+  },
+  "lib.aeolian-descent.name": {
+    "text": "i-bVII-bVI (ירידה איאולית)",
+    "from": "396bb72bd0"
+  },
+  "lib.aeolian-descent.why": {
+    "text": "שלושה אקורדים יורדים ישר בסולם המינור הטבעי, נפילה כבדה ופטליסטית שחוזרת בלופ אל הטוניקה.",
+    "from": "34fa27ca2b"
+  },
+  "lib.creep-progression.name": {
+    "text": "טיפוס למדיאנטה, III מז׳ורי",
+    "from": "a555e2e5ff"
+  },
+  "lib.creep-progression.why": {
+    "text": "III מז׳ורי מאיר את הלופ ואז IV הופך למינור, כך שתקווה ואכזבה מתחלפות בכל תיבה.",
+    "from": "dd1e16ba01"
+  },
+  "lib.major-line-cliche.name": {
+    "text": "קלישאה במז׳ור",
+    "from": "4f99f70e30"
+  },
+  "lib.major-line-cliche.why": {
+    "text": "קול פנימי אחד זוחל מהקווינטה אל הסקסטה וחזרה מעל בס טוניקה מוחזק, ונותן לאקורד יחיד תחושת תנועה.",
+    "from": "1c5f1d44f3"
+  },
+  "lib.extended-plagal.name": {
+    "text": "bVI-bIII-bVII-IV-I (פלגאלי מורחב)",
+    "from": "98baa0c1d9"
+  },
+  "lib.extended-plagal.why": {
+    "text": "חמישה אקורדי מז׳ור במרחק קוורטה זה מזה משרשרים צעדים פלגאליים עד הבית, נפילה ארוכה ומתגלגלת אל הטוניקה.",
+    "from": "ac6355d679"
+  },
+  "lib.hotel-california.name": {
+    "text": "לופ מינורי בקוורטות יורדות",
+    "from": "9e8023ee35"
+  },
+  "lib.hotel-california.why": {
+    "text": "כל זוג אקורדים יורד קוורטה, כך שהלופ המינורי נסחף דרך אקורדי מז׳ור בהירים לפני שהדומיננטה מושכת אותו חזרה.",
+    "from": "c7311cd189"
+  },
+  "lib.bvii-v7-i-cadence.name": {
+    "text": "קדנצת ⁦bVII-V7-I⁩",
+    "from": "9ba709df36"
+  },
+  "lib.bvii-v7-i-cadence.why": {
+    "text": "bVII שאול נשען על הספטאקורד הדומיננטי לפני הבית, הקדנצה המצלצלת של רוק משנות ה-60 ושל פסקולי מערבונים.",
+    "from": "c1a793a2e8"
+  },
+  "lib.biii-v7-i-cadence.name": {
+    "text": "קדנצת ⁦bIII-V7-I⁩",
+    "from": "596c0ac0e4"
+  },
+  "lib.biii-v7-i-cadence.why": {
+    "text": "bIII שאול מכין את הדומיננטה בהרמה מפתיעה וקצת אפלה לפני שהיא נפתרת.",
+    "from": "bb78b595bf"
+  },
+  "lib.plagal-sigh.name": {
+    "text": "IV-iv-I (אנחה פלגאלית)",
+    "from": "40c7babc17"
+  },
+  "lib.plagal-sigh.why": {
+    "text": "ה-IV מתכהה ל-iv, והדרגה השישית שוקעת חצי טון אל הקווינטה של הטוניקה, אנחה סנטימנטלית לפני הבית.",
+    "from": "f463de6578"
+  },
+  "lib.i-i7-iv-iv.name": {
+    "text": "אנחה פלגאלית מ-I7",
+    "from": "936dc17cbf"
+  },
+  "lib.i-i7-iv-iv.why": {
+    "text": "לטוניקה נוספת ספטימה שמושכת אותה אל IV, ואז IV הופך למינור, דרך כנסייתית ומרירה-מתוקה חזרה להתחלה.",
+    "from": "b44d3b88aa"
+  },
+  "lib.puff.name": {
+    "text": "טיפוס למדיאנטה",
+    "from": "1ed9567346"
+  },
+  "lib.puff.why": {
+    "text": "אקורד המדיאנטה מתגנב בין הטוניקה לסובדומיננטה, צעד רך ועממי שדוחה את ההרמה אל IV.",
+    "from": "399c4c2145"
+  },
+  "lib.minor-puff.name": {
+    "text": "טיפוס למדיאנטה במינור",
+    "from": "98c1325d6a"
+  },
+  "lib.minor-puff.why": {
+    "text": "טוניקת המינור עולה אל המז׳ור המקביל שלה וממשיכה אל iv, צורה של בלדה שנשמעת חמה ופטליסטית בבת אחת.",
+    "from": "8afa4da5e3"
+  },
+  "lib.aeolian-lament.name": {
+    "text": "i-bVII-bVI-v (קינה איאולית)",
+    "from": "4c6e0ea057"
+  },
+  "lib.aeolian-lament.why": {
+    "text": "הירידה האנדלוסית שמסתיימת ב-v מינורי, כך שהקדנצה נשארת מודאלית ואף פעם לא מוגבהת לטון מוביל.",
+    "from": "d10892bb60"
+  },
+  "lib.comfortably-numb-descent.name": {
+    "text": "ירידה איאולית אל iv",
+    "from": "5317b1bb7c"
+  },
+  "lib.comfortably-numb-descent.why": {
+    "text": "ירידת הקינה מדלגת על הדומיננטה ונוחתת על iv, כך שהלופ שוקע בלי שום משיכה חזרה אל הטוניקה.",
+    "from": "84a57d6582"
+  },
+  "lib.pentatonic-minor-ascent.name": {
+    "text": "טיפוס למדיאנטה במינור, IV מז׳ורי",
+    "from": "059a7862ba"
+  },
+  "lib.pentatonic-minor-ascent.why": {
+    "text": "צלילי היסוד מטפסים i, bIII, IV, bVI, וה-IV המז׳ורי נותן בהירות דורית בדרך למעלה.",
+    "from": "07ecf72cca"
+  },
+  "lib.minor-hopscotch.name": {
+    "text": "לופ הקלאס במינור",
+    "from": "dc1318707f"
+  },
+  "lib.minor-hopscotch.why": {
+    "text": "לופ הקלאס במינור עם דומיננטה אמיתית, כך שהטיפוס אל הטוניקה מקבל משיכה חדה של טון מוביל.",
+    "from": "3067d49e20"
+  },
+  "lib.major-descending-tetrachord.name": {
+    "text": "קינה דיאטונית במז׳ור",
+    "from": "81de7bc49d"
+  },
+  "lib.major-descending-tetrachord.why": {
+    "text": "הבס יורד 1-7-6-5 מתחת להיפוכים עדינים, בן דוד מז׳ורי של הקינה שנוחת על חצי קדנצה.",
+    "from": "a010f3391b"
+  },
+  "lib.magical-mystery-descent.name": {
+    "text": "קינה כרומטית במז׳ור",
+    "from": "d4430ba8c7"
+  },
+  "lib.magical-mystery-descent.why": {
+    "text": "הבס מחליק למטה כרומטית מתחת לטוניקה בזמן ש-IV הופך למינור, בן דוד מז׳ורי ונוגה של הקינה.",
+    "from": "9757ff7af9"
+  },
+  "lib.stairway-descent.name": {
+    "text": "ירידה כרומטית בבס",
+    "from": "d3b12b8ca2"
+  },
+  "lib.stairway-descent.why": {
+    "text": "הבס זוחל למטה בחצאי טון מתחת לטוניקה מינורית מוחזקת, והופך אקורד אחד לירידה איטית ורדופה.",
+    "from": "054afcfa2f"
+  },
+  "lib.while-my-guitar-descent.name": {
+    "text": "ירידה דורית בבס",
+    "from": "2cb0ba2b88"
+  },
+  "lib.while-my-guitar-descent.why": {
+    "text": "הבס יורד מטוניקת המינור דרך IV7 דורי אל הדרגה השישית המונמכת, קינה עייפה ומחליקה.",
+    "from": "718f1b3abc"
+  },
+  "lib.dream-on-descent.name": {
+    "text": "ירידה בבס במינור מלודי",
+    "from": "3fbbe74426"
+  },
+  "lib.dream-on-descent.why": {
+    "text": "אקורד חצי מוקטן על הדרגה השישית המוגבהת יושב באמצע הבס היורד, ושואל צבע של מינור מלודי בדרך למטה.",
+    "from": "5e06804e0d"
+  },
+  "lib.ii-v-i-major.name": {
+    "text": "ii-V-I",
+    "from": "3569df9d21"
+  },
+  "lib.ii-v-i-major.why": {
+    "text": "ספטאקורדים על הסופרטוניקה ועל הדומיננטה יורדים בקווינטות אל טוניקה עם ספטימה גדולה, הקדנצה הבסיסית של הג׳אז.",
+    "from": "c20de0d8bb"
+  },
+  "lib.minor-ii-v-i.name": {
+    "text": "ii-V-i במינור",
+    "from": "0f52d2741d"
+  },
+  "lib.minor-ii-v-i.why": {
+    "text": "ii חצי מוקטן ודומיננטה אלטרד נופלים אל טוניקה מינורית, אפלים ודחופים יותר מהקדנצה במז׳ור.",
+    "from": "6dd06f8b7e"
+  },
+  "lib.tritone-substitution.name": {
+    "text": "ii-bII7-I (תחליף טריטון)",
+    "from": "3a5fe31ca5"
+  },
+  "lib.tritone-substitution.why": {
+    "text": "הדומיננטה מוחלפת בדומיננטה שבמרחק טריטון, כך שהבס מחליק למטה בחצאי טון אל הטוניקה.",
+    "from": "83d245bbd5"
+  },
+  "lib.backdoor-progression.name": {
+    "text": "מהלך Backdoor",
+    "from": "338e4a1138"
+  },
+  "lib.backdoor-progression.why": {
+    "text": "מגיעים אל הטוניקה מצד הבמולים דרך אקורדים שאולים מהמינור, הגעה רכה ונוגה יותר מ-V-I.",
+    "from": "bb27b8aa82"
+  },
+  "lib.i-vi-ii-v.name": {
+    "text": "טרנאראונד I-vi-ii-V",
+    "from": "e9912af844"
+  },
+  "lib.i-vi-ii-v.why": {
+    "text": "מעגל קווינטות של שתי תיבות שיוצא מהטוניקה וחוזר אל הדומיננטה, הדרך המקובלת להשאיר שיר בתנועה.",
+    "from": "bcb1932c6d"
+  },
+  "lib.i-vi7-ii7-v7.name": {
+    "text": "טרנאראונד עם דומיננטה משנית",
+    "from": "ea91fd2a9e"
+  },
+  "lib.i-vi7-ii7-v7.why": {
+    "text": "כש-vi הופך לספטאקורד דומיננטי, הטרנאראונד מקבל משיכה של דומיננטה משנית אל ii, סווינג בהיר ודחוף יותר.",
+    "from": "125b56f89e"
+  },
+  "lib.iii-vi-ii-v.name": {
+    "text": "טרנאראונד מהמדיאנטה",
+    "from": "f3d615953c"
+  },
+  "lib.iii-vi-ii-v.why": {
+    "text": "מעגל הקווינטות מתחיל מהמדיאנטה, כך שהטרנאראונד נמנע מהטוניקה עד הסוף ממש.",
+    "from": "bd903f625b"
+  },
+  "lib.ragtime-progression.name": {
+    "text": "מהלך רגטיים",
+    "from": "521a2c17ce"
+  },
+  "lib.ragtime-progression.why": {
+    "text": "שרשרת של ספטאקורדים דומיננטיים, שכל אחד מהם נפתר קווינטה למטה אל הבא, קופצת חזרה אל הטוניקה.",
+    "from": "69d5104338"
+  },
+  "lib.ragtime-three-chord.name": {
+    "text": "מהלך רגטיים של שלושה אקורדים",
+    "from": "a449c2085c"
+  },
+  "lib.ragtime-three-chord.why": {
+    "text": "הסופרטוניקה הופכת לספטאקורד דומיננטי, כך שהיא דוחפת אל V כמו אקורד מוביל נוסף לפני הבית.",
+    "from": "a120e71202"
+  },
+  "lib.raised-four-diminished-cadence.name": {
+    "text": "קדנצה עם מוקטן על #4",
+    "from": "9bf66fa47f"
+  },
+  "lib.raised-four-diminished-cadence.why": {
+    "text": "ספטאקורד מוקטן על הדרגה הרביעית המוגבהת נשען על הדומיננטה בחצי טון, קדנצה של רגטיים ושל מוזיקת סלון.",
+    "from": "d24a5f28b3"
+  },
+  "lib.ii-biii-aug-i.name": {
+    "text": "תחליף דומיננטה מוגדל",
+    "from": "8885669199"
+  },
+  "lib.ii-biii-aug-i.why": {
+    "text": "אקורד מוגדל על bIII חולק עם הדומיננטה את הטון המוביל ומוסיף קווינטה מוגבהת, תחליף מעושן ל-V.",
+    "from": "1dd3476386"
+  },
+  "lib.back-cycled-ii-v-chain.name": {
+    "text": "שרשרת ii-V לאחור במעגל",
+    "from": "70ee0fccb2"
+  },
+  "lib.back-cycled-ii-v-chain.why": {
+    "text": "כל דומיננטה בשרשרת הרגטיים מקבלת ii משלה, כך שזוגות אקורדים יורדים בקווינטות בספירלה ארוכה הביתה.",
+    "from": "cf6ec26c13"
+  },
+  "lib.chromatic-ii-v-chain.name": {
+    "text": "ירידה בתחליפי טריטון",
+    "from": "952afef15e"
+  },
+  "lib.chromatic-ii-v-chain.why": {
+    "text": "תחליפי טריטון מורידים כל אקורד שני בחצי טון, כך שהבס יורד כרומטית אל הטוניקה.",
+    "from": "85bc6a1ef4"
+  },
+  "lib.rhythm-changes-a.name": {
+    "text": "טרנאראונד סווינג, חלק A",
+    "from": "c5cbe9a831"
+  },
+  "lib.rhythm-changes-a.why": {
+    "text": "טרנאראונדים מהירים של שתי פעמות מקיפים את הטוניקה, ואז מהלך I7-IV-iv שואל את האנחה הפלגאלית לפני הקדנצה.",
+    "from": "f55008175d"
+  },
+  "lib.rhythm-changes-bridge.name": {
+    "text": "ברידג׳ של שרשרת דומיננטות",
+    "from": "ac6f7534fd"
+  },
+  "lib.rhythm-changes-bridge.why": {
+    "text": "שתי תיבות לכל ספטאקורד דומיננטי הולכות במעגל הקווינטות חזרה אל סולם הבית.",
+    "from": "c6f0dd2dd9"
+  },
+  "lib.montgomery-ward-bridge.name": {
+    "text": "ברידג׳ ii-V עולה",
+    "from": "0a1a80df81"
+  },
+  "lib.montgomery-ward-bridge.why": {
+    "text": "שני זוגות ii-V מטפסים טון שלם מ-IV אל V, צאצא ג׳אזי של סקוונצת ה-Monte הגאלאנטית.",
+    "from": "3b10a4642b"
+  },
+  "lib.stomp-progression.name": {
+    "text": "מהלך סטומפ",
+    "from": "58d3faf55e"
+  },
+  "lib.stomp-progression.why": {
+    "text": "שאפל של IV7, מוקטן על הרביעית המוגבהת וקוורט-סקסט של הטוניקה מסתיים בטרנאראונד רגטיים, פזמון הריפים של עידן הסווינג.",
+    "from": "a0b80602df"
+  },
+  "lib.coltrane-changes.name": {
+    "text": "מחזור טרצות גדולות",
+    "from": "30802f18bd"
+  },
+  "lib.coltrane-changes.why": {
+    "text": "סולמות במרחק טרצה גדולה זה מזה מקבלים כל אחד את הדומיננטה שלו, כך שקדנצה אחת מסתובבת בין שלושה מרכזים טונליים.",
+    "from": "e54e0a7288"
+  },
+  "lib.tune-up-changes.name": {
+    "text": "סקוונצת ii-V-I יורדת",
+    "from": "6b4122084a"
+  },
+  "lib.tune-up-changes.why": {
+    "text": "אותו ii-V-I מנוגן ואז מוזז טון שלם למטה, כך שמרכז הסולם שוקע כמו גרם מדרגות.",
+    "from": "f8719a3de7"
+  },
+  "lib.tadd-dameron-turnaround.name": {
+    "text": "טרנאראונד מצד הבמולים",
+    "from": "24de8c220f"
+  },
+  "lib.tadd-dameron-turnaround.why": {
+    "text": "אקורדים שאולים מצד הבמולים יורדים בקווינטות ואז בחצי טון, דרך כרומטית ועשירה חזרה אל הטוניקה.",
+    "from": "e99b0ac5e6"
+  },
+  "lib.chromatic-turnaround.name": {
+    "text": "טרנאראונד כרומטי",
+    "from": "6a6739d287"
+  },
+  "lib.chromatic-turnaround.why": {
+    "text": "תחליפי טריטון ל-vi ול-V גורמים לבס להחליק למטה בחצאי טון מ-bIII אל הטוניקה.",
+    "from": "b43e6c4cbe"
+  },
+  "lib.passing-diminished-turnaround.name": {
+    "text": "טרנאראונד עם מוקטן מעבר",
+    "from": "949c343767"
+  },
+  "lib.passing-diminished-turnaround.why": {
+    "text": "ספטאקורד מוקטן מחליק חצי טון למטה אל ii, אקורד מעבר בגוון גוספל בתוך הטרנאראונד.",
+    "from": "cb1b91e94c"
+  },
+  "lib.autumn-leaves-a.name": {
+    "text": "ii-V-I במז׳ור ואז במינור",
+    "from": "97749dca2b"
+  },
+  "lib.autumn-leaves-a.why": {
+    "text": "על ii-V-I במז׳ור המקביל עונה ii-V-i במינור, שתי קדנצות שמעגל הקווינטות מחבר ביניהן.",
+    "from": "ffce7a9609"
+  },
+  "lib.all-the-things-a.name": {
+    "text": "מעגל קווינטות אל סולם חדש",
+    "from": "3949926f90"
+  },
+  "lib.all-the-things-a.why": {
+    "text": "צלילי היסוד יורדים בקווינטות מ-vi אל IV, ואז דומיננטה אחת מרימה את השיר טרצה גדולה אל סולם חדש.",
+    "from": "08310b6745"
+  },
+  "lib.lady-bird-changes.name": {
+    "text": "צורת Backdoor של 16 תיבות",
+    "from": "3db6ffec5d"
+  },
+  "lib.lady-bird-changes.why": {
+    "text": "מהלכי ii-V מסוג Backdoor מבקרים בסולמות הבמולים, וטרנאראונד דמרון בסיום מחליק הביתה, לופ של 16 תיבות מלא בצבע כרומטי רך.",
+    "from": "4ea2e418bb"
+  },
+  "lib.solar-changes.name": {
+    "text": "שרשרת ii-V מינורית של 12 תיבות",
+    "from": "be90604571"
+  },
+  "lib.solar-changes.why": {
+    "text": "טוניקת מינור-מז׳ור פותחת שרשרת של קדנצות ii-V-I שממשיכה לרדת לסולמות חדשים עד ש-ii-V מינורי מחזיר אותה.",
+    "from": "a57fc15a48"
+  },
+  "lib.so-what-form.name": {
+    "text": "AABA דורי, חצי טון למעלה",
+    "from": "a729f02f3b"
+  },
+  "lib.so-what-form.why": {
+    "text": "שש-עשרה תיבות על אקורד מינור 7 דורי אחד, שמונה חצי טון גבוה יותר ושמונה חזרה, כך שהצבע בא מהמודוס ולא מחילופי אקורדים.",
+    "from": "3cdbdc5eb7"
+  },
+  "lib.maiden-voyage-changes.name": {
+    "text": "צורה מודאלית באקורדי sus",
+    "from": "380f5c1ec7"
+  },
+  "lib.maiden-voyage-changes.why": {
+    "text": "אקורדי דומיננטה עם sus נעים בבלוקים של ארבע תיבות, כך שההרמוניה מרחפת בלי להגיע אף פעם לקדנצה.",
+    "from": "48680eeafc"
+  },
+  "lib.take-the-a-train-a.name": {
+    "text": "חלק A בסווינג עם II7",
+    "from": "763fae735f"
+  },
+  "lib.take-the-a-train-a.why": {
+    "text": "שתי תיבות של II7 עם רביעית מוגבהת במנגינה נותנות לטוניקה הרמה בהירה בגוון של טונים שלמים, לפני ש-ii-V מחזיר אותה הביתה.",
+    "from": "4aded290f3"
+  },
+  "lib.minor-line-cliche.name": {
+    "text": "קלישאה במינור",
+    "from": "df42a4a5cf"
+  },
+  "lib.minor-line-cliche.why": {
+    "text": "קול אחד מחליק למטה בחצאי טון מצליל היסוד בתוך אקורד מינור מוחזק, הצליל הקלאסי של פתיחה קודרת.",
+    "from": "b154dd0017"
+  },
+  "lib.twelve-bar-blues.name": {
+    "text": "בלוז של 12 תיבות",
+    "from": "1d5cfac704"
+  },
+  "lib.twelve-bar-blues.why": {
+    "text": "ארבע תיבות של טוניקה, שתיים של סובדומיננטה וטרנאראונד של דומיננטה וסובדומיננטה, מסגרת השאלה והתשובה של הבלוז.",
+    "from": "950f02f9dd"
+  },
+  "lib.twelve-bar-quick-change.name": {
+    "text": "בלוז של 12 תיבות, חילוף מהיר",
+    "from": "37bbf6a26a"
+  },
+  "lib.twelve-bar-quick-change.why": {
+    "text": "בתיבה 2 קופצים אל IV וחוזרים, כך שהצורה זזה מוקדם יותר ומסווינגת חזק יותר מאשר בחילוף האיטי.",
+    "from": "ea5fcd74fa"
+  },
+  "lib.bebop-blues.name": {
+    "text": "בלוז ביבופ",
+    "from": "dbcc8e20d2"
+  },
+  "lib.bebop-blues.why": {
+    "text": "צורת 12 התיבות עם גישות ii-V, מוקטן על הרביעית המוגבהת ודומיננטות משניות, כך שכל תיבה מצביעה על הבאה.",
+    "from": "66703aa07c"
+  },
+  "lib.bird-blues.name": {
+    "text": "בלוז ii-V יורדים",
+    "from": "810180ec32"
+  },
+  "lib.bird-blues.why": {
+    "text": "זוגות ii-V יורדים מחליפים את אקורדי הבלוז הפשוטים, בספירלה למטה בטונים שלמים ובחצאי טון לפני הטרנאראונד.",
+    "from": "765d13c028"
+  },
+  "lib.minor-blues.name": {
+    "text": "בלוז מינורי",
+    "from": "e734ff379b"
+  },
+  "lib.minor-blues.why": {
+    "text": "צורת הבלוז בסולם מינורי, עם bVI7 שיורד חצי טון אל הדומיננטה לטרנאראונד אפל יותר.",
+    "from": "e114b865fa"
+  },
+  "lib.eight-bar-key-to-the-highway.name": {
+    "text": "בלוז של 8 תיבות",
+    "from": "96c363ce4a"
+  },
+  "lib.eight-bar-key-to-the-highway.why": {
+    "text": "הדומיננטה מגיעה בתיבה 2, כך שהצורה הקצרה מתנדנדת בין I, V ו-IV במשפטים מהירים כמו בשיחה.",
+    "from": "0e20380679"
+  },
+  "lib.eight-bar-worried-life.name": {
+    "text": "בלוז של 8 תיבות, IV בתיבה 3",
+    "from": "b6788affdf"
+  },
+  "lib.eight-bar-worried-life.why": {
+    "text": "שתי תיבות של טוניקה ושתיים של סובדומיננטה, ואז טרנאראונד מהיר I-IV, I-V, כנראה הבלוז הנפוץ ביותר של 8 תיבות.",
+    "from": "5ed822b842"
+  },
+  "lib.eight-bar-heartbreak-hotel.name": {
+    "text": "בלוז של 8 תיבות, טוניקה ארוכה",
+    "from": "5a3267ad16"
+  },
+  "lib.eight-bar-heartbreak-hotel.why": {
+    "text": "ארבע תיבות של טוניקה קודרת לפני סגירה קצרה IV-V-I, בלוז חשוף של 8 תיבות שכל המשקל שלו בהתחלה.",
+    "from": "8ad811190d"
+  },
+  "lib.eight-bar-walkin-by-myself.name": {
+    "text": "בלוז של 8 תיבות, סיום מהיר",
+    "from": "77adafd334"
+  },
+  "lib.eight-bar-walkin-by-myself.why": {
+    "text": "ארבע תיבות על הטוניקה ואז תיבה אחת לכל אחד מ-IV, V, I ו-V, צורה לא שגרתית של 8 תיבות שממהרת אל הסיום.",
+    "from": "b68071f8da"
+  },
+  "lib.eight-bar-trouble-in-mind.name": {
+    "text": "בלוז של 8 תיבות, iv מינורי, VI7",
+    "from": "f1979e67b4"
+  },
+  "lib.eight-bar-trouble-in-mind.why": {
+    "text": "iv מינורי ודומיננטה משנית נותנים לבלוז הזה של 8 תיבות, בגוון גוספל, תפנית מתוקה ושירית יותר.",
+    "from": "bc1ba36fb2"
+  },
+  "lib.eight-bar-sitting-on-top.name": {
+    "text": "בלוז של 8 תיבות, iv מינורי",
+    "from": "c4c52b0c3e"
+  },
+  "lib.eight-bar-sitting-on-top.why": {
+    "text": "הטוניקה עם הספטימה מובילה אל IV ואל iv שאול לפני דומיננטה וטרנאראונד כפול, בלוז קאנטרי של 8 תיבות.",
+    "from": "14af4432fc"
+  },
+  "lib.eight-bar-aint-nobodys-business.name": {
+    "text": "בלוז של 8 תיבות, III מז׳ורי",
+    "from": "5f04b9047c"
+  },
+  "lib.eight-bar-aint-nobodys-business.why": {
+    "text": "III מז׳ורי, iv שאול וטרנאראונד vi-ii-V נותנים לשמונה התיבות צורה של בלדת אהבה נכזבת.",
+    "from": "0cdbd91b33"
+  },
+  "lib.eight-bar-twelve-minus-four.name": {
+    "text": "בלוז של 8 תיבות, מתחיל ב-IV",
+    "from": "eebb4df724"
+  },
+  "lib.eight-bar-twelve-minus-four.why": {
+    "text": "הפתיחה בסובדומיננטה מפילה את המאזינים ישר אל השורה השנייה של בלוז 12 תיבות.",
+    "from": "dbc5e9fd74"
+  },
+  "lib.sixteen-bar-extended-tonic.name": {
+    "text": "בלוז של 16 תיבות, טוניקה ארוכה",
+    "from": "5c60446274"
+  },
+  "lib.sixteen-bar-extended-tonic.why": {
+    "text": "שמונה תיבות של טוניקה בסטופ-טיים לפני הסיום הרגיל של 12 תיבות, כך שהמתח נבנה על אקורד אחד.",
+    "from": "301e05f25a"
+  },
+  "lib.sixteen-bar-repeated-middle.name": {
+    "text": "בלוז של 16 תיבות, האמצע פעמיים",
+    "from": "0263596e1a"
+  },
+  "lib.sixteen-bar-repeated-middle.why": {
+    "text": "השורה מ-IV אל I מושרת פעמיים לפני הטרנאראונד, צורה של פולק-בלוז שמותחת את האמצע.",
+    "from": "dbbd59c66c"
+  },
+  "lib.sixteen-bar-repeated-turnaround.name": {
+    "text": "בלוז של 16 תיבות, טרנאראונד ארוך",
+    "from": "48e5d5e585"
+  },
+  "lib.sixteen-bar-repeated-turnaround.why": {
+    "text": "הטרנאראונד V-IV מנוגן שלוש פעמים ברצף, כך שסוף הצורה תלוי בגרוב לפני הנחיתה.",
+    "from": "e0a65bed76"
+  },
+  "lib.i-iv-vamp.name": {
+    "text": "ואמפ פלגאלי",
+    "from": "7bbc9dd5ab"
+  },
+  "lib.i-iv-vamp.why": {
+    "text": "טוניקה וסובדומיננטה מתנדנדות הלוך ושוב, הגרוב הפתוח והכנסייתי שמאחורי ואמפים של גוספל ובתים של סול.",
+    "from": "5a795527ae"
+  },
+  "lib.gospel-four-five-flat-six-flat-seven-one.name": {
+    "text": "סיום גוספל במדרגות עולות",
+    "from": "675d1adf36"
+  },
+  "lib.gospel-four-five-flat-six-flat-seven-one.why": {
+    "text": "שני צעדים דיאטוניים ושניים שאולים מטפסים בצעדים אל הטוניקה, סיום גוספל דרמטי.",
+    "from": "5359668631"
+  },
+  "lib.minor-three-chord.name": {
+    "text": "שיר של שלושה אקורדים במינור",
+    "from": "398de47393"
+  },
+  "lib.minor-three-chord.why": {
+    "text": "טוניקה וסובדומיננטה מינוריות עם דומיננטה מז׳ורית, מנוע המינור ההרמוני של שירים איטיים ושל שירי גיטרה ברחוב כאחד.",
+    "from": "27f630eab7"
+  },
+  "lib.i-vi-two-chord.name": {
+    "text": "ואמפ עם המינור המקביל",
+    "from": "0b41ad3883"
+  },
+  "lib.i-vi-two-chord.why": {
+    "text": "לטוניקה ולמינור המקביל שני צלילים משותפים, כך שהוואמפ מתנדנד בעדינות בין בהיר לרך.",
+    "from": "ae291d450e"
+  },
+  "lib.pachelbel-canon.name": {
+    "text": "מהלך הקנון של פכלבל",
+    "from": "0d4877cc64"
+  },
+  "lib.pachelbel-canon.why": {
+    "text": "הבס יורד קוורטה ועולה צעד בתבנית חוזרת, כך שהאקורדים יורדים בחן ונשארים בהירים.",
+    "from": "b579924b0e"
+  },
+  "lib.galant-romanesca.name": {
+    "text": "סכמת Romanesca",
+    "from": "f1c1e11c49"
+  },
+  "lib.galant-romanesca.why": {
+    "text": "בס שיורד בצעדים מתחת לאקורדים שמתחלפים בין מצב יסודי להיפוך ראשון, מהלך הפתיחה האצילי של הסגנון הגאלאנטי.",
+    "from": "6318bd2f81"
+  },
+  "lib.prinner.name": {
+    "text": "סכמת Prinner",
+    "from": "1dc7ef36d7"
+  },
+  "lib.prinner.why": {
+    "text": "הבס יורד 4-3-2-1 מתחת לקו עליון יורד, התשובה העדינה של הסגנון הגאלאנטי למשפט פתיחה.",
+    "from": "d720eb3370"
+  },
+  "lib.fonte.name": {
+    "text": "סכמת Fonte",
+    "from": "d9d1b97d2f"
+  },
+  "lib.fonte.why": {
+    "text": "קדנצה אל ii מינורי חוזרת צעד אחד נמוך יותר במז׳ור, כך שהמשפט יורד כמו מים ממזרקה.",
+    "from": "c2f31c3d75"
+  },
+  "lib.monte.name": {
+    "text": "סכמת Monte",
+    "from": "582d9083b9"
+  },
+  "lib.monte.why": {
+    "text": "כל דומיננטה משנית נפתרת צעד למעלה, כך שהמשפט מטפס כמו שביל הררי לעבר הדומיננטה.",
+    "from": "47e492a19f"
+  },
+  "lib.ponte.name": {
+    "text": "סכמת Ponte",
+    "from": "0fe359f393"
+  },
+  "lib.ponte.why": {
+    "text": "הדומיננטה מוחזקת כמו נקודת עוגב בזמן שהמנגינה מטפסת, גשר שבונה ציפייה לחזרת הטוניקה.",
+    "from": "acae835bbb"
+  },
+  "lib.galant-do-re-mi.name": {
+    "text": "סכמת Do-Re-Mi",
+    "from": "399e77a362"
+  },
+  "lib.galant-do-re-mi.why": {
+    "text": "המנגינה עולה בדרגות 1-2-3 של הסולם מעל טוניקה, דומיננטה ושוב טוניקה, פתיחה פשוטה ובטוחה.",
+    "from": "a822283799"
+  },
+  "lib.meyer.name": {
+    "text": "סכמת Meyer",
+    "from": "eea7baf3cb"
+  },
+  "lib.meyer.why": {
+    "text": "הטוניקה עוברת אל הדומיננטה וחוזרת בזמן שהבס צועד 1-2-7-1, פתיחה מאוזנת של שאלה ותשובה.",
+    "from": "0c4d6be593"
+  },
+  "lib.sol-fa-mi.name": {
+    "text": "סכמת Sol-Fa-Mi",
+    "from": "3e5efd963e"
+  },
+  "lib.sol-fa-mi.why": {
+    "text": "המנגינה יורדת 5-4-4-3 בזמן שהבס עולה אל ii וחוזר דרך הטון המוביל, מהלך פתיחה חצרוני.",
+    "from": "6d41c9bd6e"
+  },
+  "lib.fenaroli.name": {
+    "text": "סכמת Fenaroli",
+    "from": "8fa83d8486"
+  },
+  "lib.fenaroli.why": {
+    "text": "שני זוגות של דומיננטה וטוניקה כשהבס מטפס 7-1-2-3, דמות מעגלית שממשיכה להסתובב סביב הטוניקה.",
+    "from": "4205fae486"
+  },
+  "lib.quiescenza.name": {
+    "text": "סכמת Quiescenza",
+    "from": "95a3db525b"
+  },
+  "lib.quiescenza.why": {
+    "text": "מעל נקודת עוגב של הטוניקה הקו העליון שוקע אל הספטימה המונמכת ומטפס חזרה, מחווה סוגרת ורגועה אחרי קדנצה.",
+    "from": "1fd5406e3f"
+  },
+  "lib.indugio.name": {
+    "text": "סכמת Indugio",
+    "from": "91a752be5f"
+  },
+  "lib.indugio.why": {
+    "text": "מתעכבים על הסובדומיננטה לפני שהבס עולה אל הרביעית המוגבהת, השהיה מכוונת לפני הקדנצה.",
+    "from": "a9f94daca3"
+  },
+  "lib.cadenza-semplice.name": {
+    "text": "Cadenza semplice",
+    "from": "9371c9c3eb"
+  },
+  "lib.cadenza-semplice.why": {
+    "text": "הבס מטפס 3-4-5 אל הדומיננטה וצונח אל הטוניקה, הקדנצה הגאלאנטית הפשוטה.",
+    "from": "c3baafa3a3"
+  },
+  "lib.cadenza-composta.name": {
+    "text": "קוורט-סקסט קדנציאלי",
+    "from": "cbc2c46ab0"
+  },
+  "lib.cadenza-composta.why": {
+    "text": "קוורט-סקסט של הטוניקה מעל בס הדומיננטה דוחה את ה-V7, הקדנצה המורכבת והמפוארת של המוזיקה הקלאסית.",
+    "from": "4eeb9ddc18"
+  },
+  "lib.cadenza-doppia.name": {
+    "text": "Cadenza doppia",
+    "from": "d6c3d0482f"
+  },
+  "lib.cadenza-doppia.why": {
+    "text": "הדומיננטה מוחזקת בזמן שקוורט-סקסט וקוורטה מושהית נפתרים מעליה, קדנצה מקושטת וטקסית.",
+    "from": "ec3a8b3268"
+  },
+  "lib.converging-cadence.name": {
+    "text": "קדנצה מתכנסת",
+    "from": "034fef7597"
+  },
+  "lib.converging-cadence.why": {
+    "text": "הבס מטפס כרומטית 3-4-#4-5 אל חצי קדנצה בזמן שהמנגינה יורדת, והקולות מתכנסים אל הדומיננטה.",
+    "from": "0276cd1399"
+  },
+  "lib.galant-deceptive-cadence.name": {
+    "text": "קדנצה מדומה",
+    "from": "5c69278bf1"
+  },
+  "lib.galant-deceptive-cadence.why": {
+    "text": "הבס מטפס אל הדומיננטה ואז עולה צעד אל vi במקום ליפול אל I, קדנצה שמתחמקת מהיעד שלה.",
+    "from": "36555ddd1e"
+  },
+  "lib.circle-of-fifths-major.name": {
+    "text": "מעגל קווינטות דיאטוני (מז׳ור)",
+    "from": "1a8e019485"
+  },
+  "lib.circle-of-fifths-major.why": {
+    "text": "כל אקורד דיאטוני מקבל ביקור בקווינטות יורדות, סקוונצה שמרגישה בלתי ניתנת לעצירה וחוזרת לנקודת ההתחלה.",
+    "from": "5a776c849b"
+  },
+  "lib.circle-of-fifths-minor.name": {
+    "text": "מעגל קווינטות דיאטוני (מינור)",
+    "from": "f34cc13ecb"
+  },
+  "lib.circle-of-fifths-minor.why": {
+    "text": "המעגל בסולם מינורי עובר דרך המז׳ור המקביל לפני שהדומיננטה מושכת אותו חזרה אל טוניקת המינור.",
+    "from": "fef2fc8ec4"
+  },
+  "lib.rule-of-the-octave-ascending.name": {
+    "text": "חוק האוקטבה (עולה)",
+    "from": "3b9069ff1b"
+  },
+  "lib.rule-of-the-octave-ascending.why": {
+    "text": "כל צעד של בס עולה בסולם מז׳ור מקבל את האקורד הבארוקי המקובל שלו, כך שסולם פשוט הופך למהלך שלם.",
+    "from": "2970c752b6"
+  },
+  "lib.rule-of-the-octave-descending.name": {
+    "text": "חוק האוקטבה (יורד)",
+    "from": "8e5677dfd0"
+  },
+  "lib.rule-of-the-octave-descending.why": {
+    "text": "הסולם היורד מקבל הרמוניה שבה V הופך לרגע לטוניקה על הדרגה השישית, מודל לליווי של כל בס יורד.",
+    "from": "fee813a810"
+  },
+  "lib.lament-bass-diatonic.name": {
+    "text": "בס קינה דיאטוני",
+    "from": "95a26c4976"
+  },
+  "lib.lament-bass-diatonic.why": {
+    "text": "הבס יורד ארבעה צעדים מהטוניקה אל הדומיננטה מתחת להיפוכים רכים במינור, סמל האבל של הבארוק.",
+    "from": "473696fc34"
+  },
+  "lib.lament-bass-chromatic.name": {
+    "text": "בס קינה כרומטי",
+    "from": "1c18d91759"
+  },
+  "lib.lament-bass-chromatic.why": {
+    "text": "הבס שוקע בחצאי טון מהטוניקה אל הדומיננטה, וכל צעד כרומטי מוסיף משקל לאבל.",
+    "from": "2d67899696"
+  },
+  "lib.phrygian-half-cadence.name": {
+    "text": "חצי קדנצה פריגית",
+    "from": "28144204f2"
+  },
+  "lib.phrygian-half-cadence.why": {
+    "text": "הבס יורד חצי טון מהשישית המונמכת אל הדומיננטה, סגירה ארכאית ושואלת במינור.",
+    "from": "b4a352a5e4"
+  },
+  "lib.ascending-5-6-sequence.name": {
+    "text": "סקוונצת 5-6 עולה",
+    "from": "dbf45fd38b"
+  },
+  "lib.ascending-5-6-sequence.why": {
+    "text": "כל אקורד חולק את הבס שלו עם הבא ואז הבס עולה צעד, כך שהמוזיקה מטפסת דרגה אחת בכל פעם.",
+    "from": "9daa4a1ad2"
+  },
+  "lib.descending-5-6-sequence.name": {
+    "text": "סקוונצת 5-6 יורדת",
+    "from": "ef489fe644"
+  },
+  "lib.descending-5-6-sequence.why": {
+    "text": "אקורדים במצב יסודי מתחלפים עם היפוכים ראשונים מעל בס שיורד בצעדים, ירידה חלקה ושרה.",
+    "from": "bba791ae33"
+  },
+  "lib.rosalia-sequence.name": {
+    "text": "סקוונצה של קוורטה למעלה, טרצה למטה",
+    "from": "e7bf538e6e"
+  },
+  "lib.rosalia-sequence.why": {
+    "text": "צלילי היסוד עולים קוורטה ויורדים טרצה, כך שכל זוג אקורדים יושב צעד מעל הקודם בטיפוס עליז.",
+    "from": "371ee46492"
+  },
+  "lib.la-folia.name": {
+    "text": "La Folia",
+    "from": "b8621e1795"
+  },
+  "lib.la-folia.why": {
+    "text": "בסו אוסטינטו איטי של סרבנדה שמתנדנד בין טוניקת המינור, הדומיננטה והמז׳ור המקביל, בנוי לווריאציות בלי סוף.",
+    "from": "ba610929ef"
+  },
+  "lib.romanesca-ground.name": {
+    "text": "בסו אוסטינטו Romanesca",
+    "from": "47c3e86f9a"
+  },
+  "lib.romanesca-ground.why": {
+    "text": "בסו אוסטינטו שמתחיל במז׳ור המקביל ומחליק אל המינור וחזרה, מרכיב קבוע באימפרוביזציה של המאה ה-16.",
+    "from": "2154407893"
+  },
+  "lib.passamezzo-antico.name": {
+    "text": "Passamezzo antico",
+    "from": "b2852e3ab7"
+  },
+  "lib.passamezzo-antico.why": {
+    "text": "טוניקת המינור והסובטוניקה מתחלפות, ואחריהן המז׳ור המקביל והדומיננטה, הבסו אוסטינטו של הרנסנס שמאחורי אינספור ריקודים.",
+    "from": "35afc604aa"
+  },
+  "lib.passamezzo-moderno.name": {
+    "text": "Passamezzo moderno",
+    "from": "b22721de89"
+  },
+  "lib.passamezzo-moderno.why": {
+    "text": "הטוניקה מתחלפת עם הסובדומיננטה והדומיננטה בשני חלקים מאוזנים, הבסו אוסטינטו המז׳ורי של הרנסנס ששיר העם ירש.",
+    "from": "da9f324a26"
+  },
+  "lib.neapolitan-cadence.name": {
+    "text": "קדנצה נפוליטנית",
+    "from": "761ac51492"
+  },
+  "lib.neapolitan-cadence.why": {
+    "text": "הדרגה השנייה המונמכת, מעל הדרגה הרביעית בבס, מאפילה על הגישה אל הדומיננטה בירידה נוגעת ללב של חצי טון.",
+    "from": "aa71238ce7"
+  },
+  "lib.italian-sixth-cadence.name": {
+    "text": "קדנצה עם סקסטה איטלקית",
+    "from": "f7b5f83c56"
+  },
+  "lib.italian-sixth-cadence.why": {
+    "text": "השישית המונמכת בבס והרביעית המוגבהת מעליה נפתחות החוצה בחצי טון אל הדומיננטה.",
+    "from": "bf09ed895d"
+  },
+  "lib.german-sixth-cadence.name": {
+    "text": "קדנצה עם סקסטה גרמנית",
+    "from": "dc7aa26aa8"
+  },
+  "lib.german-sixth-cadence.why": {
+    "text": "אקורד שנשמע כמו ספטאקורד דומיננטי על השישית המונמכת נפתר דרך קוורט-סקסט קדנציאלי, גישה עשירה אל V.",
+    "from": "0c9b055c1b"
+  },
+  "lib.picardy-third.name": {
+    "text": "קדנצה עם טרצה פיקרדית",
+    "from": "2951f85f2a"
+  },
+  "lib.picardy-third.why": {
+    "text": "מהלך במינור שמסתיים בטוניקה מז׳ורית, כך שהאקורד האחרון מגיע כמו אור אחרי צל.",
+    "from": "f995c4a41f"
+  },
+  "lib.tristan-progression.name": {
+    "text": "הפתרון של אקורד טריסטן",
+    "from": "ac01a8a41f"
+  },
+  "lib.tristan-progression.why": {
+    "text": "אקורד חצי מוקטן נמס אל ספטאקורד דומיננטי שלעולם לא מגיע לטוניקה שלו, סמל הכמיהה הרומנטית.",
+    "from": "b659818117"
+  },
+  "lib.moravian-cadence.name": {
+    "text": "קדנצה מורבית",
+    "from": "8918548872"
+  },
+  "lib.moravian-cadence.why": {
+    "text": "הצלילים החיצוניים של סובדומיננטה עם סקסטה מוספת נעים פנימה בטון שלם אל טוניקה בהיפוך ראשון, סגירה רכה ועממית.",
+    "from": "058ea68f15"
+  },
+  "lib.dorian-shuttle.name": {
+    "text": "i7-IV7 (נדנדה דורית)",
+    "from": "e11a35a528"
+  },
+  "lib.dorian-shuttle.why": {
+    "text": "ה-IV המז׳ורי נושא את השישית המוגבהת של המודוס הדורי, כך שהוואמפ המינורי נשמע רגוע וגרובי ולא עצוב.",
+    "from": "9f6cd15512"
+  },
+  "lib.dorian-i-biii-bvii-iv.name": {
+    "text": "לופ דורי של ארבעה אקורדים",
+    "from": "a0a7bceb87"
+  },
+  "lib.dorian-i-biii-bvii-iv.why": {
+    "text": "טוניקה מינורית שעונה לה בסוף IV מז׳ורי, כך שהלופ מרחף בין קדרות מינורית לבהירות דורית.",
+    "from": "97aa6f2952"
+  },
+  "lib.aeolian-i-bvi-shuttle.name": {
+    "text": "נדנדה מינורית עם ⁦bVI⁩",
+    "from": "26377a9f9e"
+  },
+  "lib.aeolian-i-bvi-shuttle.why": {
+    "text": "לטוניקה המינורית ולאקורד המז׳ור על השישית המונמכת שני צלילים משותפים, נדנוד חשוף ועצוב של שני אקורדים.",
+    "from": "803045c7e7"
+  },
+  "lib.mixolydian-subtonic-shuttle.name": {
+    "text": "I-bVII (נדנדת סובטוניקה)",
+    "from": "f7936da18a"
+  },
+  "lib.mixolydian-subtonic-shuttle.why": {
+    "text": "הטוניקה ואקורד המז׳ור שטון שלם מתחתיה מתחלפים בלי דומיננטה, הצליל המשוחרר והשחצני של רוק מיקסולידי.",
+    "from": "255c078a83"
+  },
+  "lib.lydian-shuttle.name": {
+    "text": "I-II (נדנדה לידית)",
+    "from": "95fc20d0ad"
+  },
+  "lib.lydian-shuttle.why": {
+    "text": "ה-II המז׳ורי מכניס את הרביעית המוגבהת, כך שהטוניקה כאילו מרחפת למעלה בפליאה.",
+    "from": "a08503bdd6"
+  },
+  "lib.lydian-cadence.name": {
+    "text": "II-IV-I (קדנצה לידית)",
+    "from": "469d221122"
+  },
+  "lib.lydian-cadence.why": {
+    "text": "ה-II הלידי יורד אל IV ואז הביתה, קדנצה שמשית שנמנעת לגמרי מהדומיננטה.",
+    "from": "f2d7c65cf4"
+  },
+  "lib.phrygian-vamp.name": {
+    "text": "i-bII (ואמפ פריגי)",
+    "from": "a0a6675be7"
+  },
+  "lib.phrygian-vamp.why": {
+    "text": "חצי הטון שמעל הטוניקה המינורית נותן משיכה מאיימת ואקזוטית, הלב של ריפי מטאל פריגיים.",
+    "from": "d0ced3e5a3"
+  },
+  "lib.phrygian-i-bii-biii.name": {
+    "text": "i-bII-bIII (טיפוס פריגי)",
+    "from": "f9e2722ec9"
+  },
+  "lib.phrygian-i-bii-biii.why": {
+    "text": "הריף מטפס חצי טון ואז טון שלם מהטוניקה המינורית, דמות פריגית אפלה וכבדה.",
+    "from": "9c62067e71"
+  },
+  "lib.aeolian-i-bvi-iv-bvii.name": {
+    "text": "לופ מטאל איאולי",
+    "from": "57e700a933"
+  },
+  "lib.aeolian-i-bvi-iv-bvii.why": {
+    "text": "הטוניקה המינורית יורדת אל bVI ומטפסת חזרה דרך iv ו-bVII, לופ מודאלי בלי טון מוביל.",
+    "from": "ddcacba351"
+  },
+  "lib.aeolian-cadence.name": {
+    "text": "bVI-bVII-i (קדנצה איאולית)",
+    "from": "4ce22e6a15"
+  },
+  "lib.aeolian-cadence.why": {
+    "text": "שני אקורדי מז׳ור מטפסים בטון שלם אל טוניקה מינורית, הגעה הרואית אבל קודרת.",
+    "from": "b746d630d4"
+  },
+  "lib.chromatic-mediant-bvi.name": {
+    "text": "מדיאנטה כרומטית, טרצה גדולה",
+    "from": "d179b8fd1e"
+  },
+  "lib.chromatic-mediant-bvi.why": {
+    "text": "אקורד מז׳ור טרצה גדולה מתחת חולק צליל אחד עם הטוניקה, שינוי צבע פתאומי וזוהר.",
+    "from": "48532bb08d"
+  },
+  "lib.chromatic-mediant-biii.name": {
+    "text": "מדיאנטה כרומטית, טרצה קטנה",
+    "from": "f2653aebf2"
+  },
+  "lib.chromatic-mediant-biii.why": {
+    "text": "אקורד מז׳ור טרצה קטנה מעל הטוניקה חולק איתה צליל אחד, טלטלה נועזת וקולנועית.",
+    "from": "b29658ecdc"
+  },
+  "lib.hexatonic-pole.name": {
+    "text": "קוטב הקסטוני",
+    "from": "1a6d1c30a6"
+  },
+  "lib.hexatonic-pole.why": {
+    "text": "אקורד מינור טרצה גדולה מתחת לטוניקה המז׳ורית לא חולק איתה אף צליל, מעבר מוזר ולא מהעולם הזה.",
+    "from": "b829e42759"
+  },
+  "lib.doubly-chromatic-biii.name": {
+    "text": "I-biii (מדיאנטה כרומטית כפולה)",
+    "from": "f44d4dc006"
+  },
+  "lib.doubly-chromatic-biii.why": {
+    "text": "לאקורד מינור טרצה קטנה מעל הטוניקה המז׳ורית אין איתה צלילים משותפים, זעזוע אפל שמערער את ההתמצאות.",
+    "from": "73a486e227"
+  },
+  "lib.imperial-march-mediant.name": {
+    "text": "i-bvi (מדיאנטה כרומטית מינורית)",
+    "from": "d0c1d7a446"
+  },
+  "lib.imperial-march-mediant.why": {
+    "text": "שני אקורדי מינור במרחק טרצה גדולה חולקים צליל אחד, מהלך שמוזיקת קולנוע משתמשת בו לרוע, לכוח ולאיום.",
+    "from": "872ee7f430"
+  },
+  "lib.minor-plagal-shuttle.name": {
+    "text": "קדנצה פלגאלית מינורית",
+    "from": "98c1225723"
+  },
+  "lib.minor-plagal-shuttle.why": {
+    "text": "iv מינורי שאול מעל טוניקה מתמשכת נותן זוהר מר-מתוק ומלא כמיהה.",
+    "from": "d1895ed87d"
+  },
+  "lib.man-of-steel-progression.name": {
+    "text": "לופ הרואי עם ⁦bVI⁩",
+    "from": "b4f49bb943"
+  },
+  "lib.man-of-steel-progression.why": {
+    "text": "bVI שאול בין הטוניקה ל-IV מטיל צל על סולם מז׳ור הרואי, גבורה עם איום מתחת.",
+    "from": "5c96701354"
+  },
+  "lib.interstellar-progression.name": {
+    "text": "לופ אמביינט במינור",
+    "from": "2e352db010"
+  },
+  "lib.interstellar-progression.why": {
+    "text": "bVI עם ספטימה גדולה ו-v מינורי מרככים את סולם המינור, כך שהלופ מרגיש עצום ופחות בודד.",
+    "from": "5212f45dd2"
+  },
+  "lib.mario-cadence.name": {
+    "text": "קדנצה איאולית, סיום במז׳ור",
+    "from": "8fb900c0f7"
+  },
+  "lib.mario-cadence.why": {
+    "text": "שני אקורדים שאולים מהמינור מטפסים בטונים שלמים אל טוניקה מז׳ורית, סיום של תרועת ניצחון.",
+    "from": "6a02d21b77"
+  },
+  "lib.andalusian-cadence.name": {
+    "text": "קדנצה אנדלוסית",
+    "from": "5f7443024e"
+  },
+  "lib.andalusian-cadence.why": {
+    "text": "ארבעה אקורדים יורדים בטטרכורד המינורי אל אקורד מז׳ור על הדרגה החמישית, שהפלמנקו שומע כבית פריגי.",
+    "from": "591c628118"
+  },
+  "lib.andalusian-minor-bvii.name": {
+    "text": "i-bvii-bVI-V7 (אנדלוסית עם ⁦bvii⁩ מינורי)",
+    "from": "a342e4641c"
+  },
+  "lib.andalusian-minor-bvii.why": {
+    "text": "כשהאקורד השני הופך למינור, הירידה נעשית חלקה יותר והקדנצה מקבלת צבע אפל ומודאלי יותר.",
+    "from": "e233f6a61b"
+  },
+  "lib.solea-por-arriba-letra.name": {
+    "text": "לטרה של סולאה",
+    "from": "4de29b138f"
+  },
+  "lib.solea-por-arriba-letra.why": {
+    "text": "לאורך שני קומפסים של 12 ספירות הטוניקה עולה דרך הספטימה שלה אל iv ויורדת חזרה בטטרכורד הפריגי, הלב הטקסי של הפלמנקו.",
+    "from": "3c9c4496f7"
+  },
+  "lib.flamenco-cambio.name": {
+    "text": "קמביו בפלמנקו",
+    "from": "7b2c25e22f"
+  },
+  "lib.flamenco-cambio.why": {
+    "text": "המעבר מ-bII אל bVI נשמע לרגע כמו המז׳ור המקביל, לפני חצי הטון חזרה למטה אל הטוניקה הפריגית.",
+    "from": "04264cbb8d"
+  },
+  "lib.farruca-compas.name": {
+    "text": "קומפס של פארוקה",
+    "from": "74b57d8af7"
+  },
+  "lib.farruca-compas.why": {
+    "text": "ספטאקורד דומיננטי וטוניקה מינורית מתחלפים בתיבות של ארבע ספירות, דופק מינורי חמור וגאה.",
+    "from": "06d2ce4436"
+  },
+  "lib.farruca-llamada.name": {
+    "text": "יאמדה של פארוקה",
+    "from": "644b886e29"
+  },
+  "lib.farruca-llamada.why": {
+    "text": "הסובדומיננטה מובילה אל קדנצה מינורית פשוטה, הסגירה בלה מינור שמסיימת משפטים של פארוקה.",
+    "from": "10d9d3e947"
+  },
+  "lib.fandango-de-huelva-copla.name": {
+    "text": "קופלה של פנדנגו דה ואלבה",
+    "from": "fef76387a4"
+  },
+  "lib.fandango-de-huelva-copla.why": {
+    "text": "הקופלה המושרת עוזבת את הטוניקה הפריגית לאזור המז׳ור המקביל ונופלת חזרה דרך bII, הצורה הקלאסית של הפנדנגו.",
+    "from": "d87e58d890"
+  },
+  "lib.flamenco-guajira.name": {
+    "text": "לטרה של גוואחירה",
+    "from": "55efa4bf4f"
+  },
+  "lib.flamenco-guajira.why": {
+    "text": "צורת שיר מז׳ורית בטעם קובני בקומפס של 12 הספירות של הפלמנקו, שמתנדנדת בין טוניקה לדומיננטה עם פנייה vi-ii.",
+    "from": "71f152f047"
+  },
+  "lib.girl-from-ipanema-a.name": {
+    "text": "חלק A בבוסה עם II7",
+    "from": "a33fd76aa2"
+  },
+  "lib.girl-from-ipanema-a.why": {
+    "text": "II7 בגוון לידי מרחף מעל הטוניקה לפני ש-ii ודומיננטה של תחליף טריטון גולשים בחצי טון הביתה.",
+    "from": "dfd28517f1"
+  },
+  "lib.blue-bossa-changes.name": {
+    "text": "בוסה מינורית של 16 תיבות",
+    "from": "a1bd709712"
+  },
+  "lib.blue-bossa-changes.why": {
+    "text": "קדנצות ii-V-i במינור מקיפות ii-V-I קצר חצי טון למעלה, בוסה מינורית צוננת ושטופת שמש.",
+    "from": "43ea0dcbf0"
+  },
+  "lib.i-iv-v-iv.name": {
+    "text": "לופ ריקוד של שלושה אקורדים",
+    "from": "8b9a78f38d"
+  },
+  "lib.i-iv-v-iv.why": {
+    "text": "ה-V חוזר אל IV במקום להיפתר, כך שהלופ מסתובב בלי סוף, מושלם לגרוב של ריקוד או למונטונו.",
+    "from": "6f418571f6"
+  },
+  "lib.double-tonic.name": {
+    "text": "i-bVII (טוניקה כפולה)",
+    "from": "9849f26184"
+  },
+  "lib.double-tonic.why": {
+    "text": "המנגינה מתנדנדת בין טוניקה מינורית לאקורד שטון שלם מתחתיה, פעימת הלב המודאלית של השיר האנגלי, הסקוטי והאירי.",
+    "from": "b419be09aa"
+  },
+  "lib.double-tonic-with-dominant.name": {
+    "text": "טוניקה כפולה עם סגירה בדומיננטה",
+    "from": "e16261dd1f"
+  },
+  "lib.double-tonic-with-dominant.why": {
+    "text": "נדנדת הטוניקה הכפולה נסגרת בדומיננטה אמיתית, צורת מנגינה שמובילה ישר אל ה-passamezzo antico.",
+    "from": "ed96ac3e49"
+  },
+  "lib.tonic-dominant-vamp.name": {
+    "text": "ואמפ טוניקה-דומיננטה",
+    "from": "88c5e928b8"
+  },
+  "lib.tonic-dominant-vamp.why": {
+    "text": "רק הבית והספטאקורד הדומיננטי, הנדנוד ההרמוני הפשוט ביותר של ריקודי עם, פולקות, קאנטרי והקומפס של אלגריאס.",
+    "from": "85a7e5994b"
+  },
+  "lib.freygish-vamp.name": {
+    "text": "ואמפ פריגיש",
+    "from": "0437432feb"
+  },
+  "lib.freygish-vamp.why": {
+    "text": "הטוניקה המז׳ורית של הפריגיש מתחלפת עם אקורד מינור טון שלם מתחת, שהטרצה שלו נותנת משיכה של חצי טון חזרה אל הטוניקה.",
+    "from": "bb00c6ad68"
+  },
+  "lib.hijaz-vamp.name": {
+    "text": "ואמפ חיג׳אז",
+    "from": "3ed9ee61f7"
+  },
+  "lib.hijaz-vamp.why": {
+    "text": "השנייה המונמכת מעל טוניקה מז׳ורית משרטטת את הסקונדה המוגדלת של החיג׳אז, נדנוד היפנוטי ומזרחי.",
+    "from": "e6e3777ba7"
+  },
+  "lib.royal-road.name": {
+    "text": "מהלך הדרך המלכותית",
+    "from": "b903656b58"
+  },
+  "lib.royal-road.why": {
+    "text": "הסובדומיננטה והדומיננטה מטפסות, ואז iii ו-vi באים במקום הטוניקה הצפויה, הרמה מרה-מתוקה שפזמונים של J-pop אוהבים.",
+    "from": "4dd9783781"
+  },
+  "lib.royal-road-cadence.name": {
+    "text": "הדרך המלכותית עם ii-V-I",
+    "from": "6ebab98bf1"
+  },
+  "lib.royal-road-cadence.why": {
+    "text": "הדרך המלכותית ממשיכה לרדת בקווינטות אחרי vi עד שהיא מגיעה לטוניקה, והופכת את הלופ לקדנצה שלמה.",
+    "from": "368ae297a9"
+  },
+  "lib.royal-road-secondary-dominants.name": {
+    "text": "הדרך המלכותית עם דומיננטות משניות",
+    "from": "e404ff49bf"
+  },
+  "lib.royal-road-secondary-dominants.why": {
+    "text": "כש-iii ו-vi הופכים לספטאקורדים דומיננטיים, הדרך המלכותית דוחפת קדימה במתח בהיר ועיקש יותר.",
+    "from": "bffa7357cb"
+  },
+  "lib.just-the-two-of-us.name": {
+    "text": "לופ סול-ג׳אז עם III7",
+    "from": "c7ac912ad9"
+  },
+  "lib.just-the-two-of-us.why": {
+    "text": "III7 של דומיננטה משנית מטה את הסולם לעבר המינור המקביל שלו, ואז v7-I7 מחליק חזרה למעלה, לופ עירוני ומעושן.",
+    "from": "f82f6c75b9"
+  },
+  "lib.four-five-six-one.name": {
+    "text": "לופ הקלאס",
+    "from": "43f7724dd5"
+  },
+  "lib.four-five-six-one.why": {
+    "text": "IV ו-V עולים אל vi במקום אל הטוניקה, והטוניקה מגיעה תיבה אחת מאוחר יותר, לופ מלא תקווה שממשיך לעלות במדרגות.",
+    "from": "8101271eef"
+  },
+  "lib.interstate-love-song-descent.name": {
+    "text": "קינה כרומטית עם חצי מוקטן",
+    "from": "f6312a1bbd"
+  },
+  "lib.interstate-love-song-descent.why": {
+    "text": "בס הקינה הכרומטי מתכופף דרך אקורד חצי מוקטן על השישית המוגבהת לפני שהוא נוחת על השישית המונמכת.",
+    "from": "8710768310"
+  },
+  "lib.andalusian-secondary-dominant.name": {
+    "text": "i-bVII7-bIII-bVI-V (אנדלוסית עם דומיננטה משנית)",
+    "from": "cd0571af72"
+  },
+  "lib.andalusian-secondary-dominant.why": {
+    "text": "ספטאקורד דומיננטי על bVII הופך לרגע את המז׳ור המקביל לטוניקה, כך שהקינה עוברת עיקוף דרך אקורדים בהירים לפני הסגירה הפריגית.",
+    "from": "4c4c4dad6b"
+  },
+  "lib.fandango-estribillo-circle.name": {
+    "text": "אסטריבייו של פנדנגו בקווינטות",
+    "from": "907dba3d38"
+  },
+  "lib.fandango-estribillo-circle.why": {
+    "text": "אחרי iv ההרמוניה רצה בשרשרת של ספטאקורדים דומיננטיים במורד מעגל הקווינטות וצונחת אל הטוניקה הפריגית דרך bII.",
+    "from": "1cab8d552d"
+  },
+  "lib.farruca-letra-close.name": {
+    "text": "i-bVI-V7-i (סגירת הלטרה של פארוקה)",
+    "from": "6c819bf281"
+  },
+  "lib.farruca-letra-close.why": {
+    "text": "השישית המונמכת מחליקה חצי טון למטה אל הספטאקורד הדומיננטי, קדנצה מינורית ספרדית חשופה.",
+    "from": "8bfc8f63f6"
+  },
+  "lib.royal-road-minor-form.name": {
+    "text": "הדרך המלכותית, בסולם מינורי",
+    "from": "ca003c953b"
+  },
+  "lib.royal-road-minor-form.why": {
+    "text": "העלייה של הדרך המלכותית מושתלת במינור, מטפסת מ-iv ו-v אל המז׳ור המקביל ומתיישבת על bVI.",
+    "from": "c581ac046a"
+  },
+  "lib.beethoven-lament-german-sixth.name": {
+    "text": "קינה כרומטית עם סקסטה גרמנית",
+    "from": "44d1b23ea1"
+  },
+  "lib.beethoven-lament-german-sixth.why": {
+    "text": "הבס הכרומטי יורד אל השישית המונמכת, ושם סקסטה גרמנית וקוורט-סקסט קדנציאלי דוחפים בכוח אל הדומיננטה.",
+    "from": "d30b0f2fd5"
+  },
+  "lib.jupiter.name": {
+    "text": "סכמת Jupiter",
+    "from": "4fc996ca41"
+  },
+  "lib.jupiter.why": {
+    "text": "המנגינה מטפסת בדרגות 1-2 וקופצת אל 4 לפני שהיא מתיישבת על 3, בזמן שהבס יורד צעד אל 7 וצונח אל 5, פתיחה בהירה ובטוחה.",
+    "from": "85b7ddcfb1"
+  },
+  "lib.pastorella.name": {
+    "text": "סכמת Pastorella",
+    "from": "d19a438d4f"
+  },
+  "lib.pastorella.why": {
+    "text": "מעל בס שצונח מדרגה 1 אל 5 ונשאר שם, המנגינה מתנדנדת 3-2 ואז 4-3, פתיחה כפרית ועדינה שמתנדנדת בין טוניקה לדומיננטה.",
+    "from": "73289c5982"
+  },
+  "lib.modulating-prinner.name": {
+    "text": "סכמת Prinner מודולטיבית",
+    "from": "c49c4aac14"
+  },
+  "lib.modulating-prinner.why": {
+    "text": "הקו היורד של ה-Prinner מוזז קווינטה למעלה, כך שהבס יורד בדרגות 1-7-6-5 ורביעית מוגבהת הופכת את הדומיננטה לטוניקה החדשה.",
+    "from": "e0618697c1"
+  },
+  "lib.passo-indietro.name": {
+    "text": "סכמת Passo Indietro",
+    "from": "6f1df905bb"
+  },
+  "lib.passo-indietro.why": {
+    "text": "הבס עושה צעד אחורה מדרגה 4 אל 3 מתחת לספטאקורד דומיננטי, תנועה קטנה לאחור שמאפסת את המשפט רגע לפני קדנצה חזקה.",
+    "from": "ae9233fb44"
+  },
+  "lib.galant-comma.name": {
+    "text": "סכמת Comma",
+    "from": "23c29ffbba"
+  },
+  "lib.galant-comma.why": {
+    "text": "המנגינה יורדת בדרגות 4-3 בזמן שהבס עולה 7-1, הסגירה הגאלאנטית הקטנה ביותר, פסיק קל בסוף משפט קצר ולא נקודה.",
+    "from": "07ec7ee31b"
+  },
+  "lib.galant-evaded-cadence.name": {
+    "text": "קדנצה מתחמקת",
+    "from": "557165d07c"
+  },
+  "lib.galant-evaded-cadence.why": {
+    "text": "גישה רגילה לקדנצה מגיעה אל V, אבל הבס מחליק חזרה אל דרגה 3 מתחת לטוניקה בהיפוך ראשון, כך שהמשפט מתחמק מהסגירה וממשיך.",
+    "from": "9a1210ac4a"
+  },
+  "lib.chan-chan-son-vamp.name": {
+    "text": "לופ סון קובני במינור",
+    "from": "dd453b83ff"
+  },
+  "lib.chan-chan-son-vamp.why": {
+    "text": "הטוניקה המינורית עולה אל המז׳ור המקביל שלה ואל הסובדומיננטה המינורית לפני שדומיננטה מז׳ורית מושכת חזרה, לופ סון נינוח ונוגה לטרס ולקול.",
+    "from": "636aaf16f8"
+  },
+  "lib.salsa-minor-montuno.name": {
+    "text": "מונטונו סלסה במינור",
+    "from": "70293c434e"
+  },
+  "lib.salsa-minor-montuno.why": {
+    "text": "הצורה המינורית של לופ המונטונו: הדומיננטה המז׳ורית חוזרת אל הסובדומיננטה המינורית במקום להיפתר, כך שהוואמפ של הפסנתר אף פעם לא ממש נח.",
+    "from": "1abc543cdc"
+  },
+  "lib.how-insensitive-descent.name": {
+    "text": "ירידה כרומטית בבוסה מינורית",
+    "from": "d920310382"
+  },
+  "lib.how-insensitive-descent.why": {
+    "text": "מעל בס ששוקע בחצאי טון, הטוניקה המינורית עוברת דרך ספטאקורד מוקטן ואקורד מינור 6 אל אקורדי מייג׳ור 7 בהירים, ואז ii-V מינורי סוגר.",
+    "from": "768cc30e48"
+  },
+  "lib.wave-a-section.name": {
+    "text": "חלק A בבוסה עם iv מינורי",
+    "from": "774ac1b7a2"
+  },
+  "lib.wave-a-section.why": {
+    "text": "אקורד מוקטן על השישית המונמכת מחליק אל v7 ו-I7 כדי להפוך לרגע את IV לטוניקה, ו-IV הופך למינור לפני ששרשרת דומיננטות ופנייה פלגאלית מינורית מובילות הביתה.",
+    "from": "8d7f2d2e4f"
+  },
+  "lib.choro-iv-iio-i-cadence.name": {
+    "text": "קדנצת שורו",
+    "from": "28b31b2c98"
+  },
+  "lib.choro-iv-iio-i-cadence.why": {
+    "text": "הסובדומיננטה המינורית עוברת אל הסופרטוניקה החצי מוקטנת ומתיישבת על הטוניקה המינורית בלי שום דומיננטה, סגירה רכה ונאנחת ששורו משתמש בה בסוף חלקים.",
+    "from": "665d9a0b5f"
+  },
+  "lib.tsyganochka-circle.name": {
+    "text": "מעגל ציגנוצ׳קה",
+    "from": "51673667e9"
+  },
+  "lib.tsyganochka-circle.why": {
+    "text": "הסובדומיננטה המינורית יורדת אל הטוניקה, והספטאקורד הדומיננטי נוחת על טוניקה מז׳ורית עם ספטימה שמושכת ישר חזרה אל iv, כך שהמעגל מסתובב ומאיץ.",
+    "from": "8d4c6c913a"
+  },
+  "lib.vengerka-dve-gitary-verse.name": {
+    "text": "בית של ונגרקה",
+    "from": "b11969d537"
+  },
+  "lib.vengerka-dve-gitary-verse.why": {
+    "text": "כל חצי נפתח בסובדומיננטה המינורית, הדומיננטה הראשונה מחליקה בהטעיה למעלה אל bVI, והשנייה נפתרת הביתה לפני שטוניקה מז׳ורית עם ספטימה משגרת את הבית מחדש.",
+    "from": "ff44126caa"
+  },
+  "lib.marabi-cycle.name": {
+    "text": "מחזור מראבי",
+    "from": "9608c43799"
+  },
+  "lib.marabi-cycle.why": {
+    "text": "טוניקה וסובדומיננטה מובילות אל הטוניקה מעל הקווינטה שלה, שנשענת ישר על הדומיננטה, מחזור של ארבע תיבות שבנוי לחזור כל עוד רוקדים.",
+    "from": "27151d416f"
+  },
+  "lib.freygish-i-iv-bvii-cadence.name": {
+    "text": "קדנצת פריגיש",
+    "from": "ff1c96ff67"
+  },
+  "lib.freygish-i-iv-bvii-cadence.why": {
+    "text": "הטוניקה המז׳ורית של הפריגיש עוברת אל אקורד המינור על הרביעית שלה, ואז אל אקורד המינור שטון שלם מתחת לטוניקה, שהשנייה המונמכת שלו יורדת חצי טון חזרה הביתה.",
+    "from": "38b0427b7f"
+  },
+  "lib.freygish-iv-i-bvii-i.name": {
+    "text": "פניית בולגר בפריגיש",
+    "from": "acac28f5b4"
+  },
+  "lib.freygish-iv-i-bvii-i.why": {
+    "text": "קטע ארוך על אקורד המינור של הרביעית מפנה את מקומו לטוניקה המז׳ורית, ואקורד המינור שטון שלם מתחת מושך חזרה אליה בחצי טון.",
+    "from": "3f1228ef9a"
+  },
+  "lib.mi-sheberakh-bulgar-turn.name": {
+    "text": "פניית מי שברך",
+    "from": "58ff9018b7"
+  },
+  "lib.mi-sheberakh-bulgar-turn.why": {
+    "text": "הספטאקורד הדומיננטי על הדרגה השנייה נושא את הרביעית המוגבהת של המודוס, נשען על v מינורי ונופל חזרה אל הטוניקה המינורית לפני ש-V7 של מינור הרמוני סוגר את המשפט.",
+    "from": "98fd62ba41"
+  },
+  "lib.mogen-ovos-bvii-return.name": {
+    "text": "חזרה למינור בכליזמר",
+    "from": "4ca6346dbd"
+  },
+  "lib.mogen-ovos-bvii-return.why": {
+    "text": "אחרי קטע במז׳ור המקביל, אקורד מינור על הסובטוניקה מכניס את השנייה המונמכת, שיורדת חצי טון אל הטוניקה המינורית.",
+    "from": "bc1102095f"
+  },
+  "lib.omnibus-progression.name": {
+    "text": "מהלך Omnibus",
+    "from": "9ca9e98169"
+  },
+  "lib.omnibus-progression.why": {
+    "text": "הבס מחליק למטה בחצאי טון בזמן שקול עליון מטפס נגדו, כך שהספטאקורד הדומיננטי נמס דרך דומיננטה שנייה וקוורט-סקסט מינורי וחוזר, כאילו הרצפה זזה מתחת לאקורד מוחזק.",
+    "from": "95a60183b8"
+  },
+  "lib.common-tone-diminished-seventh.name": {
+    "text": "ספטאקורד מוקטן עם צליל משותף",
+    "from": "2ec14b6ac9"
+  },
+  "lib.common-tone-diminished-seventh.why": {
+    "text": "ספטאקורד מוקטן מתגנב מעל צליל הטוניקה המוחזק, וכל שאר הקולות נעים בחצי טון חזרה אל אותו אקורד, הבזק של צבע בלי שינוי פונקציה.",
+    "from": "899aad3522"
+  },
+  "lib.ciaccona.name": {
+    "text": "Ciaccona",
+    "from": "ea4905d9e1"
+  },
+  "lib.ciaccona.why": {
+    "text": "טוניקה ודומיננטה ממסגרות ירידה אל המינור המקביל וחזרה אל הדומיננטה, לופ קצר במשקל משולש שאף פעם לא נסגר, כך שהוא נכנס ישר אל החזרה הבאה.",
+    "from": "8f65b3488e"
+  },
+  "lib.bergamasca.name": {
+    "text": "Bergamasca",
+    "from": "fc35ff3b9d"
+  },
+  "lib.bergamasca.why": {
+    "text": "טוניקה, סובדומיננטה, דומיננטה והביתה בשתי תיבות, הקדנצה השלמה הפשוטה ביותר שיש, שהפכה לבסו אוסטינטו שרקדנים ונגנים יכלו לחזור עליו כמה שרצו.",
+    "from": "f75184dcf3"
+  },
+  "lib.fantasy-fifth.name": {
+    "text": "קווינטת הפנטזיה",
+    "from": "c6bd1ebb3c"
+  },
+  "lib.fantasy-fifth.why": {
+    "text": "השישית המוגבהת הופכת את אקורד הרביעית של סולם המינור למז׳ורי, כך שטוניקה אפלה נפתחת אל אקורד בהיר קוורטה למעלה, הצליל של דלת לעולם אחר.",
+    "from": "c1a7ee1cee"
+  },
+  "lib.hexatonic-cycle.name": {
+    "text": "מחזור הקסטוני",
+    "from": "bdbcfde0f7"
+  },
+  "lib.hexatonic-cycle.why": {
+    "text": "כל צעד משנה צליל אחד בחצי טון, לסירוגין מז׳ור ומינור, כך ששישה אקורדים משולשים חוזרים להתחלה בלי ששום סולם משתלט.",
+    "from": "bc9ba9a820"
+  },
+  "lib.shona-mbira-cycle.name": {
+    "text": "מחזור מבירה של השונה",
+    "from": "e615d520de"
+  },
+  "lib.shona-mbira-cycle.why": {
+    "text": "ארבעה משפטים של שלושה אקורדים, שכל אחד מהם מרים צליל יסוד אחד בצעד, כך שהמחזור מטפס בעדינות לאורך הסולם וצונח חזרה להתחלה, לופ בלי קדנצה חזקה שיכול להסתובב שעות.",
+    "from": "8decf66a5b"
+  },
+  "lib.tritone-sub-two-turnaround.name": {
+    "text": "טרנאראונד עם תחליף טריטון",
+    "from": "3558c76169"
+  },
+  "lib.tritone-sub-two-turnaround.why": {
+    "text": "הדומיננטה המשנית II7 מוחלפת בדומיננטה שבמרחק טריטון, כך שהבס יורד בחצאי טון מ-vi אל V והטרנאראונד מחליק הביתה כרומטית.",
+    "from": "8c53c0383c"
+  },
+  "lib.ascending-passing-diminished-turnaround.name": {
+    "text": "טרנאראונד עם מוקטן עולה",
+    "from": "cfeb1c03f9"
+  },
+  "lib.ascending-passing-diminished-turnaround.why": {
+    "text": "ספטאקורד מוקטן על הטוניקה המוגבהת בא במקום VI7 ודוחף את הבס חצי טון למעלה אל ii, המשיכה של דומיננטה משנית עם קו חלק יותר.",
+    "from": "95bd9a347d"
+  },
+  "lib.minor-i-vi-ii-v-turnaround.name": {
+    "text": "טרנאראונד מינורי עם חצי מוקטנים",
+    "from": "ffa951fc30"
+  },
+  "lib.minor-i-vi-ii-v-turnaround.why": {
+    "text": "הצורה המינורית של מחזור I-vi-ii-V: אקורדים חצי מוקטנים על השישית המוגבהת ועל הדרגה השנייה יורדים בקווינטות אל הדומיננטה, אפל אבל עדיין מסתובב.",
+    "from": "d4fd773848"
+  },
+  "lib.gospel-walk-up-to-five.name": {
+    "text": "טיפוס גוספל אל V",
+    "from": "11fb00991e"
+  },
+  "lib.gospel-walk-up-to-five.why": {
+    "text": "הבס מטפס 3, 4, #4, 5 מתחת לאקורדים, כך שכל צעד מהדק את המשיכה והדומיננטה נוחתת בראש הטיפוס.",
+    "from": "3be60a3822"
+  },
+  "lib.le-sol-fi-sol.name": {
+    "text": "Le-Sol-Fi-Sol",
+    "from": "ad040609b1"
+  },
+  "lib.le-sol-fi-sol.why": {
+    "text": "הבס יורד מהשישית המונמכת אל החמישית, מחליק אל הרביעית המוגבהת ומטפס חזרה, כך ששלושת האקורדים הראשונים פועלים כמו גישה של סקסטה מוגדלת שעוטפת את הדומיננטה בצל.",
+    "from": "107ca17024"
+  }
+}

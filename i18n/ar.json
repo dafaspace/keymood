@@ -1,0 +1,3742 @@
+{
+  "meta.title": {
+    "text": "Keymood - دائرة الخامسات",
+    "from": "ff5c49b98c"
+  },
+  "app.getProAria": {
+    "text": "الترقية إلى Keymood Pro",
+    "from": "7b795cfcbe"
+  },
+  "app.getPro": {
+    "text": "نسخة Pro",
+    "from": "c3a96fb818"
+  },
+  "app.quizTip": {
+    "text": "اختبار تدريب الأذن",
+    "from": "e9ebab2b71"
+  },
+  "app.quiz": {
+    "text": "اختبار",
+    "from": "25c86f6a92"
+  },
+  "app.shareTip": {
+    "text": "نسخ رابط هذا السلّم",
+    "from": "328c81a29c"
+  },
+  "app.share": {
+    "text": "مشاركة",
+    "from": "09ca55ca52"
+  },
+  "app.themeTip": {
+    "text": "التبديل بين الفاتح والداكن",
+    "from": "4a6e11dc55"
+  },
+  "app.theme": {
+    "text": "المظهر",
+    "from": "a797e30923"
+  },
+  "app.settings": {
+    "text": "الإعدادات",
+    "from": "c7f73bb54d"
+  },
+  "set.language": {
+    "text": "اللغة",
+    "from": "89b86ab0e6"
+  },
+  "set.noteNames": {
+    "text": "أسماء النوتات",
+    "from": "8c110f6b8a"
+  },
+  "set.chordSymbols": {
+    "text": "رموز التآلفات",
+    "from": "016784427f"
+  },
+  "set.notation": {
+    "text": "الترميز",
+    "from": "9f3163ffda"
+  },
+  "set.notesTip": {
+    "text": "أسماء النوتات المعتادة",
+    "from": "3936b1d7b0"
+  },
+  "set.notes": {
+    "text": "النوتات",
+    "from": "70440046a3"
+  },
+  "set.camelotTip": {
+    "text": "ترميز Camelot لمنسقي الأغاني",
+    "from": "0ade680d0a"
+  },
+  "set.camelot": {
+    "text": "Camelot",
+    "from": "b856282cad"
+  },
+  "set.keySigs": {
+    "text": "دلائل المقام",
+    "from": "5b9874ad31"
+  },
+  "set.keySigsAria": {
+    "text": "حلقة دلائل المقام",
+    "from": "634830228b"
+  },
+  "set.showTip": {
+    "text": "عرض عدد علامات التحويل لكل سلّم على الحلقة الداخلية",
+    "from": "a39e42873f"
+  },
+  "set.show": {
+    "text": "إظهار",
+    "from": "d97d1ee339"
+  },
+  "set.hideTip": {
+    "text": "إبقاء السلالم وحدها على الدائرة",
+    "from": "0a1a2e492f"
+  },
+  "set.hide": {
+    "text": "إخفاء",
+    "from": "34d8b60fe2"
+  },
+  "set.awake": {
+    "text": "إبقاء الشاشة مضاءة",
+    "from": "d984efac3b"
+  },
+  "set.awakeAria": {
+    "text": "إبقاء الشاشة مضاءة ما دام Keymood مفتوحًا",
+    "from": "2db78d1167"
+  },
+  "set.on": {
+    "text": "تشغيل",
+    "from": "e0049a6651"
+  },
+  "set.off": {
+    "text": "إيقاف",
+    "from": "e3de5ab0ca"
+  },
+  "set.version": {
+    "text": "الإصدار",
+    "from": "2da600bf94"
+  },
+  "set.madeBy": {
+    "text": "من صنع",
+    "from": "eae192773b"
+  },
+  "set.piano": {
+    "text": "البيانو",
+    "from": "71e5b1f872"
+  },
+  "set.pianoCredit": {
+    "text": "Salamander Grand Piano من Alexander Holm،",
+    "from": "7697064188"
+  },
+  "set.progSources": {
+    "text": "مصادر التسلسلات",
+    "from": "ef998388eb"
+  },
+  "set.palette": {
+    "text": "لوحة الألوان",
+    "from": "bd6f1035d2"
+  },
+  "pal.ittenTip": {
+    "text": "الافتراضية - ألوان متكاملة حقيقية: بين اللونين المتقابلين مسافة تريتون",
+    "from": "32aafe91bd"
+  },
+  "pal.itten": {
+    "text": "إيتن",
+    "from": "39d7a50fb9"
+  },
+  "pal.pastelTip": {
+    "text": "هادئة - اللون يتبع الدائرة، فتكون الخامسة خطوة صغيرة في درجة اللون",
+    "from": "70150615c8"
+  },
+  "pal.pastel": {
+    "text": "باستيل",
+    "from": "5beab5ad64"
+  },
+  "pal.scriabinTip": {
+    "text": "ألوان سكريابين نفسه لكل سلّم (1910) - تاريخية، وليست قاعدة هندسية",
+    "from": "02acd691e6"
+  },
+  "pal.scriabin": {
+    "text": "سكريابين",
+    "from": "df35531cbb"
+  },
+  "pal.zodiacTip": {
+    "text": "لون واحد لكل عائلة من الثالثات الكبيرة - كل درجة لون هي تآلف زائد (⁦C-E-A♭⁩)",
+    "from": "0394d096b3"
+  },
+  "pal.zodiac": {
+    "text": "الأبراج",
+    "from": "d1628e5e6e"
+  },
+  "pal.zebraTip": {
+    "text": "تدرجات رمادية - أقصى تباين للتسميات، دون ترميز لوني",
+    "from": "1c56c20b92"
+  },
+  "pal.zebra": {
+    "text": "زيبرا",
+    "from": "b2d43dc84d"
+  },
+  "pro.close": {
+    "text": "إغلاق",
+    "from": "bbfa773e5a"
+  },
+  "pro.sub": {
+    "text": "تمرين لا يصبح رتيبًا.",
+    "from": "7373344777"
+  },
+  "pro.libText": {
+    "text": "جاز، وباروك وغالانت، وبلوز، ومودالي، وفلامنكو، وسينما، وفولك، وغيرها، مع شرح سبب نجاح كل تسلسل.",
+    "from": "15d899d608"
+  },
+  "pro.loop": {
+    "text": "الحلقة والنقرة",
+    "from": "88469d7e99"
+  },
+  "pro.loopText": {
+    "text": "العزف مع تسلسل أو مع النرد في حلقة متكررة، بالسرعة التي تناسبك.",
+    "from": "29a583c753"
+  },
+  "pro.drone": {
+    "text": "الدرون",
+    "from": "7816c4fc58"
+  },
+  "pro.droneText": {
+    "text": "قرار ممتد، مع خامسة النمط نفسه، تحت السلّم المختار على الدائرة.",
+    "from": "e98767c407"
+  },
+  "pro.twist": {
+    "text": "التحوير",
+    "from": "737f29e4fc"
+  },
+  "pro.twistText": {
+    "text": "التسلسل نفسه مرة أخرى، وفيه منعطف غير متوقع.",
+    "from": "7e0dbde6d7"
+  },
+  "pro.oneOff": {
+    "text": "شراء واحد، إلى الأبد، على حساب Apple الخاص بك.",
+    "from": "eba3596f91"
+  },
+  "pro.restore": {
+    "text": "استعادة الشراء",
+    "from": "deed233450"
+  },
+  "pro.notOnSale": {
+    "text": "غير متاح للبيع بعد.",
+    "from": "f9598699bb"
+  },
+  "pro.tellMe": {
+    "text": "إعلامي عند توفره",
+    "from": "0e5ac630d8"
+  },
+  "pro.opensEmail": {
+    "text": "يفتح رسالة بريد إلى hello@dafaspace.com.",
+    "from": "59dff5384f"
+  },
+  "pro.haveCode": {
+    "text": "لديك رمز؟",
+    "from": "740c0cbac1"
+  },
+  "pro.codePlaceholder": {
+    "text": "لصق رمز أو رابط",
+    "from": "cf101beb39"
+  },
+  "pro.use": {
+    "text": "استخدام",
+    "from": "1d4d43cc6f"
+  },
+  "tab.view": {
+    "text": "العرض",
+    "from": "69bd4ef9fb"
+  },
+  "tab.tonal": {
+    "text": "تونالي",
+    "from": "db35de686a"
+  },
+  "tab.modal": {
+    "text": "مودالي",
+    "from": "d44c2c5216"
+  },
+  "tab.assist": {
+    "text": "المساعد",
+    "from": "04503968ec"
+  },
+  "app.loadingPiano": {
+    "text": "جارٍ تحميل البيانو",
+    "from": "cb48801922"
+  },
+  "panel.info": {
+    "text": "معلومات",
+    "from": "4b631f6984"
+  },
+  "panel.clickKey": {
+    "text": "يمكن اختيار سلّم من الدائرة",
+    "from": "df82c36ef3"
+  },
+  "key.major": {
+    "text": "{note} الكبير",
+    "from": "8f5ce3343a"
+  },
+  "key.minor": {
+    "text": "{note} الصغير",
+    "from": "017a843e3c"
+  },
+  "key.mode": {
+    "text": "{note} {mode}",
+    "from": "2b99ba4d31"
+  },
+  "key.shortMinor": {
+    "text": "{note}m",
+    "from": "b2ca0b7495"
+  },
+  "mode.ionian": {
+    "text": "الأيوني",
+    "from": "4af4ab5a56"
+  },
+  "mode.ionian.mood": {
+    "text": "مشرق",
+    "from": "8d87070201"
+  },
+  "mode.lydian": {
+    "text": "الليدي",
+    "from": "253fa34d4b"
+  },
+  "mode.lydian.mood": {
+    "text": "حالم",
+    "from": "130b1227d5"
+  },
+  "mode.mixolydian": {
+    "text": "الميكسوليدي",
+    "from": "5ff73f848c"
+  },
+  "mode.mixolydian.mood": {
+    "text": "إيقاعي",
+    "from": "9c53c00c11"
+  },
+  "mode.dorian": {
+    "text": "الدوري",
+    "from": "53f03649fc"
+  },
+  "mode.dorian.mood": {
+    "text": "مليء بالشعور",
+    "from": "f32927e094"
+  },
+  "mode.aeolian": {
+    "text": "الأيولي",
+    "from": "ab27162fc1"
+  },
+  "mode.aeolian.mood": {
+    "text": "حزين",
+    "from": "8057f8b2a5"
+  },
+  "mode.phrygian": {
+    "text": "الفريجي",
+    "from": "5b7d43cee6"
+  },
+  "mode.phrygian.mood": {
+    "text": "قاتم",
+    "from": "ae1ef01432"
+  },
+  "mode.locrian": {
+    "text": "اللوكري",
+    "from": "316f7fdda8"
+  },
+  "mode.locrian.mood": {
+    "text": "غير مستقر",
+    "from": "ef59cb131d"
+  },
+  "pmode.major": {
+    "text": "الكبير",
+    "from": "18c9d4621e"
+  },
+  "pmode.minor": {
+    "text": "الصغير",
+    "from": "fee63d97ca"
+  },
+  "pmode.dorian": {
+    "text": "الدوري",
+    "from": "53f03649fc"
+  },
+  "pmode.mixolydian": {
+    "text": "الميكسوليدي",
+    "from": "5ff73f848c"
+  },
+  "pmode.lydian": {
+    "text": "الليدي",
+    "from": "253fa34d4b"
+  },
+  "pmode.phrygian": {
+    "text": "الفريجي",
+    "from": "5b7d43cee6"
+  },
+  "pmode.phrygian-dominant": {
+    "text": "الفريجي المهيمن",
+    "from": "2337c2e1b8"
+  },
+  "pmode.harmonic-minor": {
+    "text": "الصغير الهارموني",
+    "from": "7540a39e22"
+  },
+  "pmode.locrian": {
+    "text": "اللوكري",
+    "from": "316f7fdda8"
+  },
+  "pmode.blues": {
+    "text": "البلوز",
+    "from": "2e00f41599"
+  },
+  "num.flat": {
+    "text": "{num} بيمول",
+    "from": "32dabf51c4"
+  },
+  "num.sharp": {
+    "text": "{num} دييز",
+    "from": "5eb36e42f7"
+  },
+  "wheel.aria": {
+    "text": "دائرة الخامسات. المحدد: {key} {mode}. مفاتيح الأسهم تغيّر السلّم، والسهمان لأعلى ولأسفل يبدّلان بين الكبير والصغير، وEnter يعيد العزف.",
+    "from": "1acd3727ac"
+  },
+  "wheel.ariaNone": {
+    "text": "دائرة الخامسات. لم يُحدَّد سلّم. مفاتيح الأسهم تغيّر السلّم، والسهمان لأعلى ولأسفل يبدّلان بين الكبير والصغير، وEnter يعيد العزف.",
+    "from": "b1092d17cc"
+  },
+  "say.accShown": {
+    "text": "دلائل المقام ظاهرة",
+    "from": "0216e4ac1d"
+  },
+  "say.accHidden": {
+    "text": "دلائل المقام مخفية",
+    "from": "cf8f6bde31"
+  },
+  "say.key": {
+    "text": "{key}، {acc}",
+    "from": "bb7adf8131"
+  },
+  "say.noAcc": {
+    "text": "دون علامات تحويل",
+    "from": "9d4ea1e6ef"
+  },
+  "say.nothing": {
+    "text": "لم يُحدَّد شيء",
+    "from": "3d95f46c04"
+  },
+  "say.dice.zero": {
+    "text": "{key}، {n} ضربة في الدقيقة",
+    "from": "4360d0a2b6"
+  },
+  "say.dice.one": {
+    "text": "{key}، ضربة واحدة في الدقيقة",
+    "from": "4360d0a2b6"
+  },
+  "say.dice.two": {
+    "text": "{key}، ضربتان في الدقيقة",
+    "from": "4360d0a2b6"
+  },
+  "say.dice.few": {
+    "text": "{key}، {n} ضربات في الدقيقة",
+    "from": "4360d0a2b6"
+  },
+  "say.dice.many": {
+    "text": "{key}، {n} ضربة في الدقيقة",
+    "from": "4360d0a2b6"
+  },
+  "say.dice.other": {
+    "text": "{key}، {n} ضربة في الدقيقة",
+    "from": "4360d0a2b6"
+  },
+  "say.proOn": {
+    "text": "Keymood Pro مفعّل",
+    "from": "d63524cfe9"
+  },
+  "say.proOnDevice": {
+    "text": "Keymood Pro مفعّل على هذا الجهاز",
+    "from": "5cc4a536f7"
+  },
+  "say.proOnUntil": {
+    "text": "Keymood Pro مفعّل على هذا الجهاز حتى {date}",
+    "from": "e98bb27a89"
+  },
+  "say.proEnded": {
+    "text": "انتهى رمز تجربة Keymood Pro هذا في {date}",
+    "from": "d336d2b544"
+  },
+  "say.moodCleared": {
+    "text": "أُلغي اختيار المزاج",
+    "from": "a58ec47d23"
+  },
+  "say.moodPicked": {
+    "text": "اختير المزاج: {mood}. حُدّثت الاقتراحات.",
+    "from": "f2f7b76f8a"
+  },
+  "say.backTo": {
+    "text": "العودة إلى {key}",
+    "from": "106e700cb3"
+  },
+  "say.twistMax": {
+    "text": "أربعة تحويرات هي الحد الأقصى؛ والتراجع يعيد البدء",
+    "from": "68ce5b4793"
+  },
+  "say.twistAll": {
+    "text": "هذه كل التحويرات التي يحتملها هذا التسلسل؛ والتراجع يعيد البدء",
+    "from": "4c75dfc666"
+  },
+  "say.twistNone": {
+    "text": "لا يوجد هنا تحوير يبدو مقصودًا",
+    "from": "2d61615232"
+  },
+  "app.mute": {
+    "text": "كتم الصوت",
+    "from": "0f0973483d"
+  },
+  "app.unmuteTip": {
+    "text": "الصوت متوقف - نقرة لتشغيله",
+    "from": "c4c3ee4cb6"
+  },
+  "app.unmute": {
+    "text": "الصوت متوقف، نقرة لتشغيله",
+    "from": "4d3400a98f"
+  },
+  "share.copied": {
+    "text": "نُسخ!",
+    "from": "b7c3ca0ee3"
+  },
+  "share.failed": {
+    "text": "تعذّر النسخ",
+    "from": "bd5acbff63"
+  },
+  "set.solfege": {
+    "text": "صولفيج",
+    "from": "620c639942"
+  },
+  "set.solfegeTip": {
+    "text": "صولفيج متحرك: دو هي القرار، فتعرض الدائرة والسلّم الدرجات",
+    "from": "90d59e251b"
+  },
+  "set.degrees": {
+    "text": "الدرجات",
+    "from": "f36756a237"
+  },
+  "set.degreesTip": {
+    "text": "درجات السلّم: 1 هي القرار، فتعرض الدائرة والسلّم الدرجات",
+    "from": "52088e70b2"
+  },
+  "set.awakeNo": {
+    "text": "لا يستطيع هذا المتصفح إبقاء الشاشة مضاءة. على iPhone: الإعدادات، شاشة العرض والإضاءة، القفل التلقائي.",
+    "from": "4daf15588b"
+  },
+  "panel.tapKey": {
+    "text": "يمكن اختيار سلّم من الدائرة",
+    "from": "751a509713"
+  },
+  "panel.keyParen": {
+    "text": "{key} ({mode})",
+    "from": "301cb3e622"
+  },
+  "panel.modeOf": {
+    "text": "النمط {num} من <strong>{key}</strong>",
+    "from": "6983306db5"
+  },
+  "panel.sig": {
+    "text": "{acc} ({notes}) · {mood}",
+    "from": "cc7acba469"
+  },
+  "panel.minorRing": {
+    "text": "حلقة الصغير",
+    "from": "d828c5d20e"
+  },
+  "panel.minorRingTip": {
+    "text": "إظهار حلقة الصغير (الداخلية)",
+    "from": "96bfe4f21a"
+  },
+  "panel.scale": {
+    "text": "السلّم",
+    "from": "a29f025627"
+  },
+  "panel.chords": {
+    "text": "التآلفات الدياتونية",
+    "from": "a2994de29d"
+  },
+  "panel.more": {
+    "text": "المزيد",
+    "from": "4bab2d8fe1"
+  },
+  "panel.less": {
+    "text": "أقل",
+    "from": "526cb7425a"
+  },
+  "panel.quickNav": {
+    "text": "تنقّل سريع",
+    "from": "23988645f6"
+  },
+  "panel.parMinor": {
+    "text": "الصغير الموازي",
+    "from": "0dd839dc20"
+  },
+  "panel.parMajor": {
+    "text": "الكبير الموازي",
+    "from": "1884318273"
+  },
+  "panel.dominant": {
+    "text": "الدومينانت",
+    "from": "afa7e9c38b"
+  },
+  "panel.subdominant": {
+    "text": "الصب دومينانت",
+    "from": "44cdfdb0f7"
+  },
+  "panel.secDoms": {
+    "text": "الدومينانتات الثانوية",
+    "from": "471ca3f083"
+  },
+  "panel.playNote": {
+    "text": "عزف {note}",
+    "from": "25ddaac0e2"
+  },
+  "panel.playNoteRole": {
+    "text": "عزف {note}، {role}",
+    "from": "ff9c016b0c"
+  },
+  "panel.roleTonic": {
+    "text": "القرار",
+    "from": "6887711caa"
+  },
+  "panel.roleThird": {
+    "text": "ثالثة تآلف القرار",
+    "from": "6b5ef4d877"
+  },
+  "panel.roleFifth": {
+    "text": "خامسة تآلف القرار",
+    "from": "b8dea759f9"
+  },
+  "panel.playChord": {
+    "text": "عزف {chord}، تآلف {num}",
+    "from": "6a9dd006fa"
+  },
+  "panel.playSecDom": {
+    "text": "عزف {chord}، {num}، ينحلّ إلى {target}",
+    "from": "94818a70b1"
+  },
+  "panel.transpose": {
+    "text": "النقل",
+    "from": "fa257429d8"
+  },
+  "panel.transposeUp": {
+    "text": "النقل نصف تون إلى أعلى",
+    "from": "9dfd503788"
+  },
+  "panel.transposeDown": {
+    "text": "النقل نصف تون إلى أسفل",
+    "from": "9e1acb2585"
+  },
+  "quiz.title": {
+    "text": "اختبار",
+    "from": "25c86f6a92"
+  },
+  "quiz.exit": {
+    "text": "خروج",
+    "from": "f83b6fe3ae"
+  },
+  "quiz.exitAria": {
+    "text": "الخروج من الاختبار",
+    "from": "819f4555e6"
+  },
+  "quiz.next": {
+    "text": "التالي",
+    "from": "bc981983e7"
+  },
+  "quiz.right": {
+    "text": "صحيح!",
+    "from": "d7a7079239"
+  },
+  "quiz.shownAbove": {
+    "text": "الإجابة الصحيحة معروضة في الأعلى",
+    "from": "a780575e86"
+  },
+  "quiz.onWheel": {
+    "text": "الإجابة الصحيحة مميزة على الدائرة",
+    "from": "6e70bb4223"
+  },
+  "quiz.saidRight": {
+    "text": "صحيح. النتيجة {score} من {total}.",
+    "from": "4f2949734e"
+  },
+  "quiz.saidWrong": {
+    "text": "ليس تمامًا. الإجابة هي {answer}. النتيجة {score} من {total}.",
+    "from": "72603a51ee"
+  },
+  "quiz.accCount": {
+    "text": "كم علامة تحويل في {key}؟",
+    "from": "1452ff737d"
+  },
+  "quiz.none": {
+    "text": "لا شيء",
+    "from": "71f8e7976e"
+  },
+  "quiz.dominant": {
+    "text": "ما سلّم الدومينانت لـ {key}؟",
+    "from": "ba9fc428fe"
+  },
+  "quiz.subdominant": {
+    "text": "ما سلّم الصب دومينانت لـ {key}؟",
+    "from": "133aca4e66"
+  },
+  "quiz.relMinor": {
+    "text": "ما الصغير النسبي لـ {key}؟",
+    "from": "1ec1ebec5d"
+  },
+  "quiz.dorian": {
+    "text": "{key} هو النمط II لأي سلّم كبير؟",
+    "from": "5c58919b7f"
+  },
+  "quiz.mixolydian": {
+    "text": "{key} هو النمط V لأي سلّم كبير؟",
+    "from": "abeb0ab464"
+  },
+  "quiz.aeolian": {
+    "text": "{key} هو النمط VI لأي سلّم كبير؟",
+    "from": "36d2de723b"
+  },
+  "quiz.tritone": {
+    "text": "أي سلّم يبعد تريتونًا عن {key}؟",
+    "from": "f84503321e"
+  },
+  "quiz.fifthChord": {
+    "text": "ما تآلف V الدياتوني في {key}؟",
+    "from": "fdcacea613"
+  },
+  "quiz.parMinor": {
+    "text": "ما الصغير الموازي لـ {key}؟",
+    "from": "45019f9aad"
+  },
+  "quiz.parMajor": {
+    "text": "ما الكبير الموازي لـ {key}؟",
+    "from": "dac908adbf"
+  },
+  "quiz.relMajor": {
+    "text": "الكبير النسبي لـ {key}؟",
+    "from": "23b2df0f9a"
+  },
+  "quiz.lydian": {
+    "text": "أي درجة تُرفع في النمط الليدي مقارنةً بالكبير؟",
+    "from": "02ef557e2b"
+  },
+  "quiz.mixoLow": {
+    "text": "أي درجة تُخفض في النمط الميكسوليدي مقارنةً بالكبير؟",
+    "from": "4539b2b433"
+  },
+  "quiz.phrygian": {
+    "text": "ما الذي يجعل النمط الفريجي أقتم من الأيولي؟",
+    "from": "03f3a6af86"
+  },
+  "quiz.low2": {
+    "text": "الدرجة 2 مخفوضة (b2)",
+    "from": "d062c68e2c"
+  },
+  "quiz.low4": {
+    "text": "الدرجة 4 مخفوضة (b4)",
+    "from": "783f351ef9"
+  },
+  "quiz.low5": {
+    "text": "الدرجة 5 مخفوضة (b5)",
+    "from": "017985b05f"
+  },
+  "quiz.low6": {
+    "text": "الدرجة 6 مخفوضة (b6)",
+    "from": "c12e6ed9fb"
+  },
+  "quiz.neapolitan": {
+    "text": "ما التآلف النابولي (bII) في {key}؟",
+    "from": "0a6e9c2463"
+  },
+  "pro.paste": {
+    "text": "يمكن لصق الرمز أو الرابط الذي وصلك.",
+    "from": "0baf847711"
+  },
+  "pro.ended": {
+    "text": "انتهت صلاحية هذا الرمز في {date}.",
+    "from": "e136676ca7"
+  },
+  "pro.invalid": {
+    "text": "هذا الرمز غير صالح.",
+    "from": "03530aade5"
+  },
+  "pro.label": {
+    "text": "Pro",
+    "from": "66d0c5e6b1"
+  },
+  "pro.on": {
+    "text": "مفعّل",
+    "from": "e0049a6651"
+  },
+  "pro.onUntil": {
+    "text": "مفعّل حتى {date}",
+    "from": "26b5033ec3"
+  },
+  "pro.see": {
+    "text": "عرض Keymood Pro",
+    "from": "5de9b02fbc"
+  },
+  "pro.count.zero": {
+    "text": "{n} تسلسل في أي سلّم",
+    "from": "09325d2ca3"
+  },
+  "pro.count.one": {
+    "text": "تسلسل واحد في أي سلّم",
+    "from": "09325d2ca3"
+  },
+  "pro.count.two": {
+    "text": "تسلسلان في أي سلّم",
+    "from": "09325d2ca3"
+  },
+  "pro.count.few": {
+    "text": "{n} تسلسلات في أي سلّم",
+    "from": "09325d2ca3"
+  },
+  "pro.count.many": {
+    "text": "{n} تسلسلًا في أي سلّم",
+    "from": "09325d2ca3"
+  },
+  "pro.count.other": {
+    "text": "{n} تسلسل في أي سلّم",
+    "from": "09325d2ca3"
+  },
+  "pro.get": {
+    "text": "الترقية إلى Keymood Pro",
+    "from": "7b795cfcbe"
+  },
+  "pro.buyFor": {
+    "text": "الشراء مقابل {price}",
+    "from": "b3ad466711"
+  },
+  "pro.pending": {
+    "text": "بانتظار الموافقة. يُفعَّل Pro تلقائيًا عند إتمام الشراء.",
+    "from": "fd6cd6328d"
+  },
+  "pro.unverified": {
+    "text": "لم يتمكن App Store من تأكيد هذا الشراء. يمكن تجربة «استعادة الشراء».",
+    "from": "57eafca921"
+  },
+  "pro.noAnswer": {
+    "text": "لم يستجب App Store. يمكن التحقق من الاتصال ثم المحاولة مرة أخرى.",
+    "from": "b1bd8308bc"
+  },
+  "pro.checking": {
+    "text": "جارٍ التحقق مع App Store...",
+    "from": "29b5560450"
+  },
+  "pro.noPurchase": {
+    "text": "لا يوجد شراء لـ Keymood Pro على حساب Apple هذا.",
+    "from": "d8685e4633"
+  },
+  "tools.aria": {
+    "text": "الأدوات",
+    "from": "4fa8cc860c"
+  },
+  "tools.dice": {
+    "text": "النرد",
+    "from": "7927f13871"
+  },
+  "tools.metro": {
+    "text": "المترونوم",
+    "from": "470aedded4"
+  },
+  "tools.prog": {
+    "text": "التسلسلات",
+    "from": "3cb48ad52b"
+  },
+  "tools.progLocked": {
+    "text": "التسلسلات، Keymood Pro",
+    "from": "3567fb3cf3"
+  },
+  "tools.slower": {
+    "text": "أبطأ",
+    "from": "cf606d0913"
+  },
+  "tools.faster": {
+    "text": "أسرع",
+    "from": "adc7ac2ae5"
+  },
+  "unit.bpm": {
+    "text": "bpm",
+    "from": "46e490cac4"
+  },
+  "unit.nbpm": {
+    "text": "{n} bpm",
+    "from": "ff82795a08"
+  },
+  "ctl.loop": {
+    "text": "حلقة",
+    "from": "dc7f77b4cc"
+  },
+  "ctl.roll": {
+    "text": "رمي",
+    "from": "03d4b05666"
+  },
+  "ctl.tap": {
+    "text": "نقر",
+    "from": "6aeb017fb9"
+  },
+  "ctl.drone": {
+    "text": "درون",
+    "from": "7816c4fc58"
+  },
+  "ctl.twist": {
+    "text": "تحوير",
+    "from": "737f29e4fc"
+  },
+  "ctl.loopDiceAria": {
+    "text": "تكرار التسلسل في حلقة",
+    "from": "4c3581f989"
+  },
+  "ctl.rollAria": {
+    "text": "رمي النرد",
+    "from": "a255233a00"
+  },
+  "ctl.tapAria": {
+    "text": "تحديد السرعة بالنقر",
+    "from": "bee03e8bbf"
+  },
+  "ctl.droneAria": {
+    "text": "درون على القرار",
+    "from": "02779b5fb0"
+  },
+  "ctl.loopAria": {
+    "text": "حلقة",
+    "from": "dc7f77b4cc"
+  },
+  "ctl.twistAria": {
+    "text": "تحوير: العزف مرة أخرى مع تغيير مفاجئ",
+    "from": "00cd03fa3c"
+  },
+  "grip.more": {
+    "text": "عرض المزيد من القائمة",
+    "from": "baf591e149"
+  },
+  "grip.less": {
+    "text": "عرض الدائرة كاملة",
+    "from": "22298b45e2"
+  },
+  "hub.tapRoll": {
+    "text": "نقرة للرمي",
+    "from": "0069d10fe7"
+  },
+  "hub.diceSub": {
+    "text": "{mode} · {n} bpm",
+    "from": "249c27e786"
+  },
+  "hub.pick": {
+    "text": "اختيار تسلسل",
+    "from": "29a91fd865"
+  },
+  "hub.metroSub": {
+    "text": "BPM · {meter}",
+    "from": "77fe875e1c"
+  },
+  "dice.changeOnRoll": {
+    "text": "يتغيّر عند الرمي",
+    "from": "8213b11d2c"
+  },
+  "dice.key": {
+    "text": "السلّم",
+    "from": "c67dd20ee8"
+  },
+  "dice.majmin": {
+    "text": "كبير/صغير",
+    "from": "8e3e8e34fc"
+  },
+  "dice.majminName": {
+    "text": "كبير أو صغير",
+    "from": "6072adde6d"
+  },
+  "dice.mode": {
+    "text": "النمط",
+    "from": "a7b93d2128"
+  },
+  "dice.chords": {
+    "text": "التآلفات",
+    "from": "34ec58a8e1"
+  },
+  "dice.tempo": {
+    "text": "السرعة",
+    "from": "899658e27a"
+  },
+  "dice.changes": {
+    "text": "يتغيّر في الرمية التالية",
+    "from": "8c331928fe"
+  },
+  "dice.stays": {
+    "text": "يبقى كما هو",
+    "from": "2f853d9cca"
+  },
+  "dice.chipOn": {
+    "text": "{name}، يتغيّر في الرمية التالية",
+    "from": "f52901526c"
+  },
+  "dice.chipOff": {
+    "text": "{name}، يبقى كما هو",
+    "from": "ac083877b9"
+  },
+  "dice.roll": {
+    "text": "رمي",
+    "from": "03d4b05666"
+  },
+  "dice.stop": {
+    "text": "إيقاف",
+    "from": "9e253470c8"
+  },
+  "dice.again": {
+    "text": "العزف مرة أخرى",
+    "from": "576766d387"
+  },
+  "dice.continue": {
+    "text": "متابعة",
+    "from": "2e02623966"
+  },
+  "dice.help": {
+    "text": "سلّم ونمط وأربعة تآلفات وسرعة - مع ميل إلى ما لم يُعزف مؤخرًا. يكفي النقر على «رمي» أو على وسط الدائرة.",
+    "from": "f41bb19b9f"
+  },
+  "metro.tempoAria": {
+    "text": "السرعة بالضربات في الدقيقة",
+    "from": "c8a51f596e"
+  },
+  "metro.meter": {
+    "text": "الميزان",
+    "from": "df8fad2cc2"
+  },
+  "metro.groupedAria": {
+    "text": "{meter}، بتجميع {full}، نقرة لتجميع آخر",
+    "from": "ded0b40887"
+  },
+  "metro.groupingsAria": {
+    "text": "{meter}، عدة تجميعات",
+    "from": "3cca2cfde9"
+  },
+  "metro.placeholder": {
+    "text": "3+3+2/8 أو 6/8 3/4",
+    "from": "5af6a8bee3"
+  },
+  "metro.anyAria": {
+    "text": "أي ميزان، مثل 3+3+2/8 أو 6/8 3/4",
+    "from": "9f85762ff3"
+  },
+  "metro.invalid": {
+    "text": "الصيغة المقبولة: 7/8 أو 2+2+3/8 أو 6/8 3/4 - حتى 64 نبضة في المجموع.",
+    "from": "b40837104e"
+  },
+  "metro.start": {
+    "text": "بدء",
+    "from": "952f375412"
+  },
+  "metro.stop": {
+    "text": "إيقاف",
+    "from": "9e253470c8"
+  },
+  "metro.tapTempo": {
+    "text": "السرعة بالنقر",
+    "from": "bee03e8bbf"
+  },
+  "metro.counts.1": {
+    "text": "السرعة تعدّ النوتات الكاملة.",
+    "from": "6a703b37b1"
+  },
+  "metro.counts.2": {
+    "text": "السرعة تعدّ أنصاف النوتات.",
+    "from": "b0faaf8bdc"
+  },
+  "metro.counts.4": {
+    "text": "السرعة تعدّ أرباع النوتات.",
+    "from": "e55b1f9626"
+  },
+  "metro.counts.8": {
+    "text": "السرعة تعدّ أثمان النوتات.",
+    "from": "60284e6bd1"
+  },
+  "metro.counts.16": {
+    "text": "السرعة تعدّ نوتات 1/16.",
+    "from": "8cade84d38"
+  },
+  "metro.counts.32": {
+    "text": "السرعة تعدّ نوتات 1/32.",
+    "from": "8e56667b75"
+  },
+  "metro.counts.64": {
+    "text": "السرعة تعدّ نوتات 1/64.",
+    "from": "d3cda7f3e0"
+  },
+  "metro.dotted.1": {
+    "text": "السرعة تعدّ النوتات الكاملة المنقوطة.",
+    "from": "42ef600399"
+  },
+  "metro.dotted.2": {
+    "text": "السرعة تعدّ أنصاف النوتات المنقوطة.",
+    "from": "bf35a42ee9"
+  },
+  "metro.dotted.4": {
+    "text": "السرعة تعدّ أرباع النوتات المنقوطة.",
+    "from": "109d70a25a"
+  },
+  "metro.dotted.8": {
+    "text": "السرعة تعدّ أثمان النوتات المنقوطة.",
+    "from": "6db67f6435"
+  },
+  "metro.dotted.16": {
+    "text": "السرعة تعدّ نوتات 1/16 المنقوطة.",
+    "from": "6c7942f224"
+  },
+  "metro.dotted.32": {
+    "text": "السرعة تعدّ نوتات 1/32 المنقوطة.",
+    "from": "d416a980e8"
+  },
+  "metro.dotted.64": {
+    "text": "السرعة تعدّ نوتات 1/64 المنقوطة.",
+    "from": "81c0b0bf2c"
+  },
+  "metro.tuplet": {
+    "text": "السرعة تعدّ نوتات 1/{n}.",
+    "from": "0b26683508"
+  },
+  "metro.beats": {
+    "text": "السرعة تعدّ الضربات.",
+    "from": "581ed27fc0"
+  },
+  "drone.label": {
+    "text": "الدرون",
+    "from": "7816c4fc58"
+  },
+  "drone.on": {
+    "text": "تشغيل",
+    "from": "e0049a6651"
+  },
+  "drone.off": {
+    "text": "إيقاف",
+    "from": "e3de5ab0ca"
+  },
+  "drone.fifth": {
+    "text": "مع الخامسة",
+    "from": "1a54d1be5d"
+  },
+  "drone.note": {
+    "text": "يُبقي {note}، قرار {key}، ممتدًا. وعند اختيار سلّم آخر على الدائرة ينتقل معه.",
+    "from": "105988ad16"
+  },
+  "pg.style": {
+    "text": "الأسلوب",
+    "from": "99a0efc6cf"
+  },
+  "pg.fam.pop": {
+    "text": "بوب وروك",
+    "from": "eb99377fcf"
+  },
+  "pg.fam.jazz": {
+    "text": "جاز",
+    "from": "0f940a4107"
+  },
+  "pg.fam.blues": {
+    "text": "بلوز وسول",
+    "from": "832c0c6049"
+  },
+  "pg.fam.classical": {
+    "text": "كلاسيكي",
+    "from": "1dd4129242"
+  },
+  "pg.fam.modal": {
+    "text": "مودالي",
+    "from": "d44c2c5216"
+  },
+  "pg.fam.flamenco": {
+    "text": "فلامنكو ولاتيني",
+    "from": "78703fa0ea"
+  },
+  "pg.fam.film": {
+    "text": "سينما",
+    "from": "b9aec11128"
+  },
+  "pg.fam.folk": {
+    "text": "فولك وعالمي",
+    "from": "f190bc40c3"
+  },
+  "pg.fam.jpop": {
+    "text": "J-pop",
+    "from": "873152e5dc"
+  },
+  "pg.bars.zero": {
+    "text": "{n} مازورة",
+    "from": "c254146c32"
+  },
+  "pg.bars.one": {
+    "text": "مازورة واحدة",
+    "from": "c254146c32"
+  },
+  "pg.bars.two": {
+    "text": "مازورتان",
+    "from": "c254146c32"
+  },
+  "pg.bars.few": {
+    "text": "{n} مازورات",
+    "from": "c254146c32"
+  },
+  "pg.bars.many": {
+    "text": "{n} مازورة",
+    "from": "c254146c32"
+  },
+  "pg.bars.other": {
+    "text": "{n} مازورة",
+    "from": "c254146c32"
+  },
+  "pg.beats.zero": {
+    "text": "{n} ضربة",
+    "from": "44b77191a0"
+  },
+  "pg.beats.one": {
+    "text": "ضربة واحدة",
+    "from": "44b77191a0"
+  },
+  "pg.beats.two": {
+    "text": "ضربتان",
+    "from": "44b77191a0"
+  },
+  "pg.beats.few": {
+    "text": "{n} ضربات",
+    "from": "44b77191a0"
+  },
+  "pg.beats.many": {
+    "text": "{n} ضربة",
+    "from": "44b77191a0"
+  },
+  "pg.beats.other": {
+    "text": "{n} ضربة",
+    "from": "44b77191a0"
+  },
+  "pg.playFrom": {
+    "text": "العزف من {chord} ({label})",
+    "from": "eb19b49324"
+  },
+  "pg.playFromTwist": {
+    "text": "العزف من {chord} ({label})، {twist}",
+    "from": "c1f75898fd"
+  },
+  "pg.secondTime": {
+    "text": "في المرة الثانية: {list}",
+    "from": "effd5724bc"
+  },
+  "pg.twistIn": {
+    "text": "{name} في المازورة {bar}",
+    "from": "8bfd15fb1d"
+  },
+  "pg.undo": {
+    "text": "التراجع عن التحويرات",
+    "from": "1d5cfb0c38"
+  },
+  "pg.common.3": {
+    "text": "شائع جدًا",
+    "from": "3ed1117a78"
+  },
+  "pg.common.2": {
+    "text": "شائع",
+    "from": "7de90a6524"
+  },
+  "pg.common.1": {
+    "text": "نادر",
+    "from": "cce370d2f9"
+  },
+  "pg.commonMid.3": {
+    "text": "شائع جدًا",
+    "from": "9be1509ba1"
+  },
+  "pg.commonMid.2": {
+    "text": "شائع",
+    "from": "94c8c21d08"
+  },
+  "pg.commonMid.1": {
+    "text": "نادر",
+    "from": "d5e62fc1fc"
+  },
+  "pg.dots": {
+    "text": "تبيّن النقاط تقريبًا مدى شيوع التسلسل مقارنةً بغيره في أسلوبه، استنادًا إلى تحليلات التآلفات في نحو 28,000 أغنية ولحن (المصادر في الإعدادات). أما التسلسل الذي لا نقاط له فوروده في تلك التحليلات أقل من أن يُحكم عليه.",
+    "from": "acf08f1c54"
+  },
+  "pg.noDots": {
+    "text": "لا نقاط في هذا الأسلوب: تحليلات التآلفات التي تستند إليها لا تضم ما يكفي من موسيقاه.",
+    "from": "54518321ea"
+  },
+  "pg.click": {
+    "text": "نقرة على كل ضربة",
+    "from": "863ad5e970"
+  },
+  "pg.help": {
+    "text": "يمكن النقر على تسلسل لعزفه، أو على أي من تآلفاته للعزف من هناك؛ ووسط الدائرة يشغّله ويوقفه. «تحوير»، في الزاوية العلوية اليمنى، يعيد عزفه مع تغيير مفاجئ - وكل ضغطة تضيف تحويرًا آخر. يُعزف التسلسل في السلّم المختار على الدائرة، وينتقل معه عند تغيير السلّم.",
+    "from": "eb7f8eb506"
+  },
+  "tw.seventh": {
+    "text": "السابعة",
+    "from": "4716f06a93"
+  },
+  "tw.seventh.in": {
+    "text": "السابعة",
+    "from": "11aee24917"
+  },
+  "tw.seventh.tag": {
+    "text": "سابعة",
+    "from": "4716f06a93"
+  },
+  "tw.ext": {
+    "text": "التاسعة",
+    "from": "77fce1a6ed"
+  },
+  "tw.ext.in": {
+    "text": "التاسعة",
+    "from": "a511b41abd"
+  },
+  "tw.ext.tag": {
+    "text": "تاسعة",
+    "from": "77fce1a6ed"
+  },
+  "tw.flat9": {
+    "text": "التاسعة الصغيرة",
+    "from": "aa39568fa2"
+  },
+  "tw.flat9.in": {
+    "text": "التاسعة الصغيرة",
+    "from": "4a0b5d7066"
+  },
+  "tw.flat9.tag": {
+    "text": "تاسعة صغيرة",
+    "from": "aa39568fa2"
+  },
+  "tw.add9": {
+    "text": "التاسعة المضافة",
+    "from": "e35c390c04"
+  },
+  "tw.add9.in": {
+    "text": "التاسعة المضافة",
+    "from": "e182c75aa2"
+  },
+  "tw.add9.tag": {
+    "text": "add9",
+    "from": "dfa971bbd1"
+  },
+  "tw.sixth": {
+    "text": "السادسة المضافة",
+    "from": "212e6bf39f"
+  },
+  "tw.sixth.in": {
+    "text": "السادسة المضافة",
+    "from": "04053a7b8a"
+  },
+  "tw.sixth.tag": {
+    "text": "سادسة",
+    "from": "212e6bf39f"
+  },
+  "tw.sub": {
+    "text": "البديل الدياتوني",
+    "from": "7bffab85b4"
+  },
+  "tw.sub.in": {
+    "text": "البديل الدياتوني",
+    "from": "cff52093e5"
+  },
+  "tw.sub.tag": {
+    "text": "بديل",
+    "from": "8017bd7de9"
+  },
+  "tw.sus": {
+    "text": "التعليق",
+    "from": "1e88c1effb"
+  },
+  "tw.sus.in": {
+    "text": "التعليق",
+    "from": "066b4eb7b4"
+  },
+  "tw.sus.tag": {
+    "text": "Sus4",
+    "from": "ea0cac7774"
+  },
+  "tw.susdom": {
+    "text": "الدومينانت المعلّقة",
+    "from": "73fabd18b4"
+  },
+  "tw.susdom.in": {
+    "text": "الدومينانت المعلّقة",
+    "from": "c6c3d3de4b"
+  },
+  "tw.susdom.tag": {
+    "text": "Sus V",
+    "from": "af33489f54"
+  },
+  "tw.inv": {
+    "text": "الانقلاب",
+    "from": "9cd2bd97c2"
+  },
+  "tw.inv.in": {
+    "text": "الانقلاب",
+    "from": "6b348594e0"
+  },
+  "tw.inv.tag": {
+    "text": "انقلاب",
+    "from": "9cd2bd97c2"
+  },
+  "tw.borrow": {
+    "text": "التآلف المستعار",
+    "from": "99c2063db4"
+  },
+  "tw.borrow.in": {
+    "text": "التآلف المستعار",
+    "from": "5a757f2c31"
+  },
+  "tw.borrow.tag": {
+    "text": "مستعار",
+    "from": "50d58ef5d0"
+  },
+  "tw.borrowMajor": {
+    "text": "مستعار من الكبير",
+    "from": "eae11badfc"
+  },
+  "tw.borrowMajor.in": {
+    "text": "مستعار من الكبير",
+    "from": "e69fef7096"
+  },
+  "tw.borrowHarm": {
+    "text": "مستعار من الصغير الهارموني",
+    "from": "a49b3cc139"
+  },
+  "tw.borrowHarm.in": {
+    "text": "مستعار من الصغير الهارموني",
+    "from": "ae14d6068e"
+  },
+  "tw.borrowPhryg": {
+    "text": "مستعار من الفريجي",
+    "from": "8e0daaeb97"
+  },
+  "tw.borrowPhryg.in": {
+    "text": "مستعار من الفريجي",
+    "from": "b762930544"
+  },
+  "tw.borrowLyd": {
+    "text": "مستعار من الليدي",
+    "from": "1f0c72a603"
+  },
+  "tw.borrowLyd.in": {
+    "text": "مستعار من الليدي",
+    "from": "57da84eedd"
+  },
+  "tw.borrowMinor": {
+    "text": "مستعار من الصغير",
+    "from": "1144cbc3b6"
+  },
+  "tw.borrowMinor.in": {
+    "text": "مستعار من الصغير",
+    "from": "cb2faafa20"
+  },
+  "tw.picardy": {
+    "text": "الثالثة البيكاردية",
+    "from": "1533d6e2dd"
+  },
+  "tw.picardy.in": {
+    "text": "الثالثة البيكاردية",
+    "from": "1533d6e2dd"
+  },
+  "tw.picardy.tag": {
+    "text": "بيكاردية",
+    "from": "a1f48e0606"
+  },
+  "tw.lyddom": {
+    "text": "الليدي المهيمن",
+    "from": "30b25d3992"
+  },
+  "tw.lyddom.in": {
+    "text": "الليدي المهيمن",
+    "from": "30b25d3992"
+  },
+  "tw.lyddom.tag": {
+    "text": "ليدي 7",
+    "from": "015737eb19"
+  },
+  "tw.appl": {
+    "text": "الدومينانت الثانوية",
+    "from": "647d464591"
+  },
+  "tw.appl.in": {
+    "text": "الدومينانت الثانوية",
+    "from": "7327a90020"
+  },
+  "tw.appl.tag": {
+    "text": "V ثانوية",
+    "from": "3016ec8728"
+  },
+  "tw.twofive": {
+    "text": "II-V",
+    "from": "44e15973c8"
+  },
+  "tw.twofive.in": {
+    "text": "II-V",
+    "from": "9a930ee56d"
+  },
+  "tw.twofive.tag": {
+    "text": "II-V",
+    "from": "44e15973c8"
+  },
+  "tw.deceptive": {
+    "text": "القفلة الخادعة",
+    "from": "5c69278bf1"
+  },
+  "tw.deceptive.in": {
+    "text": "القفلة الخادعة",
+    "from": "e0dac405da"
+  },
+  "tw.deceptive.tag": {
+    "text": "خادعة",
+    "from": "1476e6f86b"
+  },
+  "tw.pedal": {
+    "text": "النغمة الممتدة",
+    "from": "b346b135eb"
+  },
+  "tw.pedal.in": {
+    "text": "النغمة الممتدة",
+    "from": "9aaee1c834"
+  },
+  "tw.pedal.tag": {
+    "text": "بيدال",
+    "from": "40744d6322"
+  },
+  "tw.tritone": {
+    "text": "بديل التريتون",
+    "from": "a6dd1e8fad"
+  },
+  "tw.tritone.in": {
+    "text": "بديل التريتون",
+    "from": "1cdf1d07ac"
+  },
+  "tw.tritone.tag": {
+    "text": "بديل التريتون",
+    "from": "0570384e43"
+  },
+  "tw.extdom": {
+    "text": "سلسلة الدومينانتات",
+    "from": "cf392b0f4e"
+  },
+  "tw.extdom.in": {
+    "text": "سلسلة الدومينانتات",
+    "from": "28ae0ddbb1"
+  },
+  "tw.extdom.tag": {
+    "text": "سلسلة الدومينانتات",
+    "from": "3da1fc7cfa"
+  },
+  "tw.ltdim": {
+    "text": "السابعة الناقصة على الحساسة",
+    "from": "5fc94db3f7"
+  },
+  "tw.ltdim.in": {
+    "text": "السابعة الناقصة على الحساسة",
+    "from": "8dfbe848cb"
+  },
+  "tw.ltdim.tag": {
+    "text": "ناقص",
+    "from": "2e7d43d0bf"
+  },
+  "tw.ctdim": {
+    "text": "السابعة الناقصة ذات النغمة المشتركة",
+    "from": "a57474861c"
+  },
+  "tw.ctdim.in": {
+    "text": "السابعة الناقصة ذات النغمة المشتركة",
+    "from": "13714d822c"
+  },
+  "tw.ctdim.tag": {
+    "text": "CT dim",
+    "from": "ad5a374bbb"
+  },
+  "tw.passdim": {
+    "text": "الناقص العابر",
+    "from": "c72cc23211"
+  },
+  "tw.passdim.in": {
+    "text": "الناقص العابر",
+    "from": "7ce2b1712a"
+  },
+  "tw.passdim.tag": {
+    "text": "ناقص عابر",
+    "from": "369debe7c2"
+  },
+  "tw.backdoor": {
+    "text": "Backdoor",
+    "from": "0a67ce5c67"
+  },
+  "tw.backdoor.in": {
+    "text": "Backdoor",
+    "from": "21bf21f8a9"
+  },
+  "tw.backdoor.tag": {
+    "text": "Backdoor",
+    "from": "0a67ce5c67"
+  },
+  "tw.neap": {
+    "text": "السادسة النابولية",
+    "from": "60e2f095e9"
+  },
+  "tw.neap.in": {
+    "text": "السادسة النابولية",
+    "from": "60e2f095e9"
+  },
+  "tw.neap.tag": {
+    "text": "نابولي",
+    "from": "1aba4bbde1"
+  },
+  "tw.cliche": {
+    "text": "الكليشيه",
+    "from": "d406f82760"
+  },
+  "tw.cliche.in": {
+    "text": "الكليشيه",
+    "from": "ddca75ef7f"
+  },
+  "tw.cliche.tag": {
+    "text": "كليشيه",
+    "from": "45fa30ca74"
+  },
+  "tw.mediant": {
+    "text": "الوسطى الكروماتية",
+    "from": "ed59388483"
+  },
+  "tw.mediant.in": {
+    "text": "الوسطى الكروماتية",
+    "from": "171d2dbecb"
+  },
+  "tw.mediant.tag": {
+    "text": "وسطى",
+    "from": "fa288d1bbc"
+  },
+  "tw.aug6": {
+    "text": "السادسة الزائدة",
+    "from": "67b8b12784"
+  },
+  "tw.aug6.in": {
+    "text": "السادسة الزائدة",
+    "from": "0ab6441d6c"
+  },
+  "tw.aug6.tag": {
+    "text": "سادسة زائدة",
+    "from": "b9589f3df9"
+  },
+  "tw.it6": {
+    "text": "السادسة الإيطالية",
+    "from": "f90e358931"
+  },
+  "tw.it6.in": {
+    "text": "السادسة الإيطالية",
+    "from": "f90e358931"
+  },
+  "tw.it6.tag": {
+    "text": "It+6",
+    "from": "93a323fd6e"
+  },
+  "tw.ger6": {
+    "text": "السادسة الألمانية",
+    "from": "5c3094ad75"
+  },
+  "tw.ger6.in": {
+    "text": "السادسة الألمانية",
+    "from": "5c3094ad75"
+  },
+  "tw.ger6.tag": {
+    "text": "Ger+6",
+    "from": "c838d71758"
+  },
+  "tw.fr6": {
+    "text": "السادسة الفرنسية",
+    "from": "ad5c6eeb2d"
+  },
+  "tw.fr6.in": {
+    "text": "السادسة الفرنسية",
+    "from": "ad5c6eeb2d"
+  },
+  "tw.fr6.tag": {
+    "text": "Fr+6",
+    "from": "490fb0d8bf"
+  },
+  "tw.planing": {
+    "text": "الانزلاق الكروماتي المتوازي",
+    "from": "751c5990f0"
+  },
+  "tw.planing.in": {
+    "text": "الانزلاق الكروماتي المتوازي",
+    "from": "55bdc7ef4e"
+  },
+  "tw.planing.tag": {
+    "text": "انزلاق",
+    "from": "f8ab3e921c"
+  },
+  "tw.tt25": {
+    "text": "II-V بديل التريتون",
+    "from": "feb9924ec7"
+  },
+  "tw.tt25.in": {
+    "text": "II-V بديل التريتون",
+    "from": "e659c9b1eb"
+  },
+  "tw.tt25.tag": {
+    "text": "ii-V تريتون",
+    "from": "dd6ab058ac"
+  },
+  "tw.slide": {
+    "text": "Slide",
+    "from": "a5d5b46a77"
+  },
+  "tw.slide.in": {
+    "text": "Slide",
+    "from": "e75e1be665"
+  },
+  "tw.slide.tag": {
+    "text": "Slide",
+    "from": "a5d5b46a77"
+  },
+  "tw.coltrane": {
+    "text": "تغييرات كولترين",
+    "from": "778bfb4027"
+  },
+  "tw.coltrane.in": {
+    "text": "تغييرات كولترين",
+    "from": "778bfb4027"
+  },
+  "tw.coltrane.tag": {
+    "text": "كولترين",
+    "from": "d8fcbb6b36"
+  },
+  "tw.hexpole": {
+    "text": "القطب السداسي النغمات",
+    "from": "1a6d1c30a6"
+  },
+  "tw.hexpole.in": {
+    "text": "القطب السداسي النغمات",
+    "from": "605b9f55ab"
+  },
+  "tw.hexpole.tag": {
+    "text": "قطب سداسي",
+    "from": "d47c99f2d3"
+  },
+  "assist.title": {
+    "text": "مساعد الانتقالات",
+    "from": "b9e50dd471"
+  },
+  "assist.moods": {
+    "text": "الأمزجة",
+    "from": "ba8c0defc9"
+  },
+  "assist.moodsTip": {
+    "text": "وسوم المزاج - للفيديو ولغير الموسيقيين",
+    "from": "1ef386fd52"
+  },
+  "assist.relations": {
+    "text": "العلاقات",
+    "from": "6519fe11ef"
+  },
+  "assist.relationsTip": {
+    "text": "علاقات هارمونية بأسمائها - للمؤلفين الموسيقيين",
+    "from": "e48ae295c5"
+  },
+  "assist.dj": {
+    "text": "DJ",
+    "from": "9f46ca3ef6"
+  },
+  "assist.djTip": {
+    "text": "حركات مزج Camelot - لمنسقي الأغاني",
+    "from": "2e17474b2f"
+  },
+  "assist.empty": {
+    "text": "يمكن النقر على سلّم في الدائرة - وهو ما يُعزف الآن.",
+    "from": "afb68d1eea"
+  },
+  "assist.nowPlaying": {
+    "text": "يُعزف الآن",
+    "from": "1c388f146f"
+  },
+  "assist.backTo": {
+    "text": "العودة إلى {key}",
+    "from": "e0139cf7d0"
+  },
+  "assist.relation": {
+    "text": "العلاقة",
+    "from": "33a5a7571b"
+  },
+  "assist.move": {
+    "text": "حركة المزج",
+    "from": "efeb941e06"
+  },
+  "assist.pickMood": {
+    "text": "اختيار مزاج…",
+    "from": "7cf77a3496"
+  },
+  "assist.close": {
+    "text": "إغلاق",
+    "from": "bbfa773e5a"
+  },
+  "assist.change": {
+    "text": "تغيير",
+    "from": "64fbd995d3"
+  },
+  "assist.choose": {
+    "text": "اختيار",
+    "from": "78b7c9f6d6"
+  },
+  "assist.intense": {
+    "text": "مكثّف",
+    "from": "42b74e4d07"
+  },
+  "assist.calm": {
+    "text": "هادئ",
+    "from": "7930bf9fc2"
+  },
+  "assist.dark": {
+    "text": "قاتم",
+    "from": "ae1ef01432"
+  },
+  "assist.bright": {
+    "text": "مشرق",
+    "from": "8d87070201"
+  },
+  "assist.sound": {
+    "text": "الصوت",
+    "from": "3a4d00fdf6"
+  },
+  "assist.tempoTip": {
+    "text": "نقرة لسماع سرعة هذا المزاج",
+    "from": "543c136940"
+  },
+  "assist.bpmRange": {
+    "text": "{lo}-{hi} BPM",
+    "from": "de37661ac6"
+  },
+  "assist.pickMove": {
+    "text": "يمكن اختيار حركة في الأعلى لمعرفة الوجهة التالية.",
+    "from": "cad8f861d0"
+  },
+  "assist.nextKey": {
+    "text": "السلّم التالي",
+    "from": "3d880772f1"
+  },
+  "assist.legend": {
+    "text": "أكثر إشراقًا/قتامة = تحوّل اللون &nbsp;·&nbsp; سلس{arrow}قطع = حجم القفزة",
+    "from": "6298d93295"
+  },
+  "assist.moreBolder": {
+    "text": "المزيد - سلالم أجرأ",
+    "from": "0f079ec47a"
+  },
+  "assist.less": {
+    "text": "أقل",
+    "from": "526cb7425a"
+  },
+  "move.muchBrighter": {
+    "text": "أكثر إشراقًا بكثير",
+    "from": "da921c44a2"
+  },
+  "move.brighter": {
+    "text": "أكثر إشراقًا",
+    "from": "f545eda98f"
+  },
+  "move.same": {
+    "text": "الإضاءة نفسها",
+    "from": "059518684c"
+  },
+  "move.darker": {
+    "text": "أكثر قتامة",
+    "from": "520f62c5b9"
+  },
+  "move.muchDarker": {
+    "text": "أكثر قتامة بكثير",
+    "from": "84e98b9fec"
+  },
+  "hard.0": {
+    "text": "سلس",
+    "from": "662a2c3a94"
+  },
+  "hard.1": {
+    "text": "ناعم",
+    "from": "968c009e49"
+  },
+  "hard.2": {
+    "text": "متوسط",
+    "from": "d404968ea9"
+  },
+  "hard.3": {
+    "text": "حاد",
+    "from": "20a89915f1"
+  },
+  "hard.4": {
+    "text": "حاد جدًا",
+    "from": "4008178087"
+  },
+  "hard.5": {
+    "text": "قطع",
+    "from": "38d13bda5c"
+  },
+  "tip.relMinor": {
+    "text": "الصغير النسبي - دليل المقام نفسه",
+    "from": "1c988d7075"
+  },
+  "tip.relMajor": {
+    "text": "الكبير النسبي - دليل المقام نفسه",
+    "from": "e829a2c024"
+  },
+  "tip.dominant": {
+    "text": "الدومينانت - فرق علامة تحويل واحدة",
+    "from": "bb6768ce87"
+  },
+  "tip.subdominant": {
+    "text": "الصب دومينانت - فرق علامة تحويل واحدة",
+    "from": "40952ffd27"
+  },
+  "tip.two": {
+    "text": "خطوتان حول الدائرة",
+    "from": "3c220d0d41"
+  },
+  "tip.three": {
+    "text": "بعيد - تحوّل واضح في اللون",
+    "from": "533f636e3d"
+  },
+  "tip.far": {
+    "text": "بعيد جدًا - قفزة جريئة",
+    "from": "779f53cd8e"
+  },
+  "tip.samePitch": {
+    "text": "الطبقة نفسها",
+    "from": "f61b871485"
+  },
+  "tip.pitch.zero": {
+    "text": "الطبقة ⁦{n}⁩ نصف تون",
+    "from": "6dc979e91c"
+  },
+  "tip.pitch.one": {
+    "text": "الطبقة ⁦{n}⁩ نصف تون",
+    "from": "6dc979e91c"
+  },
+  "tip.pitch.two": {
+    "text": "الطبقة ⁦{n}⁩ نصف تون",
+    "from": "6dc979e91c"
+  },
+  "tip.pitch.few": {
+    "text": "الطبقة ⁦{n}⁩ أنصاف تون",
+    "from": "6dc979e91c"
+  },
+  "tip.pitch.many": {
+    "text": "الطبقة ⁦{n}⁩ نصف تون",
+    "from": "6dc979e91c"
+  },
+  "tip.pitch.other": {
+    "text": "الطبقة ⁦{n}⁩ نصف تون",
+    "from": "6dc979e91c"
+  },
+  "tip.colour": {
+    "text": "لون النمط {mode}",
+    "from": "9aa871b815"
+  },
+  "rel.neighbours": {
+    "text": "الجيران بالخامسة",
+    "from": "4788fa9e4a"
+  },
+  "rel.neighbours.text": {
+    "text": "الدومينانت والصب دومينانت - السلّمان اللذان يبعدان خامسة (V وIV). أبسط حركة على الإطلاق؛ يستخدمهما كل بلوز وكل رفعة للكورس في البوب. مثلًا من C إلى G وF.",
+    "from": "ccb00a76de"
+  },
+  "rel.minmed": {
+    "text": "وسطى بالثالثة الصغيرة",
+    "from": "1c2d5b5889"
+  },
+  "rel.minmed.text": {
+    "text": "على بعد ثالثة صغيرة (⁦C↔E♭ / C↔A⁩). انتقال سلس لكنه مفاجئ، للدهشة أو للإحساس بالعظمة، دون حاجة إلى الدومينانت. سينمائي - الرفعة إلى الكورس الأخير بثالثة صغيرة إلى أعلى.",
+    "from": "aca4dd4e55"
+  },
+  "rel.majmed": {
+    "text": "وسطى بالثالثة الكبيرة",
+    "from": "00154126e8"
+  },
+  "rel.majmed.text": {
+    "text": "على بعد ثالثة كبيرة (⁦C↔E / C↔A♭⁩). الوسطى الكروماتية الملحمية - محلّقة، كأنها من عالم آخر. مقاطع من حرب النجوم؛ وGiant Steps لكولترين يدور عبرها.",
+    "from": "b0c347c111"
+  },
+  "rel.tritone": {
+    "text": "تريتون",
+    "from": "2903321f3c"
+  },
+  "rel.tritone.text": {
+    "text": "على بعد تريتون (⁦C↔F♯⁩). بديل التريتون في الجاز: وضع D♭7 مكان G7 فوق ii-V-I للحصول على باص كروماتي. وهو أيضًا اللون الكلاسيكي للتهديد.",
+    "from": "514c85b805"
+  },
+  "rel.dim7": {
+    "text": "محور السابعة الناقصة",
+    "from": "c7f72e85fa"
+  },
+  "rel.dim7.text": {
+    "text": "تآلف السابعة الناقصة المتماثل ينتمي إلى عدة سلالم في آن واحد - يكفي إدخاله لتحويل المقام إلى أي مكان تقريبًا. وسيلة الانتقال الفوري في العصر الرومانسي؛ ولسعات الخطر في الأفلام الصامتة.",
+    "from": "f91c2fc15b"
+  },
+  "rel.neapolitan": {
+    "text": "النابولي (⁦♭II⁩)",
+    "from": "1aba4bbde1"
+  },
+  "rel.neapolitan.text": {
+    "text": "⁦♭II⁩، على بعد نصف تون فوق القرار (⁦C→D♭⁩)، وغالبًا قبل قفلة. ثقل قاتم ودرامي - بيتهوفن؛ والصوت الإسباني في الفلامنكو.",
+    "from": "824770512d"
+  },
+  "rel.nrlP": {
+    "text": "الموازي (P)",
+    "from": "66ebbec453"
+  },
+  "rel.nrlP.text": {
+    "text": "الأساس نفسه، كبير ↔ صغير (C↔Cm). أوضح قلب للمزاج: لحن البطل يتحول إلى الصغير لحظة السقوط. اللحن نفسه، والإحساس معاكس.",
+    "from": "387966d138"
+  },
+  "rel.nrlR": {
+    "text": "النسبي (R)",
+    "from": "80bd66a3a7"
+  },
+  "rel.nrlR.text": {
+    "text": "الكبير والصغير النسبيان، دليل المقام نفسه (C↔Am). أنعم حركة - النوتات السبع كلها مشتركة. أزواج لا تُحصى من المقطع والكورس.",
+    "from": "94252ce315"
+  },
+  "rel.nrlL": {
+    "text": "تبادل الحساسة (L)",
+    "from": "d2c7f1c4c5"
+  },
+  "rel.nrlL.text": {
+    "text": "C↔Em - نوتتان مشتركتان (E وG). حركة اقتصادية حلوة ومرّة في قيادة الأصوات؛ وسلاسل P-L-R تمنح هارموني سينمائيًا كروماتيًا وسلسًا.",
+    "from": "61d9a5e809"
+  },
+  "dj.lift": {
+    "text": "رفع الطاقة",
+    "from": "ac87cd240a"
+  },
+  "dj.lift.sub": {
+    "text": "⁦+1⁩ خطوة · سلس",
+    "from": "3291ed567d"
+  },
+  "dj.drop": {
+    "text": "خفض الطاقة",
+    "from": "2e34b7a0a6"
+  },
+  "dj.drop.sub": {
+    "text": "⁦-1⁩ خطوة · سلس",
+    "from": "ca519720d1"
+  },
+  "dj.bigLift": {
+    "text": "رفع أكبر",
+    "from": "ff156f6d3d"
+  },
+  "dj.bigLift.sub": {
+    "text": "⁦+2⁩ خطوة · أجرأ",
+    "from": "f4db918e97"
+  },
+  "dj.bigDrop": {
+    "text": "خفض أكبر",
+    "from": "a90a77ca8c"
+  },
+  "dj.bigDrop.sub": {
+    "text": "⁦-2⁩ خطوة · أجرأ",
+    "from": "df5aeff7c2"
+  },
+  "dj.switch": {
+    "text": "تبديل المزاج",
+    "from": "d55aac765a"
+  },
+  "dj.switch.sub": {
+    "text": "قلب كبير / صغير",
+    "from": "8e7a892962"
+  },
+  "mood.action.name": {
+    "text": "أكشن",
+    "from": "97c89a4d66"
+  },
+  "mood.action.traj": {
+    "text": "انفجار طاقة في أقصاها",
+    "from": "a1963da9dd"
+  },
+  "mood.tension.name": {
+    "text": "توتر",
+    "from": "471e1c6039"
+  },
+  "mood.tension.traj": {
+    "text": "يثبت عند الذروة، ولا ينفرج أبدًا",
+    "from": "5ee8937147"
+  },
+  "mood.suspense.name": {
+    "text": "تشويق",
+    "from": "abd40b2a3a"
+  },
+  "mood.suspense.traj": {
+    "text": "يتصاعد ببطء نحو ذروة درامية",
+    "from": "f46e62a0d9"
+  },
+  "mood.horror.name": {
+    "text": "رعب",
+    "from": "cf80dcfced"
+  },
+  "mood.horror.traj": {
+    "text": "فزع مفاجئ، لا يمكن توقعه",
+    "from": "31186772c5"
+  },
+  "mood.detective.name": {
+    "text": "بوليسي",
+    "from": "4306cdbf11"
+  },
+  "mood.detective.traj": {
+    "text": "بحث نشط - كشف درامي",
+    "from": "2578513514"
+  },
+  "mood.sneaky.name": {
+    "text": "تسلّل",
+    "from": "809395b6dc"
+  },
+  "mood.sneaky.traj": {
+    "text": "تسلّل حذر، دون ذروة",
+    "from": "6a96c04493"
+  },
+  "mood.mysterious.name": {
+    "text": "غموض",
+    "from": "89f329e471"
+  },
+  "mood.mysterious.traj": {
+    "text": "سؤال ساكن بلا جواب",
+    "from": "93073a2d1c"
+  },
+  "mood.sad.name": {
+    "text": "حزن",
+    "from": "8057f8b2a5"
+  },
+  "mood.sad.traj": {
+    "text": "أسى ممتد، قوس هابط",
+    "from": "88dddad656"
+  },
+  "mood.nostalgic.name": {
+    "text": "حنين",
+    "from": "07f3547aef"
+  },
+  "mood.nostalgic.traj": {
+    "text": "شوق متأمل لا يُحسم",
+    "from": "ae0cf60ec3"
+  },
+  "mood.running.name": {
+    "text": "مطاردة",
+    "from": "73989d9c59"
+  },
+  "mood.running.traj": {
+    "text": "طاقة محايدة متواصلة، دون ذروة سردية",
+    "from": "a3fda677e0"
+  },
+  "mood.peaceful.name": {
+    "text": "سكينة",
+    "from": "049d15a482"
+  },
+  "mood.peaceful.traj": {
+    "text": "سكون مريح، دون تصاعد",
+    "from": "b6baa11a1d"
+  },
+  "mood.romantic.name": {
+    "text": "رومانسية",
+    "from": "b0c22e56bf"
+  },
+  "mood.romantic.traj": {
+    "text": "صعود وهبوط مشتاق، رقيق",
+    "from": "270a485cdb"
+  },
+  "mood.hopeful.name": {
+    "text": "أمل",
+    "from": "2fc428d1a5"
+  },
+  "mood.hopeful.traj": {
+    "text": "تطلّع إلى الأمام، يتصاعد نحو النور",
+    "from": "01b747d7ff"
+  },
+  "mood.quirky.name": {
+    "text": "طرافة",
+    "from": "735224ad8a"
+  },
+  "mood.quirky.traj": {
+    "text": "لا يمكن توقعه، مرِح",
+    "from": "f85691486c"
+  },
+  "mood.magical.name": {
+    "text": "سحري",
+    "from": "1265b5fc7a"
+  },
+  "mood.magical.traj": {
+    "text": "فضول ينفتح على الدهشة",
+    "from": "028b46632a"
+  },
+  "mood.happy.name": {
+    "text": "فرح",
+    "from": "be31a86c98"
+  },
+  "mood.happy.traj": {
+    "text": "طاقة احتفالية مشرقة، متواصلة",
+    "from": "9b007e6996"
+  },
+  "mood.heroic.name": {
+    "text": "بطولي",
+    "from": "5b617bc29a"
+  },
+  "mood.heroic.traj": {
+    "text": "صراع يتصاعد، وسعي لم ينتصر بعد",
+    "from": "9971876fbf"
+  },
+  "mood.triumph.name": {
+    "text": "انتصار",
+    "from": "1f04a67e44"
+  },
+  "mood.triumph.traj": {
+    "text": "نصر تحقق، ثابت عند القمة",
+    "from": "7c2f50ed7e"
+  },
+  "mood.epic.name": {
+    "text": "ملحمي",
+    "from": "b3efd0d2dd"
+  },
+  "mood.epic.traj": {
+    "text": "حضور هائل، وعظمة ممتدة",
+    "from": "dfe34d52d1"
+  },
+  "lib.axis-progression.name": {
+    "text": "حلقة بوب من أربعة تآلفات",
+    "from": "e2dea63d9e"
+  },
+  "lib.axis-progression.why": {
+    "text": "ثلاثة تآلفات كبيرة تحيط بتآلف صغير واحد، فتبدو الحلقة متفائلة مع ظل وحيد، ويمكن بدؤها من أي تآلف فيها.",
+    "from": "e35d93ae17"
+  },
+  "lib.fifties-progression.name": {
+    "text": "تسلسل الخمسينيات",
+    "from": "2b79ee82ac"
+  },
+  "lib.fifties-progression.why": {
+    "text": "ينزل القرار إلى صغيره النسبي ثم يصعد عائدًا عبر IV وV، الحلقة الهادئة المتأرجحة في الأغاني العاطفية في الخمسينيات.",
+    "from": "d6d4c6714a"
+  },
+  "lib.i-iv-vi-v.name": {
+    "text": "تسلسل الخمسينيات، IV أولًا",
+    "from": "5c9f7876c9"
+  },
+  "lib.i-iv-vi-v.why": {
+    "text": "حلقة الخمسينيات بعد تبديل vi وIV، فيصل التآلف الصغير متأخرًا ويشدّ V مباشرة عائدًا إلى القرار.",
+    "from": "1ae8b6e431"
+  },
+  "lib.sleep-walk-changes.name": {
+    "text": "تسلسل الخمسينيات، iv صغير",
+    "from": "2ba2d9cc3a"
+  },
+  "lib.sleep-walk-changes.why": {
+    "text": "حلقة الخمسينيات وقد صار IV فيها صغيرًا، مما يضيف تنهيدة حالمة حلوة ومرّة قبل الدومينانت.",
+    "from": "e1b49d7d0d"
+  },
+  "lib.three-chord-i-iv-v.name": {
+    "text": "I-IV-V (أغنية التآلفات الثلاثة)",
+    "from": "c28a0cbdd8"
+  },
+  "lib.three-chord-i-iv-v.why": {
+    "text": "القرار والصب دومينانت والدومينانت بأبسط ترتيب، محرّك التآلفات الثلاثة في الروك أند رول والفولك والكانتري.",
+    "from": "23c7ef5115"
+  },
+  "lib.sonics-i-biii-iv-biii.name": {
+    "text": "حلقة غاراج روك مع ⁦bIII⁩",
+    "from": "01007ba3c4"
+  },
+  "lib.sonics-i-biii-iv-biii.why": {
+    "text": "وضع bIII مستعار مكان V في حلقة Louie Louie يمنح ريف الغاراج روك حافة أقتم وأقرب إلى البلوز.",
+    "from": "dbbee64467"
+  },
+  "lib.double-plagal.name": {
+    "text": "I-bVII-IV (بلاغالية مزدوجة)",
+    "from": "f9f9ffe63c"
+  },
+  "lib.double-plagal.why": {
+    "text": "ينزل bVII رابعةً إلى IV، وينزل IV رابعةً إلى I، خطوتان بلاغاليتان متتاليتان، فتبدو الحلقة مفتوحة كالنشيد بدل أن تُحسم.",
+    "from": "9b00a69049"
+  },
+  "lib.mixolydian-i-bvii-iv-v.name": {
+    "text": "حلقة ميكسوليدية إلى V",
+    "from": "b5d26a00ed"
+  },
+  "lib.mixolydian-i-bvii-iv-v.why": {
+    "text": "هبوط ميكسوليدي عبر bVII وIV يعود صاعدًا إلى V، فيمزج تبختر الروك بقفلة حقيقية.",
+    "from": "934ec5c835"
+  },
+  "lib.chromatic-descending-5-6.name": {
+    "text": "بلاغالية مزدوجة مع V",
+    "from": "95e78e647a"
+  },
+  "lib.chromatic-descending-5-6.why": {
+    "text": "زوجان من التآلفات بين تآلفي كل منهما خامسة، والزوج الثاني أخفض من الأول بتون كامل، فتنزلق الحلقة هابطة بصوت مسترخٍ ومفتوح.",
+    "from": "c2a3680ce8"
+  },
+  "lib.aeolian-shuttle.name": {
+    "text": "i-bVII-bVI-bVII (تأرجح أيولي)",
+    "from": "8d86ae59ac"
+  },
+  "lib.aeolian-shuttle.why": {
+    "text": "ينزل القرار الصغير تونين كاملين ثم يصعد عائدًا، حلقة روك متجهمة بلا حساسة.",
+    "from": "f88f2d5b23"
+  },
+  "lib.aeolian-descent.name": {
+    "text": "i-bVII-bVI (هبوط أيولي)",
+    "from": "396bb72bd0"
+  },
+  "lib.aeolian-descent.why": {
+    "text": "ثلاثة تآلفات تنزل مباشرة على السلّم الصغير الطبيعي، سقوط ثقيل وقدري يعود في حلقة إلى القرار.",
+    "from": "34fa27ca2b"
+  },
+  "lib.creep-progression.name": {
+    "text": "صعود إلى الوسطى، III كبير",
+    "from": "a555e2e5ff"
+  },
+  "lib.creep-progression.why": {
+    "text": "يضيء III كبير الحلقة ثم يصير IV صغيرًا، فيتبادل الأمل والخيبة مكانيهما في كل مازورة.",
+    "from": "dd1e16ba01"
+  },
+  "lib.major-line-cliche.name": {
+    "text": "كليشيه في الكبير",
+    "from": "4f99f70e30"
+  },
+  "lib.major-line-cliche.why": {
+    "text": "صوت داخلي واحد يزحف من الخامسة إلى السادسة ويعود فوق باص قرار ممسوك، فيمنح تآلفًا واحدًا إحساسًا بالحركة.",
+    "from": "1c5f1d44f3"
+  },
+  "lib.extended-plagal.name": {
+    "text": "bVI-bIII-bVII-IV-I (بلاغالية ممتدة)",
+    "from": "98baa0c1d9"
+  },
+  "lib.extended-plagal.why": {
+    "text": "خمسة تآلفات كبيرة بين كل منها والتالي رابعة تسلسل الخطوات البلاغالية حتى النهاية، سقوط طويل متدحرج نحو القرار.",
+    "from": "ac6355d679"
+  },
+  "lib.hotel-california.name": {
+    "text": "حلقة صغيرة برابعات هابطة",
+    "from": "9e8023ee35"
+  },
+  "lib.hotel-california.why": {
+    "text": "كل زوج من التآلفات ينزل رابعة، فتنجرف الحلقة الصغيرة عبر تآلفات كبيرة مشرقة قبل أن تشدّها الدومينانت عائدة.",
+    "from": "c7311cd189"
+  },
+  "lib.bvii-v7-i-cadence.name": {
+    "text": "قفلة ⁦bVII-V7-I⁩",
+    "from": "9ba709df36"
+  },
+  "lib.bvii-v7-i-cadence.why": {
+    "text": "bVII مستعار يتكئ على سابعة الدومينانت قبل القرار، القفلة الرنّانة في روك الستينيات وموسيقى أفلام الغرب الأمريكي.",
+    "from": "c1a793a2e8"
+  },
+  "lib.biii-v7-i-cadence.name": {
+    "text": "قفلة ⁦bIII-V7-I⁩",
+    "from": "596c0ac0e4"
+  },
+  "lib.biii-v7-i-cadence.why": {
+    "text": "bIII مستعار يمهّد للدومينانت برفعة مفاجئة قاتمة قليلًا قبل أن تنحلّ.",
+    "from": "bb78b595bf"
+  },
+  "lib.plagal-sigh.name": {
+    "text": "IV-iv-I (تنهيدة بلاغالية)",
+    "from": "40c7babc17"
+  },
+  "lib.plagal-sigh.why": {
+    "text": "يعتم IV فيصير iv، وتهبط الدرجة السادسة نصف تون إلى خامسة القرار، تنهيدة عاطفية قبل العودة.",
+    "from": "f463de6578"
+  },
+  "lib.i-i7-iv-iv.name": {
+    "text": "تنهيدة بلاغالية من I7",
+    "from": "936dc17cbf"
+  },
+  "lib.i-i7-iv-iv.why": {
+    "text": "يكتسب تآلف القرار سابعة تشدّه إلى IV، ثم يصير IV صغيرًا، طريق كنسي حلو ومرّ للعودة إلى البداية.",
+    "from": "b44d3b88aa"
+  },
+  "lib.puff.name": {
+    "text": "صعود إلى الوسطى",
+    "from": "1ed9567346"
+  },
+  "lib.puff.why": {
+    "text": "يتسلل تآلف الوسطى بين القرار والصب دومينانت، خطوة ناعمة شعبية الطابع تؤخر الرفعة إلى IV.",
+    "from": "399c4c2145"
+  },
+  "lib.minor-puff.name": {
+    "text": "صعود إلى الوسطى في الصغير",
+    "from": "98c1325d6a"
+  },
+  "lib.minor-puff.why": {
+    "text": "يصعد القرار الصغير إلى كبيره النسبي ثم إلى iv، شكل أغنية عاطفية يبدو دافئًا وقدريًا في آن واحد.",
+    "from": "8afa4da5e3"
+  },
+  "lib.aeolian-lament.name": {
+    "text": "i-bVII-bVI-v (رثاء أيولي)",
+    "from": "4c6e0ea057"
+  },
+  "lib.aeolian-lament.why": {
+    "text": "الهبوط الأندلسي منتهيًا على v صغير، فتبقى القفلة مودالية ولا تُرفع أبدًا إلى حساسة.",
+    "from": "d10892bb60"
+  },
+  "lib.comfortably-numb-descent.name": {
+    "text": "هبوط أيولي إلى iv",
+    "from": "5317b1bb7c"
+  },
+  "lib.comfortably-numb-descent.why": {
+    "text": "هبوط الرثاء يتخطى الدومينانت ويحطّ على iv، فتغوص الحلقة دون أي جذب يعيدها إلى القرار.",
+    "from": "84a57d6582"
+  },
+  "lib.pentatonic-minor-ascent.name": {
+    "text": "صعود إلى الوسطى في الصغير، IV كبير",
+    "from": "059a7862ba"
+  },
+  "lib.pentatonic-minor-ascent.why": {
+    "text": "تصعد الأساسات i ثم bIII ثم IV ثم bVI، ويمنح IV الكبير إشراقًا دوريًا في طريق الصعود.",
+    "from": "07ecf72cca"
+  },
+  "lib.minor-hopscotch.name": {
+    "text": "حلقة الحجلة في الصغير",
+    "from": "dc1318707f"
+  },
+  "lib.minor-hopscotch.why": {
+    "text": "حلقة الحجلة في الصغير مع دومينانت حقيقية، فيحظى الصعود إلى القرار بجذب حاد من الحساسة.",
+    "from": "3067d49e20"
+  },
+  "lib.major-descending-tetrachord.name": {
+    "text": "رثاء دياتوني في الكبير",
+    "from": "81de7bc49d"
+  },
+  "lib.major-descending-tetrachord.why": {
+    "text": "ينزل الباص 1-7-6-5 تحت انقلابات لطيفة، قريب للرثاء في السلّم الكبير ينتهي على نصف قفلة.",
+    "from": "a010f3391b"
+  },
+  "lib.magical-mystery-descent.name": {
+    "text": "رثاء كروماتي في الكبير",
+    "from": "d4430ba8c7"
+  },
+  "lib.magical-mystery-descent.why": {
+    "text": "ينزلق الباص هابطًا كروماتيًا تحت القرار بينما يصير IV صغيرًا، قريب شجيّ للرثاء في السلّم الكبير.",
+    "from": "9757ff7af9"
+  },
+  "lib.stairway-descent.name": {
+    "text": "هبوط كروماتي في الباص",
+    "from": "d3b12b8ca2"
+  },
+  "lib.stairway-descent.why": {
+    "text": "يزحف الباص هابطًا نصف تون تلو الآخر تحت قرار صغير ممسوك، فيحوّل تآلفًا واحدًا إلى هبوط بطيء مسكون.",
+    "from": "054afcfa2f"
+  },
+  "lib.while-my-guitar-descent.name": {
+    "text": "هبوط دوري في الباص",
+    "from": "2cb0ba2b88"
+  },
+  "lib.while-my-guitar-descent.why": {
+    "text": "ينزل الباص من القرار الصغير عبر IV7 دوري إلى السادسة المخفوضة، رثاء متعب منزلق.",
+    "from": "718f1b3abc"
+  },
+  "lib.dream-on-descent.name": {
+    "text": "هبوط الباص في الصغير اللحني",
+    "from": "3fbbe74426"
+  },
+  "lib.dream-on-descent.why": {
+    "text": "تآلف نصف ناقص على السادسة المرفوعة يقع في منتصف الباص الهابط، مستعيرًا لون الصغير اللحني في طريق النزول.",
+    "from": "5e06804e0d"
+  },
+  "lib.ii-v-i-major.name": {
+    "text": "ii-V-I",
+    "from": "3569df9d21"
+  },
+  "lib.ii-v-i-major.why": {
+    "text": "تهبط تآلفات السابعة على فوق القرار وعلى الدومينانت بخامسات إلى قرار بسابعة كبيرة، القفلة الأساسية في الجاز.",
+    "from": "c20de0d8bb"
+  },
+  "lib.minor-ii-v-i.name": {
+    "text": "ii-V-i في الصغير",
+    "from": "0f52d2741d"
+  },
+  "lib.minor-ii-v-i.why": {
+    "text": "ii نصف ناقص ودومينانت معدّلة يسقطان في قرار صغير، أقتم وأكثر إلحاحًا من القفلة في الكبير.",
+    "from": "6dd06f8b7e"
+  },
+  "lib.tritone-substitution.name": {
+    "text": "ii-bII7-I (بديل التريتون)",
+    "from": "3a5fe31ca5"
+  },
+  "lib.tritone-substitution.why": {
+    "text": "تحلّ محلّ الدومينانت دومينانتٌ تبعد عنها تريتونًا، فينزلق الباص هابطًا نصف تون تلو الآخر إلى القرار.",
+    "from": "83d245bbd5"
+  },
+  "lib.backdoor-progression.name": {
+    "text": "تسلسل Backdoor",
+    "from": "338e4a1138"
+  },
+  "lib.backdoor-progression.why": {
+    "text": "يُقترب من القرار من جهة البيمولات عبر تآلفات مستعارة من الصغير، وصول أنعم وأكثر حنينًا من V-I.",
+    "from": "bb27b8aa82"
+  },
+  "lib.i-vi-ii-v.name": {
+    "text": "تيرن أراوند I-vi-ii-V",
+    "from": "e9912af844"
+  },
+  "lib.i-vi-ii-v.why": {
+    "text": "دائرة خامسات من مازورتين تغادر القرار وتعود إلى الدومينانت، الطريقة المعتادة لإبقاء اللحن دائرًا.",
+    "from": "bcb1932c6d"
+  },
+  "lib.i-vi7-ii7-v7.name": {
+    "text": "تيرن أراوند بدومينانت ثانوية",
+    "from": "ea91fd2a9e"
+  },
+  "lib.i-vi7-ii7-v7.why": {
+    "text": "تحويل vi إلى تآلف سابعة دومينانت يمنح التيرن أراوند جذب دومينانت ثانوية نحو ii، سوينغ أكثر إشراقًا وإلحاحًا.",
+    "from": "125b56f89e"
+  },
+  "lib.iii-vi-ii-v.name": {
+    "text": "تيرن أراوند من الوسطى",
+    "from": "f3d615953c"
+  },
+  "lib.iii-vi-ii-v.why": {
+    "text": "دائرة الخامسات تبدأ من الوسطى، فيتجنب التيرن أراوند القرار حتى النهاية تمامًا.",
+    "from": "bd903f625b"
+  },
+  "lib.ragtime-progression.name": {
+    "text": "تسلسل الراغتايم",
+    "from": "521a2c17ce"
+  },
+  "lib.ragtime-progression.why": {
+    "text": "سلسلة من تآلفات سابعة الدومينانت، ينحلّ كل منها خامسةً إلى أسفل نحو التالي، ترتد عائدة إلى القرار.",
+    "from": "69d5104338"
+  },
+  "lib.ragtime-three-chord.name": {
+    "text": "تسلسل راغتايم من ثلاثة تآلفات",
+    "from": "a449c2085c"
+  },
+  "lib.ragtime-three-chord.why": {
+    "text": "يصير تآلف فوق القرار سابعة دومينانت، فيدفع نحو V كأنه تآلف قائد ثانٍ قبل العودة إلى القرار.",
+    "from": "a120e71202"
+  },
+  "lib.raised-four-diminished-cadence.name": {
+    "text": "قفلة بناقص على الرابعة المرفوعة",
+    "from": "9bf66fa47f"
+  },
+  "lib.raised-four-diminished-cadence.why": {
+    "text": "تآلف سابعة ناقصة على الرابعة المرفوعة يتكئ على الدومينانت بنصف تون، قفلة من الراغتايم وموسيقى الصالونات.",
+    "from": "d24a5f28b3"
+  },
+  "lib.ii-biii-aug-i.name": {
+    "text": "بديل زائد للدومينانت",
+    "from": "8885669199"
+  },
+  "lib.ii-biii-aug-i.why": {
+    "text": "تآلف زائد على bIII يشارك الدومينانت حساستها ويضيف خامسة مرفوعة، بديل دخاني لـ V.",
+    "from": "1dd3476386"
+  },
+  "lib.back-cycled-ii-v-chain.name": {
+    "text": "سلسلة ii-V بالرجوع في الدائرة",
+    "from": "70ee0fccb2"
+  },
+  "lib.back-cycled-ii-v-chain.why": {
+    "text": "كل دومينانت في سلسلة الراغتايم تأخذ ii خاصًا بها، فتهبط أزواج التآلفات بخامسات في دوامة طويلة نحو القرار.",
+    "from": "cf6ec26c13"
+  },
+  "lib.chromatic-ii-v-chain.name": {
+    "text": "هبوط ببدائل التريتون",
+    "from": "952afef15e"
+  },
+  "lib.chromatic-ii-v-chain.why": {
+    "text": "تضع بدائل التريتون كل تآلف ثانٍ أخفض بنصف تون، فيمشي الباص هابطًا كروماتيًا إلى القرار.",
+    "from": "85bc6a1ef4"
+  },
+  "lib.rhythm-changes-a.name": {
+    "text": "تيرن أراوند سوينغ، القسم A",
+    "from": "c5cbe9a831"
+  },
+  "lib.rhythm-changes-a.why": {
+    "text": "تيرن أراوندات سريعة من ضربتين تدور حول القرار، ثم تستعير حركة I7-IV-iv التنهيدة البلاغالية قبل القفلة.",
+    "from": "f55008175d"
+  },
+  "lib.rhythm-changes-bridge.name": {
+    "text": "جسر من سلسلة دومينانتات",
+    "from": "ac6f7534fd"
+  },
+  "lib.rhythm-changes-bridge.why": {
+    "text": "مازورتان لكل تآلف سابعة دومينانت تسير على دائرة الخامسات عائدة نحو السلّم الأساسي.",
+    "from": "c6f0dd2dd9"
+  },
+  "lib.montgomery-ward-bridge.name": {
+    "text": "جسر ii-V صاعد",
+    "from": "0a1a80df81"
+  },
+  "lib.montgomery-ward-bridge.why": {
+    "text": "زوجان من ii-V يصعدان تونًا كاملًا من IV إلى V، سليل جازي لتتابع Monte الغالانتي.",
+    "from": "3b10a4642b"
+  },
+  "lib.stomp-progression.name": {
+    "text": "تسلسل الستومب",
+    "from": "58d3faf55e"
+  },
+  "lib.stomp-progression.why": {
+    "text": "شافل من IV7 وناقص على الرابعة المرفوعة وتآلف القرار بوضع السادسة والرابعة ينتهي بتيرن أراوند راغتايم، كورس الريفات في عصر السوينغ.",
+    "from": "a0b80602df"
+  },
+  "lib.coltrane-changes.name": {
+    "text": "دورة الثالثات الكبيرة",
+    "from": "30802f18bd"
+  },
+  "lib.coltrane-changes.why": {
+    "text": "سلالم تفصل بينها ثالثات كبيرة، يُبلغ كل منها عبر دومينانته الخاصة، فتدور قفلة واحدة عبر ثلاثة مراكز تونالية.",
+    "from": "e54e0a7288"
+  },
+  "lib.tune-up-changes.name": {
+    "text": "تتابع ii-V-I هابط",
+    "from": "6b4122084a"
+  },
+  "lib.tune-up-changes.why": {
+    "text": "يُعزف ii-V-I نفسه ثم يُنقل تونًا كاملًا إلى أسفل، فيغوص مركز السلّم كدرج.",
+    "from": "f8719a3de7"
+  },
+  "lib.tadd-dameron-turnaround.name": {
+    "text": "تيرن أراوند من جهة البيمولات",
+    "from": "24de8c220f"
+  },
+  "lib.tadd-dameron-turnaround.why": {
+    "text": "تآلفات مستعارة من جهة البيمولات تهبط بخامسات ثم بنصف تون، طريق كروماتي غني للعودة إلى القرار.",
+    "from": "e99b0ac5e6"
+  },
+  "lib.chromatic-turnaround.name": {
+    "text": "تيرن أراوند كروماتي",
+    "from": "6a6739d287"
+  },
+  "lib.chromatic-turnaround.why": {
+    "text": "بدائل التريتون لـ vi وV تجعل الباص ينزلق هابطًا نصف تون تلو الآخر من bIII إلى القرار.",
+    "from": "b43e6c4cbe"
+  },
+  "lib.passing-diminished-turnaround.name": {
+    "text": "تيرن أراوند بناقص عابر",
+    "from": "949c343767"
+  },
+  "lib.passing-diminished-turnaround.why": {
+    "text": "تآلف سابعة ناقصة ينزلق نصف تون إلى ii، تآلف عابر بنكهة الغوسبل داخل التيرن أراوند.",
+    "from": "cb1b91e94c"
+  },
+  "lib.autumn-leaves-a.name": {
+    "text": "ii-V-I في الكبير ثم في الصغير",
+    "from": "97749dca2b"
+  },
+  "lib.autumn-leaves-a.why": {
+    "text": "يجيب ii-V-i في الصغير على ii-V-I في الكبير النسبي، قفلتان تربط بينهما دائرة الخامسات.",
+    "from": "ffce7a9609"
+  },
+  "lib.all-the-things-a.name": {
+    "text": "دائرة الخامسات إلى سلّم جديد",
+    "from": "3949926f90"
+  },
+  "lib.all-the-things-a.why": {
+    "text": "تهبط الأساسات بخامسات من vi إلى IV، ثم ترفع دومينانت واحدة اللحن ثالثة كبيرة إلى سلّم جديد.",
+    "from": "08310b6745"
+  },
+  "lib.lady-bird-changes.name": {
+    "text": "قالب Backdoor من 16 مازورة",
+    "from": "3db6ffec5d"
+  },
+  "lib.lady-bird-changes.why": {
+    "text": "أزواج ii-V من نوع Backdoor تزور سلالم البيمولات، وتيرن أراوند دامرون في الختام ينزلق إلى القرار، حلقة من 16 مازورة مليئة بلون كروماتي ناعم.",
+    "from": "4ea2e418bb"
+  },
+  "lib.solar-changes.name": {
+    "text": "سلسلة ii-V صغيرة من 12 مازورة",
+    "from": "be90604571"
+  },
+  "lib.solar-changes.why": {
+    "text": "قرار صغير مع سابعة كبيرة يفتتح سلسلة من قفلات ii-V-I تواصل النزول إلى سلالم جديدة حتى يعيدها ii-V صغير.",
+    "from": "a57fc15a48"
+  },
+  "lib.so-what-form.name": {
+    "text": "AABA دوري، أعلى بنصف تون",
+    "from": "a729f02f3b"
+  },
+  "lib.so-what-form.why": {
+    "text": "ست عشرة مازورة على تآلف صغير مع سابعة دوري واحد، ثمانٍ منها أعلى بنصف تون وثمانٍ للعودة، فيأتي اللون من النمط لا من تغيير التآلفات.",
+    "from": "3cdbdc5eb7"
+  },
+  "lib.maiden-voyage-changes.name": {
+    "text": "قالب مودالي بتآلفات معلّقة",
+    "from": "380f5c1ec7"
+  },
+  "lib.maiden-voyage-changes.why": {
+    "text": "تتحرك تآلفات دومينانت معلّقة في كتل من أربع مازورات، فيطفو الهارموني دون أن يبلغ قفلة أبدًا.",
+    "from": "48680eeafc"
+  },
+  "lib.take-the-a-train-a.name": {
+    "text": "قسم A من السوينغ مع II7",
+    "from": "763fae735f"
+  },
+  "lib.take-the-a-train-a.why": {
+    "text": "مازورتان من II7 مع رابعة مرفوعة في اللحن تمنحان القرار رفعة مشرقة بلون سلّم الأتوان الكاملة، قبل أن يعيده ii-V إلى البيت.",
+    "from": "4aded290f3"
+  },
+  "lib.minor-line-cliche.name": {
+    "text": "كليشيه في الصغير",
+    "from": "df42a4a5cf"
+  },
+  "lib.minor-line-cliche.why": {
+    "text": "صوت واحد ينزلق هابطًا نصف تون تلو الآخر من الأساس داخل تآلف صغير ممسوك، الصوت الكلاسيكي لمقدمة متجهمة.",
+    "from": "b154dd0017"
+  },
+  "lib.twelve-bar-blues.name": {
+    "text": "بلوز من 12 مازورة",
+    "from": "1d5cfac704"
+  },
+  "lib.twelve-bar-blues.why": {
+    "text": "أربع مازورات للقرار، واثنتان للصب دومينانت، وتيرن أراوند من الدومينانت والصب دومينانت، إطار السؤال والجواب في البلوز.",
+    "from": "950f02f9dd"
+  },
+  "lib.twelve-bar-quick-change.name": {
+    "text": "بلوز من 12 مازورة، تغيير سريع",
+    "from": "37bbf6a26a"
+  },
+  "lib.twelve-bar-quick-change.why": {
+    "text": "تقفز المازورة 2 إلى IV ثم تعود، فيتحرك القالب أبكر ويتأرجح بقوة أكبر من التغيير البطيء.",
+    "from": "ea5fcd74fa"
+  },
+  "lib.bebop-blues.name": {
+    "text": "بلوز البيبوب",
+    "from": "dbcc8e20d2"
+  },
+  "lib.bebop-blues.why": {
+    "text": "قالب الـ12 مازورة مع مداخل ii-V، وناقص على الرابعة المرفوعة، ودومينانتات ثانوية، فتشير كل مازورة إلى التالية.",
+    "from": "66703aa07c"
+  },
+  "lib.bird-blues.name": {
+    "text": "بلوز ii-V هابطة",
+    "from": "810180ec32"
+  },
+  "lib.bird-blues.why": {
+    "text": "أزواج ii-V هابطة تحلّ محلّ تآلفات البلوز البسيطة، في دوامة نازلة بالتون الكامل ونصف التون قبل التيرن أراوند.",
+    "from": "765d13c028"
+  },
+  "lib.minor-blues.name": {
+    "text": "بلوز صغير",
+    "from": "e734ff379b"
+  },
+  "lib.minor-blues.why": {
+    "text": "قالب البلوز في سلّم صغير، مع bVI7 ينزل نصف تون إلى الدومينانت لتيرن أراوند أقتم.",
+    "from": "e114b865fa"
+  },
+  "lib.eight-bar-key-to-the-highway.name": {
+    "text": "بلوز من 8 مازورات",
+    "from": "96c363ce4a"
+  },
+  "lib.eight-bar-key-to-the-highway.why": {
+    "text": "تصل الدومينانت في المازورة 2، فيتأرجح القالب القصير بين I وV وIV في جمل سريعة كالحوار.",
+    "from": "0e20380679"
+  },
+  "lib.eight-bar-worried-life.name": {
+    "text": "بلوز من 8 مازورات، IV في المازورة 3",
+    "from": "b6788affdf"
+  },
+  "lib.eight-bar-worried-life.why": {
+    "text": "مازورتان للقرار ومازورتان للصب دومينانت، ثم تيرن أراوند سريع I-IV ثم I-V، وهو على الأرجح أشيع بلوز من 8 مازورات.",
+    "from": "5ed822b842"
+  },
+  "lib.eight-bar-heartbreak-hotel.name": {
+    "text": "بلوز من 8 مازورات، قرار طويل",
+    "from": "5a3267ad16"
+  },
+  "lib.eight-bar-heartbreak-hotel.why": {
+    "text": "أربع مازورات من قرار متجهم قبل ختام قصير IV-V-I، بلوز صارم من 8 مازورات يتركز ثقله كله في البداية.",
+    "from": "8ad811190d"
+  },
+  "lib.eight-bar-walkin-by-myself.name": {
+    "text": "بلوز من 8 مازورات، نهاية سريعة",
+    "from": "77adafd334"
+  },
+  "lib.eight-bar-walkin-by-myself.why": {
+    "text": "أربع مازورات على القرار ثم مازورة واحدة لكل من IV وV وI وV، شكل غير مألوف من 8 مازورات يستعجل النهاية.",
+    "from": "b68071f8da"
+  },
+  "lib.eight-bar-trouble-in-mind.name": {
+    "text": "بلوز من 8 مازورات، iv صغير، VI7",
+    "from": "f1979e67b4"
+  },
+  "lib.eight-bar-trouble-in-mind.why": {
+    "text": "iv صغير ودومينانت ثانوية يمنحان هذا البلوز ذا النكهة الغوسبلية منعطفًا أعذب وأقرب إلى الغناء.",
+    "from": "bc1ba36fb2"
+  },
+  "lib.eight-bar-sitting-on-top.name": {
+    "text": "بلوز من 8 مازورات، iv صغير",
+    "from": "c4c52b0c3e"
+  },
+  "lib.eight-bar-sitting-on-top.why": {
+    "text": "يقود القرار بسابعته إلى IV ثم إلى iv مستعار قبل دومينانت وتيرن أراوند مزدوج، بلوز كانتري من 8 مازورات.",
+    "from": "14af4432fc"
+  },
+  "lib.eight-bar-aint-nobodys-business.name": {
+    "text": "بلوز من 8 مازورات، III كبير",
+    "from": "5f04b9047c"
+  },
+  "lib.eight-bar-aint-nobodys-business.why": {
+    "text": "III كبير وiv مستعار وتيرن أراوند vi-ii-V تمنح المازورات الثماني شكل أغنية حب حزينة.",
+    "from": "0cdbd91b33"
+  },
+  "lib.eight-bar-twelve-minus-four.name": {
+    "text": "بلوز من 8 مازورات، يبدأ على IV",
+    "from": "eebb4df724"
+  },
+  "lib.eight-bar-twelve-minus-four.why": {
+    "text": "البدء على الصب دومينانت يُلقي السامع مباشرة في السطر الثاني من بلوز الـ12 مازورة.",
+    "from": "dbc5e9fd74"
+  },
+  "lib.sixteen-bar-extended-tonic.name": {
+    "text": "بلوز من 16 مازورة، قرار طويل",
+    "from": "5c60446274"
+  },
+  "lib.sixteen-bar-extended-tonic.why": {
+    "text": "ثماني مازورات من القرار بأسلوب التوقف الإيقاعي (stop-time) قبل الختام المعتاد للـ12 مازورة، فيتراكم التوتر على تآلف واحد.",
+    "from": "301e05f25a"
+  },
+  "lib.sixteen-bar-repeated-middle.name": {
+    "text": "بلوز من 16 مازورة، الوسط مرتين",
+    "from": "0263596e1a"
+  },
+  "lib.sixteen-bar-repeated-middle.why": {
+    "text": "يُغنّى السطر من IV إلى I مرتين قبل التيرن أراوند، قالب فولك بلوز يمدّ الوسط.",
+    "from": "dbbd59c66c"
+  },
+  "lib.sixteen-bar-repeated-turnaround.name": {
+    "text": "بلوز من 16 مازورة، تيرن أراوند طويل",
+    "from": "48e5d5e585"
+  },
+  "lib.sixteen-bar-repeated-turnaround.why": {
+    "text": "يُعزف التيرن أراوند V-IV ثلاث مرات متتالية، فتبقى نهاية القالب معلّقة في الغروف قبل أن تحطّ.",
+    "from": "e0a65bed76"
+  },
+  "lib.i-iv-vamp.name": {
+    "text": "لازمة بلاغالية",
+    "from": "7bbc9dd5ab"
+  },
+  "lib.i-iv-vamp.why": {
+    "text": "يتأرجح القرار والصب دومينانت ذهابًا وإيابًا، الغروف المفتوح ذو الطابع الكنسي خلف لوازم الغوسبل ومقاطع السول.",
+    "from": "5a795527ae"
+  },
+  "lib.gospel-four-five-flat-six-flat-seven-one.name": {
+    "text": "ختام غوسبل بدرجات صاعدة",
+    "from": "675d1adf36"
+  },
+  "lib.gospel-four-five-flat-six-flat-seven-one.why": {
+    "text": "خطوتان دياتونيتان وخطوتان مستعارتان تصعد درجةً درجة إلى القرار، ختام غوسبل درامي.",
+    "from": "5359668631"
+  },
+  "lib.minor-three-chord.name": {
+    "text": "أغنية صغيرة من ثلاثة تآلفات",
+    "from": "398de47393"
+  },
+  "lib.minor-three-chord.why": {
+    "text": "قرار وصب دومينانت صغيران مع دومينانت كبيرة، محرّك الصغير الهارموني في الأغاني البطيئة وأغاني غيتار الشارع على حد سواء.",
+    "from": "27f630eab7"
+  },
+  "lib.i-vi-two-chord.name": {
+    "text": "لازمة مع الصغير النسبي",
+    "from": "0b41ad3883"
+  },
+  "lib.i-vi-two-chord.why": {
+    "text": "يشترك القرار والصغير النسبي في نوتتين، فتتأرجح اللازمة برفق بين المشرق والناعم.",
+    "from": "ae291d450e"
+  },
+  "lib.pachelbel-canon.name": {
+    "text": "تسلسل كانون باخلبل",
+    "from": "0d4877cc64"
+  },
+  "lib.pachelbel-canon.why": {
+    "text": "ينزل الباص رابعة ويصعد درجة في نمط متكرر، فتهبط التآلفات برشاقة وتبقى مشرقة.",
+    "from": "b579924b0e"
+  },
+  "lib.galant-romanesca.name": {
+    "text": "مخطط Romanesca",
+    "from": "f1c1e11c49"
+  },
+  "lib.galant-romanesca.why": {
+    "text": "باص يهبط درجةً درجة تحت تآلفات تتناوب بين الوضع الأساسي والانقلاب الأول، الافتتاحية النبيلة في الأسلوب الغالانتي.",
+    "from": "6318bd2f81"
+  },
+  "lib.prinner.name": {
+    "text": "مخطط Prinner",
+    "from": "1dc7ef36d7"
+  },
+  "lib.prinner.why": {
+    "text": "ينزل الباص 4-3-2-1 تحت خط علوي هابط، الجواب اللطيف للأسلوب الغالانتي على جملة افتتاحية.",
+    "from": "d720eb3370"
+  },
+  "lib.fonte.name": {
+    "text": "مخطط Fonte",
+    "from": "d9d1b97d2f"
+  },
+  "lib.fonte.why": {
+    "text": "تتكرر قفلة على ii الصغير أخفض بدرجة في الكبير، فتنزل الجملة كالماء من نافورة.",
+    "from": "c2f31c3d75"
+  },
+  "lib.monte.name": {
+    "text": "مخطط Monte",
+    "from": "582d9083b9"
+  },
+  "lib.monte.why": {
+    "text": "كل دومينانت ثانوية تنحلّ درجة إلى أعلى، فتصعد الجملة كدرب جبلي نحو الدومينانت.",
+    "from": "47e492a19f"
+  },
+  "lib.ponte.name": {
+    "text": "مخطط Ponte",
+    "from": "0fe359f393"
+  },
+  "lib.ponte.why": {
+    "text": "تُمسك الدومينانت كنغمة ممتدة بينما يصعد اللحن، جسر يبني الترقب لعودة القرار.",
+    "from": "acae835bbb"
+  },
+  "lib.galant-do-re-mi.name": {
+    "text": "مخطط Do-Re-Mi",
+    "from": "399e77a362"
+  },
+  "lib.galant-do-re-mi.why": {
+    "text": "يصعد اللحن على الدرجات 1-2-3 من السلّم فوق القرار ثم الدومينانت ثم القرار مجددًا، افتتاحية بسيطة وواثقة.",
+    "from": "a822283799"
+  },
+  "lib.meyer.name": {
+    "text": "مخطط Meyer",
+    "from": "eea7baf3cb"
+  },
+  "lib.meyer.why": {
+    "text": "ينتقل القرار إلى الدومينانت ويعود بينما يسير الباص 1-2-7-1، افتتاحية متوازنة على شكل سؤال وجواب.",
+    "from": "0c4d6be593"
+  },
+  "lib.sol-fa-mi.name": {
+    "text": "مخطط Sol-Fa-Mi",
+    "from": "3e5efd963e"
+  },
+  "lib.sol-fa-mi.why": {
+    "text": "يهبط اللحن 5-4-4-3 بينما يصعد الباص إلى ii ويعود عبر الحساسة، افتتاحية بلاطية.",
+    "from": "6d41c9bd6e"
+  },
+  "lib.fenaroli.name": {
+    "text": "مخطط Fenaroli",
+    "from": "8fa83d8486"
+  },
+  "lib.fenaroli.why": {
+    "text": "زوجان من الدومينانت والقرار مع باص يصعد 7-1-2-3، شكل دائري يظل يدور حول القرار.",
+    "from": "4205fae486"
+  },
+  "lib.quiescenza.name": {
+    "text": "مخطط Quiescenza",
+    "from": "95a3db525b"
+  },
+  "lib.quiescenza.why": {
+    "text": "فوق نغمة قرار ممتدة يغوص الخط العلوي إلى السابعة المخفوضة ثم يصعد عائدًا، إيماءة ختام هادئة بعد قفلة.",
+    "from": "1fd5406e3f"
+  },
+  "lib.indugio.name": {
+    "text": "مخطط Indugio",
+    "from": "91a752be5f"
+  },
+  "lib.indugio.why": {
+    "text": "يُطال المكوث على الصب دومينانت قبل أن يصعد الباص إلى الرابعة المرفوعة، تأخير متعمّد قبل القفلة.",
+    "from": "a9f94daca3"
+  },
+  "lib.cadenza-semplice.name": {
+    "text": "Cadenza semplice",
+    "from": "9371c9c3eb"
+  },
+  "lib.cadenza-semplice.why": {
+    "text": "يصعد الباص 3-4-5 إلى الدومينانت ثم يسقط إلى القرار، القفلة الغالانتية البسيطة.",
+    "from": "c3baafa3a3"
+  },
+  "lib.cadenza-composta.name": {
+    "text": "السادسة والرابعة القفلية",
+    "from": "cbc2c46ab0"
+  },
+  "lib.cadenza-composta.why": {
+    "text": "تآلف القرار بوضع السادسة والرابعة فوق باص الدومينانت يؤخر V7، القفلة المركّبة المهيبة في الموسيقى الكلاسيكية.",
+    "from": "4eeb9ddc18"
+  },
+  "lib.cadenza-doppia.name": {
+    "text": "Cadenza doppia",
+    "from": "d6c3d0482f"
+  },
+  "lib.cadenza-doppia.why": {
+    "text": "تُمسك الدومينانت بينما تنحلّ فوقها سادسة ورابعة ورابعة معلّقة، قفلة مزخرفة ذات طابع مراسمي.",
+    "from": "ec3a8b3268"
+  },
+  "lib.converging-cadence.name": {
+    "text": "قفلة متقاربة",
+    "from": "034fef7597"
+  },
+  "lib.converging-cadence.why": {
+    "text": "يصعد الباص كروماتيًا 3-4-#4-5 إلى نصف قفلة بينما يهبط اللحن، فتتقارب الأصوات على الدومينانت.",
+    "from": "0276cd1399"
+  },
+  "lib.galant-deceptive-cadence.name": {
+    "text": "القفلة الخادعة",
+    "from": "5c69278bf1"
+  },
+  "lib.galant-deceptive-cadence.why": {
+    "text": "يصعد الباص إلى الدومينانت ثم يتقدم درجة إلى vi بدل أن يسقط إلى I، قفلة تراوغ هدفها.",
+    "from": "36555ddd1e"
+  },
+  "lib.circle-of-fifths-major.name": {
+    "text": "دائرة الخامسات الدياتونية (الكبير)",
+    "from": "1a8e019485"
+  },
+  "lib.circle-of-fifths-major.why": {
+    "text": "يُزار كل تآلف دياتوني بخامسات هابطة، تتابع يبدو أنه لا يتوقف ثم يعود إلى بدايته.",
+    "from": "5a776c849b"
+  },
+  "lib.circle-of-fifths-minor.name": {
+    "text": "دائرة الخامسات الدياتونية (الصغير)",
+    "from": "f34cc13ecb"
+  },
+  "lib.circle-of-fifths-minor.why": {
+    "text": "تمر الدائرة في السلّم الصغير عبر الكبير النسبي قبل أن تشدّها الدومينانت عائدة إلى القرار الصغير.",
+    "from": "fef2fc8ec4"
+  },
+  "lib.rule-of-the-octave-ascending.name": {
+    "text": "قاعدة الأوكتاف (صاعدة)",
+    "from": "3b9069ff1b"
+  },
+  "lib.rule-of-the-octave-ascending.why": {
+    "text": "كل درجة من باص صاعد على السلّم الكبير تأخذ تآلفها الباروكي المعتاد، فيصير سلّم بسيط تسلسلًا كاملًا.",
+    "from": "2970c752b6"
+  },
+  "lib.rule-of-the-octave-descending.name": {
+    "text": "قاعدة الأوكتاف (هابطة)",
+    "from": "8e5677dfd0"
+  },
+  "lib.rule-of-the-octave-descending.why": {
+    "text": "يُنسَّق السلّم الهابط هارمونيًا بحيث يصير V قرارًا للحظة على الدرجة السادسة، نموذج لمرافقة أي باص هابط.",
+    "from": "fee813a810"
+  },
+  "lib.lament-bass-diatonic.name": {
+    "text": "باص رثاء دياتوني",
+    "from": "95a26c4976"
+  },
+  "lib.lament-bass-diatonic.why": {
+    "text": "ينزل الباص أربع درجات من القرار إلى الدومينانت تحت انقلابات صغيرة ناعمة، رمز الحزن في الباروك.",
+    "from": "473696fc34"
+  },
+  "lib.lament-bass-chromatic.name": {
+    "text": "باص رثاء كروماتي",
+    "from": "1c18d91759"
+  },
+  "lib.lament-bass-chromatic.why": {
+    "text": "يغوص الباص نصف تون تلو الآخر من القرار إلى الدومينانت، وكل خطوة كروماتية تزيد الحداد ثقلًا.",
+    "from": "2d67899696"
+  },
+  "lib.phrygian-half-cadence.name": {
+    "text": "نصف قفلة فريجية",
+    "from": "28144204f2"
+  },
+  "lib.phrygian-half-cadence.why": {
+    "text": "ينزل الباص نصف تون من السادسة المخفوضة إلى الدومينانت، ختام عتيق متسائل في الصغير.",
+    "from": "b4a352a5e4"
+  },
+  "lib.ascending-5-6-sequence.name": {
+    "text": "تتابع 5-6 صاعد",
+    "from": "dbf45fd38b"
+  },
+  "lib.ascending-5-6-sequence.why": {
+    "text": "يشارك كل تآلف باصه مع التالي ثم يصعد الباص درجة، فتتسلق الموسيقى درجة واحدة في كل مرة.",
+    "from": "9daa4a1ad2"
+  },
+  "lib.descending-5-6-sequence.name": {
+    "text": "تتابع 5-6 هابط",
+    "from": "ef489fe644"
+  },
+  "lib.descending-5-6-sequence.why": {
+    "text": "تتناوب تآلفات في الوضع الأساسي مع انقلابات أولى فوق باص يهبط درجةً درجة، هبوط سلس غنائي.",
+    "from": "bba791ae33"
+  },
+  "lib.rosalia-sequence.name": {
+    "text": "تتابع رابعة صعودًا وثالثة هبوطًا",
+    "from": "e7bf538e6e"
+  },
+  "lib.rosalia-sequence.why": {
+    "text": "تصعد الأساسات رابعة وتهبط ثالثة، فيقع كل زوج من التآلفات أعلى من سابقه بدرجة في صعود مبتهج.",
+    "from": "371ee46492"
+  },
+  "lib.la-folia.name": {
+    "text": "La Folia",
+    "from": "b8621e1795"
+  },
+  "lib.la-folia.why": {
+    "text": "باص متكرر بطيء على إيقاع السارابند يتأرجح بين القرار الصغير والدومينانت والكبير النسبي، صُمّم لتنويعات لا تنتهي.",
+    "from": "ba610929ef"
+  },
+  "lib.romanesca-ground.name": {
+    "text": "باص Romanesca المتكرر",
+    "from": "47c3e86f9a"
+  },
+  "lib.romanesca-ground.why": {
+    "text": "باص متكرر يبدأ في الكبير النسبي وينزلق إلى الصغير ثم يعود، ركن ثابت في ارتجال القرن السادس عشر.",
+    "from": "2154407893"
+  },
+  "lib.passamezzo-antico.name": {
+    "text": "Passamezzo antico",
+    "from": "b2852e3ab7"
+  },
+  "lib.passamezzo-antico.why": {
+    "text": "يتناوب القرار الصغير والدرجة السابعة المخفوضة، ثم الكبير النسبي والدومينانت، الباص المتكرر في عصر النهضة خلف رقصات لا تُحصى.",
+    "from": "35afc604aa"
+  },
+  "lib.passamezzo-moderno.name": {
+    "text": "Passamezzo moderno",
+    "from": "b22721de89"
+  },
+  "lib.passamezzo-moderno.why": {
+    "text": "يتناوب القرار مع الصب دومينانت والدومينانت في قسمين متوازنين، الباص المتكرر الكبير من عصر النهضة الذي ورثته الأغنية الشعبية.",
+    "from": "da9f324a26"
+  },
+  "lib.neapolitan-cadence.name": {
+    "text": "القفلة النابولية",
+    "from": "761ac51492"
+  },
+  "lib.neapolitan-cadence.why": {
+    "text": "الدرجة الثانية المخفوضة، فوق الدرجة الرابعة في الباص، تُعتم الاقتراب من الدومينانت بسقوط مؤثر بنصف تون.",
+    "from": "aa71238ce7"
+  },
+  "lib.italian-sixth-cadence.name": {
+    "text": "قفلة السادسة الإيطالية",
+    "from": "f7b5f83c56"
+  },
+  "lib.italian-sixth-cadence.why": {
+    "text": "السادسة المخفوضة في الباص والرابعة المرفوعة فوقها تتباعدان نحو الخارج بنصف تون إلى الدومينانت.",
+    "from": "bf09ed895d"
+  },
+  "lib.german-sixth-cadence.name": {
+    "text": "قفلة السادسة الألمانية",
+    "from": "dc7aa26aa8"
+  },
+  "lib.german-sixth-cadence.why": {
+    "text": "تآلف يبدو كسابعة دومينانت على السادسة المخفوضة ينحلّ عبر السادسة والرابعة القفلية، اقتراب غني من V.",
+    "from": "0c9b055c1b"
+  },
+  "lib.picardy-third.name": {
+    "text": "قفلة الثالثة البيكاردية",
+    "from": "2951f85f2a"
+  },
+  "lib.picardy-third.why": {
+    "text": "تسلسل في الصغير ينتهي على قرار كبير، فيصل التآلف الأخير كالنور بعد الظل.",
+    "from": "f995c4a41f"
+  },
+  "lib.tristan-progression.name": {
+    "text": "انحلال تآلف تريستان",
+    "from": "ac01a8a41f"
+  },
+  "lib.tristan-progression.why": {
+    "text": "تآلف نصف ناقص يذوب في سابعة دومينانت لا تصل أبدًا إلى قرارها، رمز الشوق الرومانسي.",
+    "from": "b659818117"
+  },
+  "lib.moravian-cadence.name": {
+    "text": "القفلة المورافية",
+    "from": "8918548872"
+  },
+  "lib.moravian-cadence.why": {
+    "text": "تتحرك النوتتان الخارجيتان لصب دومينانت مع سادسة مضافة نحو الداخل بتون كامل إلى قرار في الانقلاب الأول، ختام ناعم شعبي الطابع.",
+    "from": "058ea68f15"
+  },
+  "lib.dorian-shuttle.name": {
+    "text": "i7-IV7 (تأرجح دوري)",
+    "from": "e11a35a528"
+  },
+  "lib.dorian-shuttle.why": {
+    "text": "يحمل IV الكبير السادسة المرفوعة للنمط الدوري، فتبدو اللازمة الصغيرة هادئة وإيقاعية لا حزينة.",
+    "from": "9f6cd15512"
+  },
+  "lib.dorian-i-biii-bvii-iv.name": {
+    "text": "حلقة دورية من أربعة تآلفات",
+    "from": "a0a7bceb87"
+  },
+  "lib.dorian-i-biii-bvii-iv.why": {
+    "text": "قرار صغير يجيبه في النهاية IV كبير، فتحوم الحلقة بين كآبة الصغير وإشراق الدوري.",
+    "from": "97aa6f2952"
+  },
+  "lib.aeolian-i-bvi-shuttle.name": {
+    "text": "تأرجح صغير مع ⁦bVI⁩",
+    "from": "26377a9f9e"
+  },
+  "lib.aeolian-i-bvi-shuttle.why": {
+    "text": "يشترك القرار الصغير والتآلف الكبير على السادسة المخفوضة في نوتتين، تأرجح حزين عارٍ بين تآلفين.",
+    "from": "803045c7e7"
+  },
+  "lib.mixolydian-subtonic-shuttle.name": {
+    "text": "I-bVII (تأرجح السابعة المخفوضة)",
+    "from": "f7936da18a"
+  },
+  "lib.mixolydian-subtonic-shuttle.why": {
+    "text": "يتناوب القرار والتآلف الكبير الذي يقع تحته بتون كامل دون دومينانت، الصوت الطليق المتبختر لروك الميكسوليدي.",
+    "from": "255c078a83"
+  },
+  "lib.lydian-shuttle.name": {
+    "text": "I-II (تأرجح ليدي)",
+    "from": "95fc20d0ad"
+  },
+  "lib.lydian-shuttle.why": {
+    "text": "يُدخل II الكبير الرابعة المرفوعة، فيبدو القرار كأنه يطفو إلى أعلى في دهشة.",
+    "from": "a08503bdd6"
+  },
+  "lib.lydian-cadence.name": {
+    "text": "II-IV-I (قفلة ليدية)",
+    "from": "469d221122"
+  },
+  "lib.lydian-cadence.why": {
+    "text": "ينزل II الليدي إلى IV ثم إلى القرار، قفلة مشمسة تتجنب الدومينانت تمامًا.",
+    "from": "f2d7c65cf4"
+  },
+  "lib.phrygian-vamp.name": {
+    "text": "i-bII (لازمة فريجية)",
+    "from": "a0a6675be7"
+  },
+  "lib.phrygian-vamp.why": {
+    "text": "نصف التون فوق القرار الصغير يعطي جذبًا مهددًا وغريبًا، قلب ريفات الميتال الفريجية.",
+    "from": "d0ced3e5a3"
+  },
+  "lib.phrygian-i-bii-biii.name": {
+    "text": "i-bII-bIII (صعود فريجي)",
+    "from": "f9e2722ec9"
+  },
+  "lib.phrygian-i-bii-biii.why": {
+    "text": "يصعد الريف نصف تون ثم تونًا كاملًا من القرار الصغير، شكل فريجي قاتم ثقيل.",
+    "from": "9c62067e71"
+  },
+  "lib.aeolian-i-bvi-iv-bvii.name": {
+    "text": "حلقة ميتال أيولية",
+    "from": "57e700a933"
+  },
+  "lib.aeolian-i-bvi-iv-bvii.why": {
+    "text": "ينزل القرار الصغير إلى bVI ثم يصعد عائدًا عبر iv وbVII، حلقة مودالية بلا حساسة.",
+    "from": "ddcacba351"
+  },
+  "lib.aeolian-cadence.name": {
+    "text": "bVI-bVII-i (قفلة أيولية)",
+    "from": "4ce22e6a15"
+  },
+  "lib.aeolian-cadence.why": {
+    "text": "يصعد تآلفان كبيران بتون كامل إلى قرار صغير، وصول بطولي لكنه قاتم.",
+    "from": "b746d630d4"
+  },
+  "lib.chromatic-mediant-bvi.name": {
+    "text": "وسطى كروماتية، ثالثة كبيرة",
+    "from": "d179b8fd1e"
+  },
+  "lib.chromatic-mediant-bvi.why": {
+    "text": "تآلف كبير أخفض بثالثة كبيرة يشارك القرار نوتة واحدة، تحوّل مفاجئ متوهج في اللون.",
+    "from": "48532bb08d"
+  },
+  "lib.chromatic-mediant-biii.name": {
+    "text": "وسطى كروماتية، ثالثة صغيرة",
+    "from": "f2653aebf2"
+  },
+  "lib.chromatic-mediant-biii.why": {
+    "text": "تآلف كبير أعلى من القرار بثالثة صغيرة يشاركه نوتة واحدة، اندفاعة جريئة سينمائية.",
+    "from": "b29658ecdc"
+  },
+  "lib.hexatonic-pole.name": {
+    "text": "القطب السداسي النغمات",
+    "from": "1a6d1c30a6"
+  },
+  "lib.hexatonic-pole.why": {
+    "text": "تآلف صغير أخفض من القرار الكبير بثالثة كبيرة لا يشاركه أي نوتة، انتقال غريب كأنه من عالم آخر.",
+    "from": "b829e42759"
+  },
+  "lib.doubly-chromatic-biii.name": {
+    "text": "I-biii (وسطى كروماتية مزدوجة)",
+    "from": "f44d4dc006"
+  },
+  "lib.doubly-chromatic-biii.why": {
+    "text": "تآلف صغير أعلى من القرار الكبير بثالثة صغيرة لا نوتات مشتركة بينهما، رجّة قاتمة مربكة.",
+    "from": "73a486e227"
+  },
+  "lib.imperial-march-mediant.name": {
+    "text": "i-bvi (وسطى كروماتية صغيرة)",
+    "from": "d0c1d7a446"
+  },
+  "lib.imperial-march-mediant.why": {
+    "text": "تآلفان صغيران تفصل بينهما ثالثة كبيرة يشتركان في نوتة واحدة، تسلسل تستخدمه موسيقى الأفلام للشر والقوة والتهديد.",
+    "from": "872ee7f430"
+  },
+  "lib.minor-plagal-shuttle.name": {
+    "text": "قفلة بلاغالية صغيرة",
+    "from": "98c1225723"
+  },
+  "lib.minor-plagal-shuttle.why": {
+    "text": "iv صغير مستعار فوق قرار ممتد يمنح توهجًا حلوًا ومرًّا مليئًا بالشوق.",
+    "from": "d1895ed87d"
+  },
+  "lib.man-of-steel-progression.name": {
+    "text": "حلقة بطولية مع ⁦bVI⁩",
+    "from": "b4f49bb943"
+  },
+  "lib.man-of-steel-progression.why": {
+    "text": "bVI مستعار بين القرار وIV يلقي ظلًا على سلّم كبير بطولي، بطولة يكمن تحتها تهديد.",
+    "from": "5c96701354"
+  },
+  "lib.interstellar-progression.name": {
+    "text": "حلقة أمبينت في الصغير",
+    "from": "2e352db010"
+  },
+  "lib.interstellar-progression.why": {
+    "text": "bVI بسابعة كبيرة وv صغير يليّنان السلّم الصغير، فتبدو الحلقة شاسعة وأقل وحدة.",
+    "from": "5212f45dd2"
+  },
+  "lib.mario-cadence.name": {
+    "text": "قفلة أيولية، نهاية كبيرة",
+    "from": "8fb900c0f7"
+  },
+  "lib.mario-cadence.why": {
+    "text": "تآلفان مستعاران من الصغير يصعدان بتونات كاملة إلى قرار كبير، ختام احتفالي ظافر كالفانفار.",
+    "from": "6a02d21b77"
+  },
+  "lib.andalusian-cadence.name": {
+    "text": "القفلة الأندلسية",
+    "from": "5f7443024e"
+  },
+  "lib.andalusian-cadence.why": {
+    "text": "أربعة تآلفات تنزل على التتراكورد الصغير إلى تآلف كبير على الخامسة، يسمعه الفلامنكو قرارًا فريجيًا.",
+    "from": "591c628118"
+  },
+  "lib.andalusian-minor-bvii.name": {
+    "text": "i-bvii-bVI-V7 (أندلسية مع ⁦bvii⁩ صغير)",
+    "from": "a342e4641c"
+  },
+  "lib.andalusian-minor-bvii.why": {
+    "text": "جعل التآلف الثاني صغيرًا يُنعّم الهبوط ويمنح القفلة لونًا أقتم وأكثر مودالية.",
+    "from": "e233f6a61b"
+  },
+  "lib.solea-por-arriba-letra.name": {
+    "text": "ليترا السوليا",
+    "from": "4de29b138f"
+  },
+  "lib.solea-por-arriba-letra.why": {
+    "text": "على امتداد كومباسين من اثنتي عشرة عدّة يصعد القرار عبر سابعته إلى iv ثم يهبط عائدًا على التتراكورد الفريجي، القلب المهيب للفلامنكو.",
+    "from": "3c9c4496f7"
+  },
+  "lib.flamenco-cambio.name": {
+    "text": "كامبيو الفلامنكو",
+    "from": "7b2c25e22f"
+  },
+  "lib.flamenco-cambio.why": {
+    "text": "الانتقال من bII إلى bVI يبدو لوهلة كالكبير النسبي قبل نصف التون عائدًا إلى القرار الفريجي.",
+    "from": "04264cbb8d"
+  },
+  "lib.farruca-compas.name": {
+    "text": "كومباس الفاروكا",
+    "from": "74b57d8af7"
+  },
+  "lib.farruca-compas.why": {
+    "text": "تتناوب سابعة الدومينانت والقرار الصغير في مازورات من أربع عدّات، نبض صغير صارم وأبيّ.",
+    "from": "06d2ce4436"
+  },
+  "lib.farruca-llamada.name": {
+    "text": "يامادا الفاروكا",
+    "from": "644b886e29"
+  },
+  "lib.farruca-llamada.why": {
+    "text": "يقود الصب دومينانت إلى قفلة صغيرة بسيطة، ختام لا الصغير الذي تنتهي به جمل الفاروكا.",
+    "from": "10d9d3e947"
+  },
+  "lib.fandango-de-huelva-copla.name": {
+    "text": "كوبلا فاندانغو دي ويلبا",
+    "from": "fef76387a4"
+  },
+  "lib.fandango-de-huelva-copla.why": {
+    "text": "تغادر الكوبلا المغنّاة القرار الفريجي إلى منطقة الكبير النسبي ثم تسقط عائدة عبر bII، الشكل الكلاسيكي للفاندانغو.",
+    "from": "d87e58d890"
+  },
+  "lib.flamenco-guajira.name": {
+    "text": "ليترا الغواخيرا",
+    "from": "55efa4bf4f"
+  },
+  "lib.flamenco-guajira.why": {
+    "text": "قالب غنائي كبير بنكهة كوبية في كومباس الفلامنكو ذي الاثنتي عشرة عدّة، يتأرجح بين القرار والدومينانت مع منعطف vi-ii.",
+    "from": "71f152f047"
+  },
+  "lib.girl-from-ipanema-a.name": {
+    "text": "قسم A من البوسا مع II7",
+    "from": "a33fd76aa2"
+  },
+  "lib.girl-from-ipanema-a.why": {
+    "text": "II7 بنكهة ليدية يطفو فوق القرار قبل أن ينزلق ii ودومينانت بديل التريتون نصف تون إلى القرار.",
+    "from": "dfd28517f1"
+  },
+  "lib.blue-bossa-changes.name": {
+    "text": "بوسا صغيرة من 16 مازورة",
+    "from": "a1bd709712"
+  },
+  "lib.blue-bossa-changes.why": {
+    "text": "قفلات ii-V-i في الصغير تؤطّر ii-V-I قصيرًا أعلى بنصف تون، بوسا صغيرة باردة مشمسة.",
+    "from": "43ea0dcbf0"
+  },
+  "lib.i-iv-v-iv.name": {
+    "text": "حلقة رقص من ثلاثة تآلفات",
+    "from": "8b9a78f38d"
+  },
+  "lib.i-iv-v-iv.why": {
+    "text": "يعود V إلى IV بدل أن ينحلّ، فتدور الحلقة بلا نهاية، مثالية لغروف رقص أو لمونتونو.",
+    "from": "6f418571f6"
+  },
+  "lib.double-tonic.name": {
+    "text": "i-bVII (القرار المزدوج)",
+    "from": "9849f26184"
+  },
+  "lib.double-tonic.why": {
+    "text": "يتأرجح اللحن بين قرار صغير والتآلف الذي يقع تحته بتون كامل، النبض المودالي للأغنية الإنجليزية والإسكتلندية والأيرلندية.",
+    "from": "b419be09aa"
+  },
+  "lib.double-tonic-with-dominant.name": {
+    "text": "قرار مزدوج مع ختام على الدومينانت",
+    "from": "e16261dd1f"
+  },
+  "lib.double-tonic-with-dominant.why": {
+    "text": "يُختم تأرجح القرار المزدوج بدومينانت حقيقية، شكل لحني يقود مباشرة إلى passamezzo antico.",
+    "from": "ed96ac3e49"
+  },
+  "lib.tonic-dominant-vamp.name": {
+    "text": "لازمة القرار والدومينانت",
+    "from": "88c5e928b8"
+  },
+  "lib.tonic-dominant-vamp.why": {
+    "text": "القرار وسابعة الدومينانت فقط، أبسط تأرجح هارموني في الرقصات الشعبية والبولكا والكانتري وكومباس الأليغرياس.",
+    "from": "85a7e5994b"
+  },
+  "lib.freygish-vamp.name": {
+    "text": "لازمة الفريغيش",
+    "from": "0437432feb"
+  },
+  "lib.freygish-vamp.why": {
+    "text": "يتناوب القرار الكبير للفريغيش مع تآلف صغير أخفض منه بتون كامل، تمنح ثالثتُه جذبًا بنصف تون عائدًا إلى القرار.",
+    "from": "bb00c6ad68"
+  },
+  "lib.hijaz-vamp.name": {
+    "text": "لازمة الحجاز",
+    "from": "3ed9ee61f7"
+  },
+  "lib.hijaz-vamp.why": {
+    "text": "الدرجة الثانية المخفوضة فوق قرار كبير ترسم الثانية الزائدة في الحجاز، تمايل منوِّم ساحر.",
+    "from": "e6e3777ba7"
+  },
+  "lib.royal-road.name": {
+    "text": "تسلسل الطريق الملكي",
+    "from": "b903656b58"
+  },
+  "lib.royal-road.why": {
+    "text": "يصعد الصب دومينانت والدومينانت، ثم يحلّ iii وvi محلّ القرار المتوقع، رفعة حلوة ومرّة تعشقها كورسات الـJ-pop.",
+    "from": "4dd9783781"
+  },
+  "lib.royal-road-cadence.name": {
+    "text": "الطريق الملكي مع ii-V-I",
+    "from": "6ebab98bf1"
+  },
+  "lib.royal-road-cadence.why": {
+    "text": "يواصل الطريق الملكي الهبوط بخامسات بعد vi حتى يبلغ القرار، فيحوّل الحلقة إلى قفلة كاملة.",
+    "from": "368ae297a9"
+  },
+  "lib.royal-road-secondary-dominants.name": {
+    "text": "الطريق الملكي مع دومينانتات ثانوية",
+    "from": "e404ff49bf"
+  },
+  "lib.royal-road-secondary-dominants.why": {
+    "text": "تحويل iii وvi إلى تآلفات سابعة دومينانت يجعل الطريق الملكي يندفع إلى الأمام بتوتر أكثر إشراقًا وإلحاحًا.",
+    "from": "bffa7357cb"
+  },
+  "lib.just-the-two-of-us.name": {
+    "text": "حلقة سول جاز مع III7",
+    "from": "c7ac912ad9"
+  },
+  "lib.just-the-two-of-us.why": {
+    "text": "III7 بوصفه دومينانت ثانوية يميل بالسلّم نحو صغيره النسبي، ثم ينزلق v7-I7 صاعدًا من جديد، حلقة مدينية دخانية.",
+    "from": "f82f6c75b9"
+  },
+  "lib.four-five-six-one.name": {
+    "text": "حلقة الحجلة",
+    "from": "43f7724dd5"
+  },
+  "lib.four-five-six-one.why": {
+    "text": "يصعد IV وV إلى vi بدل القرار، ويأتي القرار متأخرًا بمازورة، حلقة متفائلة تواصل الصعود درجةً درجة.",
+    "from": "8101271eef"
+  },
+  "lib.interstate-love-song-descent.name": {
+    "text": "رثاء كروماتي مع نصف ناقص",
+    "from": "f6312a1bbd"
+  },
+  "lib.interstate-love-song-descent.why": {
+    "text": "ينثني باص الرثاء الكروماتي عبر تآلف نصف ناقص على السادسة المرفوعة قبل أن يحطّ على السادسة المخفوضة.",
+    "from": "8710768310"
+  },
+  "lib.andalusian-secondary-dominant.name": {
+    "text": "i-bVII7-bIII-bVI-V (أندلسية مع دومينانت ثانوية)",
+    "from": "cd0571af72"
+  },
+  "lib.andalusian-secondary-dominant.why": {
+    "text": "سابعة دومينانت على bVII تجعل الكبير النسبي قرارًا للحظة، فيلتف الرثاء عبر تآلفات مشرقة قبل الختام الفريجي.",
+    "from": "4c4c4dad6b"
+  },
+  "lib.fandango-estribillo-circle.name": {
+    "text": "إستريبيو الفاندانغو بالخامسات",
+    "from": "907dba3d38"
+  },
+  "lib.fandango-estribillo-circle.why": {
+    "text": "بعد iv يجري الهارموني في سلسلة من تآلفات سابعة الدومينانت نزولًا على دائرة الخامسات ثم يسقط إلى القرار الفريجي عبر bII.",
+    "from": "1cab8d552d"
+  },
+  "lib.farruca-letra-close.name": {
+    "text": "i-bVI-V7-i (ختام ليترا الفاروكا)",
+    "from": "6c819bf281"
+  },
+  "lib.farruca-letra-close.why": {
+    "text": "تنزلق السادسة المخفوضة نصف تون إلى سابعة الدومينانت، قفلة صغيرة إسبانية صارمة.",
+    "from": "8bfc8f63f6"
+  },
+  "lib.royal-road-minor-form.name": {
+    "text": "الطريق الملكي، في الصغير",
+    "from": "ca003c953b"
+  },
+  "lib.royal-road-minor-form.why": {
+    "text": "صعود الطريق الملكي منقولًا إلى الصغير، يتسلق من iv وv إلى الكبير النسبي ويستقر على bVI.",
+    "from": "c581ac046a"
+  },
+  "lib.beethoven-lament-german-sixth.name": {
+    "text": "رثاء كروماتي مع السادسة الألمانية",
+    "from": "44d1b23ea1"
+  },
+  "lib.beethoven-lament-german-sixth.why": {
+    "text": "ينزل الباص الكروماتي إلى السادسة المخفوضة، وهناك تدفع السادسة الألمانية والسادسة والرابعة القفلية بقوة نحو الدومينانت.",
+    "from": "d30b0f2fd5"
+  },
+  "lib.jupiter.name": {
+    "text": "مخطط Jupiter",
+    "from": "4fc996ca41"
+  },
+  "lib.jupiter.why": {
+    "text": "يصعد اللحن على الدرجتين 1-2 ويقفز إلى 4 قبل أن يستقر على 3، بينما ينزل الباص إلى 7 ثم يسقط إلى 5، افتتاحية مشرقة وواثقة.",
+    "from": "85b7ddcfb1"
+  },
+  "lib.pastorella.name": {
+    "text": "مخطط Pastorella",
+    "from": "d19a438d4f"
+  },
+  "lib.pastorella.why": {
+    "text": "فوق باص يسقط من الدرجة 1 إلى 5 ويبقى هناك، يتمايل اللحن 3-2 ثم 4-3، افتتاحية ريفية لطيفة تتأرجح بين القرار والدومينانت.",
+    "from": "73289c5982"
+  },
+  "lib.modulating-prinner.name": {
+    "text": "مخطط Prinner مع تحويل المقام",
+    "from": "c49c4aac14"
+  },
+  "lib.modulating-prinner.why": {
+    "text": "يُنقل الخط الهابط في Prinner خامسةً إلى أعلى، فيسير الباص هابطًا على الدرجات 1-7-6-5 وتحوّل رابعة مرفوعة الدومينانت إلى القرار الجديد.",
+    "from": "e0618697c1"
+  },
+  "lib.passo-indietro.name": {
+    "text": "مخطط Passo Indietro",
+    "from": "6f1df905bb"
+  },
+  "lib.passo-indietro.why": {
+    "text": "يخطو الباص خطوة إلى الوراء من الدرجة 4 إلى 3 تحت سابعة دومينانت، حركة صغيرة إلى الوراء تعيد ضبط الجملة قبيل قفلة قوية.",
+    "from": "ae9233fb44"
+  },
+  "lib.galant-comma.name": {
+    "text": "مخطط Comma",
+    "from": "23c29ffbba"
+  },
+  "lib.galant-comma.why": {
+    "text": "يهبط اللحن على الدرجتين 4-3 بينما يصعد الباص 7-1، أصغر ختام غالانتي، فاصلة خفيفة في نهاية جملة قصيرة لا نقطة.",
+    "from": "07ec7ee31b"
+  },
+  "lib.galant-evaded-cadence.name": {
+    "text": "القفلة المراوِغة",
+    "from": "557165d07c"
+  },
+  "lib.galant-evaded-cadence.why": {
+    "text": "يبلغ اقتراب قفلي معتاد V، لكن الباص ينزلق عائدًا إلى الدرجة 3 تحت قرار في الانقلاب الأول، فتراوغ الجملة ختامها وتستمر.",
+    "from": "9a1210ac4a"
+  },
+  "lib.chan-chan-son-vamp.name": {
+    "text": "حلقة سون كوبية في الصغير",
+    "from": "dd453b83ff"
+  },
+  "lib.chan-chan-son-vamp.why": {
+    "text": "يصعد القرار الصغير إلى كبيره النسبي وإلى الصب دومينانت الصغير قبل أن تشدّه دومينانت كبيرة عائدًا، حلقة سون متمهلة شجية للتريس والصوت.",
+    "from": "636aaf16f8"
+  },
+  "lib.salsa-minor-montuno.name": {
+    "text": "مونتونو سالسا في الصغير",
+    "from": "70293c434e"
+  },
+  "lib.salsa-minor-montuno.why": {
+    "text": "الشكل الصغير لحلقة المونتونو: تعود الدومينانت الكبيرة إلى الصب دومينانت الصغير بدل أن تنحلّ، فلا تستقر لازمة البيانو تمامًا أبدًا.",
+    "from": "1abc543cdc"
+  },
+  "lib.how-insensitive-descent.name": {
+    "text": "هبوط كروماتي في بوسا صغيرة",
+    "from": "d920310382"
+  },
+  "lib.how-insensitive-descent.why": {
+    "text": "فوق باص يغوص نصف تون تلو الآخر، يمر القرار الصغير عبر سابعة ناقصة وتآلف صغير مع سادسة إلى تآلفات كبيرة مع سابعة كبيرة مشرقة، ثم يختم ii-V صغير.",
+    "from": "768cc30e48"
+  },
+  "lib.wave-a-section.name": {
+    "text": "قسم A من البوسا مع iv صغير",
+    "from": "774ac1b7a2"
+  },
+  "lib.wave-a-section.why": {
+    "text": "تآلف ناقص على السادسة المخفوضة ينزلق إلى v7 وI7 ليجعل IV قرارًا للحظة، ثم يصير IV صغيرًا قبل أن تقود سلسلة دومينانتات ومنعطف بلاغالي صغير إلى القرار.",
+    "from": "8d7f2d2e4f"
+  },
+  "lib.choro-iv-iio-i-cadence.name": {
+    "text": "قفلة الشورو",
+    "from": "28b31b2c98"
+  },
+  "lib.choro-iv-iio-i-cadence.why": {
+    "text": "ينتقل الصب دومينانت الصغير إلى فوق القرار النصف ناقص ويستقر على القرار الصغير دون أي دومينانت، ختام ناعم متنهّد يستخدمه الشورو في نهايات الأقسام.",
+    "from": "665d9a0b5f"
+  },
+  "lib.tsyganochka-circle.name": {
+    "text": "دائرة تسيغانوتشكا",
+    "from": "51673667e9"
+  },
+  "lib.tsyganochka-circle.why": {
+    "text": "ينزل الصب دومينانت الصغير إلى القرار، وتحطّ سابعة الدومينانت على قرار كبير بسابعة يشدّ مباشرة عائدًا إلى iv، فتدور الدائرة وتتسارع.",
+    "from": "8d4c6c913a"
+  },
+  "lib.vengerka-dve-gitary-verse.name": {
+    "text": "مقطع الفينغيركا",
+    "from": "b11969d537"
+  },
+  "lib.vengerka-dve-gitary-verse.why": {
+    "text": "يُفتتح كل نصف بالصب دومينانت الصغير، فتنزلق الدومينانت الأولى صعودًا على نحو خادع إلى bVI، وتنحلّ الثانية إلى القرار قبل أن يطلق قرار كبير بسابعة المقطع من جديد.",
+    "from": "ff44126caa"
+  },
+  "lib.marabi-cycle.name": {
+    "text": "دورة المارابي",
+    "from": "9608c43799"
+  },
+  "lib.marabi-cycle.why": {
+    "text": "يقود القرار والصب دومينانت إلى القرار فوق خامسته، الذي يتكئ مباشرة على الدومينانت، دورة من أربع مازورات صُمّمت لتتكرر ما دام الناس يرقصون.",
+    "from": "27151d416f"
+  },
+  "lib.freygish-i-iv-bvii-cadence.name": {
+    "text": "قفلة الفريغيش",
+    "from": "ff1c96ff67"
+  },
+  "lib.freygish-i-iv-bvii-cadence.why": {
+    "text": "ينتقل قرار الفريغيش الكبير إلى التآلف الصغير على رابعته، ثم إلى التآلف الصغير الذي يقع تحت القرار بتون كامل، والذي تهبط درجته الثانية المخفوضة نصف تون عائدة إلى القرار.",
+    "from": "38b0427b7f"
+  },
+  "lib.freygish-iv-i-bvii-i.name": {
+    "text": "منعطف بولغار في الفريغيش",
+    "from": "acac28f5b4"
+  },
+  "lib.freygish-iv-i-bvii-i.why": {
+    "text": "مقطع طويل على التآلف الصغير للرابعة يفسح المجال للقرار الكبير، ويشدّ التآلف الصغير الذي تحته بتون كامل عائدًا إليه بنصف تون.",
+    "from": "3f1228ef9a"
+  },
+  "lib.mi-sheberakh-bulgar-turn.name": {
+    "text": "منعطف مي شبيرخ",
+    "from": "58ff9018b7"
+  },
+  "lib.mi-sheberakh-bulgar-turn.why": {
+    "text": "تحمل سابعة الدومينانت على الدرجة الثانية الرابعة المرفوعة للنمط، وتتكئ على v صغير ثم تسقط عائدة إلى القرار الصغير قبل أن يختم V7 من الصغير الهارموني الجملة.",
+    "from": "98fd62ba41"
+  },
+  "lib.mogen-ovos-bvii-return.name": {
+    "text": "عودة إلى الصغير في الكليزمر",
+    "from": "4ca6346dbd"
+  },
+  "lib.mogen-ovos-bvii-return.why": {
+    "text": "بعد مقطع في الكبير النسبي، يُدخل تآلف صغير على الدرجة السابعة المخفوضة الدرجة الثانية المخفوضة، التي تهبط نصف تون إلى القرار الصغير.",
+    "from": "bc1102095f"
+  },
+  "lib.omnibus-progression.name": {
+    "text": "تسلسل Omnibus",
+    "from": "9ca9e98169"
+  },
+  "lib.omnibus-progression.why": {
+    "text": "ينزلق الباص هابطًا نصف تون تلو الآخر بينما يصعد صوت علوي في الاتجاه المعاكس، فتذوب سابعة الدومينانت عبر دومينانت ثانية وتآلف صغير بوضع السادسة والرابعة ثم تعود، كأن الأرض تحركت تحت تآلف ممسوك.",
+    "from": "95a60183b8"
+  },
+  "lib.common-tone-diminished-seventh.name": {
+    "text": "السابعة الناقصة ذات النغمة المشتركة",
+    "from": "2ec14b6ac9"
+  },
+  "lib.common-tone-diminished-seventh.why": {
+    "text": "تتسلل سابعة ناقصة فوق نوتة القرار الممسوكة، وتتحرك بقية الأصوات بنصف تون عائدة إلى التآلف نفسه، ومضة لون دون تغيير في الوظيفة.",
+    "from": "899aad3522"
+  },
+  "lib.ciaccona.name": {
+    "text": "Ciaccona",
+    "from": "ea4905d9e1"
+  },
+  "lib.ciaccona.why": {
+    "text": "يؤطّر القرار والدومينانت نزولًا إلى الصغير النسبي وعودة إلى الدومينانت، حلقة قصيرة بميزان ثلاثي لا تُختم أبدًا، فتدخل مباشرة في تكرارها التالي.",
+    "from": "8f65b3488e"
+  },
+  "lib.bergamasca.name": {
+    "text": "Bergamasca",
+    "from": "fc35ff3b9d"
+  },
+  "lib.bergamasca.why": {
+    "text": "القرار والصب دومينانت والدومينانت ثم العودة في مازورتين، أبسط قفلة كاملة على الإطلاق، صارت باصًا متكررًا يعيده الراقصون والعازفون ما شاؤوا.",
+    "from": "f75184dcf3"
+  },
+  "lib.fantasy-fifth.name": {
+    "text": "خامسة الخيال",
+    "from": "c6bd1ebb3c"
+  },
+  "lib.fantasy-fifth.why": {
+    "text": "تجعل السادسة المرفوعة تآلف الرابعة في السلّم الصغير كبيرًا، فينفتح قرار قاتم على تآلف مشرق أعلى برابعة، صوت باب إلى عالم آخر.",
+    "from": "c1a7ee1cee"
+  },
+  "lib.hexatonic-cycle.name": {
+    "text": "الدورة السداسية النغمات",
+    "from": "bdbcfde0f7"
+  },
+  "lib.hexatonic-cycle.why": {
+    "text": "كل خطوة تغيّر نوتة واحدة بنصف تون، بالتناوب بين الكبير والصغير، فتدور ستة تآلفات ثلاثية عائدة إلى البداية دون أن يستقر أي سلّم.",
+    "from": "bc9ba9a820"
+  },
+  "lib.shona-mbira-cycle.name": {
+    "text": "دورة مبيرا الشونا",
+    "from": "e615d520de"
+  },
+  "lib.shona-mbira-cycle.why": {
+    "text": "أربع جمل من ثلاثة تآلفات، ترفع كل منها أساسًا واحدًا درجة، فتتسلق الدورة السلّم برفق ثم تسقط عائدة إلى البداية، حلقة بلا قفلة قوية يمكن أن تدور لساعات.",
+    "from": "8decf66a5b"
+  },
+  "lib.tritone-sub-two-turnaround.name": {
+    "text": "تيرن أراوند ببديل التريتون",
+    "from": "3558c76169"
+  },
+  "lib.tritone-sub-two-turnaround.why": {
+    "text": "تحلّ محلّ الدومينانت الثانوية II7 دومينانتٌ تبعد عنها تريتونًا، فيهبط الباص نصف تون تلو الآخر من vi إلى V وينزلق التيرن أراوند كروماتيًا إلى القرار.",
+    "from": "8c53c0383c"
+  },
+  "lib.ascending-passing-diminished-turnaround.name": {
+    "text": "تيرن أراوند بناقص صاعد",
+    "from": "cfeb1c03f9"
+  },
+  "lib.ascending-passing-diminished-turnaround.why": {
+    "text": "سابعة ناقصة على القرار المرفوع تحلّ محلّ VI7 وتدفع الباص نصف تون إلى أعلى نحو ii، جذب الدومينانت الثانوية بخط أنعم.",
+    "from": "95bd9a347d"
+  },
+  "lib.minor-i-vi-ii-v-turnaround.name": {
+    "text": "تيرن أراوند صغير بتآلفات نصف ناقصة",
+    "from": "ffa951fc30"
+  },
+  "lib.minor-i-vi-ii-v-turnaround.why": {
+    "text": "الشكل الصغير لدورة I-vi-ii-V: تآلفات نصف ناقصة على السادسة المرفوعة وعلى الدرجة الثانية تهبط بخامسات إلى الدومينانت، قاتم لكنه يواصل الدوران.",
+    "from": "d4fd773848"
+  },
+  "lib.gospel-walk-up-to-five.name": {
+    "text": "صعود غوسبل إلى V",
+    "from": "11fb00991e"
+  },
+  "lib.gospel-walk-up-to-five.why": {
+    "text": "يصعد الباص 3 ثم 4 ثم #4 ثم 5 تحت التآلفات، فتزيد كل خطوة الجذب إحكامًا وتحطّ الدومينانت في قمة الصعود.",
+    "from": "3be60a3822"
+  },
+  "lib.le-sol-fi-sol.name": {
+    "text": "Le-Sol-Fi-Sol",
+    "from": "ad040609b1"
+  },
+  "lib.le-sol-fi-sol.why": {
+    "text": "ينزل الباص من السادسة المخفوضة إلى الخامسة، وينزلق إلى الرابعة المرفوعة ثم يصعد عائدًا، فتعمل التآلفات الثلاثة الأولى كاقتراب بالسادسة الزائدة يلفّ الدومينانت بالظل.",
+    "from": "107ca17024"
+  }
+}

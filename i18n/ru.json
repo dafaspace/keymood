@@ -1,0 +1,3702 @@
+{
+  "meta.title": {
+    "text": "Keymood - квинтовый круг",
+    "from": "ff5c49b98c"
+  },
+  "app.getProAria": {
+    "text": "Получить Keymood Pro",
+    "from": "7b795cfcbe"
+  },
+  "app.getPro": {
+    "text": "Получить Pro",
+    "from": "c3a96fb818"
+  },
+  "app.quizTip": {
+    "text": "Викторина: тренировка слуха",
+    "from": "e9ebab2b71"
+  },
+  "app.quiz": {
+    "text": "Викторина",
+    "from": "25c86f6a92"
+  },
+  "app.shareTip": {
+    "text": "Скопировать ссылку на эту тональность",
+    "from": "328c81a29c"
+  },
+  "app.share": {
+    "text": "Поделиться",
+    "from": "09ca55ca52"
+  },
+  "app.themeTip": {
+    "text": "Светлая/тёмная тема",
+    "from": "4a6e11dc55"
+  },
+  "app.theme": {
+    "text": "Тема",
+    "from": "a797e30923"
+  },
+  "app.settings": {
+    "text": "Настройки",
+    "from": "c7f73bb54d"
+  },
+  "set.language": {
+    "text": "Язык",
+    "from": "89b86ab0e6"
+  },
+  "set.noteNames": {
+    "text": "Названия нот",
+    "from": "8c110f6b8a"
+  },
+  "set.chordSymbols": {
+    "text": "Обозначения аккордов",
+    "from": "016784427f"
+  },
+  "set.notation": {
+    "text": "Нотация",
+    "from": "9f3163ffda"
+  },
+  "set.notesTip": {
+    "text": "Обычные названия нот",
+    "from": "3936b1d7b0"
+  },
+  "set.notes": {
+    "text": "Ноты",
+    "from": "70440046a3"
+  },
+  "set.camelotTip": {
+    "text": "Нотация Camelot для диджеев",
+    "from": "0ade680d0a"
+  },
+  "set.camelot": {
+    "text": "Camelot",
+    "from": "b856282cad"
+  },
+  "set.keySigs": {
+    "text": "Ключевые знаки",
+    "from": "5b9874ad31"
+  },
+  "set.keySigsAria": {
+    "text": "Кольцо ключевых знаков",
+    "from": "634830228b"
+  },
+  "set.showTip": {
+    "text": "Показывать число ключевых знаков каждой тональности на внутреннем кольце",
+    "from": "a39e42873f"
+  },
+  "set.show": {
+    "text": "Показать",
+    "from": "d97d1ee339"
+  },
+  "set.hideTip": {
+    "text": "Оставить на круге только тональности",
+    "from": "0a1a2e492f"
+  },
+  "set.hide": {
+    "text": "Скрыть",
+    "from": "34d8b60fe2"
+  },
+  "set.awake": {
+    "text": "Не гасить экран",
+    "from": "d984efac3b"
+  },
+  "set.awakeAria": {
+    "text": "Не гасить экран, пока открыт Keymood",
+    "from": "2db78d1167"
+  },
+  "set.on": {
+    "text": "Вкл.",
+    "from": "e0049a6651"
+  },
+  "set.off": {
+    "text": "Выкл.",
+    "from": "e3de5ab0ca"
+  },
+  "set.version": {
+    "text": "Версия",
+    "from": "2da600bf94"
+  },
+  "set.madeBy": {
+    "text": "Автор",
+    "from": "eae192773b"
+  },
+  "set.piano": {
+    "text": "Фортепиано",
+    "from": "71e5b1f872"
+  },
+  "set.pianoCredit": {
+    "text": "Salamander Grand Piano (Alexander Holm),",
+    "from": "7697064188"
+  },
+  "set.progSources": {
+    "text": "Источники последовательностей",
+    "from": "ef998388eb"
+  },
+  "set.palette": {
+    "text": "Палитра",
+    "from": "bd6f1035d2"
+  },
+  "pal.ittenTip": {
+    "text": "По умолчанию - настоящие дополнительные цвета: противоположные цвета отстоят на тритон",
+    "from": "32aafe91bd"
+  },
+  "pal.itten": {
+    "text": "Иттен",
+    "from": "39d7a50fb9"
+  },
+  "pal.pastelTip": {
+    "text": "Спокойная - цвет идёт по кругу, и квинта даёт лишь небольшой сдвиг оттенка",
+    "from": "70150615c8"
+  },
+  "pal.pastel": {
+    "text": "Пастель",
+    "from": "5beab5ad64"
+  },
+  "pal.scriabinTip": {
+    "text": "Цвета тональностей по самому Скрябину (1910) - историческая палитра, а не геометрия",
+    "from": "02acd691e6"
+  },
+  "pal.scriabin": {
+    "text": "Скрябин",
+    "from": "df35531cbb"
+  },
+  "pal.zodiacTip": {
+    "text": "Один цвет на группу тональностей через большую терцию - каждый оттенок образует увеличенное трезвучие (C-E-A♭)",
+    "from": "0394d096b3"
+  },
+  "pal.zodiac": {
+    "text": "Зодиак",
+    "from": "d1628e5e6e"
+  },
+  "pal.zebraTip": {
+    "text": "Оттенки серого - максимальный контраст подписей, без цветового кода",
+    "from": "1c56c20b92"
+  },
+  "pal.zebra": {
+    "text": "Зебра",
+    "from": "b2d43dc84d"
+  },
+  "pro.close": {
+    "text": "Закрыть",
+    "from": "bbfa773e5a"
+  },
+  "pro.sub": {
+    "text": "Практика без рутины.",
+    "from": "7373344777"
+  },
+  "pro.libText": {
+    "text": "Джаз, барокко и галантный стиль, блюз, модальная музыка, фламенко, кино, фолк и многое другое - с объяснением, почему каждая работает.",
+    "from": "15d899d608"
+  },
+  "pro.loop": {
+    "text": "Повтор и метроном",
+    "from": "88469d7e99"
+  },
+  "pro.loopText": {
+    "text": "Играйте вместе с последовательностью или кубиками по кругу, в своём темпе.",
+    "from": "29a583c753"
+  },
+  "pro.drone": {
+    "text": "Бурдон",
+    "from": "7816c4fc58"
+  },
+  "pro.droneText": {
+    "text": "Выдержанная тоника с квинтой самого лада под тональностью, которую вы выбрали на круге.",
+    "from": "e98767c407"
+  },
+  "pro.twist": {
+    "text": "Финт",
+    "from": "737f29e4fc"
+  },
+  "pro.twistText": {
+    "text": "Та же последовательность ещё раз, но с неожиданным поворотом.",
+    "from": "7e0dbde6d7"
+  },
+  "pro.oneOff": {
+    "text": "Одна покупка навсегда, привязана к вашему Аккаунту Apple.",
+    "from": "eba3596f91"
+  },
+  "pro.restore": {
+    "text": "Восстановить покупку",
+    "from": "deed233450"
+  },
+  "pro.notOnSale": {
+    "text": "Пока не в продаже.",
+    "from": "f9598699bb"
+  },
+  "pro.tellMe": {
+    "text": "Сообщите, когда появится",
+    "from": "0e5ac630d8"
+  },
+  "pro.opensEmail": {
+    "text": "Откроется письмо на hello@dafaspace.com.",
+    "from": "59dff5384f"
+  },
+  "pro.haveCode": {
+    "text": "Есть код?",
+    "from": "740c0cbac1"
+  },
+  "pro.codePlaceholder": {
+    "text": "Вставьте код или ссылку",
+    "from": "cf101beb39"
+  },
+  "pro.use": {
+    "text": "Применить",
+    "from": "1d4d43cc6f"
+  },
+  "tab.view": {
+    "text": "Вид",
+    "from": "69bd4ef9fb"
+  },
+  "tab.tonal": {
+    "text": "Тональности",
+    "from": "db35de686a"
+  },
+  "tab.modal": {
+    "text": "Лады",
+    "from": "d44c2c5216"
+  },
+  "tab.assist": {
+    "text": "Помощник",
+    "from": "04503968ec"
+  },
+  "app.loadingPiano": {
+    "text": "Загрузка фортепиано",
+    "from": "cb48801922"
+  },
+  "panel.info": {
+    "text": "Инфо",
+    "from": "4b631f6984"
+  },
+  "panel.clickKey": {
+    "text": "Нажмите на тональность на круге",
+    "from": "df82c36ef3"
+  },
+  "key.major": {
+    "text": "{note} мажор",
+    "from": "8f5ce3343a"
+  },
+  "key.minor": {
+    "text": "{note} минор",
+    "from": "017a843e3c"
+  },
+  "key.mode": {
+    "text": "{note} {mode}",
+    "from": "2b99ba4d31"
+  },
+  "key.shortMinor": {
+    "text": "{note} m",
+    "from": "b2ca0b7495"
+  },
+  "mode.ionian": {
+    "text": "ионийский",
+    "from": "4af4ab5a56"
+  },
+  "mode.ionian.mood": {
+    "text": "Светлый",
+    "from": "8d87070201"
+  },
+  "mode.lydian": {
+    "text": "лидийский",
+    "from": "253fa34d4b"
+  },
+  "mode.lydian.mood": {
+    "text": "Мечтательный",
+    "from": "130b1227d5"
+  },
+  "mode.mixolydian": {
+    "text": "миксолидийский",
+    "from": "5ff73f848c"
+  },
+  "mode.mixolydian.mood": {
+    "text": "Заводной",
+    "from": "9c53c00c11"
+  },
+  "mode.dorian": {
+    "text": "дорийский",
+    "from": "53f03649fc"
+  },
+  "mode.dorian.mood": {
+    "text": "Душевный",
+    "from": "f32927e094"
+  },
+  "mode.aeolian": {
+    "text": "эолийский",
+    "from": "ab27162fc1"
+  },
+  "mode.aeolian.mood": {
+    "text": "Грустный",
+    "from": "8057f8b2a5"
+  },
+  "mode.phrygian": {
+    "text": "фригийский",
+    "from": "5b7d43cee6"
+  },
+  "mode.phrygian.mood": {
+    "text": "Тёмный",
+    "from": "ae1ef01432"
+  },
+  "mode.locrian": {
+    "text": "локрийский",
+    "from": "316f7fdda8"
+  },
+  "mode.locrian.mood": {
+    "text": "Неустойчивый",
+    "from": "ef59cb131d"
+  },
+  "pmode.major": {
+    "text": "мажор",
+    "from": "18c9d4621e"
+  },
+  "pmode.minor": {
+    "text": "минор",
+    "from": "fee63d97ca"
+  },
+  "pmode.dorian": {
+    "text": "дорийский",
+    "from": "53f03649fc"
+  },
+  "pmode.mixolydian": {
+    "text": "миксолидийский",
+    "from": "5ff73f848c"
+  },
+  "pmode.lydian": {
+    "text": "лидийский",
+    "from": "253fa34d4b"
+  },
+  "pmode.phrygian": {
+    "text": "фригийский",
+    "from": "5b7d43cee6"
+  },
+  "pmode.phrygian-dominant": {
+    "text": "фригийский доминантовый",
+    "from": "2337c2e1b8"
+  },
+  "pmode.harmonic-minor": {
+    "text": "гармонический минор",
+    "from": "7540a39e22"
+  },
+  "pmode.locrian": {
+    "text": "локрийский",
+    "from": "316f7fdda8"
+  },
+  "pmode.blues": {
+    "text": "блюзовый",
+    "from": "2e00f41599"
+  },
+  "num.flat": {
+    "text": "бемоль {num}",
+    "from": "32dabf51c4"
+  },
+  "num.sharp": {
+    "text": "диез {num}",
+    "from": "5eb36e42f7"
+  },
+  "wheel.aria": {
+    "text": "Квинтовый круг. Выбрано: {key} {mode}. Стрелки влево и вправо меняют тональность, вверх и вниз переключают мажор и минор, Enter играет её снова.",
+    "from": "1acd3727ac"
+  },
+  "wheel.ariaNone": {
+    "text": "Квинтовый круг. Тональность не выбрана. Стрелки влево и вправо меняют тональность, вверх и вниз переключают мажор и минор, Enter играет её снова.",
+    "from": "b1092d17cc"
+  },
+  "say.accShown": {
+    "text": "Ключевые знаки показаны",
+    "from": "0216e4ac1d"
+  },
+  "say.accHidden": {
+    "text": "Ключевые знаки скрыты",
+    "from": "cf8f6bde31"
+  },
+  "say.key": {
+    "text": "{key}, {acc}",
+    "from": "bb7adf8131"
+  },
+  "say.noAcc": {
+    "text": "без знаков",
+    "from": "9d4ea1e6ef"
+  },
+  "say.nothing": {
+    "text": "Ничего не выбрано",
+    "from": "3d95f46c04"
+  },
+  "say.dice.one": {
+    "text": "{key}, {n} удар в минуту",
+    "from": "4360d0a2b6"
+  },
+  "say.dice.few": {
+    "text": "{key}, {n} удара в минуту",
+    "from": "4360d0a2b6"
+  },
+  "say.dice.many": {
+    "text": "{key}, {n} ударов в минуту",
+    "from": "4360d0a2b6"
+  },
+  "say.dice.other": {
+    "text": "{key}, {n} удара в минуту",
+    "from": "4360d0a2b6"
+  },
+  "say.proOn": {
+    "text": "Keymood Pro включён",
+    "from": "d63524cfe9"
+  },
+  "say.proOnDevice": {
+    "text": "Keymood Pro включён на этом устройстве",
+    "from": "5cc4a536f7"
+  },
+  "say.proOnUntil": {
+    "text": "Keymood Pro включён на этом устройстве до {date}",
+    "from": "e98bb27a89"
+  },
+  "say.proEnded": {
+    "text": "Срок действия этого тестового кода Keymood Pro истёк {date}",
+    "from": "d336d2b544"
+  },
+  "say.moodCleared": {
+    "text": "Настроение сброшено",
+    "from": "a58ec47d23"
+  },
+  "say.moodPicked": {
+    "text": "Выбрано: {mood}. Подсказки обновлены.",
+    "from": "f2f7b76f8a"
+  },
+  "say.backTo": {
+    "text": "Назад: {key}",
+    "from": "106e700cb3"
+  },
+  "say.twistMax": {
+    "text": "Не больше четырёх финтов; «Отменить финты» начнёт заново",
+    "from": "68ce5b4793"
+  },
+  "say.twistAll": {
+    "text": "Больше финтов здесь не поместится; «Отменить финты» начнёт заново",
+    "from": "4c75dfc666"
+  },
+  "say.twistNone": {
+    "text": "Здесь ни один финт не прозвучит как задуманный",
+    "from": "2d61615232"
+  },
+  "app.mute": {
+    "text": "Выключить звук",
+    "from": "0f0973483d"
+  },
+  "app.unmuteTip": {
+    "text": "Звук ВЫКЛЮЧЕН - нажмите, чтобы включить",
+    "from": "c4c3ee4cb6"
+  },
+  "app.unmute": {
+    "text": "Звук выключен, нажмите, чтобы включить",
+    "from": "4d3400a98f"
+  },
+  "share.copied": {
+    "text": "Готово!",
+    "from": "b7c3ca0ee3"
+  },
+  "share.failed": {
+    "text": "Не вышло",
+    "from": "bd5acbff63"
+  },
+  "set.solfege": {
+    "text": "Сольфеджио",
+    "from": "620c639942"
+  },
+  "set.solfegeTip": {
+    "text": "Относительная сольмизация: до - это тоника, поэтому круг и гамма показывают ступени",
+    "from": "90d59e251b"
+  },
+  "set.degrees": {
+    "text": "Ступени",
+    "from": "f36756a237"
+  },
+  "set.degreesTip": {
+    "text": "Ступени лада: 1 - это тоника, поэтому круг и гамма показывают ступени",
+    "from": "52088e70b2"
+  },
+  "set.awakeNo": {
+    "text": "Этот браузер не умеет держать экран включённым. На iPhone: «Настройки» → «Экран и яркость» → «Автоблокировка».",
+    "from": "4daf15588b"
+  },
+  "panel.tapKey": {
+    "text": "Коснитесь тональности на круге",
+    "from": "751a509713"
+  },
+  "panel.keyParen": {
+    "text": "{key} ({mode})",
+    "from": "301cb3e622"
+  },
+  "panel.modeOf": {
+    "text": "Лад от {num} ступени: <strong>{key}</strong>",
+    "from": "6983306db5"
+  },
+  "panel.sig": {
+    "text": "{acc} ({notes}) · {mood}",
+    "from": "cc7acba469"
+  },
+  "panel.minorRing": {
+    "text": "Минорное кольцо",
+    "from": "d828c5d20e"
+  },
+  "panel.minorRingTip": {
+    "text": "Показать минорное (внутреннее) кольцо",
+    "from": "96bfe4f21a"
+  },
+  "panel.scale": {
+    "text": "Гамма",
+    "from": "a29f025627"
+  },
+  "panel.chords": {
+    "text": "Диатонические аккорды",
+    "from": "a2994de29d"
+  },
+  "panel.more": {
+    "text": "Ещё",
+    "from": "4bab2d8fe1"
+  },
+  "panel.less": {
+    "text": "Свернуть",
+    "from": "526cb7425a"
+  },
+  "panel.quickNav": {
+    "text": "Быстрый переход",
+    "from": "23988645f6"
+  },
+  "panel.parMinor": {
+    "text": "Одноимённый минор",
+    "from": "0dd839dc20"
+  },
+  "panel.parMajor": {
+    "text": "Одноимённый мажор",
+    "from": "1884318273"
+  },
+  "panel.dominant": {
+    "text": "Доминанта",
+    "from": "afa7e9c38b"
+  },
+  "panel.subdominant": {
+    "text": "Субдоминанта",
+    "from": "44cdfdb0f7"
+  },
+  "panel.secDoms": {
+    "text": "Побочные доминанты",
+    "from": "471ca3f083"
+  },
+  "panel.playNote": {
+    "text": "Сыграть {note}",
+    "from": "25ddaac0e2"
+  },
+  "panel.playNoteRole": {
+    "text": "Сыграть {note}, {role}",
+    "from": "ff9c016b0c"
+  },
+  "panel.roleTonic": {
+    "text": "тоника",
+    "from": "6887711caa"
+  },
+  "panel.roleThird": {
+    "text": "терция тонического трезвучия",
+    "from": "6b5ef4d877"
+  },
+  "panel.roleFifth": {
+    "text": "квинта тонического трезвучия",
+    "from": "b8dea759f9"
+  },
+  "panel.playChord": {
+    "text": "Сыграть {chord}, аккорд {num}",
+    "from": "6a9dd006fa"
+  },
+  "panel.playSecDom": {
+    "text": "Сыграть {chord}, {num}, разрешается в {target}",
+    "from": "94818a70b1"
+  },
+  "panel.transpose": {
+    "text": "Транспозиция",
+    "from": "fa257429d8"
+  },
+  "panel.transposeUp": {
+    "text": "Транспонировать на полутон вверх",
+    "from": "9dfd503788"
+  },
+  "panel.transposeDown": {
+    "text": "Транспонировать на полутон вниз",
+    "from": "9e1acb2585"
+  },
+  "quiz.title": {
+    "text": "Викторина",
+    "from": "25c86f6a92"
+  },
+  "quiz.exit": {
+    "text": "Выйти",
+    "from": "f83b6fe3ae"
+  },
+  "quiz.exitAria": {
+    "text": "Выйти из викторины",
+    "from": "819f4555e6"
+  },
+  "quiz.next": {
+    "text": "Дальше",
+    "from": "bc981983e7"
+  },
+  "quiz.right": {
+    "text": "Верно!",
+    "from": "d7a7079239"
+  },
+  "quiz.shownAbove": {
+    "text": "Правильный ответ показан выше",
+    "from": "a780575e86"
+  },
+  "quiz.onWheel": {
+    "text": "Правильный ответ подсвечен на круге",
+    "from": "6e70bb4223"
+  },
+  "quiz.saidRight": {
+    "text": "Верно. Счёт: {score} из {total}.",
+    "from": "4f2949734e"
+  },
+  "quiz.saidWrong": {
+    "text": "Не совсем. Правильный ответ: {answer}. Счёт: {score} из {total}.",
+    "from": "72603a51ee"
+  },
+  "quiz.accCount": {
+    "text": "Сколько ключевых знаков у тональности {key}?",
+    "from": "1452ff737d"
+  },
+  "quiz.none": {
+    "text": "нет",
+    "from": "71f8e7976e"
+  },
+  "quiz.dominant": {
+    "text": "Какая тональность доминанты у тональности {key}?",
+    "from": "ba9fc428fe"
+  },
+  "quiz.subdominant": {
+    "text": "Какая тональность субдоминанты у тональности {key}?",
+    "from": "133aca4e66"
+  },
+  "quiz.relMinor": {
+    "text": "Какой параллельный минор у тональности {key}?",
+    "from": "1ec1ebec5d"
+  },
+  "quiz.dorian": {
+    "text": "Лад {key} строится от II ступени какого мажора?",
+    "from": "5c58919b7f"
+  },
+  "quiz.mixolydian": {
+    "text": "Лад {key} строится от V ступени какого мажора?",
+    "from": "abeb0ab464"
+  },
+  "quiz.aeolian": {
+    "text": "Лад {key} строится от VI ступени какого мажора?",
+    "from": "36d2de723b"
+  },
+  "quiz.tritone": {
+    "text": "Какая тональность отстоит на тритон от тональности {key}?",
+    "from": "f84503321e"
+  },
+  "quiz.fifthChord": {
+    "text": "Назовите диатонический аккорд V ступени в тональности {key}.",
+    "from": "fdcacea613"
+  },
+  "quiz.parMinor": {
+    "text": "Какой одноимённый минор у тональности {key}?",
+    "from": "45019f9aad"
+  },
+  "quiz.parMajor": {
+    "text": "Какой одноимённый мажор у тональности {key}?",
+    "from": "dac908adbf"
+  },
+  "quiz.relMajor": {
+    "text": "Параллельный мажор для тональности {key}?",
+    "from": "23b2df0f9a"
+  },
+  "quiz.lydian": {
+    "text": "Какая ступень повышена в лидийском ладу по сравнению с мажором?",
+    "from": "02ef557e2b"
+  },
+  "quiz.mixoLow": {
+    "text": "Какая ступень понижена в миксолидийском ладу по сравнению с мажором?",
+    "from": "4539b2b433"
+  },
+  "quiz.phrygian": {
+    "text": "Что делает фригийский лад темнее эолийского?",
+    "from": "03f3a6af86"
+  },
+  "quiz.low2": {
+    "text": "Пониженная II (b2)",
+    "from": "d062c68e2c"
+  },
+  "quiz.low4": {
+    "text": "Пониженная IV (b4)",
+    "from": "783f351ef9"
+  },
+  "quiz.low5": {
+    "text": "Пониженная V (b5)",
+    "from": "017985b05f"
+  },
+  "quiz.low6": {
+    "text": "Пониженная VI (b6)",
+    "from": "c12e6ed9fb"
+  },
+  "quiz.neapolitan": {
+    "text": "Какой неаполитанский аккорд (bII) в тональности {key}?",
+    "from": "0a6e9c2463"
+  },
+  "pro.paste": {
+    "text": "Вставьте код или ссылку, которые вам дали.",
+    "from": "0baf847711"
+  },
+  "pro.ended": {
+    "text": "Срок действия этого кода истёк {date}.",
+    "from": "e136676ca7"
+  },
+  "pro.invalid": {
+    "text": "Этот код недействителен.",
+    "from": "03530aade5"
+  },
+  "pro.label": {
+    "text": "Pro",
+    "from": "66d0c5e6b1"
+  },
+  "pro.on": {
+    "text": "Включено",
+    "from": "e0049a6651"
+  },
+  "pro.onUntil": {
+    "text": "Включено до {date}",
+    "from": "26b5033ec3"
+  },
+  "pro.see": {
+    "text": "Подробнее о Keymood Pro",
+    "from": "5de9b02fbc"
+  },
+  "pro.count.one": {
+    "text": "{n} последовательность в любой тональности",
+    "from": "09325d2ca3"
+  },
+  "pro.count.few": {
+    "text": "{n} последовательности в любой тональности",
+    "from": "09325d2ca3"
+  },
+  "pro.count.many": {
+    "text": "{n} последовательностей в любой тональности",
+    "from": "09325d2ca3"
+  },
+  "pro.count.other": {
+    "text": "{n} последовательности в любой тональности",
+    "from": "09325d2ca3"
+  },
+  "pro.get": {
+    "text": "Получить Keymood Pro",
+    "from": "7b795cfcbe"
+  },
+  "pro.buyFor": {
+    "text": "Купить за {price}",
+    "from": "b3ad466711"
+  },
+  "pro.pending": {
+    "text": "Ожидает подтверждения. Pro включится сам, как только покупка пройдёт.",
+    "from": "fd6cd6328d"
+  },
+  "pro.unverified": {
+    "text": "App Store не подтвердил эту покупку. Попробуйте «Восстановить покупку».",
+    "from": "57eafca921"
+  },
+  "pro.noAnswer": {
+    "text": "App Store не ответил. Проверьте подключение и попробуйте снова.",
+    "from": "b1bd8308bc"
+  },
+  "pro.checking": {
+    "text": "Проверка в App Store...",
+    "from": "29b5560450"
+  },
+  "pro.noPurchase": {
+    "text": "У этого Аккаунта Apple нет покупки Keymood Pro.",
+    "from": "d8685e4633"
+  },
+  "tools.aria": {
+    "text": "Инструменты",
+    "from": "4fa8cc860c"
+  },
+  "tools.dice": {
+    "text": "Кубики",
+    "from": "7927f13871"
+  },
+  "tools.metro": {
+    "text": "Метроном",
+    "from": "470aedded4"
+  },
+  "tools.prog": {
+    "text": "Последовательности",
+    "from": "3cb48ad52b"
+  },
+  "tools.progLocked": {
+    "text": "Последовательности, Keymood Pro",
+    "from": "3567fb3cf3"
+  },
+  "tools.slower": {
+    "text": "Медленнее",
+    "from": "cf606d0913"
+  },
+  "tools.faster": {
+    "text": "Быстрее",
+    "from": "adc7ac2ae5"
+  },
+  "unit.bpm": {
+    "text": "уд/мин",
+    "from": "46e490cac4"
+  },
+  "unit.nbpm": {
+    "text": "{n} уд/мин",
+    "from": "ff82795a08"
+  },
+  "ctl.loop": {
+    "text": "Повтор",
+    "from": "dc7f77b4cc"
+  },
+  "ctl.roll": {
+    "text": "Бросить",
+    "from": "03d4b05666"
+  },
+  "ctl.tap": {
+    "text": "Тап",
+    "from": "6aeb017fb9"
+  },
+  "ctl.drone": {
+    "text": "Бурдон",
+    "from": "7816c4fc58"
+  },
+  "ctl.twist": {
+    "text": "Финт",
+    "from": "737f29e4fc"
+  },
+  "ctl.loopDiceAria": {
+    "text": "Повторять последовательность",
+    "from": "4c3581f989"
+  },
+  "ctl.rollAria": {
+    "text": "Бросить кубики",
+    "from": "a255233a00"
+  },
+  "ctl.tapAria": {
+    "text": "Задать темп нажатиями",
+    "from": "bee03e8bbf"
+  },
+  "ctl.droneAria": {
+    "text": "Бурдон на тонике",
+    "from": "02779b5fb0"
+  },
+  "ctl.loopAria": {
+    "text": "Повтор",
+    "from": "dc7f77b4cc"
+  },
+  "ctl.twistAria": {
+    "text": "Финт: сыграть ещё раз с неожиданным поворотом",
+    "from": "00cd03fa3c"
+  },
+  "grip.more": {
+    "text": "Показать больше списка",
+    "from": "baf591e149"
+  },
+  "grip.less": {
+    "text": "Показать весь круг",
+    "from": "22298b45e2"
+  },
+  "hub.tapRoll": {
+    "text": "Бросить кубики",
+    "from": "0069d10fe7"
+  },
+  "hub.diceSub": {
+    "text": "{mode} · {n} уд/мин",
+    "from": "249c27e786"
+  },
+  "hub.pick": {
+    "text": "Выберите из списка",
+    "from": "29a91fd865"
+  },
+  "hub.metroSub": {
+    "text": "уд/мин · {meter}",
+    "from": "77fe875e1c"
+  },
+  "dice.changeOnRoll": {
+    "text": "Менять при броске",
+    "from": "8213b11d2c"
+  },
+  "dice.key": {
+    "text": "Тоника",
+    "from": "c67dd20ee8"
+  },
+  "dice.majmin": {
+    "text": "Маж/мин",
+    "from": "8e3e8e34fc"
+  },
+  "dice.majminName": {
+    "text": "Мажор или минор",
+    "from": "6072adde6d"
+  },
+  "dice.mode": {
+    "text": "Лад",
+    "from": "a7b93d2128"
+  },
+  "dice.chords": {
+    "text": "Аккорды",
+    "from": "34ec58a8e1"
+  },
+  "dice.tempo": {
+    "text": "Темп",
+    "from": "899658e27a"
+  },
+  "dice.changes": {
+    "text": "Изменится при следующем броске",
+    "from": "8c331928fe"
+  },
+  "dice.stays": {
+    "text": "Останется как есть",
+    "from": "2f853d9cca"
+  },
+  "dice.chipOn": {
+    "text": "{name}: изменится при следующем броске",
+    "from": "f52901526c"
+  },
+  "dice.chipOff": {
+    "text": "{name}: останется как есть",
+    "from": "ac083877b9"
+  },
+  "dice.roll": {
+    "text": "Бросить",
+    "from": "03d4b05666"
+  },
+  "dice.stop": {
+    "text": "Стоп",
+    "from": "9e253470c8"
+  },
+  "dice.again": {
+    "text": "Ещё раз",
+    "from": "576766d387"
+  },
+  "dice.continue": {
+    "text": "Продолжить",
+    "from": "2e02623966"
+  },
+  "dice.help": {
+    "text": "Тональность, лад, четыре аккорда и темп - чаще те, что вы давно не играли. Нажмите «Бросить» или центр круга.",
+    "from": "f41bb19b9f"
+  },
+  "metro.tempoAria": {
+    "text": "Темп в ударах в минуту",
+    "from": "c8a51f596e"
+  },
+  "metro.meter": {
+    "text": "Размер",
+    "from": "df8fad2cc2"
+  },
+  "metro.groupedAria": {
+    "text": "{meter}, группировка {full}, нажмите для другой группировки",
+    "from": "ded0b40887"
+  },
+  "metro.groupingsAria": {
+    "text": "{meter}, несколько группировок",
+    "from": "3cca2cfde9"
+  },
+  "metro.placeholder": {
+    "text": "3+3+2/8 или 6/8 3/4",
+    "from": "5af6a8bee3"
+  },
+  "metro.anyAria": {
+    "text": "Любой размер, например 3+3+2/8 или 6/8 3/4",
+    "from": "9f85762ff3"
+  },
+  "metro.invalid": {
+    "text": "Запишите размер как 7/8, 2+2+3/8 или 6/8 3/4 - всего не больше 64 долей.",
+    "from": "b40837104e"
+  },
+  "metro.start": {
+    "text": "Старт",
+    "from": "952f375412"
+  },
+  "metro.stop": {
+    "text": "Стоп",
+    "from": "9e253470c8"
+  },
+  "metro.tapTempo": {
+    "text": "Тап-темп",
+    "from": "bee03e8bbf"
+  },
+  "metro.counts.1": {
+    "text": "Темп считается в целых нотах.",
+    "from": "6a703b37b1"
+  },
+  "metro.counts.2": {
+    "text": "Темп считается в половинных.",
+    "from": "b0faaf8bdc"
+  },
+  "metro.counts.4": {
+    "text": "Темп считается в четвертях.",
+    "from": "e55b1f9626"
+  },
+  "metro.counts.8": {
+    "text": "Темп считается в восьмых.",
+    "from": "60284e6bd1"
+  },
+  "metro.counts.16": {
+    "text": "Темп считается в шестнадцатых.",
+    "from": "8cade84d38"
+  },
+  "metro.counts.32": {
+    "text": "Темп считается в тридцать вторых.",
+    "from": "8e56667b75"
+  },
+  "metro.counts.64": {
+    "text": "Темп считается в шестьдесят четвёртых.",
+    "from": "d3cda7f3e0"
+  },
+  "metro.dotted.1": {
+    "text": "Темп считается в целых нотах с точкой.",
+    "from": "42ef600399"
+  },
+  "metro.dotted.2": {
+    "text": "Темп считается в половинных с точкой.",
+    "from": "bf35a42ee9"
+  },
+  "metro.dotted.4": {
+    "text": "Темп считается в четвертях с точкой.",
+    "from": "109d70a25a"
+  },
+  "metro.dotted.8": {
+    "text": "Темп считается в восьмых с точкой.",
+    "from": "6db67f6435"
+  },
+  "metro.dotted.16": {
+    "text": "Темп считается в шестнадцатых с точкой.",
+    "from": "6c7942f224"
+  },
+  "metro.dotted.32": {
+    "text": "Темп считается в тридцать вторых с точкой.",
+    "from": "d416a980e8"
+  },
+  "metro.dotted.64": {
+    "text": "Темп считается в шестьдесят четвёртых с точкой.",
+    "from": "81c0b0bf2c"
+  },
+  "metro.tuplet": {
+    "text": "Темп считается в нотах 1/{n}.",
+    "from": "0b26683508"
+  },
+  "metro.beats": {
+    "text": "Темп считается в долях.",
+    "from": "581ed27fc0"
+  },
+  "drone.label": {
+    "text": "Бурдон",
+    "from": "7816c4fc58"
+  },
+  "drone.on": {
+    "text": "Вкл.",
+    "from": "e0049a6651"
+  },
+  "drone.off": {
+    "text": "Выкл.",
+    "from": "e3de5ab0ca"
+  },
+  "drone.fifth": {
+    "text": "С квинтой",
+    "from": "1a54d1be5d"
+  },
+  "drone.note": {
+    "text": "Держит {note}, тонику тональности {key}. Выберите на круге другую тональность, и бурдон перейдёт за ней.",
+    "from": "105988ad16"
+  },
+  "pg.style": {
+    "text": "Стиль",
+    "from": "99a0efc6cf"
+  },
+  "pg.fam.pop": {
+    "text": "Поп и рок",
+    "from": "eb99377fcf"
+  },
+  "pg.fam.jazz": {
+    "text": "Джаз",
+    "from": "0f940a4107"
+  },
+  "pg.fam.blues": {
+    "text": "Блюз и соул",
+    "from": "832c0c6049"
+  },
+  "pg.fam.classical": {
+    "text": "Классика",
+    "from": "1dd4129242"
+  },
+  "pg.fam.modal": {
+    "text": "Модальная",
+    "from": "d44c2c5216"
+  },
+  "pg.fam.flamenco": {
+    "text": "Фламенко и латина",
+    "from": "78703fa0ea"
+  },
+  "pg.fam.film": {
+    "text": "Кино",
+    "from": "b9aec11128"
+  },
+  "pg.fam.folk": {
+    "text": "Фолк и мир",
+    "from": "f190bc40c3"
+  },
+  "pg.fam.jpop": {
+    "text": "J-pop",
+    "from": "873152e5dc"
+  },
+  "pg.bars.one": {
+    "text": "{n} такт",
+    "from": "c254146c32"
+  },
+  "pg.bars.few": {
+    "text": "{n} такта",
+    "from": "c254146c32"
+  },
+  "pg.bars.many": {
+    "text": "{n} тактов",
+    "from": "c254146c32"
+  },
+  "pg.bars.other": {
+    "text": "{n} такта",
+    "from": "c254146c32"
+  },
+  "pg.beats.one": {
+    "text": "{n} доля",
+    "from": "44b77191a0"
+  },
+  "pg.beats.few": {
+    "text": "{n} доли",
+    "from": "44b77191a0"
+  },
+  "pg.beats.many": {
+    "text": "{n} долей",
+    "from": "44b77191a0"
+  },
+  "pg.beats.other": {
+    "text": "{n} доли",
+    "from": "44b77191a0"
+  },
+  "pg.playFrom": {
+    "text": "Играть с {chord} ({label})",
+    "from": "eb19b49324"
+  },
+  "pg.playFromTwist": {
+    "text": "Играть с {chord} ({label}), {twist}",
+    "from": "c1f75898fd"
+  },
+  "pg.secondTime": {
+    "text": "Во второй раз: {list}",
+    "from": "effd5724bc"
+  },
+  "pg.twistIn": {
+    "text": "{name} в такте {bar}",
+    "from": "8bfd15fb1d"
+  },
+  "pg.undo": {
+    "text": "Отменить финты",
+    "from": "1d5cfb0c38"
+  },
+  "pg.common.3": {
+    "text": "Очень часто",
+    "from": "3ed1117a78"
+  },
+  "pg.common.2": {
+    "text": "Часто",
+    "from": "7de90a6524"
+  },
+  "pg.common.1": {
+    "text": "Редко",
+    "from": "cce370d2f9"
+  },
+  "pg.commonMid.3": {
+    "text": "очень часто",
+    "from": "9be1509ba1"
+  },
+  "pg.commonMid.2": {
+    "text": "часто",
+    "from": "94c8c21d08"
+  },
+  "pg.commonMid.1": {
+    "text": "редко",
+    "from": "d5e62fc1fc"
+  },
+  "pg.dots": {
+    "text": "Точки примерно показывают, насколько часто встречается последовательность по сравнению с другими в её стиле, по гармоническому анализу около 28 000 песен и пьес (источники в настройках). Если точек нет, в этих анализах о ней слишком мало данных.",
+    "from": "acf08f1c54"
+  },
+  "pg.noDots": {
+    "text": "В этом стиле точек нет: в анализах, на которых они основаны, слишком мало его собственной музыки.",
+    "from": "54518321ea"
+  },
+  "pg.click": {
+    "text": "Клик на долях",
+    "from": "863ad5e970"
+  },
+  "pg.help": {
+    "text": "Нажмите на последовательность, чтобы сыграть её, или на любой её аккорд, чтобы играть с него; центр круга запускает и останавливает. «Финт» справа вверху играет её ещё раз с неожиданным поворотом, и каждое нажатие добавляет ещё один. Она звучит в тональности, выбранной на круге, и следует за ней при смене тональности.",
+    "from": "eb7f8eb506"
+  },
+  "tw.seventh": {
+    "text": "Септима",
+    "from": "4716f06a93"
+  },
+  "tw.seventh.in": {
+    "text": "септима",
+    "from": "11aee24917"
+  },
+  "tw.seventh.tag": {
+    "text": "Септима",
+    "from": "4716f06a93"
+  },
+  "tw.ext": {
+    "text": "Нона",
+    "from": "77fce1a6ed"
+  },
+  "tw.ext.in": {
+    "text": "нона",
+    "from": "a511b41abd"
+  },
+  "tw.ext.tag": {
+    "text": "Нона",
+    "from": "77fce1a6ed"
+  },
+  "tw.flat9": {
+    "text": "Малая нона (♭9)",
+    "from": "aa39568fa2"
+  },
+  "tw.flat9.in": {
+    "text": "малая нона (♭9)",
+    "from": "4a0b5d7066"
+  },
+  "tw.flat9.tag": {
+    "text": "Малая нона",
+    "from": "aa39568fa2"
+  },
+  "tw.add9": {
+    "text": "Добавленная нона",
+    "from": "e35c390c04"
+  },
+  "tw.add9.in": {
+    "text": "добавленная нона",
+    "from": "e182c75aa2"
+  },
+  "tw.add9.tag": {
+    "text": "add9",
+    "from": "dfa971bbd1"
+  },
+  "tw.sixth": {
+    "text": "Добавленная секста",
+    "from": "212e6bf39f"
+  },
+  "tw.sixth.in": {
+    "text": "добавленная секста",
+    "from": "04053a7b8a"
+  },
+  "tw.sixth.tag": {
+    "text": "Секста",
+    "from": "212e6bf39f"
+  },
+  "tw.sub": {
+    "text": "Диатоническая замена",
+    "from": "7bffab85b4"
+  },
+  "tw.sub.in": {
+    "text": "диатоническая замена",
+    "from": "cff52093e5"
+  },
+  "tw.sub.tag": {
+    "text": "Замена",
+    "from": "8017bd7de9"
+  },
+  "tw.sus": {
+    "text": "Задержание",
+    "from": "1e88c1effb"
+  },
+  "tw.sus.in": {
+    "text": "задержание",
+    "from": "066b4eb7b4"
+  },
+  "tw.sus.tag": {
+    "text": "Sus4",
+    "from": "ea0cac7774"
+  },
+  "tw.susdom": {
+    "text": "Доминанта с квартой (V7sus4)",
+    "from": "73fabd18b4"
+  },
+  "tw.susdom.in": {
+    "text": "доминанта с квартой",
+    "from": "c6c3d3de4b"
+  },
+  "tw.susdom.tag": {
+    "text": "Vsus4",
+    "from": "af33489f54"
+  },
+  "tw.inv": {
+    "text": "Обращение",
+    "from": "9cd2bd97c2"
+  },
+  "tw.inv.in": {
+    "text": "обращение",
+    "from": "6b348594e0"
+  },
+  "tw.inv.tag": {
+    "text": "Обращение",
+    "from": "9cd2bd97c2"
+  },
+  "tw.borrow": {
+    "text": "Заимствованный аккорд",
+    "from": "99c2063db4"
+  },
+  "tw.borrow.in": {
+    "text": "заимствованный аккорд",
+    "from": "5a757f2c31"
+  },
+  "tw.borrow.tag": {
+    "text": "Заимствование",
+    "from": "50d58ef5d0"
+  },
+  "tw.borrowMajor": {
+    "text": "Заимствование из мажора",
+    "from": "eae11badfc"
+  },
+  "tw.borrowMajor.in": {
+    "text": "заимствование из мажора",
+    "from": "e69fef7096"
+  },
+  "tw.borrowHarm": {
+    "text": "Заимствование из гармонического минора",
+    "from": "a49b3cc139"
+  },
+  "tw.borrowHarm.in": {
+    "text": "заимствование из гармонического минора",
+    "from": "ae14d6068e"
+  },
+  "tw.borrowPhryg": {
+    "text": "Заимствование из фригийского",
+    "from": "8e0daaeb97"
+  },
+  "tw.borrowPhryg.in": {
+    "text": "заимствование из фригийского",
+    "from": "b762930544"
+  },
+  "tw.borrowLyd": {
+    "text": "Заимствование из лидийского",
+    "from": "1f0c72a603"
+  },
+  "tw.borrowLyd.in": {
+    "text": "заимствование из лидийского",
+    "from": "57da84eedd"
+  },
+  "tw.borrowMinor": {
+    "text": "Заимствование из минора",
+    "from": "1144cbc3b6"
+  },
+  "tw.borrowMinor.in": {
+    "text": "заимствование из минора",
+    "from": "cb2faafa20"
+  },
+  "tw.picardy": {
+    "text": "Пикардийская терция",
+    "from": "1533d6e2dd"
+  },
+  "tw.picardy.in": {
+    "text": "пикардийская терция",
+    "from": "1533d6e2dd"
+  },
+  "tw.picardy.tag": {
+    "text": "Пикардийская",
+    "from": "a1f48e0606"
+  },
+  "tw.lyddom": {
+    "text": "Лидийская доминанта",
+    "from": "30b25d3992"
+  },
+  "tw.lyddom.in": {
+    "text": "лидийская доминанта",
+    "from": "30b25d3992"
+  },
+  "tw.lyddom.tag": {
+    "text": "7♯11",
+    "from": "015737eb19"
+  },
+  "tw.appl": {
+    "text": "Побочная доминанта",
+    "from": "647d464591"
+  },
+  "tw.appl.in": {
+    "text": "побочная доминанта",
+    "from": "7327a90020"
+  },
+  "tw.appl.tag": {
+    "text": "Побочная",
+    "from": "3016ec8728"
+  },
+  "tw.twofive": {
+    "text": "Два-пять (II-V)",
+    "from": "44e15973c8"
+  },
+  "tw.twofive.in": {
+    "text": "два-пять",
+    "from": "9a930ee56d"
+  },
+  "tw.twofive.tag": {
+    "text": "Два-пять",
+    "from": "44e15973c8"
+  },
+  "tw.deceptive": {
+    "text": "Прерванная каденция",
+    "from": "5c69278bf1"
+  },
+  "tw.deceptive.in": {
+    "text": "прерванная каденция",
+    "from": "e0dac405da"
+  },
+  "tw.deceptive.tag": {
+    "text": "Прерванная",
+    "from": "1476e6f86b"
+  },
+  "tw.pedal": {
+    "text": "Органный пункт",
+    "from": "b346b135eb"
+  },
+  "tw.pedal.in": {
+    "text": "органный пункт",
+    "from": "9aaee1c834"
+  },
+  "tw.pedal.tag": {
+    "text": "Педаль",
+    "from": "40744d6322"
+  },
+  "tw.tritone": {
+    "text": "Тритоновая замена",
+    "from": "a6dd1e8fad"
+  },
+  "tw.tritone.in": {
+    "text": "тритоновая замена",
+    "from": "1cdf1d07ac"
+  },
+  "tw.tritone.tag": {
+    "text": "SubV",
+    "from": "0570384e43"
+  },
+  "tw.extdom": {
+    "text": "Цепочка доминант",
+    "from": "cf392b0f4e"
+  },
+  "tw.extdom.in": {
+    "text": "цепочка доминант",
+    "from": "28ae0ddbb1"
+  },
+  "tw.extdom.tag": {
+    "text": "Цепь доминант",
+    "from": "3da1fc7cfa"
+  },
+  "tw.ltdim": {
+    "text": "Вводный уменьшённый септаккорд",
+    "from": "5fc94db3f7"
+  },
+  "tw.ltdim.in": {
+    "text": "вводный уменьшённый септаккорд",
+    "from": "8dfbe848cb"
+  },
+  "tw.ltdim.tag": {
+    "text": "Уменьшённый",
+    "from": "2e7d43d0bf"
+  },
+  "tw.ctdim": {
+    "text": "Уменьшённый септаккорд на общем звуке",
+    "from": "a57474861c"
+  },
+  "tw.ctdim.in": {
+    "text": "уменьшённый септаккорд на общем звуке",
+    "from": "13714d822c"
+  },
+  "tw.ctdim.tag": {
+    "text": "Ум7 на общем",
+    "from": "ad5a374bbb"
+  },
+  "tw.passdim": {
+    "text": "Проходящий уменьшённый",
+    "from": "c72cc23211"
+  },
+  "tw.passdim.in": {
+    "text": "проходящий уменьшённый",
+    "from": "7ce2b1712a"
+  },
+  "tw.passdim.tag": {
+    "text": "Проходящий",
+    "from": "369debe7c2"
+  },
+  "tw.backdoor": {
+    "text": "Backdoor (♭VII7-I)",
+    "from": "0a67ce5c67"
+  },
+  "tw.backdoor.in": {
+    "text": "backdoor",
+    "from": "21bf21f8a9"
+  },
+  "tw.backdoor.tag": {
+    "text": "Backdoor",
+    "from": "0a67ce5c67"
+  },
+  "tw.neap": {
+    "text": "Неаполитанский секстаккорд",
+    "from": "60e2f095e9"
+  },
+  "tw.neap.in": {
+    "text": "неаполитанский секстаккорд",
+    "from": "60e2f095e9"
+  },
+  "tw.neap.tag": {
+    "text": "Неаполитанский",
+    "from": "1aba4bbde1"
+  },
+  "tw.cliche": {
+    "text": "Клише",
+    "from": "d406f82760"
+  },
+  "tw.cliche.in": {
+    "text": "клише",
+    "from": "ddca75ef7f"
+  },
+  "tw.cliche.tag": {
+    "text": "Клише",
+    "from": "45fa30ca74"
+  },
+  "tw.mediant": {
+    "text": "Хроматическая медианта",
+    "from": "ed59388483"
+  },
+  "tw.mediant.in": {
+    "text": "хроматическая медианта",
+    "from": "171d2dbecb"
+  },
+  "tw.mediant.tag": {
+    "text": "Медианта",
+    "from": "fa288d1bbc"
+  },
+  "tw.aug6": {
+    "text": "Аккорд с увеличенной секстой",
+    "from": "67b8b12784"
+  },
+  "tw.aug6.in": {
+    "text": "аккорд с увеличенной секстой",
+    "from": "0ab6441d6c"
+  },
+  "tw.aug6.tag": {
+    "text": "Ув. секста",
+    "from": "b9589f3df9"
+  },
+  "tw.it6": {
+    "text": "Итальянская секста",
+    "from": "f90e358931"
+  },
+  "tw.it6.in": {
+    "text": "итальянская секста",
+    "from": "f90e358931"
+  },
+  "tw.it6.tag": {
+    "text": "It+6",
+    "from": "93a323fd6e"
+  },
+  "tw.ger6": {
+    "text": "Немецкая секста",
+    "from": "5c3094ad75"
+  },
+  "tw.ger6.in": {
+    "text": "немецкая секста",
+    "from": "5c3094ad75"
+  },
+  "tw.ger6.tag": {
+    "text": "Ger+6",
+    "from": "c838d71758"
+  },
+  "tw.fr6": {
+    "text": "Французская секста",
+    "from": "ad5c6eeb2d"
+  },
+  "tw.fr6.in": {
+    "text": "французская секста",
+    "from": "ad5c6eeb2d"
+  },
+  "tw.fr6.tag": {
+    "text": "Fr+6",
+    "from": "490fb0d8bf"
+  },
+  "tw.planing": {
+    "text": "Хроматический параллелизм",
+    "from": "751c5990f0"
+  },
+  "tw.planing.in": {
+    "text": "хроматический параллелизм",
+    "from": "55bdc7ef4e"
+  },
+  "tw.planing.tag": {
+    "text": "Параллелизм",
+    "from": "f8ab3e921c"
+  },
+  "tw.tt25": {
+    "text": "II-V с тритоновой заменой",
+    "from": "feb9924ec7"
+  },
+  "tw.tt25.in": {
+    "text": "II-V с тритоновой заменой",
+    "from": "e659c9b1eb"
+  },
+  "tw.tt25.tag": {
+    "text": "ii-SubV",
+    "from": "dd6ab058ac"
+  },
+  "tw.slide": {
+    "text": "Slide (S)",
+    "from": "a5d5b46a77"
+  },
+  "tw.slide.in": {
+    "text": "slide (S)",
+    "from": "e75e1be665"
+  },
+  "tw.slide.tag": {
+    "text": "Slide",
+    "from": "a5d5b46a77"
+  },
+  "tw.coltrane": {
+    "text": "Колтрейновская гармония (Coltrane changes)",
+    "from": "778bfb4027"
+  },
+  "tw.coltrane.in": {
+    "text": "колтрейновская гармония",
+    "from": "778bfb4027"
+  },
+  "tw.coltrane.tag": {
+    "text": "Колтрейн",
+    "from": "d8fcbb6b36"
+  },
+  "tw.hexpole": {
+    "text": "Гексатонный полюс",
+    "from": "1a6d1c30a6"
+  },
+  "tw.hexpole.in": {
+    "text": "гексатонный полюс",
+    "from": "605b9f55ab"
+  },
+  "tw.hexpole.tag": {
+    "text": "Гекс. полюс",
+    "from": "d47c99f2d3"
+  },
+  "assist.title": {
+    "text": "Помощник переходов",
+    "from": "b9e50dd471"
+  },
+  "assist.moods": {
+    "text": "Настроения",
+    "from": "ba8c0defc9"
+  },
+  "assist.moodsTip": {
+    "text": "Теги настроений - для видео и для тех, кто не музыкант",
+    "from": "1ef386fd52"
+  },
+  "assist.relations": {
+    "text": "Связи",
+    "from": "6519fe11ef"
+  },
+  "assist.relationsTip": {
+    "text": "Гармонические связи с названиями - для композиторов",
+    "from": "e48ae295c5"
+  },
+  "assist.dj": {
+    "text": "DJ",
+    "from": "9f46ca3ef6"
+  },
+  "assist.djTip": {
+    "text": "Ходы сведения по Camelot - для диджеев",
+    "from": "2e17474b2f"
+  },
+  "assist.empty": {
+    "text": "Коснитесь тональности на круге - это то, что звучит сейчас.",
+    "from": "afb68d1eea"
+  },
+  "assist.nowPlaying": {
+    "text": "Сейчас звучит",
+    "from": "1c388f146f"
+  },
+  "assist.backTo": {
+    "text": "Вернуться: {key}",
+    "from": "e0139cf7d0"
+  },
+  "assist.relation": {
+    "text": "Связь",
+    "from": "33a5a7571b"
+  },
+  "assist.move": {
+    "text": "Ход сведения",
+    "from": "efeb941e06"
+  },
+  "assist.pickMood": {
+    "text": "Выберите настроение…",
+    "from": "7cf77a3496"
+  },
+  "assist.close": {
+    "text": "Закрыть",
+    "from": "bbfa773e5a"
+  },
+  "assist.change": {
+    "text": "Изменить",
+    "from": "64fbd995d3"
+  },
+  "assist.choose": {
+    "text": "Выбрать",
+    "from": "78b7c9f6d6"
+  },
+  "assist.intense": {
+    "text": "Напряжённо",
+    "from": "42b74e4d07"
+  },
+  "assist.calm": {
+    "text": "Спокойно",
+    "from": "7930bf9fc2"
+  },
+  "assist.dark": {
+    "text": "Темно",
+    "from": "ae1ef01432"
+  },
+  "assist.bright": {
+    "text": "Светло",
+    "from": "8d87070201"
+  },
+  "assist.sound": {
+    "text": "Звучание",
+    "from": "3a4d00fdf6"
+  },
+  "assist.tempoTip": {
+    "text": "Нажмите, чтобы услышать темп этого настроения",
+    "from": "543c136940"
+  },
+  "assist.bpmRange": {
+    "text": "{lo}-{hi} уд/мин",
+    "from": "de37661ac6"
+  },
+  "assist.pickMove": {
+    "text": "Выберите ход выше, чтобы увидеть, куда идти дальше.",
+    "from": "cad8f861d0"
+  },
+  "assist.nextKey": {
+    "text": "Следующая тональность",
+    "from": "3d880772f1"
+  },
+  "assist.legend": {
+    "text": "светлее/темнее = сдвиг окраски &nbsp;·&nbsp; Бесшовно{arrow}Склейка = величина скачка",
+    "from": "6298d93295"
+  },
+  "assist.moreBolder": {
+    "text": "Ещё - более смелые тональности",
+    "from": "0f079ec47a"
+  },
+  "assist.less": {
+    "text": "Свернуть",
+    "from": "526cb7425a"
+  },
+  "move.muchBrighter": {
+    "text": "намного светлее",
+    "from": "da921c44a2"
+  },
+  "move.brighter": {
+    "text": "светлее",
+    "from": "f545eda98f"
+  },
+  "move.same": {
+    "text": "та же яркость",
+    "from": "059518684c"
+  },
+  "move.darker": {
+    "text": "темнее",
+    "from": "520f62c5b9"
+  },
+  "move.muchDarker": {
+    "text": "намного темнее",
+    "from": "84e98b9fec"
+  },
+  "hard.0": {
+    "text": "Бесшовно",
+    "from": "662a2c3a94"
+  },
+  "hard.1": {
+    "text": "Мягко",
+    "from": "968c009e49"
+  },
+  "hard.2": {
+    "text": "Средне",
+    "from": "d404968ea9"
+  },
+  "hard.3": {
+    "text": "Резко",
+    "from": "20a89915f1"
+  },
+  "hard.4": {
+    "text": "Очень резко",
+    "from": "4008178087"
+  },
+  "hard.5": {
+    "text": "Склейка",
+    "from": "38d13bda5c"
+  },
+  "tip.relMinor": {
+    "text": "параллельный минор - те же ключевые знаки",
+    "from": "1c988d7075"
+  },
+  "tip.relMajor": {
+    "text": "параллельный мажор - те же ключевые знаки",
+    "from": "e829a2c024"
+  },
+  "tip.dominant": {
+    "text": "доминанта - разница в один знак",
+    "from": "bb6768ce87"
+  },
+  "tip.subdominant": {
+    "text": "субдоминанта - разница в один знак",
+    "from": "40952ffd27"
+  },
+  "tip.two": {
+    "text": "два шага по кругу",
+    "from": "3c220d0d41"
+  },
+  "tip.three": {
+    "text": "отдалённо - заметная смена окраски",
+    "from": "533f636e3d"
+  },
+  "tip.far": {
+    "text": "далеко - смелый скачок",
+    "from": "779f53cd8e"
+  },
+  "tip.samePitch": {
+    "text": "та же высота",
+    "from": "f61b871485"
+  },
+  "tip.pitch.one": {
+    "text": "высота {n} полутон",
+    "from": "6dc979e91c"
+  },
+  "tip.pitch.few": {
+    "text": "высота {n} полутона",
+    "from": "6dc979e91c"
+  },
+  "tip.pitch.many": {
+    "text": "высота {n} полутонов",
+    "from": "6dc979e91c"
+  },
+  "tip.pitch.other": {
+    "text": "высота {n} полутона",
+    "from": "6dc979e91c"
+  },
+  "tip.colour": {
+    "text": "{mode} колорит",
+    "from": "9aa871b815"
+  },
+  "rel.neighbours": {
+    "text": "Соседние по квинте",
+    "from": "4788fa9e4a"
+  },
+  "rel.neighbours.text": {
+    "text": "Доминанта и субдоминанта - тональности на квинту в сторону (V и IV). Самый базовый ход: на нём держатся любой блюз и любой подъём к припеву в поп-музыке. От C: G и F.",
+    "from": "ccb00a76de"
+  },
+  "rel.minmed": {
+    "text": "Малотерцовое родство",
+    "from": "1c2d5b5889"
+  },
+  "rel.minmed.text": {
+    "text": "На малую терцию (C↔E♭ / C↔A). Плавный, но неожиданный сдвиг для ощущения чуда или масштаба, доминанта не нужна. Кинематографично: так поднимают последний припев на малую терцию.",
+    "from": "aca4dd4e55"
+  },
+  "rel.majmed": {
+    "text": "Большетерцовое родство",
+    "from": "00154126e8"
+  },
+  "rel.majmed.text": {
+    "text": "На большую терцию (C↔E / C↔A♭). Эпическая хроматическая медианта - парящая, неземная. Музыка «Звёздных войн»; «Giant Steps» Колтрейна проходит по таким тональностям по кругу.",
+    "from": "b0c347c111"
+  },
+  "rel.tritone": {
+    "text": "Тритон",
+    "from": "2903321f3c"
+  },
+  "rel.tritone.text": {
+    "text": "На тритон (C↔F♯). Джазовая тритоновая замена: G7 меняется на D♭7 в ii-V-I, и бас идёт хроматически. А ещё классическая краска угрозы.",
+    "from": "514c85b805"
+  },
+  "rel.dim7": {
+    "text": "Уменьшённый септаккорд как мост",
+    "from": "c7f72e85fa"
+  },
+  "rel.dim7.text": {
+    "text": "Симметричный уменьшённый септаккорд принадлежит сразу нескольким тональностям: через него можно модулировать почти куда угодно. Телепорт эпохи романтизма; тревожные акценты немого кино.",
+    "from": "f91c2fc15b"
+  },
+  "rel.neapolitan": {
+    "text": "Неаполитанская (♭II)",
+    "from": "1aba4bbde1"
+  },
+  "rel.neapolitan.text": {
+    "text": "♭II, на полутон выше тоники (C→D♭), обычно перед каденцией. Тёмная, драматичная тяжесть - Бетховен; испанское звучание фламенко.",
+    "from": "824770512d"
+  },
+  "rel.nrlP": {
+    "text": "Одноимённая (P)",
+    "from": "66ebbec453"
+  },
+  "rel.nrlP.text": {
+    "text": "Тот же основной тон, мажор ↔ минор (C↔Cm). Самая прямая смена настроения: тема героя уходит в минор, когда он падает. Та же мелодия, противоположное чувство.",
+    "from": "387966d138"
+  },
+  "rel.nrlR": {
+    "text": "Параллельная (R)",
+    "from": "80bd66a3a7"
+  },
+  "rel.nrlR.text": {
+    "text": "Параллельные мажор и минор, те же ключевые знаки (C↔Am). Самый плавный ход - все семь нот общие. Бесчисленные пары куплет/припев.",
+    "from": "94252ce315"
+  },
+  "rel.nrlL": {
+    "text": "Вводнотоновая замена (L)",
+    "from": "d2c7f1c4c5"
+  },
+  "rel.nrlL.text": {
+    "text": "C↔Em - два общих звука (E и G). Горьковато-сладкий, экономный ход голосоведения; цепочки P-L-R дают плавную хроматическую гармонию в кино.",
+    "from": "61d9a5e809"
+  },
+  "dj.lift": {
+    "text": "Поднять энергию",
+    "from": "ac87cd240a"
+  },
+  "dj.lift.sub": {
+    "text": "+1 шаг · плавно",
+    "from": "3291ed567d"
+  },
+  "dj.drop": {
+    "text": "Снизить энергию",
+    "from": "2e34b7a0a6"
+  },
+  "dj.drop.sub": {
+    "text": "-1 шаг · плавно",
+    "from": "ca519720d1"
+  },
+  "dj.bigLift": {
+    "text": "Поднять сильнее",
+    "from": "ff156f6d3d"
+  },
+  "dj.bigLift.sub": {
+    "text": "+2 шага · смелее",
+    "from": "f4db918e97"
+  },
+  "dj.bigDrop": {
+    "text": "Снизить сильнее",
+    "from": "a90a77ca8c"
+  },
+  "dj.bigDrop.sub": {
+    "text": "-2 шага · смелее",
+    "from": "df5aeff7c2"
+  },
+  "dj.switch": {
+    "text": "Сменить настроение",
+    "from": "d55aac765a"
+  },
+  "dj.switch.sub": {
+    "text": "мажор / минор",
+    "from": "8e7a892962"
+  },
+  "mood.action.name": {
+    "text": "Экшн",
+    "from": "97c89a4d66"
+  },
+  "mood.action.traj": {
+    "text": "взрыв энергии на максимуме",
+    "from": "a1963da9dd"
+  },
+  "mood.tension.name": {
+    "text": "Напряжение",
+    "from": "471e1c6039"
+  },
+  "mood.tension.traj": {
+    "text": "держится на пике, без разрядки",
+    "from": "5ee8937147"
+  },
+  "mood.suspense.name": {
+    "text": "Саспенс",
+    "from": "abd40b2a3a"
+  },
+  "mood.suspense.traj": {
+    "text": "медленно нарастает к драматической кульминации",
+    "from": "f46e62a0d9"
+  },
+  "mood.horror.name": {
+    "text": "Хоррор",
+    "from": "cf80dcfced"
+  },
+  "mood.horror.traj": {
+    "text": "внезапный ужас, непредсказуемо",
+    "from": "31186772c5"
+  },
+  "mood.detective.name": {
+    "text": "Детектив",
+    "from": "4306cdbf11"
+  },
+  "mood.detective.traj": {
+    "text": "активный поиск - эффектная развязка",
+    "from": "2578513514"
+  },
+  "mood.sneaky.name": {
+    "text": "Крадучись",
+    "from": "809395b6dc"
+  },
+  "mood.sneaky.traj": {
+    "text": "осторожная скрытность, без кульминации",
+    "from": "6a96c04493"
+  },
+  "mood.mysterious.name": {
+    "text": "Загадочность",
+    "from": "89f329e471"
+  },
+  "mood.mysterious.traj": {
+    "text": "застывший вопрос без ответа",
+    "from": "93073a2d1c"
+  },
+  "mood.sad.name": {
+    "text": "Грусть",
+    "from": "8057f8b2a5"
+  },
+  "mood.sad.traj": {
+    "text": "долгая скорбь, нисходящая дуга",
+    "from": "88dddad656"
+  },
+  "mood.nostalgic.name": {
+    "text": "Ностальгия",
+    "from": "07f3547aef"
+  },
+  "mood.nostalgic.traj": {
+    "text": "задумчивая, неразрешённая тоска",
+    "from": "ae0cf60ec3"
+  },
+  "mood.running.name": {
+    "text": "Погоня",
+    "from": "73989d9c59"
+  },
+  "mood.running.traj": {
+    "text": "ровная нейтральная энергия, без сюжетной кульминации",
+    "from": "a3fda677e0"
+  },
+  "mood.peaceful.name": {
+    "text": "Умиротворение",
+    "from": "049d15a482"
+  },
+  "mood.peaceful.traj": {
+    "text": "безмятежный покой, без нарастания",
+    "from": "b6baa11a1d"
+  },
+  "mood.romantic.name": {
+    "text": "Романтика",
+    "from": "b0c22e56bf"
+  },
+  "mood.romantic.traj": {
+    "text": "томительные подъёмы и спады, нежно",
+    "from": "270a485cdb"
+  },
+  "mood.hopeful.name": {
+    "text": "Надежда",
+    "from": "2fc428d1a5"
+  },
+  "mood.hopeful.traj": {
+    "text": "устремлённость вперёд, нарастание к свету",
+    "from": "01b747d7ff"
+  },
+  "mood.quirky.name": {
+    "text": "Чудаковатость",
+    "from": "735224ad8a"
+  },
+  "mood.quirky.traj": {
+    "text": "непредсказуемо, игриво",
+    "from": "f85691486c"
+  },
+  "mood.magical.name": {
+    "text": "Волшебство",
+    "from": "1265b5fc7a"
+  },
+  "mood.magical.traj": {
+    "text": "любопытство, переходящее в изумление",
+    "from": "028b46632a"
+  },
+  "mood.happy.name": {
+    "text": "Радость",
+    "from": "be31a86c98"
+  },
+  "mood.happy.traj": {
+    "text": "яркая праздничная энергия без спада",
+    "from": "9b007e6996"
+  },
+  "mood.heroic.name": {
+    "text": "Героика",
+    "from": "5b617bc29a"
+  },
+  "mood.heroic.traj": {
+    "text": "нарастающая борьба, победа ещё впереди",
+    "from": "9971876fbf"
+  },
+  "mood.triumph.name": {
+    "text": "Триумф",
+    "from": "1f04a67e44"
+  },
+  "mood.triumph.traj": {
+    "text": "победа достигнута и удержана на вершине",
+    "from": "7c2f50ed7e"
+  },
+  "mood.epic.name": {
+    "text": "Эпичность",
+    "from": "b3efd0d2dd"
+  },
+  "mood.epic.traj": {
+    "text": "огромный масштаб, неизменное величие",
+    "from": "dfe34d52d1"
+  },
+  "lib.axis-progression.name": {
+    "text": "Поп-луп из четырёх аккордов",
+    "from": "e2dea63d9e"
+  },
+  "lib.axis-progression.why": {
+    "text": "Три мажорных аккорда обрамляют один минорный, поэтому луп звучит с надеждой и лишь одной тенью, а начать его можно с любого аккорда.",
+    "from": "e35d93ae17"
+  },
+  "lib.fifties-progression.name": {
+    "text": "Последовательность 50-х",
+    "from": "2b79ee82ac"
+  },
+  "lib.fifties-progression.why": {
+    "text": "Тоника спускается к параллельному минору и возвращается через IV и V - мягко покачивающийся луп баллад 1950-х.",
+    "from": "d6d4c6714a"
+  },
+  "lib.i-iv-vi-v.name": {
+    "text": "Последовательность 50-х, сначала IV",
+    "from": "5c9f7876c9"
+  },
+  "lib.i-iv-vi-v.why": {
+    "text": "Луп 50-х, где vi и IV поменялись местами: минорный аккорд приходит поздно, а V сразу тянет домой.",
+    "from": "1ae8b6e431"
+  },
+  "lib.sleep-walk-changes.name": {
+    "text": "Последовательность 50-х с минорной iv",
+    "from": "2ba2d9cc3a"
+  },
+  "lib.sleep-walk-changes.why": {
+    "text": "Луп 50-х, в котором IV становится минорной: перед доминантой появляется мечтательный, горьковато-сладкий вздох.",
+    "from": "e1b49d7d0d"
+  },
+  "lib.three-chord-i-iv-v.name": {
+    "text": "I-IV-V (песня на трёх аккордах)",
+    "from": "c28a0cbdd8"
+  },
+  "lib.three-chord-i-iv-v.why": {
+    "text": "Тоника, субдоминанта и доминанта в самом простом порядке - трёхаккордный мотор рок-н-ролла, фолка и кантри.",
+    "from": "23c7ef5115"
+  },
+  "lib.sonics-i-biii-iv-biii.name": {
+    "text": "Гаражный рок-луп с bIII",
+    "from": "01007ba3c4"
+  },
+  "lib.sonics-i-biii-iv-biii.why": {
+    "text": "Если в лупе «Louie Louie» заменить V на заимствованную bIII, гаражный рифф получает более тёмный, блюзовый оттенок.",
+    "from": "dbbee64467"
+  },
+  "lib.double-plagal.name": {
+    "text": "I-bVII-IV (двойной плагальный оборот)",
+    "from": "f9f9ffe63c"
+  },
+  "lib.double-plagal.why": {
+    "text": "bVII опускается на кварту к IV, а IV на кварту к I - два плагальных шага подряд, поэтому луп звучит открыто и гимнически, а не завершённо.",
+    "from": "9b00a69049"
+  },
+  "lib.mixolydian-i-bvii-iv-v.name": {
+    "text": "Миксолидийский луп с выходом на V",
+    "from": "b5d26a00ed"
+  },
+  "lib.mixolydian-i-bvii-iv-v.why": {
+    "text": "Миксолидийский спуск через bVII и IV, который поворачивает обратно вверх к V: рок-кураж и настоящая каденция вместе.",
+    "from": "934ec5c835"
+  },
+  "lib.chromatic-descending-5-6.name": {
+    "text": "Двойной плагальный оборот с V",
+    "from": "95e78e647a"
+  },
+  "lib.chromatic-descending-5-6.why": {
+    "text": "Две пары аккордов на расстоянии квинты, вторая пара на тон ниже первой, поэтому луп сползает вниз с расслабленным, открытым звучанием.",
+    "from": "c2a3680ce8"
+  },
+  "lib.aeolian-shuttle.name": {
+    "text": "i-bVII-bVI-bVII (эолийские качели)",
+    "from": "8d86ae59ac"
+  },
+  "lib.aeolian-shuttle.why": {
+    "text": "Минорная тоника дважды спускается на тон и возвращается обратно - мрачный рок-луп без вводного тона.",
+    "from": "f88f2d5b23"
+  },
+  "lib.aeolian-descent.name": {
+    "text": "i-bVII-bVI (эолийский спуск)",
+    "from": "396bb72bd0"
+  },
+  "lib.aeolian-descent.why": {
+    "text": "Три аккорда идут прямо вниз по натуральному минору - тяжёлое, фатальное падение, после которого луп возвращается к тонике.",
+    "from": "34fa27ca2b"
+  },
+  "lib.creep-progression.name": {
+    "text": "Подъём через медианту, мажорная III",
+    "from": "a555e2e5ff"
+  },
+  "lib.creep-progression.why": {
+    "text": "Мажорная III высветляет луп, а затем IV становится минорной, так что надежда и разочарование каждый такт меняются местами.",
+    "from": "dd1e16ba01"
+  },
+  "lib.major-line-cliche.name": {
+    "text": "Мажорное клише",
+    "from": "4f99f70e30"
+  },
+  "lib.major-line-cliche.why": {
+    "text": "Один средний голос поднимается от квинты к сексте и обратно над выдержанной тоникой в басу, и единственный аккорд обретает движение.",
+    "from": "1c5f1d44f3"
+  },
+  "lib.extended-plagal.name": {
+    "text": "bVI-bIII-bVII-IV-I (расширенный плагальный оборот)",
+    "from": "98baa0c1d9"
+  },
+  "lib.extended-plagal.why": {
+    "text": "Пять мажорных аккордов на расстоянии кварты сцепляют плагальные шаги до самого дома - долгое, катящееся падение в тонику.",
+    "from": "ac6355d679"
+  },
+  "lib.hotel-california.name": {
+    "text": "Минорный луп нисходящими квартами",
+    "from": "9e8023ee35"
+  },
+  "lib.hotel-california.why": {
+    "text": "Каждая пара аккордов опускается на кварту, поэтому минорный луп дрейфует через яркие мажорные аккорды, пока доминанта не вернёт его назад.",
+    "from": "c7311cd189"
+  },
+  "lib.bvii-v7-i-cadence.name": {
+    "text": "Каденция bVII-V7-I",
+    "from": "9ba709df36"
+  },
+  "lib.bvii-v7-i-cadence.why": {
+    "text": "Заимствованная bVII опирается на доминантсептаккорд перед возвращением домой - звенящая каденция рока 1960-х и музыки к вестернам.",
+    "from": "c1a793a2e8"
+  },
+  "lib.biii-v7-i-cadence.name": {
+    "text": "Каденция bIII-V7-I",
+    "from": "596c0ac0e4"
+  },
+  "lib.biii-v7-i-cadence.why": {
+    "text": "Заимствованная bIII подводит к доминанте неожиданным, слегка тёмным подъёмом перед разрешением.",
+    "from": "bb78b595bf"
+  },
+  "lib.plagal-sigh.name": {
+    "text": "IV-iv-I (плагальный вздох)",
+    "from": "40c7babc17"
+  },
+  "lib.plagal-sigh.why": {
+    "text": "IV темнеет до iv: шестая ступень оседает на полутон к квинте тоники - сентиментальный вздох перед возвращением домой.",
+    "from": "f463de6578"
+  },
+  "lib.i-i7-iv-iv.name": {
+    "text": "Плагальный вздох от I7",
+    "from": "936dc17cbf"
+  },
+  "lib.i-i7-iv-iv.why": {
+    "text": "У тоники появляется септима, которая тянет её к IV, а затем IV становится минорной - церковный, горьковато-сладкий путь назад к началу.",
+    "from": "b44d3b88aa"
+  },
+  "lib.puff.name": {
+    "text": "Подъём через медианту",
+    "from": "1ed9567346"
+  },
+  "lib.puff.why": {
+    "text": "Трезвучие медианты проскальзывает между тоникой и субдоминантой - мягкий фолковый шаг, который оттягивает подъём к IV.",
+    "from": "399c4c2145"
+  },
+  "lib.minor-puff.name": {
+    "text": "Минорный подъём через медианту",
+    "from": "98c1325d6a"
+  },
+  "lib.minor-puff.why": {
+    "text": "Минорная тоника поднимается к параллельному мажору и дальше к iv - балладный ход, тёплый и фатальный одновременно.",
+    "from": "8afa4da5e3"
+  },
+  "lib.aeolian-lament.name": {
+    "text": "i-bVII-bVI-v (эолийское ламенто)",
+    "from": "4c6e0ea057"
+  },
+  "lib.aeolian-lament.why": {
+    "text": "Андалузский спуск, который заканчивается на минорной v, поэтому каденция остаётся модальной и вводный тон так и не появляется.",
+    "from": "d10892bb60"
+  },
+  "lib.comfortably-numb-descent.name": {
+    "text": "Эолийский спуск к iv",
+    "from": "5317b1bb7c"
+  },
+  "lib.comfortably-numb-descent.why": {
+    "text": "Спуск ламенто пропускает доминанту и приходит на iv, поэтому луп оседает, никак не стремясь обратно к тонике.",
+    "from": "84a57d6582"
+  },
+  "lib.pentatonic-minor-ascent.name": {
+    "text": "Минорный подъём через медианту, мажорная IV",
+    "from": "059a7862ba"
+  },
+  "lib.pentatonic-minor-ascent.why": {
+    "text": "Основные тоны идут вверх: i, bIII, IV, bVI, и мажорная IV по пути даёт дорийскую светлость.",
+    "from": "07ecf72cca"
+  },
+  "lib.minor-hopscotch.name": {
+    "text": "Минорный луп «классики»",
+    "from": "dc1318707f"
+  },
+  "lib.minor-hopscotch.why": {
+    "text": "Луп «классики» в миноре с настоящей доминантой, поэтому подъём к тонике получает острое притяжение вводного тона.",
+    "from": "3067d49e20"
+  },
+  "lib.major-descending-tetrachord.name": {
+    "text": "Диатоническое ламенто в мажоре",
+    "from": "81de7bc49d"
+  },
+  "lib.major-descending-tetrachord.why": {
+    "text": "Бас спускается 1-7-6-5 под мягкими обращениями - мажорный родственник ламенто, который приходит к половинной каденции.",
+    "from": "a010f3391b"
+  },
+  "lib.magical-mystery-descent.name": {
+    "text": "Хроматическое ламенто в мажоре",
+    "from": "d4430ba8c7"
+  },
+  "lib.magical-mystery-descent.why": {
+    "text": "Бас хроматически сползает вниз под тоникой, а IV становится минорной - щемящий мажорный родственник ламенто.",
+    "from": "9757ff7af9"
+  },
+  "lib.stairway-descent.name": {
+    "text": "Хроматический спуск баса",
+    "from": "d3b12b8ca2"
+  },
+  "lib.stairway-descent.why": {
+    "text": "Бас ползёт вниз по полутонам под выдержанной минорной тоникой, и один аккорд превращается в медленный, призрачный спуск.",
+    "from": "054afcfa2f"
+  },
+  "lib.while-my-guitar-descent.name": {
+    "text": "Дорийский спуск баса",
+    "from": "2cb0ba2b88"
+  },
+  "lib.while-my-guitar-descent.why": {
+    "text": "Бас спускается от минорной тоники через дорийский IV7 к пониженной VI ступени - усталое, скользящее ламенто.",
+    "from": "718f1b3abc"
+  },
+  "lib.dream-on-descent.name": {
+    "text": "Спуск баса в мелодическом миноре",
+    "from": "3fbbe74426"
+  },
+  "lib.dream-on-descent.why": {
+    "text": "Малый уменьшённый септаккорд на повышенной VI ступени стоит посреди нисходящего баса и по пути вниз заимствует краску мелодического минора.",
+    "from": "5e06804e0d"
+  },
+  "lib.ii-v-i-major.name": {
+    "text": "ii-V-I",
+    "from": "3569df9d21"
+  },
+  "lib.ii-v-i-major.why": {
+    "text": "Септаккорды II ступени и доминанты идут по квинтам вниз к тонике с большой септимой - основная каденция джаза.",
+    "from": "c20de0d8bb"
+  },
+  "lib.minor-ii-v-i.name": {
+    "text": "Минорный ii-V-i",
+    "from": "0f52d2741d"
+  },
+  "lib.minor-ii-v-i.why": {
+    "text": "Малый уменьшённый ii и альтерированная доминанта приходят в минорную тонику - темнее и настойчивее мажорной каденции.",
+    "from": "6dd06f8b7e"
+  },
+  "lib.tritone-substitution.name": {
+    "text": "ii-bII7-I (тритоновая замена)",
+    "from": "3a5fe31ca5"
+  },
+  "lib.tritone-substitution.why": {
+    "text": "Доминанта меняется на доминанту в тритоне от неё, поэтому бас сползает по полутонам в тонику.",
+    "from": "83d245bbd5"
+  },
+  "lib.backdoor-progression.name": {
+    "text": "Последовательность backdoor",
+    "from": "338e4a1138"
+  },
+  "lib.backdoor-progression.why": {
+    "text": "К тонике подходят с бемольной стороны через аккорды, заимствованные из минора, - приход мягче и щемящее, чем V-I.",
+    "from": "bb27b8aa82"
+  },
+  "lib.i-vi-ii-v.name": {
+    "text": "Турнараунд I-vi-ii-V",
+    "from": "e9912af844"
+  },
+  "lib.i-vi-ii-v.why": {
+    "text": "Двухтактовый круг по квинтам, который уходит от тоники и возвращается на доминанту, - стандартный способ держать пьесу в движении по кругу.",
+    "from": "bcb1932c6d"
+  },
+  "lib.i-vi7-ii7-v7.name": {
+    "text": "Турнараунд с побочной доминантой",
+    "from": "ea91fd2a9e"
+  },
+  "lib.i-vi7-ii7-v7.why": {
+    "text": "Если vi сделать доминантсептаккордом, турнараунд получает притяжение побочной доминанты к ii - свинг становится ярче и настойчивее.",
+    "from": "125b56f89e"
+  },
+  "lib.iii-vi-ii-v.name": {
+    "text": "Турнараунд от медианты",
+    "from": "f3d615953c"
+  },
+  "lib.iii-vi-ii-v.why": {
+    "text": "Круг по квинтам начинается с медианты, поэтому турнараунд обходит тонику до самого конца.",
+    "from": "bd903f625b"
+  },
+  "lib.ragtime-progression.name": {
+    "text": "Регтаймовая последовательность",
+    "from": "521a2c17ce"
+  },
+  "lib.ragtime-progression.why": {
+    "text": "Цепочка доминантсептаккордов, каждый из которых разрешается на квинту вниз в следующий, пружиня возвращается к тонике.",
+    "from": "69d5104338"
+  },
+  "lib.ragtime-three-chord.name": {
+    "text": "Регтайм на трёх аккордах",
+    "from": "a449c2085c"
+  },
+  "lib.ragtime-three-chord.why": {
+    "text": "Аккорд II ступени становится доминантсептаккордом и толкает к V, как ещё одна доминанта перед возвращением домой.",
+    "from": "a120e71202"
+  },
+  "lib.raised-four-diminished-cadence.name": {
+    "text": "Каденция с уменьшённым на #IV",
+    "from": "9bf66fa47f"
+  },
+  "lib.raised-four-diminished-cadence.why": {
+    "text": "Уменьшённый септаккорд на повышенной IV ступени переходит в доминанту ходом на полутон - каденция регтайма и салонной музыки.",
+    "from": "d24a5f28b3"
+  },
+  "lib.ii-biii-aug-i.name": {
+    "text": "Увеличенная замена доминанты",
+    "from": "8885669199"
+  },
+  "lib.ii-biii-aug-i.why": {
+    "text": "Увеличенное трезвучие на bIII делит с доминантой вводный тон и добавляет повышенную квинту - дымчатая замена V.",
+    "from": "1dd3476386"
+  },
+  "lib.back-cycled-ii-v-chain.name": {
+    "text": "Цепочка ii-V по квинтовому кругу",
+    "from": "70ee0fccb2"
+  },
+  "lib.back-cycled-ii-v-chain.why": {
+    "text": "Каждая доминанта регтаймовой цепочки получает свою ii, и пары аккордов идут по квинтам вниз длинной спиралью к дому.",
+    "from": "cf6ec26c13"
+  },
+  "lib.chromatic-ii-v-chain.name": {
+    "text": "Спуск с тритоновыми заменами",
+    "from": "952afef15e"
+  },
+  "lib.chromatic-ii-v-chain.why": {
+    "text": "Тритоновые замены ставят каждый второй аккорд на полутон ниже, поэтому бас хроматически спускается к тонике.",
+    "from": "85bc6a1ef4"
+  },
+  "lib.rhythm-changes-a.name": {
+    "text": "Свинговый турнараунд, часть A",
+    "from": "c5cbe9a831"
+  },
+  "lib.rhythm-changes-a.why": {
+    "text": "Быстрые турнараунды по две доли на аккорд кружат вокруг тоники, а ход I7-IV-iv перед каденцией заимствует плагальный вздох.",
+    "from": "f55008175d"
+  },
+  "lib.rhythm-changes-bridge.name": {
+    "text": "Бридж на цепочке доминант",
+    "from": "ac6f7534fd"
+  },
+  "lib.rhythm-changes-bridge.why": {
+    "text": "По два такта на каждый доминантсептаккорд - путь по квинтовому кругу обратно к основной тональности.",
+    "from": "c6f0dd2dd9"
+  },
+  "lib.montgomery-ward-bridge.name": {
+    "text": "Бридж с восходящими ii-V",
+    "from": "0a1a80df81"
+  },
+  "lib.montgomery-ward-bridge.why": {
+    "text": "Две пары ii-V поднимаются на тон от IV к V - джазовый потомок галантной модели «Монте».",
+    "from": "3b10a4642b"
+  },
+  "lib.stomp-progression.name": {
+    "text": "Стомп-последовательность",
+    "from": "58d3faf55e"
+  },
+  "lib.stomp-progression.why": {
+    "text": "Шаффл из IV7, уменьшённого на повышенной IV и тонического квартсекстаккорда заканчивается регтаймовым турнараундом - рифф-хорус эпохи свинга.",
+    "from": "a0b80602df"
+  },
+  "lib.coltrane-changes.name": {
+    "text": "Цикл по большим терциям",
+    "from": "30802f18bd"
+  },
+  "lib.coltrane-changes.why": {
+    "text": "Тональности на расстоянии большой терции получают каждая свою доминанту, и одна каденция прокручивается через три тональных центра.",
+    "from": "e54e0a7288"
+  },
+  "lib.tune-up-changes.name": {
+    "text": "Нисходящая секвенция ii-V-I",
+    "from": "6b4122084a"
+  },
+  "lib.tune-up-changes.why": {
+    "text": "Один и тот же ii-V-I звучит, а затем сдвигается на тон вниз, и тональный центр опускается, как по ступеням лестницы.",
+    "from": "f8719a3de7"
+  },
+  "lib.tadd-dameron-turnaround.name": {
+    "text": "Турнараунд с бемольной стороны",
+    "from": "24de8c220f"
+  },
+  "lib.tadd-dameron-turnaround.why": {
+    "text": "Аккорды, заимствованные с бемольной стороны, идут вниз по квинтам, а затем по полутонам - пышный хроматический путь назад к тонике.",
+    "from": "e99b0ac5e6"
+  },
+  "lib.chromatic-turnaround.name": {
+    "text": "Хроматический турнараунд",
+    "from": "6a6739d287"
+  },
+  "lib.chromatic-turnaround.why": {
+    "text": "Тритоновые замены vi и V заставляют бас сползать по полутонам от bIII к тонике.",
+    "from": "b43e6c4cbe"
+  },
+  "lib.passing-diminished-turnaround.name": {
+    "text": "Турнараунд с проходящим уменьшённым",
+    "from": "949c343767"
+  },
+  "lib.passing-diminished-turnaround.why": {
+    "text": "Уменьшённый септаккорд сползает на полутон вниз к ii - проходящий аккорд с оттенком госпела внутри турнараунда.",
+    "from": "cb1b91e94c"
+  },
+  "lib.autumn-leaves-a.name": {
+    "text": "Мажорный, затем минорный ii-V-I",
+    "from": "97749dca2b"
+  },
+  "lib.autumn-leaves-a.why": {
+    "text": "На ii-V-I в параллельном мажоре отвечает ii-V-i в миноре - две каденции, связанные квинтовым кругом.",
+    "from": "ffce7a9609"
+  },
+  "lib.all-the-things-a.name": {
+    "text": "По квинтам в новую тональность",
+    "from": "3949926f90"
+  },
+  "lib.all-the-things-a.why": {
+    "text": "Основные тоны идут по квинтам вниз от vi к IV, а затем одна доминанта поднимает пьесу на большую терцию в новую тональность.",
+    "from": "08310b6745"
+  },
+  "lib.lady-bird-changes.name": {
+    "text": "Шестнадцатитактовая форма с backdoor",
+    "from": "3db6ffec5d"
+  },
+  "lib.lady-bird-changes.why": {
+    "text": "Обороты backdoor ii-V заходят в бемольные тональности, а заключительный турнараунд Дамерона соскальзывает домой - шестнадцатитактовый луп, полный мягкой хроматической краски.",
+    "from": "4ea2e418bb"
+  },
+  "lib.solar-changes.name": {
+    "text": "Минорная двенадцатитактовая цепочка ii-V",
+    "from": "be90604571"
+  },
+  "lib.solar-changes.why": {
+    "text": "Минорная тоника с большой септимой открывает цепочку каденций ii-V-I, которая всё спускается в новые тональности, пока минорный ii-V не вернёт её назад.",
+    "from": "a57fc15a48"
+  },
+  "lib.so-what-form.name": {
+    "text": "Дорийская AABA с подъёмом на полутон",
+    "from": "a729f02f3b"
+  },
+  "lib.so-what-form.why": {
+    "text": "Шестнадцать тактов на одном дорийском минорном септаккорде, восемь на полутон выше и восемь снова на месте: краска идёт от лада, а не от смены аккордов.",
+    "from": "3cdbdc5eb7"
+  },
+  "lib.maiden-voyage-changes.name": {
+    "text": "Модальная форма на sus-аккордах",
+    "from": "380f5c1ec7"
+  },
+  "lib.maiden-voyage-changes.why": {
+    "text": "Доминантовые аккорды с задержанием (sus) движутся блоками по четыре такта, поэтому гармония парит, так и не приходя к каденции.",
+    "from": "48680eeafc"
+  },
+  "lib.take-the-a-train-a.name": {
+    "text": "Свинговая часть A с II7",
+    "from": "763fae735f"
+  },
+  "lib.take-the-a-train-a.why": {
+    "text": "Два такта II7 с повышенной IV ступенью в мелодии дают тонике яркий, целотонный подъём, прежде чем ii-V вернёт её домой.",
+    "from": "4aded290f3"
+  },
+  "lib.minor-line-cliche.name": {
+    "text": "Минорное клише",
+    "from": "df42a4a5cf"
+  },
+  "lib.minor-line-cliche.why": {
+    "text": "Один голос сползает по полутонам вниз от основного тона внутри выдержанного минорного аккорда - классическое звучание мрачного вступления.",
+    "from": "b154dd0017"
+  },
+  "lib.twelve-bar-blues.name": {
+    "text": "Двенадцатитактовый блюз",
+    "from": "1d5cfac704"
+  },
+  "lib.twelve-bar-blues.why": {
+    "text": "Четыре такта тоники, два субдоминанты и турнараунд доминанта-субдоминанта - вопросо-ответная рамка блюза.",
+    "from": "950f02f9dd"
+  },
+  "lib.twelve-bar-quick-change.name": {
+    "text": "Двенадцатитактовый блюз с быстрой IV",
+    "from": "37bbf6a26a"
+  },
+  "lib.twelve-bar-quick-change.why": {
+    "text": "Во втором такте гармония уходит на IV и возвращается, поэтому форма приходит в движение раньше и свингует сильнее, чем с медленной сменой.",
+    "from": "ea5fcd74fa"
+  },
+  "lib.bebop-blues.name": {
+    "text": "Бибоп-блюз",
+    "from": "dbcc8e20d2"
+  },
+  "lib.bebop-blues.why": {
+    "text": "Двенадцатитактовая форма с подходами ii-V, уменьшённым на повышенной IV и побочными доминантами, так что каждый такт указывает на следующий.",
+    "from": "66703aa07c"
+  },
+  "lib.bird-blues.name": {
+    "text": "Блюз с нисходящими ii-V",
+    "from": "810180ec32"
+  },
+  "lib.bird-blues.why": {
+    "text": "Нисходящие пары ii-V заменяют простые блюзовые аккорды и спиралью спускаются по тонам и полутонам до турнараунда.",
+    "from": "765d13c028"
+  },
+  "lib.minor-blues.name": {
+    "text": "Минорный блюз",
+    "from": "e734ff379b"
+  },
+  "lib.minor-blues.why": {
+    "text": "Блюзовая форма в миноре, где bVI7 спускается на полутон к доминанте ради более тёмного турнараунда.",
+    "from": "e114b865fa"
+  },
+  "lib.eight-bar-key-to-the-highway.name": {
+    "text": "Восьмитактовый блюз",
+    "from": "96c363ce4a"
+  },
+  "lib.eight-bar-key-to-the-highway.why": {
+    "text": "Доминанта приходит уже во втором такте, поэтому короткая форма покачивается между I, V и IV быстрыми фразами, как в разговоре.",
+    "from": "0e20380679"
+  },
+  "lib.eight-bar-worried-life.name": {
+    "text": "Восьмитактовый блюз, IV в третьем такте",
+    "from": "b6788affdf"
+  },
+  "lib.eight-bar-worried-life.why": {
+    "text": "По два такта тоники и субдоминанты, затем быстрый турнараунд I-IV, I-V - пожалуй, самый распространённый восьмитактовый блюз.",
+    "from": "5ed822b842"
+  },
+  "lib.eight-bar-heartbreak-hotel.name": {
+    "text": "Восьмитактовый блюз, долгая тоника",
+    "from": "5a3267ad16"
+  },
+  "lib.eight-bar-heartbreak-hotel.why": {
+    "text": "Четыре такта мрачной тоники перед коротким завершением IV-V-I - суровый восьмитактовый блюз, весь вес которого в начале.",
+    "from": "8ad811190d"
+  },
+  "lib.eight-bar-walkin-by-myself.name": {
+    "text": "Восьмитактовый блюз, быстрая концовка",
+    "from": "77adafd334"
+  },
+  "lib.eight-bar-walkin-by-myself.why": {
+    "text": "Четыре такта на тонике, затем по такту на IV, V, I и V - необычная восьмитактовая форма, которая торопит концовку.",
+    "from": "b68071f8da"
+  },
+  "lib.eight-bar-trouble-in-mind.name": {
+    "text": "Восьмитактовый блюз, минорная iv, VI7",
+    "from": "f1979e67b4"
+  },
+  "lib.eight-bar-trouble-in-mind.why": {
+    "text": "Минорная iv и побочная доминанта придают этому восьмитактовому блюзу с оттенком госпела более сладкий, песенный поворот.",
+    "from": "bc1ba36fb2"
+  },
+  "lib.eight-bar-sitting-on-top.name": {
+    "text": "Восьмитактовый блюз, минорная iv",
+    "from": "c4c52b0c3e"
+  },
+  "lib.eight-bar-sitting-on-top.why": {
+    "text": "Тоника с септимой ведёт к IV и заимствованной iv перед доминантой и двойным турнараундом - восьмитактовый кантри-блюз.",
+    "from": "14af4432fc"
+  },
+  "lib.eight-bar-aint-nobodys-business.name": {
+    "text": "Восьмитактовый блюз, мажорная III",
+    "from": "5f04b9047c"
+  },
+  "lib.eight-bar-aint-nobodys-business.why": {
+    "text": "Мажорная III, заимствованная iv и турнараунд vi-ii-V придают восьми тактам форму баллады о несчастной любви.",
+    "from": "0cdbd91b33"
+  },
+  "lib.eight-bar-twelve-minus-four.name": {
+    "text": "Восьмитактовый блюз, начало на IV",
+    "from": "eebb4df724"
+  },
+  "lib.eight-bar-twelve-minus-four.why": {
+    "text": "Начало на субдоминанте сразу бросает слушателя во вторую строку двенадцатитактового блюза.",
+    "from": "dbc5e9fd74"
+  },
+  "lib.sixteen-bar-extended-tonic.name": {
+    "text": "Шестнадцатитактовый блюз, долгая тоника",
+    "from": "5c60446274"
+  },
+  "lib.sixteen-bar-extended-tonic.why": {
+    "text": "Восемь тактов тоники в стоп-тайме перед обычной двенадцатитактовой концовкой, так что напряжение копится на одном аккорде.",
+    "from": "301e05f25a"
+  },
+  "lib.sixteen-bar-repeated-middle.name": {
+    "text": "Шестнадцатитактовый блюз, середина дважды",
+    "from": "0263596e1a"
+  },
+  "lib.sixteen-bar-repeated-middle.why": {
+    "text": "Строку с IV на I поют дважды перед турнараундом - фолк-блюзовая форма с растянутой серединой.",
+    "from": "dbbd59c66c"
+  },
+  "lib.sixteen-bar-repeated-turnaround.name": {
+    "text": "Шестнадцатитактовый блюз, долгий турнараунд",
+    "from": "48e5d5e585"
+  },
+  "lib.sixteen-bar-repeated-turnaround.why": {
+    "text": "Турнараунд V-IV звучит три раза подряд, и конец формы зависает в груве, прежде чем приземлиться.",
+    "from": "e0a65bed76"
+  },
+  "lib.i-iv-vamp.name": {
+    "text": "Плагальный вамп",
+    "from": "7bbc9dd5ab"
+  },
+  "lib.i-iv-vamp.why": {
+    "text": "Тоника и субдоминанта раскачиваются туда и обратно - открытый, церковный грув за госпел-вампами и куплетами соула.",
+    "from": "5a795527ae"
+  },
+  "lib.gospel-four-five-flat-six-flat-seven-one.name": {
+    "text": "Госпел-концовка ступенями вверх",
+    "from": "675d1adf36"
+  },
+  "lib.gospel-four-five-flat-six-flat-seven-one.why": {
+    "text": "Два диатонических шага и два заимствованных поступенно поднимаются к тонике - драматичная госпел-концовка.",
+    "from": "5359668631"
+  },
+  "lib.minor-three-chord.name": {
+    "text": "Минорная песня на трёх аккордах",
+    "from": "398de47393"
+  },
+  "lib.minor-three-chord.why": {
+    "text": "Минорные тоника и субдоминанта с мажорной доминантой - мотор гармонического минора и для медленных R&B-баллад, и для дворовых песен под гитару.",
+    "from": "27f630eab7"
+  },
+  "lib.i-vi-two-chord.name": {
+    "text": "Вамп с параллельным минором",
+    "from": "0b41ad3883"
+  },
+  "lib.i-vi-two-chord.why": {
+    "text": "У тоники и параллельного минора два общих звука, поэтому вамп мягко покачивается между светлым и нежным.",
+    "from": "ae291d450e"
+  },
+  "lib.pachelbel-canon.name": {
+    "text": "Канон Пахельбеля",
+    "from": "0d4877cc64"
+  },
+  "lib.pachelbel-canon.why": {
+    "text": "Бас повторяет одну фигуру, вниз на кварту и вверх на ступень, поэтому аккорды изящно спускаются, оставаясь светлыми.",
+    "from": "b579924b0e"
+  },
+  "lib.galant-romanesca.name": {
+    "text": "Модель «Романеска»",
+    "from": "f1c1e11c49"
+  },
+  "lib.galant-romanesca.why": {
+    "text": "Поступенно нисходящий бас под чередованием аккордов в основном виде и секстаккордов - благородный дебютный ход галантного стиля.",
+    "from": "6318bd2f81"
+  },
+  "lib.prinner.name": {
+    "text": "Модель «Приннер»",
+    "from": "1dc7ef36d7"
+  },
+  "lib.prinner.why": {
+    "text": "Бас спускается 4-3-2-1 под нисходящей верхней линией - мягкий ответ галантного стиля на начальную фразу.",
+    "from": "d720eb3370"
+  },
+  "lib.fonte.name": {
+    "text": "Модель «Фонте»",
+    "from": "d9d1b97d2f"
+  },
+  "lib.fonte.why": {
+    "text": "Каденция на минорную ii повторяется на ступень ниже в мажоре, поэтому фраза спускается, как вода из фонтана.",
+    "from": "c2f31c3d75"
+  },
+  "lib.monte.name": {
+    "text": "Модель «Монте»",
+    "from": "582d9083b9"
+  },
+  "lib.monte.why": {
+    "text": "Каждая побочная доминанта разрешается на ступень вверх, поэтому фраза поднимается к доминанте, как горная тропа.",
+    "from": "47e492a19f"
+  },
+  "lib.ponte.name": {
+    "text": "Модель «Понте»",
+    "from": "0fe359f393"
+  },
+  "lib.ponte.why": {
+    "text": "Доминанта держится, как органный пункт, пока мелодия поднимается, - мост, который нагнетает ожидание возвращения тоники.",
+    "from": "acae835bbb"
+  },
+  "lib.galant-do-re-mi.name": {
+    "text": "Модель «До-ре-ми»",
+    "from": "399e77a362"
+  },
+  "lib.galant-do-re-mi.why": {
+    "text": "Мелодия поднимается по ступеням 1-2-3 над тоникой, доминантой и снова тоникой - простое и уверенное начало.",
+    "from": "a822283799"
+  },
+  "lib.meyer.name": {
+    "text": "Модель «Мейер»",
+    "from": "eea7baf3cb"
+  },
+  "lib.meyer.why": {
+    "text": "Тоника переходит к доминанте и обратно, пока бас идёт 1-2-7-1, - уравновешенное начало в духе вопроса и ответа.",
+    "from": "0c4d6be593"
+  },
+  "lib.sol-fa-mi.name": {
+    "text": "Модель «Соль-фа-ми»",
+    "from": "3e5efd963e"
+  },
+  "lib.sol-fa-mi.why": {
+    "text": "Мелодия спускается по ступеням 5-4-4-3, а бас поднимается к ii и возвращается через вводный тон - изысканный придворный дебют.",
+    "from": "6d41c9bd6e"
+  },
+  "lib.fenaroli.name": {
+    "text": "Модель «Фенароли»",
+    "from": "8fa83d8486"
+  },
+  "lib.fenaroli.why": {
+    "text": "Две пары доминанта-тоника с басом, поднимающимся 7-1-2-3, - круговая фигура, которая всё вращается вокруг тоники.",
+    "from": "4205fae486"
+  },
+  "lib.quiescenza.name": {
+    "text": "Модель «Квиешенца»",
+    "from": "95a3db525b"
+  },
+  "lib.quiescenza.why": {
+    "text": "Над тоническим органным пунктом верхний голос опускается к пониженной VII ступени и поднимается обратно - спокойный заключительный жест после каденции.",
+    "from": "1fd5406e3f"
+  },
+  "lib.indugio.name": {
+    "text": "Модель «Индуджо»",
+    "from": "91a752be5f"
+  },
+  "lib.indugio.why": {
+    "text": "Гармония задерживается на субдоминанте, прежде чем бас поднимется к повышенной IV ступени, - намеренное промедление перед каденцией.",
+    "from": "a9f94daca3"
+  },
+  "lib.cadenza-semplice.name": {
+    "text": "Каденция семпличе",
+    "from": "9371c9c3eb"
+  },
+  "lib.cadenza-semplice.why": {
+    "text": "Бас поднимается 3-4-5 к доминанте и падает на тонику - простая галантная каденция.",
+    "from": "c3baafa3a3"
+  },
+  "lib.cadenza-composta.name": {
+    "text": "Кадансовый квартсекстаккорд",
+    "from": "cbc2c46ab0"
+  },
+  "lib.cadenza-composta.why": {
+    "text": "Тонический квартсекстаккорд над басом доминанты откладывает V7 - величественная составная каденция классической музыки.",
+    "from": "4eeb9ddc18"
+  },
+  "lib.cadenza-doppia.name": {
+    "text": "Каденция доппья",
+    "from": "d6c3d0482f"
+  },
+  "lib.cadenza-doppia.why": {
+    "text": "Доминанта держится, пока над ней разрешаются квартсекстаккорд и задержанная кварта, - пышная, церемонная каденция.",
+    "from": "ec3a8b3268"
+  },
+  "lib.converging-cadence.name": {
+    "text": "Сходящаяся каденция",
+    "from": "034fef7597"
+  },
+  "lib.converging-cadence.why": {
+    "text": "Бас хроматически поднимается 3-4-#4-5 к половинной каденции, пока мелодия спускается, и голоса сходятся на доминанте.",
+    "from": "0276cd1399"
+  },
+  "lib.galant-deceptive-cadence.name": {
+    "text": "Прерванная каденция",
+    "from": "5c69278bf1"
+  },
+  "lib.galant-deceptive-cadence.why": {
+    "text": "Бас поднимается к доминанте, а затем шагает вверх к vi вместо того, чтобы упасть на I, - каденция, которая обходит свою цель.",
+    "from": "36555ddd1e"
+  },
+  "lib.circle-of-fifths-major.name": {
+    "text": "Диатонический квинтовый круг (мажор)",
+    "from": "1a8e019485"
+  },
+  "lib.circle-of-fifths-major.why": {
+    "text": "Все диатонические аккорды проходят квинтовыми ходами вниз - секвенция, которая кажется неудержимой и возвращается к началу.",
+    "from": "5a776c849b"
+  },
+  "lib.circle-of-fifths-minor.name": {
+    "text": "Диатонический квинтовый круг (минор)",
+    "from": "f34cc13ecb"
+  },
+  "lib.circle-of-fifths-minor.why": {
+    "text": "Минорный круг проходит через параллельный мажор, прежде чем доминанта вернёт его к минорной тонике.",
+    "from": "fef2fc8ec4"
+  },
+  "lib.rule-of-the-octave-ascending.name": {
+    "text": "Правило октавы (восходящее)",
+    "from": "3b9069ff1b"
+  },
+  "lib.rule-of-the-octave-ascending.why": {
+    "text": "Каждая ступень восходящей мажорной гаммы в басу получает свой стандартный барочный аккорд, и простая гамма становится полноценной последовательностью.",
+    "from": "2970c752b6"
+  },
+  "lib.rule-of-the-octave-descending.name": {
+    "text": "Правило октавы (нисходящее)",
+    "from": "8e5677dfd0"
+  },
+  "lib.rule-of-the-octave-descending.why": {
+    "text": "Нисходящая гамма гармонизована с кратким отклонением в V на VI ступени - образец сопровождения для любого нисходящего баса.",
+    "from": "fee813a810"
+  },
+  "lib.lament-bass-diatonic.name": {
+    "text": "Диатонический бас ламенто",
+    "from": "95a26c4976"
+  },
+  "lib.lament-bass-diatonic.why": {
+    "text": "Бас спускается на четыре ступени от тоники к доминанте под мягкими минорными обращениями - барочная эмблема скорби.",
+    "from": "473696fc34"
+  },
+  "lib.lament-bass-chromatic.name": {
+    "text": "Хроматический бас ламенто",
+    "from": "1c18d91759"
+  },
+  "lib.lament-bass-chromatic.why": {
+    "text": "Бас опускается по полутонам от тоники к доминанте, и каждый хроматический шаг утяжеляет траур.",
+    "from": "2d67899696"
+  },
+  "lib.phrygian-half-cadence.name": {
+    "text": "Фригийская половинная каденция",
+    "from": "28144204f2"
+  },
+  "lib.phrygian-half-cadence.why": {
+    "text": "Бас спускается на полутон от пониженной VI ступени к доминанте - архаичное, вопросительное завершение в миноре.",
+    "from": "b4a352a5e4"
+  },
+  "lib.ascending-5-6-sequence.name": {
+    "text": "Восходящая секвенция 5-6",
+    "from": "dbf45fd38b"
+  },
+  "lib.ascending-5-6-sequence.why": {
+    "text": "Каждый аккорд делит бас со следующим, а затем бас шагает вверх, и музыка поднимается по одной ступени за раз.",
+    "from": "9daa4a1ad2"
+  },
+  "lib.descending-5-6-sequence.name": {
+    "text": "Нисходящая секвенция 5-6",
+    "from": "ef489fe644"
+  },
+  "lib.descending-5-6-sequence.why": {
+    "text": "Аккорды в основном виде чередуются с секстаккордами над поступенно нисходящим басом - плавный, певучий спуск.",
+    "from": "bba791ae33"
+  },
+  "lib.rosalia-sequence.name": {
+    "text": "Секвенция: на кварту вверх, на терцию вниз",
+    "from": "e7bf538e6e"
+  },
+  "lib.rosalia-sequence.why": {
+    "text": "Основные тоны поднимаются на кварту и опускаются на терцию, поэтому каждая пара аккордов стоит на ступень выше предыдущей - бодрый подъём.",
+    "from": "371ee46492"
+  },
+  "lib.la-folia.name": {
+    "text": "Фолия",
+    "from": "b8621e1795"
+  },
+  "lib.la-folia.why": {
+    "text": "Медленный остинатный бас сарабанды, который качается между минорной тоникой, доминантой и параллельным мажором, создан для бесконечных вариаций.",
+    "from": "ba610929ef"
+  },
+  "lib.romanesca-ground.name": {
+    "text": "Романеска (бассо остинато)",
+    "from": "47c3e86f9a"
+  },
+  "lib.romanesca-ground.why": {
+    "text": "Остинатный бас, который начинается в параллельном мажоре, соскальзывает в минор и обратно, - основа импровизации XVI века.",
+    "from": "2154407893"
+  },
+  "lib.passamezzo-antico.name": {
+    "text": "Пассамеццо антико",
+    "from": "b2852e3ab7"
+  },
+  "lib.passamezzo-antico.why": {
+    "text": "Минорная тоника чередуется с аккордом натуральной VII ступени, затем звучат параллельный мажор и доминанта - ренессансный остинатный бас бесчисленных танцев.",
+    "from": "35afc604aa"
+  },
+  "lib.passamezzo-moderno.name": {
+    "text": "Пассамеццо модерно",
+    "from": "b22721de89"
+  },
+  "lib.passamezzo-moderno.why": {
+    "text": "Тоника чередуется с субдоминантой и доминантой в двух уравновешенных половинах - мажорный ренессансный остинатный бас, который унаследовала народная песня.",
+    "from": "da9f324a26"
+  },
+  "lib.neapolitan-cadence.name": {
+    "text": "Неаполитанская каденция",
+    "from": "761ac51492"
+  },
+  "lib.neapolitan-cadence.why": {
+    "text": "Аккорд пониженной II ступени с IV ступенью в басу затемняет подход к доминанте щемящим ходом на полутон вниз.",
+    "from": "aa71238ce7"
+  },
+  "lib.italian-sixth-cadence.name": {
+    "text": "Каденция с итальянской секстой",
+    "from": "f7b5f83c56"
+  },
+  "lib.italian-sixth-cadence.why": {
+    "text": "Пониженная VI ступень в басу и повышенная IV над ней расходятся на полутон в стороны, к доминанте.",
+    "from": "bf09ed895d"
+  },
+  "lib.german-sixth-cadence.name": {
+    "text": "Каденция с немецкой секстой",
+    "from": "dc7aa26aa8"
+  },
+  "lib.german-sixth-cadence.why": {
+    "text": "Аккорд, звучащий как доминантсептаккорд на пониженной VI ступени, разрешается через кадансовый квартсекстаккорд - насыщенный подход к V.",
+    "from": "0c9b055c1b"
+  },
+  "lib.picardy-third.name": {
+    "text": "Каденция с пикардийской терцией",
+    "from": "2951f85f2a"
+  },
+  "lib.picardy-third.why": {
+    "text": "Минорная последовательность заканчивается мажорной тоникой, и последний аккорд приходит как свет после тени.",
+    "from": "f995c4a41f"
+  },
+  "lib.tristan-progression.name": {
+    "text": "Разрешение тристан-аккорда",
+    "from": "ac01a8a41f"
+  },
+  "lib.tristan-progression.why": {
+    "text": "Малый уменьшённый септаккорд тает в доминантсептаккорд, который так и не доходит до тоники, - эмблема романтического томления.",
+    "from": "b659818117"
+  },
+  "lib.moravian-cadence.name": {
+    "text": "Моравская каденция",
+    "from": "8918548872"
+  },
+  "lib.moravian-cadence.why": {
+    "text": "Крайние звуки субдоминанты с добавленной секстой сходятся внутрь на тон к тоническому секстаккорду - мягкое, почти народное завершение.",
+    "from": "058ea68f15"
+  },
+  "lib.dorian-shuttle.name": {
+    "text": "i7-IV7 (дорийские качели)",
+    "from": "e11a35a528"
+  },
+  "lib.dorian-shuttle.why": {
+    "text": "Мажорная IV несёт повышенную VI ступень дорийского лада, поэтому минорный вамп звучит прохладно и грувово, а не грустно.",
+    "from": "9f6cd15512"
+  },
+  "lib.dorian-i-biii-bvii-iv.name": {
+    "text": "Дорийский луп из четырёх аккордов",
+    "from": "a0a7bceb87"
+  },
+  "lib.dorian-i-biii-bvii-iv.why": {
+    "text": "Минорной тонике в конце отвечает мажорная IV, поэтому луп парит между минорным мраком и дорийской светлостью.",
+    "from": "97aa6f2952"
+  },
+  "lib.aeolian-i-bvi-shuttle.name": {
+    "text": "Минорные качели с bVI",
+    "from": "26377a9f9e"
+  },
+  "lib.aeolian-i-bvi-shuttle.why": {
+    "text": "У минорной тоники и мажорного аккорда на пониженной VI ступени два общих звука - суровое, скорбное покачивание двух аккордов.",
+    "from": "803045c7e7"
+  },
+  "lib.mixolydian-subtonic-shuttle.name": {
+    "text": "I-bVII (качели с bVII)",
+    "from": "f7936da18a"
+  },
+  "lib.mixolydian-subtonic-shuttle.why": {
+    "text": "Тоника и мажорный аккорд на тон ниже чередуются без доминанты - свободное, развязное звучание миксолидийского рока.",
+    "from": "255c078a83"
+  },
+  "lib.lydian-shuttle.name": {
+    "text": "I-II (лидийские качели)",
+    "from": "95fc20d0ad"
+  },
+  "lib.lydian-shuttle.why": {
+    "text": "Мажорная II приносит повышенную IV ступень, и тоника словно с изумлением всплывает вверх.",
+    "from": "a08503bdd6"
+  },
+  "lib.lydian-cadence.name": {
+    "text": "II-IV-I (лидийская каденция)",
+    "from": "469d221122"
+  },
+  "lib.lydian-cadence.why": {
+    "text": "Лидийская II переходит к IV, а затем домой - солнечная каденция, которая вовсе обходится без доминанты.",
+    "from": "f2d7c65cf4"
+  },
+  "lib.phrygian-vamp.name": {
+    "text": "i-bII (фригийский вамп)",
+    "from": "a0a6675be7"
+  },
+  "lib.phrygian-vamp.why": {
+    "text": "Полутон над минорной тоникой даёт угрожающее, экзотическое притяжение - основа фригийских метал-риффов.",
+    "from": "d0ced3e5a3"
+  },
+  "lib.phrygian-i-bii-biii.name": {
+    "text": "i-bII-bIII (фригийский подъём)",
+    "from": "f9e2722ec9"
+  },
+  "lib.phrygian-i-bii-biii.why": {
+    "text": "Рифф поднимается от минорной тоники на полутон, а затем на тон - тёмная, тяжело вздымающаяся фригийская фигура.",
+    "from": "9c62067e71"
+  },
+  "lib.aeolian-i-bvi-iv-bvii.name": {
+    "text": "Эолийский метал-луп",
+    "from": "57e700a933"
+  },
+  "lib.aeolian-i-bvi-iv-bvii.why": {
+    "text": "Минорная тоника опускается к bVI и поднимается обратно через iv и bVII - модальный луп без вводного тона.",
+    "from": "ddcacba351"
+  },
+  "lib.aeolian-cadence.name": {
+    "text": "bVI-bVII-i (эолийская каденция)",
+    "from": "4ce22e6a15"
+  },
+  "lib.aeolian-cadence.why": {
+    "text": "Два мажорных аккорда поднимаются по тону к минорной тонике - героический, но сумрачный приход.",
+    "from": "b746d630d4"
+  },
+  "lib.chromatic-mediant-bvi.name": {
+    "text": "Хроматическая медианта, большая терция",
+    "from": "d179b8fd1e"
+  },
+  "lib.chromatic-mediant-bvi.why": {
+    "text": "Мажорный аккорд на большую терцию ниже делит с тоникой один звук - внезапная, сияющая смена краски.",
+    "from": "48532bb08d"
+  },
+  "lib.chromatic-mediant-biii.name": {
+    "text": "Хроматическая медианта, малая терция",
+    "from": "f2653aebf2"
+  },
+  "lib.chromatic-mediant-biii.why": {
+    "text": "Мажорный аккорд на малую терцию выше тоники делит с ней один звук - смелый, кинематографичный рывок.",
+    "from": "b29658ecdc"
+  },
+  "lib.hexatonic-pole.name": {
+    "text": "Гексатонный полюс",
+    "from": "1a6d1c30a6"
+  },
+  "lib.hexatonic-pole.why": {
+    "text": "Минорный аккорд на большую терцию ниже мажорной тоники не имеет с ней ни одного общего звука - жуткий, неземной сдвиг.",
+    "from": "b829e42759"
+  },
+  "lib.doubly-chromatic-biii.name": {
+    "text": "I-biii (дважды хроматическая медианта)",
+    "from": "f44d4dc006"
+  },
+  "lib.doubly-chromatic-biii.why": {
+    "text": "У минорного аккорда на малую терцию выше мажорной тоники нет с ней общих звуков - тёмный, сбивающий с толку толчок.",
+    "from": "73a486e227"
+  },
+  "lib.imperial-march-mediant.name": {
+    "text": "i-bvi (минорная хроматическая медианта)",
+    "from": "d0c1d7a446"
+  },
+  "lib.imperial-march-mediant.why": {
+    "text": "Два минорных аккорда на расстоянии большой терции делят один звук - этим ходом киномузыка изображает зло, силу и угрозу.",
+    "from": "872ee7f430"
+  },
+  "lib.minor-plagal-shuttle.name": {
+    "text": "Минорная плагальная каденция",
+    "from": "98c1225723"
+  },
+  "lib.minor-plagal-shuttle.why": {
+    "text": "Заимствованная минорная iv над выдержанной тоникой даёт горьковато-сладкое, тоскующее свечение.",
+    "from": "d1895ed87d"
+  },
+  "lib.man-of-steel-progression.name": {
+    "text": "Героический луп с bVI",
+    "from": "b4f49bb943"
+  },
+  "lib.man-of-steel-progression.why": {
+    "text": "Заимствованная bVI между тоникой и IV бросает тень на героический мажор - героизм, под которым таится угроза.",
+    "from": "5c96701354"
+  },
+  "lib.interstellar-progression.name": {
+    "text": "Эмбиент-луп в миноре",
+    "from": "2e352db010"
+  },
+  "lib.interstellar-progression.why": {
+    "text": "bVI с большой септимой и минорная v смягчают минор, поэтому луп кажется огромным и не таким одиноким.",
+    "from": "5212f45dd2"
+  },
+  "lib.mario-cadence.name": {
+    "text": "Эолийская каденция с мажорным концом",
+    "from": "8fb900c0f7"
+  },
+  "lib.mario-cadence.why": {
+    "text": "Два аккорда, заимствованные из минора, поднимаются по тону к мажорной тонике - торжествующий фанфарный финал.",
+    "from": "6a02d21b77"
+  },
+  "lib.andalusian-cadence.name": {
+    "text": "Андалузская каденция",
+    "from": "5f7443024e"
+  },
+  "lib.andalusian-cadence.why": {
+    "text": "Четыре аккорда спускаются по минорному тетрахорду к мажорному аккорду на квинте, который фламенко слышит как фригийский дом.",
+    "from": "591c628118"
+  },
+  "lib.andalusian-minor-bvii.name": {
+    "text": "i-bvii-bVI-V7 (андалузская каденция с минорной bvii)",
+    "from": "a342e4641c"
+  },
+  "lib.andalusian-minor-bvii.why": {
+    "text": "Минорный второй аккорд сглаживает спуск и придаёт каденции более тёмную, модальную окраску.",
+    "from": "e233f6a61b"
+  },
+  "lib.solea-por-arriba-letra.name": {
+    "text": "Летра солеа",
+    "from": "4de29b138f"
+  },
+  "lib.solea-por-arriba-letra.why": {
+    "text": "В двух компасах по двенадцать счётов тоника поднимается через свою септиму к iv и спускается обратно по фригийскому тетрахорду - торжественное сердце фламенко.",
+    "from": "3c9c4496f7"
+  },
+  "lib.flamenco-cambio.name": {
+    "text": "Камбио во фламенко",
+    "from": "7b2c25e22f"
+  },
+  "lib.flamenco-cambio.why": {
+    "text": "Переход от bII к bVI на миг звучит как параллельный мажор, прежде чем полутон вниз вернёт к фригийской тонике.",
+    "from": "04264cbb8d"
+  },
+  "lib.farruca-compas.name": {
+    "text": "Компас фарруки",
+    "from": "74b57d8af7"
+  },
+  "lib.farruca-compas.why": {
+    "text": "Доминантсептаккорд и минорная тоника чередуются в тактах на четыре счёта - строгий, гордый минорный пульс.",
+    "from": "06d2ce4436"
+  },
+  "lib.farruca-llamada.name": {
+    "text": "Льямада фарруки",
+    "from": "644b886e29"
+  },
+  "lib.farruca-llamada.why": {
+    "text": "Субдоминанта ведёт к простой минорной каденции - завершению в ля миноре, которым заканчиваются фразы фарруки.",
+    "from": "10d9d3e947"
+  },
+  "lib.fandango-de-huelva-copla.name": {
+    "text": "Копла фанданго де Уэльва",
+    "from": "fef76387a4"
+  },
+  "lib.fandango-de-huelva-copla.why": {
+    "text": "Спетая копла уходит от фригийской тоники в область параллельного мажора и возвращается через bII - классический рисунок фанданго.",
+    "from": "d87e58d890"
+  },
+  "lib.flamenco-guajira.name": {
+    "text": "Летра гуахиры во фламенко",
+    "from": "55efa4bf4f"
+  },
+  "lib.flamenco-guajira.why": {
+    "text": "Мажорная песенная форма с кубинским привкусом в двенадцатидольном компасе фламенко, качающаяся между тоникой и доминантой с оборотом vi-ii.",
+    "from": "71f152f047"
+  },
+  "lib.girl-from-ipanema-a.name": {
+    "text": "Часть A боссы с II7",
+    "from": "a33fd76aa2"
+  },
+  "lib.girl-from-ipanema-a.why": {
+    "text": "II7 с лидийским оттенком парит над тоникой, затем ii и доминанта в тритоновой замене скользят по полутонам вниз домой.",
+    "from": "dfd28517f1"
+  },
+  "lib.blue-bossa-changes.name": {
+    "text": "Шестнадцатитактовая минорная босса",
+    "from": "a1bd709712"
+  },
+  "lib.blue-bossa-changes.why": {
+    "text": "Минорные каденции ii-V-i обрамляют короткий ii-V-I на полутон выше - прохладная, залитая солнцем минорная босса.",
+    "from": "43ea0dcbf0"
+  },
+  "lib.i-iv-v-iv.name": {
+    "text": "Танцевальный луп из трёх аккордов",
+    "from": "8b9a78f38d"
+  },
+  "lib.i-iv-v-iv.why": {
+    "text": "V возвращается к IV вместо разрешения, поэтому луп кружит бесконечно - идеально для танцевального грува или монтуно.",
+    "from": "6f418571f6"
+  },
+  "lib.double-tonic.name": {
+    "text": "i-bVII (двойная тоника)",
+    "from": "9849f26184"
+  },
+  "lib.double-tonic.why": {
+    "text": "Мелодия качается между минорной тоникой и аккордом на тон ниже - модальное сердцебиение английской, шотландской и ирландской песни.",
+    "from": "b419be09aa"
+  },
+  "lib.double-tonic-with-dominant.name": {
+    "text": "Двойная тоника с доминантой в конце",
+    "from": "e16261dd1f"
+  },
+  "lib.double-tonic-with-dominant.why": {
+    "text": "Качели двойной тоники замыкаются настоящей доминантой - мелодический рисунок, ведущий прямо к пассамеццо антико.",
+    "from": "ed96ac3e49"
+  },
+  "lib.tonic-dominant-vamp.name": {
+    "text": "Вамп тоника-доминанта",
+    "from": "88c5e928b8"
+  },
+  "lib.tonic-dominant-vamp.why": {
+    "text": "Только тоника и доминантсептаккорд - простейшее гармоническое покачивание народных танцев, полек, кантри и компаса алегриас.",
+    "from": "85a7e5994b"
+  },
+  "lib.freygish-vamp.name": {
+    "text": "Вамп фрейгиш",
+    "from": "0437432feb"
+  },
+  "lib.freygish-vamp.why": {
+    "text": "Мажорная тоника фрейгиша чередуется с минорным аккордом на тон ниже, чья терция тянет обратно к тонике ходом на полутон.",
+    "from": "bb00c6ad68"
+  },
+  "lib.hijaz-vamp.name": {
+    "text": "Вамп хиджаз",
+    "from": "3ed9ee61f7"
+  },
+  "lib.hijaz-vamp.why": {
+    "text": "Пониженная II ступень над мажорной тоникой очерчивает увеличенную секунду хиджаза - гипнотическое, экзотическое покачивание.",
+    "from": "e6e3777ba7"
+  },
+  "lib.royal-road.name": {
+    "text": "«Королевский путь»",
+    "from": "b903656b58"
+  },
+  "lib.royal-road.why": {
+    "text": "Субдоминанта и доминанта поднимаются, а затем ожидаемую тонику заменяют iii и vi - горьковато-сладкий подъём, который так любят припевы J-pop.",
+    "from": "4dd9783781"
+  },
+  "lib.royal-road-cadence.name": {
+    "text": "«Королевский путь» с ii-V-I",
+    "from": "6ebab98bf1"
+  },
+  "lib.royal-road-cadence.why": {
+    "text": "После vi «королевский путь» продолжает идти по квинтам вниз до самой тоники, и луп превращается в полную каденцию.",
+    "from": "368ae297a9"
+  },
+  "lib.royal-road-secondary-dominants.name": {
+    "text": "«Королевский путь» с побочными доминантами",
+    "from": "e404ff49bf"
+  },
+  "lib.royal-road-secondary-dominants.why": {
+    "text": "Если iii и vi сделать доминантсептаккордами, «королевский путь» рвётся вперёд с более ярким и настойчивым напряжением.",
+    "from": "bffa7357cb"
+  },
+  "lib.just-the-two-of-us.name": {
+    "text": "Соул-джазовый луп с III7",
+    "from": "c7ac912ad9"
+  },
+  "lib.just-the-two-of-us.why": {
+    "text": "Побочная доминанта III7 склоняет тональность к параллельному минору, затем v7-I7 скользит обратно вверх - дымчатый городской луп.",
+    "from": "f82f6c75b9"
+  },
+  "lib.four-five-six-one.name": {
+    "text": "Луп «классики»",
+    "from": "43f7724dd5"
+  },
+  "lib.four-five-six-one.why": {
+    "text": "IV и V поднимаются к vi вместо тоники, а тоника приходит на такт позже - полный надежды луп, который всё шагает вверх.",
+    "from": "8101271eef"
+  },
+  "lib.interstate-love-song-descent.name": {
+    "text": "Хроматическое ламенто через малый уменьшённый",
+    "from": "f6312a1bbd"
+  },
+  "lib.interstate-love-song-descent.why": {
+    "text": "Хроматический бас ламенто изгибается через малый уменьшённый септаккорд на повышенной VI ступени, прежде чем прийти на пониженную VI.",
+    "from": "8710768310"
+  },
+  "lib.andalusian-secondary-dominant.name": {
+    "text": "i-bVII7-bIII-bVI-V (андалузская каденция с побочной доминантой)",
+    "from": "cd0571af72"
+  },
+  "lib.andalusian-secondary-dominant.why": {
+    "text": "Доминантсептаккорд на bVII даёт отклонение в параллельный мажор, и ламенто заходит в светлые аккорды перед фригийским завершением.",
+    "from": "4c4c4dad6b"
+  },
+  "lib.fandango-estribillo-circle.name": {
+    "text": "Эстрибильо фанданго по квинтам",
+    "from": "907dba3d38"
+  },
+  "lib.fandango-estribillo-circle.why": {
+    "text": "После iv гармония пробегает цепочку доминантсептаккордов вниз по квинтовому кругу и через bII падает на фригийскую тонику.",
+    "from": "1cab8d552d"
+  },
+  "lib.farruca-letra-close.name": {
+    "text": "i-bVI-V7-i (завершение летры фарруки)",
+    "from": "6c819bf281"
+  },
+  "lib.farruca-letra-close.why": {
+    "text": "Пониженная VI ступень соскальзывает на полутон вниз к доминантсептаккорду - суровая испанская минорная каденция.",
+    "from": "8bfc8f63f6"
+  },
+  "lib.royal-road-minor-form.name": {
+    "text": "«Королевский путь» в миноре",
+    "from": "ca003c953b"
+  },
+  "lib.royal-road-minor-form.why": {
+    "text": "Подъём «королевского пути», перенесённый в минор: от iv и v к параллельному мажору с остановкой на bVI.",
+    "from": "c581ac046a"
+  },
+  "lib.beethoven-lament-german-sixth.name": {
+    "text": "Хроматическое ламенто с немецкой секстой",
+    "from": "44d1b23ea1"
+  },
+  "lib.beethoven-lament-german-sixth.why": {
+    "text": "Хроматический бас спускается к пониженной VI ступени, где немецкая секста и кадансовый квартсекстаккорд с силой ведут к доминанте.",
+    "from": "d30b0f2fd5"
+  },
+  "lib.jupiter.name": {
+    "text": "Модель «Юпитер»",
+    "from": "4fc996ca41"
+  },
+  "lib.jupiter.why": {
+    "text": "Мелодия поднимается по ступеням 1-2, прыгает к 4 и оседает на 3, а бас спускается к 7 и падает на 5 - светлое, уверенное начало.",
+    "from": "85b7ddcfb1"
+  },
+  "lib.pastorella.name": {
+    "text": "Модель «Пасторелла»",
+    "from": "d19a438d4f"
+  },
+  "lib.pastorella.why": {
+    "text": "Над басом, который падает с 1 на 5 и остаётся там, мелодия покачивается по ступеням 3-2, а затем 4-3 - мягкое пасторальное начало, качающееся между тоникой и доминантой.",
+    "from": "73289c5982"
+  },
+  "lib.modulating-prinner.name": {
+    "text": "Модулирующий «Приннер»",
+    "from": "c49c4aac14"
+  },
+  "lib.modulating-prinner.why": {
+    "text": "Нисходящая линия «Приннера» сдвинута на квинту вверх, поэтому бас идёт вниз по ступеням 1-7-6-5, а повышенная IV превращает доминанту в новую тонику.",
+    "from": "e0618697c1"
+  },
+  "lib.passo-indietro.name": {
+    "text": "Модель «Пассо индьетро»",
+    "from": "6f1df905bb"
+  },
+  "lib.passo-indietro.why": {
+    "text": "Бас делает шаг назад с IV ступени на III под доминантсептаккордом - маленькое отступление, которое перезапускает фразу прямо перед сильной каденцией.",
+    "from": "ae9233fb44"
+  },
+  "lib.galant-comma.name": {
+    "text": "Модель «Запятая»",
+    "from": "23c29ffbba"
+  },
+  "lib.galant-comma.why": {
+    "text": "Мелодия спускается по ступеням 4-3, а бас поднимается 7-1 - самое маленькое галантное завершение, лёгкая запятая в конце короткой фразы, а не точка.",
+    "from": "07ec7ee31b"
+  },
+  "lib.galant-evaded-cadence.name": {
+    "text": "Ускользающая каденция",
+    "from": "557165d07c"
+  },
+  "lib.galant-evaded-cadence.why": {
+    "text": "Обычный подход к каденции доходит до V, но бас соскальзывает обратно на III ступень под тоническим секстаккордом, и фраза уклоняется от завершения и продолжается.",
+    "from": "9a1210ac4a"
+  },
+  "lib.chan-chan-son-vamp.name": {
+    "text": "Минорный луп кубинского сона",
+    "from": "dd453b83ff"
+  },
+  "lib.chan-chan-son-vamp.why": {
+    "text": "Минорная тоника поднимается к параллельному мажору и минорной субдоминанте, прежде чем мажорная доминанта вернёт её назад, - неторопливый, щемящий луп сона для треса и голоса.",
+    "from": "636aaf16f8"
+  },
+  "lib.salsa-minor-montuno.name": {
+    "text": "Минорное монтуно сальсы",
+    "from": "70293c434e"
+  },
+  "lib.salsa-minor-montuno.why": {
+    "text": "Минорная форма лупа монтуно: мажорная доминанта возвращается к минорной субдоминанте вместо разрешения, и фортепианный вамп так и не приходит к покою.",
+    "from": "1abc543cdc"
+  },
+  "lib.how-insensitive-descent.name": {
+    "text": "Минорный хроматический спуск в боссе",
+    "from": "d920310382"
+  },
+  "lib.how-insensitive-descent.why": {
+    "text": "Над басом, опускающимся по полутонам, минорная тоника проходит через уменьшённый септаккорд и минорный аккорд с секстой к светлым аккордам maj7, а затем минорный ii-V замыкает фразу.",
+    "from": "768cc30e48"
+  },
+  "lib.wave-a-section.name": {
+    "text": "Часть A боссы с минорной iv",
+    "from": "774ac1b7a2"
+  },
+  "lib.wave-a-section.why": {
+    "text": "Уменьшённый аккорд на bVI соскальзывает в v7 и I7, давая отклонение в IV, которая становится минорной, прежде чем цепочка доминант и минорный плагальный оборот приведут домой.",
+    "from": "8d7f2d2e4f"
+  },
+  "lib.choro-iv-iio-i-cadence.name": {
+    "text": "Каденция шоро",
+    "from": "28b31b2c98"
+  },
+  "lib.choro-iv-iio-i-cadence.why": {
+    "text": "Минорная субдоминанта переходит к малому уменьшённому септаккорду II ступени и приходит на минорную тонику совсем без доминанты - мягкое, вздыхающее завершение, которым шоро заканчивает разделы.",
+    "from": "665d9a0b5f"
+  },
+  "lib.tsyganochka-circle.name": {
+    "text": "Круг «Цыганочки»",
+    "from": "51673667e9"
+  },
+  "lib.tsyganochka-circle.why": {
+    "text": "Минорная субдоминанта опускается к тонике, а доминантсептаккорд приходит на мажорную тонику с септимой, которая сразу тянет обратно в iv, так что круг вертится и разгоняется.",
+    "from": "8d4c6c913a"
+  },
+  "lib.vengerka-dve-gitary-verse.name": {
+    "text": "Куплет «Венгерки»",
+    "from": "b11969d537"
+  },
+  "lib.vengerka-dve-gitary-verse.why": {
+    "text": "Каждая половина открывается минорной субдоминантой: первая доминанта обманчиво уходит вверх на bVI, вторая разрешается домой, а мажорная тоника с септимой заново запускает куплет.",
+    "from": "ff44126caa"
+  },
+  "lib.marabi-cycle.name": {
+    "text": "Цикл мараби",
+    "from": "9608c43799"
+  },
+  "lib.marabi-cycle.why": {
+    "text": "Тоника и субдоминанта ведут к тонике с квинтой в басу, которая сразу опирается на доминанту, - четырёхтактовый цикл, чтобы повторять его, пока люди танцуют.",
+    "from": "27151d416f"
+  },
+  "lib.freygish-i-iv-bvii-cadence.name": {
+    "text": "Каденция фрейгиш",
+    "from": "ff1c96ff67"
+  },
+  "lib.freygish-i-iv-bvii-cadence.why": {
+    "text": "Мажорная тоника фрейгиша переходит к минорному аккорду на IV ступени, затем к минорному аккорду на тон ниже тоники, чья пониженная II ступень спускается на полутон обратно домой.",
+    "from": "38b0427b7f"
+  },
+  "lib.freygish-iv-i-bvii-i.name": {
+    "text": "Булгарский оборот фрейгиш",
+    "from": "acac28f5b4"
+  },
+  "lib.freygish-iv-i-bvii-i.why": {
+    "text": "Долгое пребывание на минорном аккорде IV ступени уступает место мажорной тонике, а минорный аккорд на тон ниже тянет обратно к ней ходом на полутон.",
+    "from": "3f1228ef9a"
+  },
+  "lib.mi-sheberakh-bulgar-turn.name": {
+    "text": "Оборот «Ми шеберах»",
+    "from": "58ff9018b7"
+  },
+  "lib.mi-sheberakh-bulgar-turn.why": {
+    "text": "Доминантсептаккорд на II ступени несёт повышенную IV ступень лада, опирается на минорную V и возвращается к минорной тонике, прежде чем V7 гармонического минора замкнёт фразу.",
+    "from": "98fd62ba41"
+  },
+  "lib.mogen-ovos-bvii-return.name": {
+    "text": "Клезмерское возвращение в минор",
+    "from": "4ca6346dbd"
+  },
+  "lib.mogen-ovos-bvii-return.why": {
+    "text": "После эпизода в параллельном мажоре минорный аккорд на VII ступени вносит пониженную II, которая спускается на полутон к минорной тонике.",
+    "from": "bc1102095f"
+  },
+  "lib.omnibus-progression.name": {
+    "text": "Последовательность омнибус",
+    "from": "9ca9e98169"
+  },
+  "lib.omnibus-progression.why": {
+    "text": "Бас сползает по полутонам, а верхний голос поднимается ему навстречу, поэтому доминантсептаккорд перетекает через вторую доминанту и минорный квартсекстаккорд и возвращается, будто пол сдвинулся под выдержанным аккордом.",
+    "from": "95a60183b8"
+  },
+  "lib.common-tone-diminished-seventh.name": {
+    "text": "Уменьшённый септаккорд на общем звуке",
+    "from": "2ec14b6ac9"
+  },
+  "lib.common-tone-diminished-seventh.why": {
+    "text": "Уменьшённый септаккорд проскальзывает над выдержанным звуком тоники, а все остальные голоса полутоновым ходом возвращаются в тот же аккорд - вспышка краски без смены функции.",
+    "from": "899aad3522"
+  },
+  "lib.ciaccona.name": {
+    "text": "Чакона",
+    "from": "ea4905d9e1"
+  },
+  "lib.ciaccona.why": {
+    "text": "Тоника и доминанта обрамляют уход к параллельному минору и возвращение к доминанте - короткий трёхдольный луп, который никогда не завершается и сразу переходит в следующий повтор.",
+    "from": "8f65b3488e"
+  },
+  "lib.bergamasca.name": {
+    "text": "Бергамаска",
+    "from": "fc35ff3b9d"
+  },
+  "lib.bergamasca.why": {
+    "text": "Тоника, субдоминанта, доминанта и снова тоника за два такта - самая простая полная каденция, ставшая остинатным басом, который танцоры и музыканты повторяли сколько хотели.",
+    "from": "f75184dcf3"
+  },
+  "lib.fantasy-fifth.name": {
+    "text": "Фэнтези-квинта",
+    "from": "c6bd1ebb3c"
+  },
+  "lib.fantasy-fifth.why": {
+    "text": "Повышенная VI ступень делает аккорд IV ступени минора мажорным, и тёмная тоника открывается в яркий аккорд на кварту выше - звук двери в другой мир.",
+    "from": "c1a7ee1cee"
+  },
+  "lib.hexatonic-cycle.name": {
+    "text": "Гексатонный цикл",
+    "from": "bdbcfde0f7"
+  },
+  "lib.hexatonic-cycle.why": {
+    "text": "Каждый шаг меняет один звук на полутон, чередуя мажор и минор, поэтому шесть трезвучий возвращаются к началу, и ни одна тональность не успевает утвердиться.",
+    "from": "bc9ba9a820"
+  },
+  "lib.shona-mbira-cycle.name": {
+    "text": "Цикл мбиры народа шона",
+    "from": "e615d520de"
+  },
+  "lib.shona-mbira-cycle.why": {
+    "text": "Четыре фразы по три аккорда, в каждой один основной тон поднимается на ступень, поэтому цикл мягко взбирается по гамме и падает обратно к началу - луп без сильной каденции, который может кружить часами.",
+    "from": "8decf66a5b"
+  },
+  "lib.tritone-sub-two-turnaround.name": {
+    "text": "Турнараунд с тритоновой заменой",
+    "from": "3558c76169"
+  },
+  "lib.tritone-sub-two-turnaround.why": {
+    "text": "Побочная доминанта II7 заменяется доминантой в тритоне от неё, поэтому бас спускается по полутонам от vi к V, и турнараунд хроматически скользит домой.",
+    "from": "8c53c0383c"
+  },
+  "lib.ascending-passing-diminished-turnaround.name": {
+    "text": "Восходящий турнараунд с уменьшённым",
+    "from": "cfeb1c03f9"
+  },
+  "lib.ascending-passing-diminished-turnaround.why": {
+    "text": "Уменьшённый септаккорд на повышенной тонике заменяет VI7 и подталкивает бас на полутон вверх к ii - притяжение побочной доминанты при более плавной линии.",
+    "from": "95bd9a347d"
+  },
+  "lib.minor-i-vi-ii-v-turnaround.name": {
+    "text": "Минорный турнараунд с малыми уменьшёнными",
+    "from": "ffa951fc30"
+  },
+  "lib.minor-i-vi-ii-v-turnaround.why": {
+    "text": "Минорная форма цикла I-vi-ii-V: малые уменьшённые септаккорды на повышенной VI и на II ступени идут по квинтам вниз к доминанте - темно, но всё так же по кругу.",
+    "from": "d4fd773848"
+  },
+  "lib.gospel-walk-up-to-five.name": {
+    "text": "Госпел-подъём к V",
+    "from": "11fb00991e"
+  },
+  "lib.gospel-walk-up-to-five.why": {
+    "text": "Бас поднимается по ступеням 3, 4, повышенная 4, 5 под аккордами, и каждый шаг усиливает притяжение, пока доминанта не окажется на вершине подъёма.",
+    "from": "3be60a3822"
+  },
+  "lib.le-sol-fi-sol.name": {
+    "text": "Le-Sol-Fi-Sol (♭6-5-♯4-5)",
+    "from": "ad040609b1"
+  },
+  "lib.le-sol-fi-sol.why": {
+    "text": "Бас спускается от пониженной VI ступени к V, соскальзывает к повышенной IV и возвращается, поэтому первые три аккорда звучат как подход через увеличенную сексту, окутывающий доминанту тенью.",
+    "from": "107ca17024"
+  }
+}

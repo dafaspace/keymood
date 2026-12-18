@@ -1,0 +1,3662 @@
+{
+  "meta.title": {
+    "text": "Keymood - კვინტური წრე",
+    "from": "ff5c49b98c"
+  },
+  "app.getProAria": {
+    "text": "Keymood Pro-ს შეძენა",
+    "from": "7b795cfcbe"
+  },
+  "app.getPro": {
+    "text": "Pro-ს შეძენა",
+    "from": "c3a96fb818"
+  },
+  "app.quizTip": {
+    "text": "სმენის ვარჯიშის ტესტი",
+    "from": "e9ebab2b71"
+  },
+  "app.quiz": {
+    "text": "ტესტი",
+    "from": "25c86f6a92"
+  },
+  "app.shareTip": {
+    "text": "ამ ტონალობის ბმულის კოპირება",
+    "from": "328c81a29c"
+  },
+  "app.share": {
+    "text": "გაზიარება",
+    "from": "09ca55ca52"
+  },
+  "app.themeTip": {
+    "text": "ნათელი/მუქი თემა",
+    "from": "4a6e11dc55"
+  },
+  "app.theme": {
+    "text": "თემა",
+    "from": "a797e30923"
+  },
+  "app.settings": {
+    "text": "პარამეტრები",
+    "from": "c7f73bb54d"
+  },
+  "set.language": {
+    "text": "ენა",
+    "from": "89b86ab0e6"
+  },
+  "set.noteNames": {
+    "text": "ნოტების სახელები",
+    "from": "8c110f6b8a"
+  },
+  "set.chordSymbols": {
+    "text": "აკორდების აღნიშვნა",
+    "from": "016784427f"
+  },
+  "set.notation": {
+    "text": "აღნიშვნა",
+    "from": "9f3163ffda"
+  },
+  "set.notesTip": {
+    "text": "ნოტების სტანდარტული სახელები",
+    "from": "3936b1d7b0"
+  },
+  "set.notes": {
+    "text": "ნოტები",
+    "from": "70440046a3"
+  },
+  "set.camelotTip": {
+    "text": "Camelot-ის DJ აღნიშვნა",
+    "from": "0ade680d0a"
+  },
+  "set.camelot": {
+    "text": "Camelot",
+    "from": "b856282cad"
+  },
+  "set.keySigs": {
+    "text": "ნიშნები გასაღებთან",
+    "from": "5b9874ad31"
+  },
+  "set.keySigsAria": {
+    "text": "გასაღებთან ნიშნების რგოლი",
+    "from": "634830228b"
+  },
+  "set.showTip": {
+    "text": "ყველა ტონალობის ნიშნების რაოდენობის ჩვენება შიდა რგოლზე",
+    "from": "a39e42873f"
+  },
+  "set.show": {
+    "text": "ჩვენება",
+    "from": "d97d1ee339"
+  },
+  "set.hideTip": {
+    "text": "წრეზე მხოლოდ ტონალობების დატოვება",
+    "from": "0a1a2e492f"
+  },
+  "set.hide": {
+    "text": "დამალვა",
+    "from": "34d8b60fe2"
+  },
+  "set.awake": {
+    "text": "ეკრანი არ ჩაქრეს",
+    "from": "d984efac3b"
+  },
+  "set.awakeAria": {
+    "text": "ეკრანი ჩართული დარჩეს, სანამ Keymood ღიაა",
+    "from": "2db78d1167"
+  },
+  "set.on": {
+    "text": "ჩართული",
+    "from": "e0049a6651"
+  },
+  "set.off": {
+    "text": "გამორთული",
+    "from": "e3de5ab0ca"
+  },
+  "set.version": {
+    "text": "ვერსია",
+    "from": "2da600bf94"
+  },
+  "set.madeBy": {
+    "text": "ავტორი",
+    "from": "eae192773b"
+  },
+  "set.piano": {
+    "text": "ფორტეპიანო",
+    "from": "71e5b1f872"
+  },
+  "set.pianoCredit": {
+    "text": "Alexander Holm-ის Salamander Grand Piano,",
+    "from": "7697064188"
+  },
+  "set.progSources": {
+    "text": "მიმდევრობების წყაროები",
+    "from": "ef998388eb"
+  },
+  "set.palette": {
+    "text": "პალიტრა",
+    "from": "bd6f1035d2"
+  },
+  "pal.ittenTip": {
+    "text": "ნაგულისხმევი - ნამდვილი დამატებითი ფერები: მოპირდაპირე ფერებს შორის ტრიტონია",
+    "from": "32aafe91bd"
+  },
+  "pal.itten": {
+    "text": "იტენი",
+    "from": "39d7a50fb9"
+  },
+  "pal.pastelTip": {
+    "text": "მშვიდი - ფერი წრეს მიჰყვება, ამიტომ კვინტა ელფერის პატარა ნაბიჯია",
+    "from": "70150615c8"
+  },
+  "pal.pastel": {
+    "text": "პასტელი",
+    "from": "5beab5ad64"
+  },
+  "pal.scriabinTip": {
+    "text": "სკრიაბინის საკუთარი ფერები თითოეული ტონალობისთვის (1910) - ისტორიული და არა გეომეტრიული",
+    "from": "02acd691e6"
+  },
+  "pal.scriabin": {
+    "text": "სკრიაბინი",
+    "from": "df35531cbb"
+  },
+  "pal.zodiacTip": {
+    "text": "ერთი ფერი დიდი ტერციით დაშორებული ტონალობების ყოველ ოჯახზე - თითოეული ელფერი გადიდებული ტრიადაა (დო-მი-ლა♭)",
+    "from": "0394d096b3"
+  },
+  "pal.zodiac": {
+    "text": "ზოდიაქო",
+    "from": "d1628e5e6e"
+  },
+  "pal.zebraTip": {
+    "text": "შავ-თეთრი - წარწერების მაქსიმალური კონტრასტი, ფერადი კოდირების გარეშე",
+    "from": "1c56c20b92"
+  },
+  "pal.zebra": {
+    "text": "ზებრა",
+    "from": "b2d43dc84d"
+  },
+  "pro.close": {
+    "text": "დახურვა",
+    "from": "bbfa773e5a"
+  },
+  "pro.sub": {
+    "text": "ვარჯიში, რომელიც არ მოგბეზრდებათ.",
+    "from": "7373344777"
+  },
+  "pro.libText": {
+    "text": "ჯაზი, ბაროკო და გალანტური სტილი, ბლუზი, მოდალური მუსიკა, ფლამენკო, კინო, ფოლკი და სხვა, თითოეულის ახსნით, რატომ მუშაობს.",
+    "from": "15d899d608"
+  },
+  "pro.loop": {
+    "text": "ლუპი და მეტრონომი",
+    "from": "88469d7e99"
+  },
+  "pro.loopText": {
+    "text": "დაუკარით მიმდევრობასთან ან კამათელთან ერთად, განმეორებით, თქვენს ტემპში.",
+    "from": "29a583c753"
+  },
+  "pro.drone": {
+    "text": "ბურდონი",
+    "from": "7816c4fc58"
+  },
+  "pro.droneText": {
+    "text": "გაბმული ტონიკა, კილოს საკუთარი კვინტით, იმ ტონალობაში, რომელსაც წრეზე აირჩევთ.",
+    "from": "e98767c407"
+  },
+  "pro.twist": {
+    "text": "ხრიკი",
+    "from": "737f29e4fc"
+  },
+  "pro.twistText": {
+    "text": "იგივე მიმდევრობა ხელახლა, მოულოდნელი შემობრუნებით.",
+    "from": "7e0dbde6d7"
+  },
+  "pro.oneOff": {
+    "text": "ერთჯერადი შეძენა, სამუდამოდ, თქვენს Apple ანგარიშზე.",
+    "from": "eba3596f91"
+  },
+  "pro.restore": {
+    "text": "შეძენის აღდგენა",
+    "from": "deed233450"
+  },
+  "pro.notOnSale": {
+    "text": "ჯერ არ იყიდება.",
+    "from": "f9598699bb"
+  },
+  "pro.tellMe": {
+    "text": "შემატყობინეთ, როცა გამოვა",
+    "from": "0e5ac630d8"
+  },
+  "pro.opensEmail": {
+    "text": "გაიხსნება წერილი მისამართზე hello@dafaspace.com.",
+    "from": "59dff5384f"
+  },
+  "pro.haveCode": {
+    "text": "გაქვთ კოდი?",
+    "from": "740c0cbac1"
+  },
+  "pro.codePlaceholder": {
+    "text": "ჩასვით კოდი ან ბმული",
+    "from": "cf101beb39"
+  },
+  "pro.use": {
+    "text": "გამოყენება",
+    "from": "1d4d43cc6f"
+  },
+  "tab.view": {
+    "text": "ხედი",
+    "from": "69bd4ef9fb"
+  },
+  "tab.tonal": {
+    "text": "ტონალური",
+    "from": "db35de686a"
+  },
+  "tab.modal": {
+    "text": "მოდალური",
+    "from": "d44c2c5216"
+  },
+  "tab.assist": {
+    "text": "დამხმარე",
+    "from": "04503968ec"
+  },
+  "app.loadingPiano": {
+    "text": "ფორტეპიანო იტვირთება",
+    "from": "cb48801922"
+  },
+  "panel.info": {
+    "text": "ინფო",
+    "from": "4b631f6984"
+  },
+  "panel.clickKey": {
+    "text": "დააწკაპუნეთ ტონალობას წრეზე",
+    "from": "df82c36ef3"
+  },
+  "key.major": {
+    "text": "{note} მაჟორი",
+    "from": "8f5ce3343a"
+  },
+  "key.minor": {
+    "text": "{note} მინორი",
+    "from": "017a843e3c"
+  },
+  "key.mode": {
+    "text": "{note} {mode}",
+    "from": "2b99ba4d31"
+  },
+  "key.shortMinor": {
+    "text": "{note}m",
+    "from": "b2ca0b7495"
+  },
+  "mode.ionian": {
+    "text": "იონიური",
+    "from": "4af4ab5a56"
+  },
+  "mode.ionian.mood": {
+    "text": "ნათელი",
+    "from": "8d87070201"
+  },
+  "mode.lydian": {
+    "text": "ლიდიური",
+    "from": "253fa34d4b"
+  },
+  "mode.lydian.mood": {
+    "text": "ოცნებისეული",
+    "from": "130b1227d5"
+  },
+  "mode.mixolydian": {
+    "text": "მიქსოლიდიური",
+    "from": "5ff73f848c"
+  },
+  "mode.mixolydian.mood": {
+    "text": "რიტმული",
+    "from": "9c53c00c11"
+  },
+  "mode.dorian": {
+    "text": "დორიული",
+    "from": "53f03649fc"
+  },
+  "mode.dorian.mood": {
+    "text": "გულიანი",
+    "from": "f32927e094"
+  },
+  "mode.aeolian": {
+    "text": "ეოლიური",
+    "from": "ab27162fc1"
+  },
+  "mode.aeolian.mood": {
+    "text": "სევდიანი",
+    "from": "8057f8b2a5"
+  },
+  "mode.phrygian": {
+    "text": "ფრიგიული",
+    "from": "5b7d43cee6"
+  },
+  "mode.phrygian.mood": {
+    "text": "ბნელი",
+    "from": "ae1ef01432"
+  },
+  "mode.locrian": {
+    "text": "ლოკრიული",
+    "from": "316f7fdda8"
+  },
+  "mode.locrian.mood": {
+    "text": "არამდგრადი",
+    "from": "ef59cb131d"
+  },
+  "pmode.major": {
+    "text": "მაჟორი",
+    "from": "18c9d4621e"
+  },
+  "pmode.minor": {
+    "text": "მინორი",
+    "from": "fee63d97ca"
+  },
+  "pmode.dorian": {
+    "text": "დორიული",
+    "from": "53f03649fc"
+  },
+  "pmode.mixolydian": {
+    "text": "მიქსოლიდიური",
+    "from": "5ff73f848c"
+  },
+  "pmode.lydian": {
+    "text": "ლიდიური",
+    "from": "253fa34d4b"
+  },
+  "pmode.phrygian": {
+    "text": "ფრიგიული",
+    "from": "5b7d43cee6"
+  },
+  "pmode.phrygian-dominant": {
+    "text": "ფრიგიული დომინანტური",
+    "from": "2337c2e1b8"
+  },
+  "pmode.harmonic-minor": {
+    "text": "ჰარმონიული მინორი",
+    "from": "7540a39e22"
+  },
+  "pmode.locrian": {
+    "text": "ლოკრიული",
+    "from": "316f7fdda8"
+  },
+  "pmode.blues": {
+    "text": "ბლუზური",
+    "from": "2e00f41599"
+  },
+  "num.flat": {
+    "text": "ბემოლ {num}",
+    "from": "32dabf51c4"
+  },
+  "num.sharp": {
+    "text": "დიეზ {num}",
+    "from": "5eb36e42f7"
+  },
+  "wheel.aria": {
+    "text": "კვინტური წრე. არჩეულია: {key} {mode}. მარცხენა და მარჯვენა ისრები ცვლის ტონალობას, ზედა და ქვედა - მაჟორსა და მინორს, Enter ხელახლა აჟღერებს.",
+    "from": "1acd3727ac"
+  },
+  "wheel.ariaNone": {
+    "text": "კვინტური წრე. ტონალობა არ არის არჩეული. მარცხენა და მარჯვენა ისრები ცვლის ტონალობას, ზედა და ქვედა - მაჟორსა და მინორს, Enter ხელახლა აჟღერებს.",
+    "from": "b1092d17cc"
+  },
+  "say.accShown": {
+    "text": "ნიშნები გასაღებთან ნაჩვენებია",
+    "from": "0216e4ac1d"
+  },
+  "say.accHidden": {
+    "text": "ნიშნები გასაღებთან დამალულია",
+    "from": "cf8f6bde31"
+  },
+  "say.key": {
+    "text": "{key}, {acc}",
+    "from": "bb7adf8131"
+  },
+  "say.noAcc": {
+    "text": "ნიშნების გარეშე",
+    "from": "9d4ea1e6ef"
+  },
+  "say.nothing": {
+    "text": "არაფერია არჩეული",
+    "from": "3d95f46c04"
+  },
+  "say.dice.one": {
+    "text": "{key}, {n} დარტყმა წუთში",
+    "from": "4360d0a2b6"
+  },
+  "say.dice.other": {
+    "text": "{key}, {n} დარტყმა წუთში",
+    "from": "4360d0a2b6"
+  },
+  "say.proOn": {
+    "text": "Keymood Pro ჩართულია",
+    "from": "d63524cfe9"
+  },
+  "say.proOnDevice": {
+    "text": "Keymood Pro ჩართულია ამ მოწყობილობაზე",
+    "from": "5cc4a536f7"
+  },
+  "say.proOnUntil": {
+    "text": "Keymood Pro ჩართულია ამ მოწყობილობაზე {date}-მდე",
+    "from": "e98bb27a89"
+  },
+  "say.proEnded": {
+    "text": "Keymood Pro-ს ამ სატესტო კოდს ვადა {date}-ს გაუვიდა",
+    "from": "d336d2b544"
+  },
+  "say.moodCleared": {
+    "text": "განწყობა მოხსნილია",
+    "from": "a58ec47d23"
+  },
+  "say.moodPicked": {
+    "text": "არჩეულია: {mood}. რჩევები განახლდა.",
+    "from": "f2f7b76f8a"
+  },
+  "say.backTo": {
+    "text": "დაბრუნება: {key}",
+    "from": "106e700cb3"
+  },
+  "say.twistMax": {
+    "text": "მაქსიმუმ ოთხი ხრიკი; გაუქმებით ყველაფერი თავიდან იწყება",
+    "from": "68ce5b4793"
+  },
+  "say.twistAll": {
+    "text": "ამ მიმდევრობაში მეტი ხრიკი არ ეტევა; გაუქმებით ყველაფერი თავიდან იწყება",
+    "from": "4c75dfc666"
+  },
+  "say.twistNone": {
+    "text": "აქ ვერცერთი ხრიკი ვერ მოერგება ისე, რომ გააზრებულად ჟღერდეს",
+    "from": "2d61615232"
+  },
+  "app.mute": {
+    "text": "ხმის გამორთვა",
+    "from": "0f0973483d"
+  },
+  "app.unmuteTip": {
+    "text": "ხმა გამორთულია - შეეხეთ ჩასართავად",
+    "from": "c4c3ee4cb6"
+  },
+  "app.unmute": {
+    "text": "ხმა გამორთულია, შეეხეთ ჩასართავად",
+    "from": "4d3400a98f"
+  },
+  "share.copied": {
+    "text": "დაკოპირდა!",
+    "from": "b7c3ca0ee3"
+  },
+  "share.failed": {
+    "text": "კოპირება ვერ მოხერხდა",
+    "from": "bd5acbff63"
+  },
+  "set.solfege": {
+    "text": "სოლფეჯიო",
+    "from": "620c639942"
+  },
+  "set.solfegeTip": {
+    "text": "მოძრავი დო: დო ტონიკაა, ამიტომ წრე და გამა საფეხურებს აჩვენებს",
+    "from": "90d59e251b"
+  },
+  "set.degrees": {
+    "text": "საფეხურები",
+    "from": "f36756a237"
+  },
+  "set.degreesTip": {
+    "text": "გამის საფეხურები: 1 ტონიკაა, ამიტომ წრე და გამა საფეხურებს აჩვენებს",
+    "from": "52088e70b2"
+  },
+  "set.awakeNo": {
+    "text": "ეს ბრაუზერი ეკრანს ჩართულს ვერ დატოვებს. iPhone-ზე: Settings, Display & Brightness, Auto-Lock.",
+    "from": "4daf15588b"
+  },
+  "panel.tapKey": {
+    "text": "შეეხეთ ტონალობას წრეზე",
+    "from": "751a509713"
+  },
+  "panel.keyParen": {
+    "text": "{key} ({mode})",
+    "from": "301cb3e622"
+  },
+  "panel.modeOf": {
+    "text": "<strong>{key}</strong> - {num} კილო",
+    "from": "6983306db5"
+  },
+  "panel.sig": {
+    "text": "{acc} ({notes}) · {mood}",
+    "from": "cc7acba469"
+  },
+  "panel.minorRing": {
+    "text": "მინორული რგოლი",
+    "from": "d828c5d20e"
+  },
+  "panel.minorRingTip": {
+    "text": "მინორული (შიდა) რგოლის ჩვენება",
+    "from": "96bfe4f21a"
+  },
+  "panel.scale": {
+    "text": "გამა",
+    "from": "a29f025627"
+  },
+  "panel.chords": {
+    "text": "დიატონური აკორდები",
+    "from": "a2994de29d"
+  },
+  "panel.more": {
+    "text": "მეტი",
+    "from": "4bab2d8fe1"
+  },
+  "panel.less": {
+    "text": "ნაკლები",
+    "from": "526cb7425a"
+  },
+  "panel.quickNav": {
+    "text": "სწრაფი გადასვლა",
+    "from": "23988645f6"
+  },
+  "panel.parMinor": {
+    "text": "ერთსახელა მინორი",
+    "from": "0dd839dc20"
+  },
+  "panel.parMajor": {
+    "text": "ერთსახელა მაჟორი",
+    "from": "1884318273"
+  },
+  "panel.dominant": {
+    "text": "დომინანტა",
+    "from": "afa7e9c38b"
+  },
+  "panel.subdominant": {
+    "text": "სუბდომინანტა",
+    "from": "44cdfdb0f7"
+  },
+  "panel.secDoms": {
+    "text": "მეორეული დომინანტები",
+    "from": "471ca3f083"
+  },
+  "panel.playNote": {
+    "text": "დაკვრა: {note}",
+    "from": "25ddaac0e2"
+  },
+  "panel.playNoteRole": {
+    "text": "დაკვრა: {note}, {role}",
+    "from": "ff9c016b0c"
+  },
+  "panel.roleTonic": {
+    "text": "ტონიკა",
+    "from": "6887711caa"
+  },
+  "panel.roleThird": {
+    "text": "ტონიკური აკორდის ტერცია",
+    "from": "6b5ef4d877"
+  },
+  "panel.roleFifth": {
+    "text": "ტონიკური აკორდის კვინტა",
+    "from": "b8dea759f9"
+  },
+  "panel.playChord": {
+    "text": "დაკვრა: {chord}, {num} აკორდი",
+    "from": "6a9dd006fa"
+  },
+  "panel.playSecDom": {
+    "text": "დაკვრა: {chord}, {num}, გადადის: {target}",
+    "from": "94818a70b1"
+  },
+  "panel.transpose": {
+    "text": "ტრანსპონირება",
+    "from": "fa257429d8"
+  },
+  "panel.transposeUp": {
+    "text": "ნახევარი ტონით მაღლა ტრანსპონირება",
+    "from": "9dfd503788"
+  },
+  "panel.transposeDown": {
+    "text": "ნახევარი ტონით დაბლა ტრანსპონირება",
+    "from": "9e1acb2585"
+  },
+  "quiz.title": {
+    "text": "ტესტი",
+    "from": "25c86f6a92"
+  },
+  "quiz.exit": {
+    "text": "გასვლა",
+    "from": "f83b6fe3ae"
+  },
+  "quiz.exitAria": {
+    "text": "ტესტიდან გასვლა",
+    "from": "819f4555e6"
+  },
+  "quiz.next": {
+    "text": "შემდეგი",
+    "from": "bc981983e7"
+  },
+  "quiz.right": {
+    "text": "სწორია!",
+    "from": "d7a7079239"
+  },
+  "quiz.shownAbove": {
+    "text": "სწორი პასუხი ზემოთაა ნაჩვენები",
+    "from": "a780575e86"
+  },
+  "quiz.onWheel": {
+    "text": "სწორი პასუხი წრეზეა მონიშნული",
+    "from": "6e70bb4223"
+  },
+  "quiz.saidRight": {
+    "text": "სწორია. ქულა: {score} {total}-დან.",
+    "from": "4f2949734e"
+  },
+  "quiz.saidWrong": {
+    "text": "სამწუხაროდ, არა. სწორი პასუხია {answer}. ქულა: {score} {total}-დან.",
+    "from": "72603a51ee"
+  },
+  "quiz.accCount": {
+    "text": "{key}: რამდენი ნიშანია გასაღებთან?",
+    "from": "1452ff737d"
+  },
+  "quiz.none": {
+    "text": "არცერთი",
+    "from": "71f8e7976e"
+  },
+  "quiz.dominant": {
+    "text": "{key}: რომელია დომინანტური ტონალობა?",
+    "from": "ba9fc428fe"
+  },
+  "quiz.subdominant": {
+    "text": "{key}: რომელია სუბდომინანტური ტონალობა?",
+    "from": "133aca4e66"
+  },
+  "quiz.relMinor": {
+    "text": "{key}: რომელია პარალელური მინორი?",
+    "from": "1ec1ebec5d"
+  },
+  "quiz.dorian": {
+    "text": "{key} რომელი მაჟორული ტონალობის II კილოა?",
+    "from": "5c58919b7f"
+  },
+  "quiz.mixolydian": {
+    "text": "{key} რომელი მაჟორული ტონალობის V კილოა?",
+    "from": "abeb0ab464"
+  },
+  "quiz.aeolian": {
+    "text": "{key} რომელი მაჟორული ტონალობის VI კილოა?",
+    "from": "36d2de723b"
+  },
+  "quiz.tritone": {
+    "text": "{key}: რომელი ტონალობაა მისგან ტრიტონით დაშორებული?",
+    "from": "f84503321e"
+  },
+  "quiz.fifthChord": {
+    "text": "{key}: დაასახელეთ დიატონური V აკორდი.",
+    "from": "fdcacea613"
+  },
+  "quiz.parMinor": {
+    "text": "{key}: რომელია ერთსახელა მინორი?",
+    "from": "45019f9aad"
+  },
+  "quiz.parMajor": {
+    "text": "{key}: რომელია ერთსახელა მაჟორი?",
+    "from": "dac908adbf"
+  },
+  "quiz.relMajor": {
+    "text": "{key}: რომელია პარალელური მაჟორი?",
+    "from": "23b2df0f9a"
+  },
+  "quiz.lydian": {
+    "text": "რომელი საფეხურია ამაღლებული ლიდიურ კილოში მაჟორთან შედარებით?",
+    "from": "02ef557e2b"
+  },
+  "quiz.mixoLow": {
+    "text": "რომელი საფეხურია დადაბლებული მიქსოლიდიურ კილოში მაჟორთან შედარებით?",
+    "from": "4539b2b433"
+  },
+  "quiz.phrygian": {
+    "text": "რა ხდის ფრიგიულ კილოს ეოლიურზე ბნელს?",
+    "from": "03f3a6af86"
+  },
+  "quiz.low2": {
+    "text": "დადაბლებული მე-2 (b2)",
+    "from": "d062c68e2c"
+  },
+  "quiz.low4": {
+    "text": "დადაბლებული მე-4 (b4)",
+    "from": "783f351ef9"
+  },
+  "quiz.low5": {
+    "text": "დადაბლებული მე-5 (b5)",
+    "from": "017985b05f"
+  },
+  "quiz.low6": {
+    "text": "დადაბლებული მე-6 (b6)",
+    "from": "c12e6ed9fb"
+  },
+  "quiz.neapolitan": {
+    "text": "{key}: რომელია ნეაპოლიტანური (bII) აკორდი?",
+    "from": "0a6e9c2463"
+  },
+  "pro.paste": {
+    "text": "ჩასვით კოდი ან ბმული, რომელიც მიიღეთ.",
+    "from": "0baf847711"
+  },
+  "pro.ended": {
+    "text": "ამ კოდს ვადა {date}-ს გაუვიდა.",
+    "from": "e136676ca7"
+  },
+  "pro.invalid": {
+    "text": "ეს კოდი არასწორია.",
+    "from": "03530aade5"
+  },
+  "pro.label": {
+    "text": "Pro",
+    "from": "66d0c5e6b1"
+  },
+  "pro.on": {
+    "text": "ჩართულია",
+    "from": "e0049a6651"
+  },
+  "pro.onUntil": {
+    "text": "ჩართულია {date}-მდე",
+    "from": "26b5033ec3"
+  },
+  "pro.see": {
+    "text": "Keymood Pro-ს ნახვა",
+    "from": "5de9b02fbc"
+  },
+  "pro.count.one": {
+    "text": "{n} მიმდევრობა ნებისმიერ ტონალობაში",
+    "from": "09325d2ca3"
+  },
+  "pro.count.other": {
+    "text": "{n} მიმდევრობა ნებისმიერ ტონალობაში",
+    "from": "09325d2ca3"
+  },
+  "pro.get": {
+    "text": "Keymood Pro-ს შეძენა",
+    "from": "7b795cfcbe"
+  },
+  "pro.buyFor": {
+    "text": "შეძენა: {price}",
+    "from": "b3ad466711"
+  },
+  "pro.pending": {
+    "text": "ელოდება დადასტურებას. Pro თავისით ჩაირთვება, როცა შეძენა დასრულდება.",
+    "from": "fd6cd6328d"
+  },
+  "pro.unverified": {
+    "text": "App Store-მა ეს შეძენა ვერ დაადასტურა. სცადეთ „შეძენის აღდგენა“.",
+    "from": "57eafca921"
+  },
+  "pro.noAnswer": {
+    "text": "App Store-მა არ უპასუხა. შეამოწმეთ კავშირი და სცადეთ ხელახლა.",
+    "from": "b1bd8308bc"
+  },
+  "pro.checking": {
+    "text": "მოწმდება App Store-ში...",
+    "from": "29b5560450"
+  },
+  "pro.noPurchase": {
+    "text": "ამ Apple ანგარიშზე Keymood Pro შეძენილი არ არის.",
+    "from": "d8685e4633"
+  },
+  "tools.aria": {
+    "text": "ინსტრუმენტები",
+    "from": "4fa8cc860c"
+  },
+  "tools.dice": {
+    "text": "კამათელი",
+    "from": "7927f13871"
+  },
+  "tools.metro": {
+    "text": "მეტრონომი",
+    "from": "470aedded4"
+  },
+  "tools.prog": {
+    "text": "მიმდევრობები",
+    "from": "3cb48ad52b"
+  },
+  "tools.progLocked": {
+    "text": "მიმდევრობები, Keymood Pro",
+    "from": "3567fb3cf3"
+  },
+  "tools.slower": {
+    "text": "უფრო ნელა",
+    "from": "cf606d0913"
+  },
+  "tools.faster": {
+    "text": "უფრო სწრაფად",
+    "from": "adc7ac2ae5"
+  },
+  "unit.bpm": {
+    "text": "bpm",
+    "from": "46e490cac4"
+  },
+  "unit.nbpm": {
+    "text": "{n} bpm",
+    "from": "ff82795a08"
+  },
+  "ctl.loop": {
+    "text": "ლუპი",
+    "from": "dc7f77b4cc"
+  },
+  "ctl.roll": {
+    "text": "გაგორება",
+    "from": "03d4b05666"
+  },
+  "ctl.tap": {
+    "text": "კაკუნი",
+    "from": "6aeb017fb9"
+  },
+  "ctl.drone": {
+    "text": "ბურდონი",
+    "from": "7816c4fc58"
+  },
+  "ctl.twist": {
+    "text": "ხრიკი",
+    "from": "737f29e4fc"
+  },
+  "ctl.loopDiceAria": {
+    "text": "მიმდევრობის განმეორება",
+    "from": "4c3581f989"
+  },
+  "ctl.rollAria": {
+    "text": "კამათლის გაგორება",
+    "from": "a255233a00"
+  },
+  "ctl.tapAria": {
+    "text": "ტემპი კაკუნით",
+    "from": "bee03e8bbf"
+  },
+  "ctl.droneAria": {
+    "text": "ბურდონი ტონიკაზე",
+    "from": "02779b5fb0"
+  },
+  "ctl.loopAria": {
+    "text": "ლუპი",
+    "from": "dc7f77b4cc"
+  },
+  "ctl.twistAria": {
+    "text": "ხრიკი: ხელახლა დაკვრა მოულოდნელი ცვლილებით",
+    "from": "00cd03fa3c"
+  },
+  "grip.more": {
+    "text": "სიის მეტი ნაწილის ჩვენება",
+    "from": "baf591e149"
+  },
+  "grip.less": {
+    "text": "მთელი წრის ჩვენება",
+    "from": "22298b45e2"
+  },
+  "hub.tapRoll": {
+    "text": "გააგორეთ",
+    "from": "0069d10fe7"
+  },
+  "hub.diceSub": {
+    "text": "{mode} · {n} bpm",
+    "from": "249c27e786"
+  },
+  "hub.pick": {
+    "text": "აირჩიეთ მიმდევრობა",
+    "from": "29a91fd865"
+  },
+  "hub.metroSub": {
+    "text": "BPM · {meter}",
+    "from": "77fe875e1c"
+  },
+  "dice.changeOnRoll": {
+    "text": "გაგორებისას იცვლება",
+    "from": "8213b11d2c"
+  },
+  "dice.key": {
+    "text": "ტონალობა",
+    "from": "c67dd20ee8"
+  },
+  "dice.majmin": {
+    "text": "მაჟ/მინ",
+    "from": "8e3e8e34fc"
+  },
+  "dice.majminName": {
+    "text": "მაჟორი თუ მინორი",
+    "from": "6072adde6d"
+  },
+  "dice.mode": {
+    "text": "კილო",
+    "from": "a7b93d2128"
+  },
+  "dice.chords": {
+    "text": "აკორდები",
+    "from": "34ec58a8e1"
+  },
+  "dice.tempo": {
+    "text": "ტემპი",
+    "from": "899658e27a"
+  },
+  "dice.changes": {
+    "text": "შემდეგ გაგორებაზე შეიცვლება",
+    "from": "8c331928fe"
+  },
+  "dice.stays": {
+    "text": "უცვლელი რჩება",
+    "from": "2f853d9cca"
+  },
+  "dice.chipOn": {
+    "text": "{name}, შემდეგ გაგორებაზე შეიცვლება",
+    "from": "f52901526c"
+  },
+  "dice.chipOff": {
+    "text": "{name}, უცვლელი რჩება",
+    "from": "ac083877b9"
+  },
+  "dice.roll": {
+    "text": "გაგორება",
+    "from": "03d4b05666"
+  },
+  "dice.stop": {
+    "text": "გაჩერება",
+    "from": "9e253470c8"
+  },
+  "dice.again": {
+    "text": "ხელახლა დაკვრა",
+    "from": "576766d387"
+  },
+  "dice.continue": {
+    "text": "გაგრძელება",
+    "from": "2e02623966"
+  },
+  "dice.help": {
+    "text": "ტონალობა, კილო, ოთხი აკორდი და ტემპი - უპირატესად ის, რაც ბოლო დროს არ დაგიკრავთ. შეეხეთ ღილაკს „გაგორება“ ან წრის შუა ნაწილს.",
+    "from": "f41bb19b9f"
+  },
+  "metro.tempoAria": {
+    "text": "ტემპი, დარტყმა წუთში",
+    "from": "c8a51f596e"
+  },
+  "metro.meter": {
+    "text": "ზომა",
+    "from": "df8fad2cc2"
+  },
+  "metro.groupedAria": {
+    "text": "{meter}, დაჯგუფება {full}, შეეხეთ სხვა დაჯგუფებისთვის",
+    "from": "ded0b40887"
+  },
+  "metro.groupingsAria": {
+    "text": "{meter}, რამდენიმე დაჯგუფება",
+    "from": "3cca2cfde9"
+  },
+  "metro.placeholder": {
+    "text": "3+3+2/8 ან 6/8 3/4",
+    "from": "5af6a8bee3"
+  },
+  "metro.anyAria": {
+    "text": "ნებისმიერი ზომა, მაგალითად 3+3+2/8 ან 6/8 3/4",
+    "from": "9f85762ff3"
+  },
+  "metro.invalid": {
+    "text": "ჩაწერეთ ასე: 7/8, 2+2+3/8 ან 6/8 3/4 - სულ 64 პულსამდე.",
+    "from": "b40837104e"
+  },
+  "metro.start": {
+    "text": "დაწყება",
+    "from": "952f375412"
+  },
+  "metro.stop": {
+    "text": "გაჩერება",
+    "from": "9e253470c8"
+  },
+  "metro.tapTempo": {
+    "text": "ტემპი კაკუნით",
+    "from": "bee03e8bbf"
+  },
+  "metro.counts.1": {
+    "text": "ტემპი ითვლება მთელი ნოტებით.",
+    "from": "6a703b37b1"
+  },
+  "metro.counts.2": {
+    "text": "ტემპი ითვლება ნახევარი ნოტებით.",
+    "from": "b0faaf8bdc"
+  },
+  "metro.counts.4": {
+    "text": "ტემპი ითვლება მეოთხედებით.",
+    "from": "e55b1f9626"
+  },
+  "metro.counts.8": {
+    "text": "ტემპი ითვლება მერვედებით.",
+    "from": "60284e6bd1"
+  },
+  "metro.counts.16": {
+    "text": "ტემპი ითვლება მეთექვსმეტედებით.",
+    "from": "8cade84d38"
+  },
+  "metro.counts.32": {
+    "text": "ტემპი ითვლება ოცდამეთორმეტედებით.",
+    "from": "8e56667b75"
+  },
+  "metro.counts.64": {
+    "text": "ტემპი ითვლება სამოცდამეოთხედებით.",
+    "from": "d3cda7f3e0"
+  },
+  "metro.dotted.1": {
+    "text": "ტემპი ითვლება წერტილიანი მთელი ნოტებით.",
+    "from": "42ef600399"
+  },
+  "metro.dotted.2": {
+    "text": "ტემპი ითვლება წერტილიანი ნახევარი ნოტებით.",
+    "from": "bf35a42ee9"
+  },
+  "metro.dotted.4": {
+    "text": "ტემპი ითვლება წერტილიანი მეოთხედებით.",
+    "from": "109d70a25a"
+  },
+  "metro.dotted.8": {
+    "text": "ტემპი ითვლება წერტილიანი მერვედებით.",
+    "from": "6db67f6435"
+  },
+  "metro.dotted.16": {
+    "text": "ტემპი ითვლება წერტილიანი მეთექვსმეტედებით.",
+    "from": "6c7942f224"
+  },
+  "metro.dotted.32": {
+    "text": "ტემპი ითვლება წერტილიანი ოცდამეთორმეტედებით.",
+    "from": "d416a980e8"
+  },
+  "metro.dotted.64": {
+    "text": "ტემპი ითვლება წერტილიანი სამოცდამეოთხედებით.",
+    "from": "81c0b0bf2c"
+  },
+  "metro.tuplet": {
+    "text": "ტემპი ითვლება 1/{n} ნოტებით.",
+    "from": "0b26683508"
+  },
+  "metro.beats": {
+    "text": "ტემპი ითვლება დარტყმებით.",
+    "from": "581ed27fc0"
+  },
+  "drone.label": {
+    "text": "ბურდონი",
+    "from": "7816c4fc58"
+  },
+  "drone.on": {
+    "text": "ჩართული",
+    "from": "e0049a6651"
+  },
+  "drone.off": {
+    "text": "გამორთული",
+    "from": "e3de5ab0ca"
+  },
+  "drone.fifth": {
+    "text": "კვინტით",
+    "from": "1a54d1be5d"
+  },
+  "drone.note": {
+    "text": "ჟღერს {note}, ტონიკა ტონალობაში {key}. აირჩიეთ სხვა ტონალობა წრეზე და ბურდონიც გადაჰყვება.",
+    "from": "105988ad16"
+  },
+  "pg.style": {
+    "text": "სტილი",
+    "from": "99a0efc6cf"
+  },
+  "pg.fam.pop": {
+    "text": "პოპი და როკი",
+    "from": "eb99377fcf"
+  },
+  "pg.fam.jazz": {
+    "text": "ჯაზი",
+    "from": "0f940a4107"
+  },
+  "pg.fam.blues": {
+    "text": "ბლუზი და სოული",
+    "from": "832c0c6049"
+  },
+  "pg.fam.classical": {
+    "text": "კლასიკა",
+    "from": "1dd4129242"
+  },
+  "pg.fam.modal": {
+    "text": "მოდალური",
+    "from": "d44c2c5216"
+  },
+  "pg.fam.flamenco": {
+    "text": "ფლამენკო და ლათინური",
+    "from": "78703fa0ea"
+  },
+  "pg.fam.film": {
+    "text": "კინო",
+    "from": "b9aec11128"
+  },
+  "pg.fam.folk": {
+    "text": "ფოლკი და მსოფლიო მუსიკა",
+    "from": "f190bc40c3"
+  },
+  "pg.fam.jpop": {
+    "text": "J-pop",
+    "from": "873152e5dc"
+  },
+  "pg.bars.one": {
+    "text": "{n} ტაქტი",
+    "from": "c254146c32"
+  },
+  "pg.bars.other": {
+    "text": "{n} ტაქტი",
+    "from": "c254146c32"
+  },
+  "pg.beats.one": {
+    "text": "{n} დარტყმა",
+    "from": "44b77191a0"
+  },
+  "pg.beats.other": {
+    "text": "{n} დარტყმა",
+    "from": "44b77191a0"
+  },
+  "pg.playFrom": {
+    "text": "დაკვრა აკორდიდან {chord} ({label})",
+    "from": "eb19b49324"
+  },
+  "pg.playFromTwist": {
+    "text": "დაკვრა აკორდიდან {chord} ({label}), {twist}",
+    "from": "c1f75898fd"
+  },
+  "pg.secondTime": {
+    "text": "მეორე გავლაზე: {list}",
+    "from": "effd5724bc"
+  },
+  "pg.twistIn": {
+    "text": "{name} მე-{bar} ტაქტში",
+    "from": "8bfd15fb1d"
+  },
+  "pg.undo": {
+    "text": "ხრიკების გაუქმება",
+    "from": "1d5cfb0c38"
+  },
+  "pg.common.3": {
+    "text": "ძალიან ხშირი",
+    "from": "3ed1117a78"
+  },
+  "pg.common.2": {
+    "text": "ხშირი",
+    "from": "7de90a6524"
+  },
+  "pg.common.1": {
+    "text": "იშვიათი",
+    "from": "cce370d2f9"
+  },
+  "pg.commonMid.3": {
+    "text": "ძალიან ხშირი",
+    "from": "9be1509ba1"
+  },
+  "pg.commonMid.2": {
+    "text": "ხშირი",
+    "from": "94c8c21d08"
+  },
+  "pg.commonMid.1": {
+    "text": "იშვიათი",
+    "from": "d5e62fc1fc"
+  },
+  "pg.dots": {
+    "text": "წერტილები დაახლოებით აჩვენებს, რამდენად გავრცელებულია მიმდევრობა თავისი სტილის სხვა მიმდევრობებთან შედარებით, თითქმის 28 000 სიმღერისა და პიესის აკორდული ანალიზის მიხედვით (წყაროები პარამეტრებშია). თუ მიმდევრობას წერტილები არ აქვს, ამ ანალიზებში მასზე იმდენად ცოტა მასალაა, რომ რამის თქმა შეუძლებელია.",
+    "from": "acf08f1c54"
+  },
+  "pg.noDots": {
+    "text": "ამ სტილში წერტილები არ არის: მათ საფუძვლად არსებულ აკორდულ ანალიზებში ამ სტილის საკუთარი მუსიკა ძალიან ცოტაა.",
+    "from": "54518321ea"
+  },
+  "pg.click": {
+    "text": "მეტრონომი ყოველ დარტყმაზე",
+    "from": "863ad5e970"
+  },
+  "pg.help": {
+    "text": "შეეხეთ მიმდევრობას, რომ დაუკრათ, ან მის რომელიმე აკორდს, რომ იქიდან დაიწყოთ; წრის შუა ნაწილი რთავს და აჩერებს. „ხრიკი“ ზედა მარჯვენა კუთხეში მიმდევრობას ხელახლა უკრავს მოულოდნელი ცვლილებით - ყოველი დაჭერა კიდევ ერთს ამატებს. მიმდევრობა ჟღერს იმ ტონალობაში, რომელსაც წრეზე აირჩევთ, და ტონალობის შეცვლისას მასაც მიჰყვება.",
+    "from": "eb7f8eb506"
+  },
+  "tw.seventh": {
+    "text": "სეპტიმა",
+    "from": "4716f06a93"
+  },
+  "tw.seventh.in": {
+    "text": "სეპტიმა",
+    "from": "11aee24917"
+  },
+  "tw.seventh.tag": {
+    "text": "სეპტიმა",
+    "from": "4716f06a93"
+  },
+  "tw.ext": {
+    "text": "ნონა",
+    "from": "77fce1a6ed"
+  },
+  "tw.ext.in": {
+    "text": "ნონა",
+    "from": "a511b41abd"
+  },
+  "tw.ext.tag": {
+    "text": "ნონა",
+    "from": "77fce1a6ed"
+  },
+  "tw.flat9": {
+    "text": "პატარა ნონა",
+    "from": "aa39568fa2"
+  },
+  "tw.flat9.in": {
+    "text": "პატარა ნონა",
+    "from": "4a0b5d7066"
+  },
+  "tw.flat9.tag": {
+    "text": "♭9",
+    "from": "aa39568fa2"
+  },
+  "tw.add9": {
+    "text": "დამატებული ნონა",
+    "from": "e35c390c04"
+  },
+  "tw.add9.in": {
+    "text": "დამატებული ნონა",
+    "from": "e182c75aa2"
+  },
+  "tw.add9.tag": {
+    "text": "add9",
+    "from": "dfa971bbd1"
+  },
+  "tw.sixth": {
+    "text": "დამატებული სექსტა",
+    "from": "212e6bf39f"
+  },
+  "tw.sixth.in": {
+    "text": "დამატებული სექსტა",
+    "from": "04053a7b8a"
+  },
+  "tw.sixth.tag": {
+    "text": "სექსტა",
+    "from": "212e6bf39f"
+  },
+  "tw.sub": {
+    "text": "დიატონური ჩანაცვლება",
+    "from": "7bffab85b4"
+  },
+  "tw.sub.in": {
+    "text": "დიატონური ჩანაცვლება",
+    "from": "cff52093e5"
+  },
+  "tw.sub.tag": {
+    "text": "ჩანაცვლება",
+    "from": "8017bd7de9"
+  },
+  "tw.sus": {
+    "text": "დაყოვნება",
+    "from": "1e88c1effb"
+  },
+  "tw.sus.in": {
+    "text": "დაყოვნება",
+    "from": "066b4eb7b4"
+  },
+  "tw.sus.tag": {
+    "text": "sus4",
+    "from": "ea0cac7774"
+  },
+  "tw.susdom": {
+    "text": "დომინანტა კვარტით",
+    "from": "73fabd18b4"
+  },
+  "tw.susdom.in": {
+    "text": "დომინანტა კვარტით",
+    "from": "c6c3d3de4b"
+  },
+  "tw.susdom.tag": {
+    "text": "Vsus4",
+    "from": "af33489f54"
+  },
+  "tw.inv": {
+    "text": "შებრუნება",
+    "from": "9cd2bd97c2"
+  },
+  "tw.inv.in": {
+    "text": "შებრუნება",
+    "from": "6b348594e0"
+  },
+  "tw.inv.tag": {
+    "text": "შებრუნება",
+    "from": "9cd2bd97c2"
+  },
+  "tw.borrow": {
+    "text": "ნასესხები აკორდი",
+    "from": "99c2063db4"
+  },
+  "tw.borrow.in": {
+    "text": "ნასესხები აკორდი",
+    "from": "5a757f2c31"
+  },
+  "tw.borrow.tag": {
+    "text": "ნასესხები",
+    "from": "50d58ef5d0"
+  },
+  "tw.borrowMajor": {
+    "text": "ნასესხები მაჟორიდან",
+    "from": "eae11badfc"
+  },
+  "tw.borrowMajor.in": {
+    "text": "ნასესხები მაჟორიდან",
+    "from": "e69fef7096"
+  },
+  "tw.borrowHarm": {
+    "text": "ნასესხები ჰარმონიული მინორიდან",
+    "from": "a49b3cc139"
+  },
+  "tw.borrowHarm.in": {
+    "text": "ნასესხები ჰარმონიული მინორიდან",
+    "from": "ae14d6068e"
+  },
+  "tw.borrowPhryg": {
+    "text": "ნასესხები ფრიგიული კილოდან",
+    "from": "8e0daaeb97"
+  },
+  "tw.borrowPhryg.in": {
+    "text": "ნასესხები ფრიგიული კილოდან",
+    "from": "b762930544"
+  },
+  "tw.borrowLyd": {
+    "text": "ნასესხები ლიდიური კილოდან",
+    "from": "1f0c72a603"
+  },
+  "tw.borrowLyd.in": {
+    "text": "ნასესხები ლიდიური კილოდან",
+    "from": "57da84eedd"
+  },
+  "tw.borrowMinor": {
+    "text": "ნასესხები მინორიდან",
+    "from": "1144cbc3b6"
+  },
+  "tw.borrowMinor.in": {
+    "text": "ნასესხები მინორიდან",
+    "from": "cb2faafa20"
+  },
+  "tw.picardy": {
+    "text": "პიკარდიული ტერცია",
+    "from": "1533d6e2dd"
+  },
+  "tw.picardy.in": {
+    "text": "პიკარდიული ტერცია",
+    "from": "1533d6e2dd"
+  },
+  "tw.picardy.tag": {
+    "text": "პიკარდიული",
+    "from": "a1f48e0606"
+  },
+  "tw.lyddom": {
+    "text": "ლიდიური დომინანტა",
+    "from": "30b25d3992"
+  },
+  "tw.lyddom.in": {
+    "text": "ლიდიური დომინანტა",
+    "from": "30b25d3992"
+  },
+  "tw.lyddom.tag": {
+    "text": "ლიდიური 7",
+    "from": "015737eb19"
+  },
+  "tw.appl": {
+    "text": "მეორეული დომინანტა",
+    "from": "647d464591"
+  },
+  "tw.appl.in": {
+    "text": "მეორეული დომინანტა",
+    "from": "7327a90020"
+  },
+  "tw.appl.tag": {
+    "text": "მეორეული V",
+    "from": "3016ec8728"
+  },
+  "tw.twofive": {
+    "text": "II-V",
+    "from": "44e15973c8"
+  },
+  "tw.twofive.in": {
+    "text": "II-V",
+    "from": "9a930ee56d"
+  },
+  "tw.twofive.tag": {
+    "text": "II-V",
+    "from": "44e15973c8"
+  },
+  "tw.deceptive": {
+    "text": "შეწყვეტილი კადანსი",
+    "from": "5c69278bf1"
+  },
+  "tw.deceptive.in": {
+    "text": "შეწყვეტილი კადანსი",
+    "from": "e0dac405da"
+  },
+  "tw.deceptive.tag": {
+    "text": "შეწყვეტილი",
+    "from": "1476e6f86b"
+  },
+  "tw.pedal": {
+    "text": "ორღანული პუნქტი",
+    "from": "b346b135eb"
+  },
+  "tw.pedal.in": {
+    "text": "ორღანული პუნქტი",
+    "from": "9aaee1c834"
+  },
+  "tw.pedal.tag": {
+    "text": "პედალი",
+    "from": "40744d6322"
+  },
+  "tw.tritone": {
+    "text": "ტრიტონული ჩანაცვლება",
+    "from": "a6dd1e8fad"
+  },
+  "tw.tritone.in": {
+    "text": "ტრიტონული ჩანაცვლება",
+    "from": "1cdf1d07ac"
+  },
+  "tw.tritone.tag": {
+    "text": "ტრიტონული",
+    "from": "0570384e43"
+  },
+  "tw.extdom": {
+    "text": "დომინანტების ჯაჭვი",
+    "from": "cf392b0f4e"
+  },
+  "tw.extdom.in": {
+    "text": "დომინანტების ჯაჭვი",
+    "from": "28ae0ddbb1"
+  },
+  "tw.extdom.tag": {
+    "text": "დომინანტების ჯაჭვი",
+    "from": "3da1fc7cfa"
+  },
+  "tw.ltdim": {
+    "text": "შემავალი შემცირებული სეპტაკორდი",
+    "from": "5fc94db3f7"
+  },
+  "tw.ltdim.in": {
+    "text": "შემავალი შემცირებული სეპტაკორდი",
+    "from": "8dfbe848cb"
+  },
+  "tw.ltdim.tag": {
+    "text": "შემცირებული",
+    "from": "2e7d43d0bf"
+  },
+  "tw.ctdim": {
+    "text": "შემცირებული სეპტაკორდი საერთო ბგერით",
+    "from": "a57474861c"
+  },
+  "tw.ctdim.in": {
+    "text": "შემცირებული სეპტაკორდი საერთო ბგერით",
+    "from": "13714d822c"
+  },
+  "tw.ctdim.tag": {
+    "text": "საერთო ბგერით",
+    "from": "ad5a374bbb"
+  },
+  "tw.passdim": {
+    "text": "გამავალი შემცირებული",
+    "from": "c72cc23211"
+  },
+  "tw.passdim.in": {
+    "text": "გამავალი შემცირებული",
+    "from": "7ce2b1712a"
+  },
+  "tw.passdim.tag": {
+    "text": "გამავალი",
+    "from": "369debe7c2"
+  },
+  "tw.backdoor": {
+    "text": "Backdoor (♭VII7-I)",
+    "from": "0a67ce5c67"
+  },
+  "tw.backdoor.in": {
+    "text": "backdoor (♭VII7-I)",
+    "from": "21bf21f8a9"
+  },
+  "tw.backdoor.tag": {
+    "text": "Backdoor",
+    "from": "0a67ce5c67"
+  },
+  "tw.neap": {
+    "text": "ნეაპოლიტანური სექსტაკორდი",
+    "from": "60e2f095e9"
+  },
+  "tw.neap.in": {
+    "text": "ნეაპოლიტანური სექსტაკორდი",
+    "from": "60e2f095e9"
+  },
+  "tw.neap.tag": {
+    "text": "ნეაპოლიტანური",
+    "from": "1aba4bbde1"
+  },
+  "tw.cliche": {
+    "text": "კლიშე",
+    "from": "d406f82760"
+  },
+  "tw.cliche.in": {
+    "text": "კლიშე",
+    "from": "ddca75ef7f"
+  },
+  "tw.cliche.tag": {
+    "text": "კლიშე",
+    "from": "45fa30ca74"
+  },
+  "tw.mediant": {
+    "text": "ქრომატული მედიანტა",
+    "from": "ed59388483"
+  },
+  "tw.mediant.in": {
+    "text": "ქრომატული მედიანტა",
+    "from": "171d2dbecb"
+  },
+  "tw.mediant.tag": {
+    "text": "მედიანტა",
+    "from": "fa288d1bbc"
+  },
+  "tw.aug6": {
+    "text": "გადიდებული სექსტის აკორდი",
+    "from": "67b8b12784"
+  },
+  "tw.aug6.in": {
+    "text": "გადიდებული სექსტის აკორდი",
+    "from": "0ab6441d6c"
+  },
+  "tw.aug6.tag": {
+    "text": "გადიდებული 6",
+    "from": "b9589f3df9"
+  },
+  "tw.it6": {
+    "text": "იტალიური სექსტა",
+    "from": "f90e358931"
+  },
+  "tw.it6.in": {
+    "text": "იტალიური სექსტა",
+    "from": "f90e358931"
+  },
+  "tw.it6.tag": {
+    "text": "It+6",
+    "from": "93a323fd6e"
+  },
+  "tw.ger6": {
+    "text": "გერმანული სექსტა",
+    "from": "5c3094ad75"
+  },
+  "tw.ger6.in": {
+    "text": "გერმანული სექსტა",
+    "from": "5c3094ad75"
+  },
+  "tw.ger6.tag": {
+    "text": "Ger+6",
+    "from": "c838d71758"
+  },
+  "tw.fr6": {
+    "text": "ფრანგული სექსტა",
+    "from": "ad5c6eeb2d"
+  },
+  "tw.fr6.in": {
+    "text": "ფრანგული სექსტა",
+    "from": "ad5c6eeb2d"
+  },
+  "tw.fr6.tag": {
+    "text": "Fr+6",
+    "from": "490fb0d8bf"
+  },
+  "tw.planing": {
+    "text": "ქრომატული პარალელიზმი",
+    "from": "751c5990f0"
+  },
+  "tw.planing.in": {
+    "text": "ქრომატული პარალელიზმი",
+    "from": "55bdc7ef4e"
+  },
+  "tw.planing.tag": {
+    "text": "პარალელიზმი",
+    "from": "f8ab3e921c"
+  },
+  "tw.tt25": {
+    "text": "II-V ტრიტონული ჩანაცვლებით",
+    "from": "feb9924ec7"
+  },
+  "tw.tt25.in": {
+    "text": "II-V ტრიტონული ჩანაცვლებით",
+    "from": "e659c9b1eb"
+  },
+  "tw.tt25.tag": {
+    "text": "ტრიტონული ii-V",
+    "from": "dd6ab058ac"
+  },
+  "tw.slide": {
+    "text": "Slide (S)",
+    "from": "a5d5b46a77"
+  },
+  "tw.slide.in": {
+    "text": "Slide (S)",
+    "from": "e75e1be665"
+  },
+  "tw.slide.tag": {
+    "text": "Slide",
+    "from": "a5d5b46a77"
+  },
+  "tw.coltrane": {
+    "text": "Coltrane changes",
+    "from": "778bfb4027"
+  },
+  "tw.coltrane.in": {
+    "text": "Coltrane changes",
+    "from": "778bfb4027"
+  },
+  "tw.coltrane.tag": {
+    "text": "Coltrane",
+    "from": "d8fcbb6b36"
+  },
+  "tw.hexpole": {
+    "text": "ჰექსატონური პოლუსი",
+    "from": "1a6d1c30a6"
+  },
+  "tw.hexpole.in": {
+    "text": "ჰექსატონური პოლუსი",
+    "from": "605b9f55ab"
+  },
+  "tw.hexpole.tag": {
+    "text": "ჰექს. პოლუსი",
+    "from": "d47c99f2d3"
+  },
+  "assist.title": {
+    "text": "გადასვლების დამხმარე",
+    "from": "b9e50dd471"
+  },
+  "assist.moods": {
+    "text": "განწყობები",
+    "from": "ba8c0defc9"
+  },
+  "assist.moodsTip": {
+    "text": "განწყობის ტეგები - ვიდეოსთვის / არამუსიკოსებისთვის",
+    "from": "1ef386fd52"
+  },
+  "assist.relations": {
+    "text": "მიმართებები",
+    "from": "6519fe11ef"
+  },
+  "assist.relationsTip": {
+    "text": "სახელდებული ჰარმონიული მიმართებები - კომპოზიტორებისთვის",
+    "from": "e48ae295c5"
+  },
+  "assist.dj": {
+    "text": "DJ",
+    "from": "9f46ca3ef6"
+  },
+  "assist.djTip": {
+    "text": "Camelot-ის მიქსის სვლები - დიჯეებისთვის",
+    "from": "2e17474b2f"
+  },
+  "assist.empty": {
+    "text": "შეეხეთ ტონალობას წრეზე - ეს არის ის, რაც ახლა ჟღერს.",
+    "from": "afb68d1eea"
+  },
+  "assist.nowPlaying": {
+    "text": "ახლა ჟღერს",
+    "from": "1c388f146f"
+  },
+  "assist.backTo": {
+    "text": "დაბრუნება: {key}",
+    "from": "e0139cf7d0"
+  },
+  "assist.relation": {
+    "text": "მიმართება",
+    "from": "33a5a7571b"
+  },
+  "assist.move": {
+    "text": "მიქსის სვლა",
+    "from": "efeb941e06"
+  },
+  "assist.pickMood": {
+    "text": "აირჩიეთ განწყობა…",
+    "from": "7cf77a3496"
+  },
+  "assist.close": {
+    "text": "დახურვა",
+    "from": "bbfa773e5a"
+  },
+  "assist.change": {
+    "text": "შეცვლა",
+    "from": "64fbd995d3"
+  },
+  "assist.choose": {
+    "text": "არჩევა",
+    "from": "78b7c9f6d6"
+  },
+  "assist.intense": {
+    "text": "მძაფრი",
+    "from": "42b74e4d07"
+  },
+  "assist.calm": {
+    "text": "მშვიდი",
+    "from": "7930bf9fc2"
+  },
+  "assist.dark": {
+    "text": "ბნელი",
+    "from": "ae1ef01432"
+  },
+  "assist.bright": {
+    "text": "ნათელი",
+    "from": "8d87070201"
+  },
+  "assist.sound": {
+    "text": "ჟღერადობა",
+    "from": "3a4d00fdf6"
+  },
+  "assist.tempoTip": {
+    "text": "შეეხეთ, რომ მოისმინოთ ამ განწყობის ტემპი",
+    "from": "543c136940"
+  },
+  "assist.bpmRange": {
+    "text": "{lo}-{hi} BPM",
+    "from": "de37661ac6"
+  },
+  "assist.pickMove": {
+    "text": "აირჩიეთ სვლა ზემოთ, რომ ნახოთ, საით წახვიდეთ შემდეგ.",
+    "from": "cad8f861d0"
+  },
+  "assist.nextKey": {
+    "text": "შემდეგი ტონალობა",
+    "from": "3d880772f1"
+  },
+  "assist.legend": {
+    "text": "უფრო ნათელი/ბნელი = ფერის ცვლა &nbsp;·&nbsp; უწყვეტი{arrow}ჭრა = ნახტომის სიდიდე",
+    "from": "6298d93295"
+  },
+  "assist.moreBolder": {
+    "text": "მეტი - უფრო თამამი ტონალობები",
+    "from": "0f079ec47a"
+  },
+  "assist.less": {
+    "text": "ნაკლები",
+    "from": "526cb7425a"
+  },
+  "move.muchBrighter": {
+    "text": "გაცილებით ნათელი",
+    "from": "da921c44a2"
+  },
+  "move.brighter": {
+    "text": "უფრო ნათელი",
+    "from": "f545eda98f"
+  },
+  "move.same": {
+    "text": "იგივე სინათლე",
+    "from": "059518684c"
+  },
+  "move.darker": {
+    "text": "უფრო ბნელი",
+    "from": "520f62c5b9"
+  },
+  "move.muchDarker": {
+    "text": "გაცილებით ბნელი",
+    "from": "84e98b9fec"
+  },
+  "hard.0": {
+    "text": "უწყვეტი",
+    "from": "662a2c3a94"
+  },
+  "hard.1": {
+    "text": "რბილი",
+    "from": "968c009e49"
+  },
+  "hard.2": {
+    "text": "საშუალო",
+    "from": "d404968ea9"
+  },
+  "hard.3": {
+    "text": "მკვეთრი",
+    "from": "20a89915f1"
+  },
+  "hard.4": {
+    "text": "ძალიან მკვეთრი",
+    "from": "4008178087"
+  },
+  "hard.5": {
+    "text": "ჭრა",
+    "from": "38d13bda5c"
+  },
+  "tip.relMinor": {
+    "text": "პარალელური მინორი - იგივე ნიშნები გასაღებთან",
+    "from": "1c988d7075"
+  },
+  "tip.relMajor": {
+    "text": "პარალელური მაჟორი - იგივე ნიშნები გასაღებთან",
+    "from": "e829a2c024"
+  },
+  "tip.dominant": {
+    "text": "დომინანტა - ერთი ნიშნით განსხვავდება",
+    "from": "bb6768ce87"
+  },
+  "tip.subdominant": {
+    "text": "სუბდომინანტა - ერთი ნიშნით განსხვავდება",
+    "from": "40952ffd27"
+  },
+  "tip.two": {
+    "text": "ორი ნაბიჯი წრეზე",
+    "from": "3c220d0d41"
+  },
+  "tip.three": {
+    "text": "შორეული - ფერის მკაფიო ცვლა",
+    "from": "533f636e3d"
+  },
+  "tip.far": {
+    "text": "შორს - თამამი ნახტომი",
+    "from": "779f53cd8e"
+  },
+  "tip.samePitch": {
+    "text": "იგივე სიმაღლე",
+    "from": "f61b871485"
+  },
+  "tip.pitch.one": {
+    "text": "სიმაღლე: {n} ნახევარტონი",
+    "from": "6dc979e91c"
+  },
+  "tip.pitch.other": {
+    "text": "სიმაღლე: {n} ნახევარტონი",
+    "from": "6dc979e91c"
+  },
+  "tip.colour": {
+    "text": "{mode} ელფერი",
+    "from": "9aa871b815"
+  },
+  "rel.neighbours": {
+    "text": "კვინტით მეზობლები",
+    "from": "4788fa9e4a"
+  },
+  "rel.neighbours.text": {
+    "text": "დომინანტა და სუბდომინანტა - კვინტით დაშორებული ტონალობები (V და IV). ყველაზე საბაზისო სვლა; მათ იყენებს ყოველი ბლუზი და პოპ-სიმღერის მისამღერის ყოველი აწევა. დოდან: სოლი და ფა.",
+    "from": "ccb00a76de"
+  },
+  "rel.minmed": {
+    "text": "პატარა ტერციით ნათესაობა",
+    "from": "1c2d5b5889"
+  },
+  "rel.minmed.text": {
+    "text": "პატარა ტერციით დაშორება (დო↔მი♭ / დო↔ლა). გლუვი, მაგრამ მოულოდნელი გადასვლა გაოცებისა და სიდიადის განცდისთვის, დომინანტის გარეშე. კინემატოგრაფიული - ფინალური მისამღერის აწევა პატარა ტერციით.",
+    "from": "aca4dd4e55"
+  },
+  "rel.majmed": {
+    "text": "დიდი ტერციით ნათესაობა",
+    "from": "00154126e8"
+  },
+  "rel.majmed.text": {
+    "text": "დიდი ტერციით დაშორება (დო↔მი / დო↔ლა♭). ეპიკური ქრომატული მედიანტა - აღმავალი, არამიწიერი. Star Wars-ის მუსიკა; კოლტრეინის Giant Steps მათ გავლით ტრიალებს.",
+    "from": "b0c347c111"
+  },
+  "rel.tritone": {
+    "text": "ტრიტონი",
+    "from": "2903321f3c"
+  },
+  "rel.tritone.text": {
+    "text": "ტრიტონით დაშორება (დო↔ფა♯). ჯაზური ტრიტონული ჩანაცვლება: ii-V-I-ში G7 შეცვალეთ D♭7-ით და ბანი ქრომატულად ჩავა. ასევე მუქარის კლასიკური ელფერი.",
+    "from": "514c85b805"
+  },
+  "rel.dim7": {
+    "text": "ხიდი dim7-ით",
+    "from": "c7f72e85fa"
+  },
+  "rel.dim7.text": {
+    "text": "სიმეტრიული შემცირებული სეპტაკორდი ერთდროულად რამდენიმე ტონალობას ეკუთვნის - ჩასვით და თითქმის ნებისმიერ ტონალობაში გადადით. რომანტიზმის ეპოქის ტელეპორტი; მუნჯი კინოს საშიშროების აკორდები.",
+    "from": "f91c2fc15b"
+  },
+  "rel.neapolitan": {
+    "text": "ნეაპოლიტანური",
+    "from": "1aba4bbde1"
+  },
+  "rel.neapolitan.text": {
+    "text": "♭II, ტონიკაზე ნახევარი ტონით მაღლა (დო→რე♭), ჩვეულებრივ კადანსის წინ. ბნელი, დრამატული სიმძიმე - ბეთჰოვენი; ფლამენკოს ესპანური ჟღერადობა.",
+    "from": "824770512d"
+  },
+  "rel.nrlP": {
+    "text": "ერთსახელა (P)",
+    "from": "66ebbec453"
+  },
+  "rel.nrlP.text": {
+    "text": "იგივე მთავარი ტონი, მაჟორი ↔ მინორი (C↔Cm). განწყობის ყველაზე პირდაპირი შებრუნება: გმირის თემა მინორში გადადის, როცა ის ეცემა. იგივე მელოდია, საპირისპირო გრძნობა.",
+    "from": "387966d138"
+  },
+  "rel.nrlR": {
+    "text": "პარალელური (R)",
+    "from": "80bd66a3a7"
+  },
+  "rel.nrlR.text": {
+    "text": "პარალელური მაჟორი/მინორი, იგივე ნიშნები გასაღებთან (C↔Am). ყველაზე გლუვი სვლა - შვიდივე ბგერა საერთოა. უამრავი კუპლეტისა და მისამღერის წყვილი.",
+    "from": "94252ce315"
+  },
+  "rel.nrlL": {
+    "text": "შემავალი ტონის ცვლა (L)",
+    "from": "d2c7f1c4c5"
+  },
+  "rel.nrlL.text": {
+    "text": "C↔Em - ორი საერთო ბგერა (მი და სოლი). ტკბილ-მწარე, ეკონომიური სვლა ხმების გატარებაში; P-L-R ჯაჭვები კინოს გლუვ ქრომატულ ჰარმონიას ქმნის.",
+    "from": "61d9a5e809"
+  },
+  "dj.lift": {
+    "text": "ენერგიის აწევა",
+    "from": "ac87cd240a"
+  },
+  "dj.lift.sub": {
+    "text": "+1 ნაბიჯი · გლუვი",
+    "from": "3291ed567d"
+  },
+  "dj.drop": {
+    "text": "ენერგიის დაწევა",
+    "from": "2e34b7a0a6"
+  },
+  "dj.drop.sub": {
+    "text": "-1 ნაბიჯი · გლუვი",
+    "from": "ca519720d1"
+  },
+  "dj.bigLift": {
+    "text": "დიდი აწევა",
+    "from": "ff156f6d3d"
+  },
+  "dj.bigLift.sub": {
+    "text": "+2 ნაბიჯი · უფრო თამამი",
+    "from": "f4db918e97"
+  },
+  "dj.bigDrop": {
+    "text": "დიდი დაწევა",
+    "from": "a90a77ca8c"
+  },
+  "dj.bigDrop.sub": {
+    "text": "-2 ნაბიჯი · უფრო თამამი",
+    "from": "df5aeff7c2"
+  },
+  "dj.switch": {
+    "text": "განწყობის შეცვლა",
+    "from": "d55aac765a"
+  },
+  "dj.switch.sub": {
+    "text": "მაჟორისა და მინორის გადართვა",
+    "from": "8e7a892962"
+  },
+  "mood.action.name": {
+    "text": "ექშენი",
+    "from": "97c89a4d66"
+  },
+  "mood.action.traj": {
+    "text": "მაქსიმალური ენერგიის აფეთქება",
+    "from": "a1963da9dd"
+  },
+  "mood.tension.name": {
+    "text": "დაძაბულობა",
+    "from": "471e1c6039"
+  },
+  "mood.tension.traj": {
+    "text": "პიკზე ჩერდება, არასოდეს იხსნება",
+    "from": "5ee8937147"
+  },
+  "mood.suspense.name": {
+    "text": "სასპენსი",
+    "from": "abd40b2a3a"
+  },
+  "mood.suspense.traj": {
+    "text": "ნელა იზრდება დრამატული პიკისკენ",
+    "from": "f46e62a0d9"
+  },
+  "mood.horror.name": {
+    "text": "საშინელება",
+    "from": "cf80dcfced"
+  },
+  "mood.horror.traj": {
+    "text": "უეცარი შიში, არაპროგნოზირებადი",
+    "from": "31186772c5"
+  },
+  "mood.detective.name": {
+    "text": "დეტექტივი",
+    "from": "4306cdbf11"
+  },
+  "mood.detective.traj": {
+    "text": "აქტიური ძიება - დრამატული გამოაშკარავება",
+    "from": "2578513514"
+  },
+  "mood.sneaky.name": {
+    "text": "ფარულად",
+    "from": "809395b6dc"
+  },
+  "mood.sneaky.traj": {
+    "text": "ფრთხილი, ჩუმი სვლა, კულმინაციის გარეშე",
+    "from": "6a96c04493"
+  },
+  "mood.mysterious.name": {
+    "text": "იდუმალება",
+    "from": "89f329e471"
+  },
+  "mood.mysterious.traj": {
+    "text": "სტატიკური, უპასუხო კითხვა",
+    "from": "93073a2d1c"
+  },
+  "mood.sad.name": {
+    "text": "სევდა",
+    "from": "8057f8b2a5"
+  },
+  "mood.sad.traj": {
+    "text": "ხანგრძლივი მწუხარება, დაღმავალი რკალი",
+    "from": "88dddad656"
+  },
+  "mood.nostalgic.name": {
+    "text": "ნოსტალგია",
+    "from": "07f3547aef"
+  },
+  "mood.nostalgic.traj": {
+    "text": "ჩაფიქრებული, დაუკმაყოფილებელი ლტოლვა",
+    "from": "ae0cf60ec3"
+  },
+  "mood.running.name": {
+    "text": "დევნა",
+    "from": "73989d9c59"
+  },
+  "mood.running.traj": {
+    "text": "თანაბარი ნეიტრალური ენერგია, სიუჟეტური პიკის გარეშე",
+    "from": "a3fda677e0"
+  },
+  "mood.peaceful.name": {
+    "text": "სიმშვიდე",
+    "from": "049d15a482"
+  },
+  "mood.peaceful.traj": {
+    "text": "მშვიდი უძრაობა, ზრდის გარეშე",
+    "from": "b6baa11a1d"
+  },
+  "mood.romantic.name": {
+    "text": "რომანტიკა",
+    "from": "b0c22e56bf"
+  },
+  "mood.romantic.traj": {
+    "text": "ლტოლვით სავსე აღმასვლა და დაშვება, ნაზი",
+    "from": "270a485cdb"
+  },
+  "mood.hopeful.name": {
+    "text": "იმედი",
+    "from": "2fc428d1a5"
+  },
+  "mood.hopeful.traj": {
+    "text": "მომავლისკენ მიმართული, სინათლისკენ იზრდება",
+    "from": "01b747d7ff"
+  },
+  "mood.quirky.name": {
+    "text": "უცნაურობა",
+    "from": "735224ad8a"
+  },
+  "mood.quirky.traj": {
+    "text": "არაპროგნოზირებადი, ცელქი",
+    "from": "f85691486c"
+  },
+  "mood.magical.name": {
+    "text": "ჯადოსნური",
+    "from": "1265b5fc7a"
+  },
+  "mood.magical.traj": {
+    "text": "ცნობისმოყვარეობა, რომელიც გაოცებაში გადადის",
+    "from": "028b46632a"
+  },
+  "mood.happy.name": {
+    "text": "სიხარული",
+    "from": "be31a86c98"
+  },
+  "mood.happy.traj": {
+    "text": "ნათელი, სადღესასწაულო ენერგია, ხანგრძლივი",
+    "from": "9b007e6996"
+  },
+  "mood.heroic.name": {
+    "text": "გმირული",
+    "from": "5b617bc29a"
+  },
+  "mood.heroic.traj": {
+    "text": "მზარდი ბრძოლა, გამარჯვება ჯერ არ არის მოპოვებული",
+    "from": "9971876fbf"
+  },
+  "mood.triumph.name": {
+    "text": "ტრიუმფი",
+    "from": "1f04a67e44"
+  },
+  "mood.triumph.traj": {
+    "text": "გამარჯვება მოპოვებულია და მწვერვალზე ნარჩუნდება",
+    "from": "7c2f50ed7e"
+  },
+  "mood.epic.name": {
+    "text": "ეპიკური",
+    "from": "b3efd0d2dd"
+  },
+  "mood.epic.traj": {
+    "text": "უსაზღვრო სივრცე, ხანგრძლივი სიდიადე",
+    "from": "dfe34d52d1"
+  },
+  "lib.axis-progression.name": {
+    "text": "ოთხაკორდიანი პოპ-ციკლი",
+    "from": "e2dea63d9e"
+  },
+  "lib.axis-progression.why": {
+    "text": "სამი მაჟორული აკორდი ერთ მინორულს გარს აკრავს, ამიტომ ციკლი იმედიანად ჟღერს ერთადერთი ჩრდილით, და მისი ნებისმიერი გადანაცვლება შეიძლება დასაწყისად იქცეს.",
+    "from": "e35d93ae17"
+  },
+  "lib.fifties-progression.name": {
+    "text": "50-იანების მიმდევრობა",
+    "from": "2b79ee82ac"
+  },
+  "lib.fifties-progression.why": {
+    "text": "ტონიკა პარალელურ მინორზე ეშვება და IV-ისა და V-ის გავლით ბრუნდება - 1950-იანების ბალადების ნაზი, მერხევი ციკლი.",
+    "from": "d6d4c6714a"
+  },
+  "lib.i-iv-vi-v.name": {
+    "text": "50-იანების მიმდევრობა, ჯერ IV",
+    "from": "5c9f7876c9"
+  },
+  "lib.i-iv-vi-v.why": {
+    "text": "50-იანების ციკლი, სადაც vi და IV ადგილს იცვლიან, ამიტომ მინორული აკორდი გვიან ჩნდება, V კი პირდაპირ სახლში აბრუნებს.",
+    "from": "1ae8b6e431"
+  },
+  "lib.sleep-walk-changes.name": {
+    "text": "50-იანების მიმდევრობა, მინორული iv",
+    "from": "2ba2d9cc3a"
+  },
+  "lib.sleep-walk-changes.why": {
+    "text": "50-იანების ციკლი მინორად ქცეული IV-ით, რაც დომინანტამდე ოცნებით სავსე, ტკბილ-მწარე ოხვრას ამატებს.",
+    "from": "e1b49d7d0d"
+  },
+  "lib.three-chord-i-iv-v.name": {
+    "text": "I-IV-V (სამაკორდიანი სიმღერა)",
+    "from": "c28a0cbdd8"
+  },
+  "lib.three-chord-i-iv-v.why": {
+    "text": "ტონიკა, სუბდომინანტა და დომინანტა ყველაზე მარტივი რიგით - როკ-ენ-როლის, ფოლკისა და ქანთრის სამაკორდიანი ძრავა.",
+    "from": "23c7ef5115"
+  },
+  "lib.sonics-i-biii-iv-biii.name": {
+    "text": "გარაჟ-როკის ციკლი bIII-ით",
+    "from": "01007ba3c4"
+  },
+  "lib.sonics-i-biii-iv-biii.why": {
+    "text": "როცა Louie Louie-ს ციკლში V-ს ნასესხები bIII ცვლის, გარაჟ-როკის რიფი უფრო ბნელ, ბლუზურ ელფერს იძენს.",
+    "from": "dbbee64467"
+  },
+  "lib.double-plagal.name": {
+    "text": "I-bVII-IV (ორმაგი პლაგალური)",
+    "from": "f9f9ffe63c"
+  },
+  "lib.double-plagal.why": {
+    "text": "bVII კვარტით ეშვება IV-ზე, IV კი კვარტით I-ზე - ორი პლაგალური ნაბიჯი ზედიზედ, ამიტომ ციკლი ღიად და ჰიმნურად ჟღერს და არა დასრულებულად.",
+    "from": "9b00a69049"
+  },
+  "lib.mixolydian-i-bvii-iv-v.name": {
+    "text": "მიქსოლიდიური ციკლი V-მდე",
+    "from": "b5d26a00ed"
+  },
+  "lib.mixolydian-i-bvii-iv-v.why": {
+    "text": "მიქსოლიდიური დაღმასვლა bVII-ისა და IV-ის გავლით, რომელიც ისევ V-ისკენ ბრუნდება - როკის თავდაჯერებულობა ნამდვილ კადანსთან ერთად.",
+    "from": "934ec5c835"
+  },
+  "lib.chromatic-descending-5-6.name": {
+    "text": "ორმაგი პლაგალური V-ით",
+    "from": "95e78e647a"
+  },
+  "lib.chromatic-descending-5-6.why": {
+    "text": "აკორდების ორი წყვილი, თითოეულში კვინტით დაშორებული, მეორე წყვილი პირველზე მთელი ტონით დაბლაა, ამიტომ ციკლი მოდუნებული, ღია ჟღერადობით სრიალებს ქვემოთ.",
+    "from": "c2a3680ce8"
+  },
+  "lib.aeolian-shuttle.name": {
+    "text": "i-bVII-bVI-bVII (ეოლიური რხევა)",
+    "from": "8d86ae59ac"
+  },
+  "lib.aeolian-shuttle.why": {
+    "text": "მინორული ტონიკა ორი მთელი ტონით ეშვება და ისევ ადის - პირქუში როკ-ციკლი შემავალი ტონის გარეშე.",
+    "from": "f88f2d5b23"
+  },
+  "lib.aeolian-descent.name": {
+    "text": "i-bVII-bVI (ეოლიური დაღმასვლა)",
+    "from": "396bb72bd0"
+  },
+  "lib.aeolian-descent.why": {
+    "text": "სამი აკორდი პირდაპირ ეშვება ბუნებრივი მინორის გამაზე - მძიმე, ფატალისტური ვარდნა, რომელიც ისევ ტონიკაზე ბრუნდება.",
+    "from": "34fa27ca2b"
+  },
+  "lib.creep-progression.name": {
+    "text": "მედიანტით აღმასვლა, მაჟორული III",
+    "from": "a555e2e5ff"
+  },
+  "lib.creep-progression.why": {
+    "text": "მაჟორული III ციკლს ანათებს, შემდეგ კი IV მინორად იქცევა, ამიტომ იმედი და იმედგაცრუება ყოველ ტაქტში ადგილს იცვლიან.",
+    "from": "dd1e16ba01"
+  },
+  "lib.major-line-cliche.name": {
+    "text": "მაჟორული კლიშე",
+    "from": "4f99f70e30"
+  },
+  "lib.major-line-cliche.why": {
+    "text": "ერთი შიდა ხმა ნელ-ნელა ადის კვინტიდან სექსტამდე და ბრუნდება გაბმული ტონიკური ბანის თავზე, რაც ერთ აკორდს მოძრაობის შეგრძნებას აძლევს.",
+    "from": "1c5f1d44f3"
+  },
+  "lib.extended-plagal.name": {
+    "text": "bVI-bIII-bVII-IV-I (გაფართოებული პლაგალური)",
+    "from": "98baa0c1d9"
+  },
+  "lib.extended-plagal.why": {
+    "text": "ხუთი მაჟორული აკორდი, ერთმანეთისგან კვარტით დაშორებული, პლაგალურ ნაბიჯებს სახლამდე აჯაჭვავს - გრძელი, მგორავი ვარდნა ტონიკაში.",
+    "from": "ac6355d679"
+  },
+  "lib.hotel-california.name": {
+    "text": "მინორული ციკლი დაღმავალი კვარტებით",
+    "from": "9e8023ee35"
+  },
+  "lib.hotel-california.why": {
+    "text": "აკორდების ყოველი წყვილი კვარტით ეშვება, ამიტომ მინორული ციკლი ნათელ მაჟორულ აკორდებს გაივლის, სანამ დომინანტა უკან დააბრუნებს.",
+    "from": "c7311cd189"
+  },
+  "lib.bvii-v7-i-cadence.name": {
+    "text": "bVII-V7-I კადანსი",
+    "from": "9ba709df36"
+  },
+  "lib.bvii-v7-i-cadence.why": {
+    "text": "ნასესხები bVII დომინანტსეპტაკორდს ეყრდნობა სახლამდე - 1960-იანების როკისა და ვესტერნების მუსიკის ჟღარუნა გიტარული კადანსი.",
+    "from": "c1a793a2e8"
+  },
+  "lib.biii-v7-i-cadence.name": {
+    "text": "bIII-V7-I კადანსი",
+    "from": "596c0ac0e4"
+  },
+  "lib.biii-v7-i-cadence.why": {
+    "text": "ნასესხები bIII დომინანტას მოულოდნელი, ოდნავ ბნელი აწევით ამზადებს, სანამ ტონიკაზე გადავა.",
+    "from": "bb78b595bf"
+  },
+  "lib.plagal-sigh.name": {
+    "text": "IV-iv-I (პლაგალური ოხვრა)",
+    "from": "40c7babc17"
+  },
+  "lib.plagal-sigh.why": {
+    "text": "IV ბნელდება iv-ად: VI საფეხური ნახევარი ტონით ეშვება ტონიკის კვინტაზე - სენტიმენტალური ოხვრა სახლამდე.",
+    "from": "f463de6578"
+  },
+  "lib.i-i7-iv-iv.name": {
+    "text": "პლაგალური ოხვრა I7-დან",
+    "from": "936dc17cbf"
+  },
+  "lib.i-i7-iv-iv.why": {
+    "text": "ტონიკას სეპტიმა ემატება, რაც მას IV-ისკენ უბიძგებს, შემდეგ კი IV მინორად იქცევა - ეკლესიური, ტკბილ-მწარე გზა დასაწყისისკენ.",
+    "from": "b44d3b88aa"
+  },
+  "lib.puff.name": {
+    "text": "მედიანტით აღმასვლა",
+    "from": "1ed9567346"
+  },
+  "lib.puff.why": {
+    "text": "მედიანტის ტრიადა ტონიკასა და სუბდომინანტას შორის ჩნდება - რბილი, ფოლკური ნაბიჯი, რომელიც IV-ზე აწევას აყოვნებს.",
+    "from": "399c4c2145"
+  },
+  "lib.minor-puff.name": {
+    "text": "მინორული მედიანტით აღმასვლა",
+    "from": "98c1325d6a"
+  },
+  "lib.minor-puff.why": {
+    "text": "მინორული ტონიკა პარალელურ მაჟორზე ადის და შემდეგ iv-ზე - ბალადის ფორმა, რომელიც ერთდროულად თბილად და ფატალისტურად ჟღერს.",
+    "from": "8afa4da5e3"
+  },
+  "lib.aeolian-lament.name": {
+    "text": "i-bVII-bVI-v (ეოლიური ლამენტო)",
+    "from": "4c6e0ea057"
+  },
+  "lib.aeolian-lament.why": {
+    "text": "ანდალუზიური დაღმასვლა, რომელიც მინორულ v-ზე მთავრდება, ამიტომ კადანსი მოდალური რჩება და შემავალ ტონამდე არასოდეს მაღლდება.",
+    "from": "d10892bb60"
+  },
+  "lib.comfortably-numb-descent.name": {
+    "text": "ეოლიური დაღმასვლა iv-მდე",
+    "from": "5317b1bb7c"
+  },
+  "lib.comfortably-numb-descent.why": {
+    "text": "ლამენტოს დაღმასვლა დომინანტას გამოტოვებს და iv-ზე ჩერდება, ამიტომ ციკლი ეშვება ტონიკისკენ ყოველგვარი მიზიდულობის გარეშე.",
+    "from": "84a57d6582"
+  },
+  "lib.pentatonic-minor-ascent.name": {
+    "text": "მინორული მედიანტით აღმასვლა, მაჟორული IV",
+    "from": "059a7862ba"
+  },
+  "lib.pentatonic-minor-ascent.why": {
+    "text": "აკორდების მთავარი ტონები ადის: i, bIII, IV, bVI, მაჟორული IV კი გზაზე დორიულ სინათლეს მატებს.",
+    "from": "07ecf72cca"
+  },
+  "lib.minor-hopscotch.name": {
+    "text": "მინორული „კლასობანას“ ციკლი",
+    "from": "dc1318707f"
+  },
+  "lib.minor-hopscotch.why": {
+    "text": "„კლასობანას“ ციკლი მინორში, ნამდვილი დომინანტით, ამიტომ ტონიკისკენ აღმასვლა შემავალი ტონის მკვეთრ მიზიდულობას იძენს.",
+    "from": "3067d49e20"
+  },
+  "lib.major-descending-tetrachord.name": {
+    "text": "დიატონური ლამენტო მაჟორში",
+    "from": "81de7bc49d"
+  },
+  "lib.major-descending-tetrachord.why": {
+    "text": "ბანი ეშვება 1-7-6-5 რბილი შებრუნებების ქვეშ - ლამენტოს მაჟორული ნათესავი, რომელიც ნახევარ კადანსზე ჩერდება.",
+    "from": "a010f3391b"
+  },
+  "lib.magical-mystery-descent.name": {
+    "text": "ქრომატული ლამენტო მაჟორში",
+    "from": "d4430ba8c7"
+  },
+  "lib.magical-mystery-descent.why": {
+    "text": "ბანი ქრომატულად ეშვება ტონიკის ქვეშ, IV კი მინორად იქცევა - ლამენტოს ნაღვლიანი მაჟორული ნათესავი.",
+    "from": "9757ff7af9"
+  },
+  "lib.stairway-descent.name": {
+    "text": "ქრომატული დაღმავალი ბანი",
+    "from": "d3b12b8ca2"
+  },
+  "lib.stairway-descent.why": {
+    "text": "ბანი ნახევარტონებით ეშვება გაბმული მინორული ტონიკის ქვეშ და ერთ აკორდს ნელ, მოჩვენებისებურ დაღმასვლად აქცევს.",
+    "from": "054afcfa2f"
+  },
+  "lib.while-my-guitar-descent.name": {
+    "text": "დორიული დაღმავალი ბანი",
+    "from": "2cb0ba2b88"
+  },
+  "lib.while-my-guitar-descent.why": {
+    "text": "ბანი მინორული ტონიკიდან ეშვება დორიული IV7-ის გავლით დადაბლებულ VI საფეხურამდე - დაღლილი, მოსრიალე ლამენტო.",
+    "from": "718f1b3abc"
+  },
+  "lib.dream-on-descent.name": {
+    "text": "მელოდიური მინორის დაღმავალი ბანი",
+    "from": "3fbbe74426"
+  },
+  "lib.dream-on-descent.why": {
+    "text": "ნახევრად შემცირებული აკორდი ამაღლებულ VI საფეხურზე დაღმავალი ბანის შუაშია და გზად მელოდიური მინორის ელფერს სესხულობს.",
+    "from": "5e06804e0d"
+  },
+  "lib.ii-v-i-major.name": {
+    "text": "ii-V-I",
+    "from": "3569df9d21"
+  },
+  "lib.ii-v-i-major.why": {
+    "text": "II საფეხურისა და დომინანტის სეპტაკორდები კვინტებით ეშვება ტონიკაზე, რომელიც დიდი მაჟორული სეპტაკორდია - ჯაზის საბაზისო კადანსი.",
+    "from": "c20de0d8bb"
+  },
+  "lib.minor-ii-v-i.name": {
+    "text": "მინორული ii-V-i",
+    "from": "0f52d2741d"
+  },
+  "lib.minor-ii-v-i.why": {
+    "text": "ნახევრად შემცირებული ii და ალტერირებული დომინანტა მინორულ ტონიკაზე ეშვება - მაჟორულ კადანსზე უფრო ბნელი და დაძაბული.",
+    "from": "6dd06f8b7e"
+  },
+  "lib.tritone-substitution.name": {
+    "text": "ii-bII7-I (ტრიტონული ჩანაცვლება)",
+    "from": "3a5fe31ca5"
+  },
+  "lib.tritone-substitution.why": {
+    "text": "დომინანტას ტრიტონით დაშორებული დომინანტა ცვლის, ამიტომ ბანი ნახევარტონებით სრიალებს ტონიკისკენ.",
+    "from": "83d245bbd5"
+  },
+  "lib.backdoor-progression.name": {
+    "text": "Backdoor მიმდევრობა",
+    "from": "338e4a1138"
+  },
+  "lib.backdoor-progression.why": {
+    "text": "ტონიკას ბემოლური მხრიდან, ნასესხები მინორული აკორდებით უახლოვდება - V-I-ზე უფრო რბილი, ნაღვლიანი მისვლა.",
+    "from": "bb27b8aa82"
+  },
+  "lib.i-vi-ii-v.name": {
+    "text": "I-vi-ii-V ტერნარაუნდი",
+    "from": "e9912af844"
+  },
+  "lib.i-vi-ii-v.why": {
+    "text": "ორტაქტიანი კვინტური წრე, რომელიც ტონიკას ტოვებს და დომინანტაზე ბრუნდება - სტანდარტული ხერხი, რომ პიესა უწყვეტად ტრიალებდეს.",
+    "from": "bcb1932c6d"
+  },
+  "lib.i-vi7-ii7-v7.name": {
+    "text": "ტერნარაუნდი მეორეული დომინანტით",
+    "from": "ea91fd2a9e"
+  },
+  "lib.i-vi7-ii7-v7.why": {
+    "text": "როცა vi დომინანტსეპტაკორდად იქცევა, ტერნარაუნდი ii-ისკენ მეორეული დომინანტის მიზიდულობას იძენს - უფრო ნათელი, დაჟინებული სვინგი.",
+    "from": "125b56f89e"
+  },
+  "lib.iii-vi-ii-v.name": {
+    "text": "მედიანტის ტერნარაუნდი",
+    "from": "f3d615953c"
+  },
+  "lib.iii-vi-ii-v.why": {
+    "text": "კვინტური წრე, რომელიც მედიანტიდან იწყება, ამიტომ ტერნარაუნდი ტონიკას ბოლომდე არიდებს თავს.",
+    "from": "bd903f625b"
+  },
+  "lib.ragtime-progression.name": {
+    "text": "რეგტაიმის მიმდევრობა",
+    "from": "521a2c17ce"
+  },
+  "lib.ragtime-progression.why": {
+    "text": "დომინანტსეპტაკორდების ჯაჭვი, სადაც თითოეული კვინტით ქვემოთ, მომდევნოში გადადის, ხტუნვით ბრუნდება ტონიკაზე.",
+    "from": "69d5104338"
+  },
+  "lib.ragtime-three-chord.name": {
+    "text": "რეგტაიმის სამაკორდიანი მიმდევრობა",
+    "from": "a449c2085c"
+  },
+  "lib.ragtime-three-chord.why": {
+    "text": "II საფეხური დომინანტსეპტაკორდად იქცევა, ამიტომ მეორე დომინანტასავით უბიძგებს V-ისკენ, სანამ სახლში დაბრუნდება.",
+    "from": "a120e71202"
+  },
+  "lib.raised-four-diminished-cadence.name": {
+    "text": "შემცირებული კადანსი ♯IV-ზე",
+    "from": "9bf66fa47f"
+  },
+  "lib.raised-four-diminished-cadence.why": {
+    "text": "შემცირებული სეპტაკორდი ამაღლებულ IV საფეხურზე ნახევარი ტონით ეყრდნობა დომინანტას - რეგტაიმისა და სალონური მუსიკის კადანსი.",
+    "from": "d24a5f28b3"
+  },
+  "lib.ii-biii-aug-i.name": {
+    "text": "გადიდებული აკორდი დომინანტის ნაცვლად",
+    "from": "8885669199"
+  },
+  "lib.ii-biii-aug-i.why": {
+    "text": "გადიდებულ აკორდს bIII-ზე დომინანტასთან საერთო შემავალი ტონი აქვს და ამაღლებულ კვინტას ამატებს - V-ის ბურუსიანი შემცვლელი.",
+    "from": "1dd3476386"
+  },
+  "lib.back-cycled-ii-v-chain.name": {
+    "text": "უკუღმა აწყობილი ii-V ჯაჭვი",
+    "from": "70ee0fccb2"
+  },
+  "lib.back-cycled-ii-v-chain.why": {
+    "text": "რეგტაიმის ჯაჭვის ყოველ დომინანტას თავისი ii ემატება, ამიტომ აკორდების წყვილები კვინტებით ეშვება გრძელი სპირალით სახლისკენ.",
+    "from": "cf6ec26c13"
+  },
+  "lib.chromatic-ii-v-chain.name": {
+    "text": "დაღმასვლა ტრიტონული ჩანაცვლებით",
+    "from": "952afef15e"
+  },
+  "lib.chromatic-ii-v-chain.why": {
+    "text": "ტრიტონული შემცვლელები ყოველ მეორე აკორდს ნახევარი ტონით დაბლა სვამს, ამიტომ ბანი ქრომატულად ეშვება ტონიკამდე.",
+    "from": "85bc6a1ef4"
+  },
+  "lib.rhythm-changes-a.name": {
+    "text": "სვინგის ტერნარაუნდი, A ნაწილი",
+    "from": "c5cbe9a831"
+  },
+  "lib.rhythm-changes-a.why": {
+    "text": "სწრაფი, ორდარტყმიანი ტერნარაუნდები ტონიკის გარშემო ტრიალებს, შემდეგ კი I7-IV-iv სვლა კადანსამდე პლაგალურ ოხვრას სესხულობს.",
+    "from": "f55008175d"
+  },
+  "lib.rhythm-changes-bridge.name": {
+    "text": "ბრიჯი დომინანტების ჯაჭვით",
+    "from": "ac6f7534fd"
+  },
+  "lib.rhythm-changes-bridge.why": {
+    "text": "თითო დომინანტსეპტაკორდზე ორი ტაქტი - კვინტური წრით ძირითადი ტონალობისკენ.",
+    "from": "c6f0dd2dd9"
+  },
+  "lib.montgomery-ward-bridge.name": {
+    "text": "აღმავალი ii-V ბრიჯი",
+    "from": "0a1a80df81"
+  },
+  "lib.montgomery-ward-bridge.why": {
+    "text": "ორი ii-V წყვილი მთელი ტონით ადის IV-დან V-მდე - გალანტური მონტეს სეკვენციის ჯაზური შთამომავალი.",
+    "from": "3b10a4642b"
+  },
+  "lib.stomp-progression.name": {
+    "text": "სტომპის მიმდევრობა",
+    "from": "58d3faf55e"
+  },
+  "lib.stomp-progression.why": {
+    "text": "IV7-ის, ამაღლებული IV საფეხურის შემცირებული აკორდისა და ტონიკის კვარტსექსტაკორდის რხევა რეგტაიმის ტერნარაუნდით მთავრდება - სვინგის ეპოქის რიფ-მისამღერი.",
+    "from": "a0b80602df"
+  },
+  "lib.coltrane-changes.name": {
+    "text": "დიდი ტერციების ციკლი",
+    "from": "30802f18bd"
+  },
+  "lib.coltrane-changes.why": {
+    "text": "დიდი ტერციით დაშორებულ ტონალობებს თითოეულს თავისი დომინანტა ეხება, ამიტომ ერთი კადანსი სამ ტონალურ ცენტრს გადის.",
+    "from": "e54e0a7288"
+  },
+  "lib.tune-up-changes.name": {
+    "text": "დაღმავალი ii-V-I სეკვენცია",
+    "from": "6b4122084a"
+  },
+  "lib.tune-up-changes.why": {
+    "text": "ერთი და იგივე ii-V-I ჯერ ჟღერს, შემდეგ კი მთელი ტონით დაბლა გადადის, ამიტომ ტონალური ცენტრი კიბესავით ეშვება.",
+    "from": "f8719a3de7"
+  },
+  "lib.tadd-dameron-turnaround.name": {
+    "text": "ტერნარაუნდი ბემოლური მხრიდან",
+    "from": "24de8c220f"
+  },
+  "lib.tadd-dameron-turnaround.why": {
+    "text": "ბემოლური მხრიდან ნასესხები აკორდები ჯერ კვინტებით ეშვება, შემდეგ ნახევარი ტონით - ტონიკისკენ დაბრუნების მდიდრული ქრომატული გზა.",
+    "from": "e99b0ac5e6"
+  },
+  "lib.chromatic-turnaround.name": {
+    "text": "ქრომატული ტერნარაუნდი",
+    "from": "6a6739d287"
+  },
+  "lib.chromatic-turnaround.why": {
+    "text": "vi-ისა და V-ის ტრიტონული შემცვლელები ბანს ნახევარტონებით ჩამოასრიალებს bIII-დან ტონიკამდე.",
+    "from": "b43e6c4cbe"
+  },
+  "lib.passing-diminished-turnaround.name": {
+    "text": "ტერნარაუნდი გამავალი შემცირებულით",
+    "from": "949c343767"
+  },
+  "lib.passing-diminished-turnaround.why": {
+    "text": "შემცირებული სეპტაკორდი ნახევარი ტონით ჩადის ii-ზე - გოსპელის ელფერის გამავალი აკორდი ტერნარაუნდის შიგნით.",
+    "from": "cb1b91e94c"
+  },
+  "lib.autumn-leaves-a.name": {
+    "text": "მაჟორული, შემდეგ მინორული ii-V-I",
+    "from": "97749dca2b"
+  },
+  "lib.autumn-leaves-a.why": {
+    "text": "ii-V-I-ს პარალელურ მაჟორში პასუხობს ii-V-i მინორში - ორი კადანსი, კვინტური წრით დაკავშირებული.",
+    "from": "ffce7a9609"
+  },
+  "lib.all-the-things-a.name": {
+    "text": "კვინტური წრე ახალ ტონალობამდე",
+    "from": "3949926f90"
+  },
+  "lib.all-the-things-a.why": {
+    "text": "მთავარი ტონები კვინტებით ეშვება vi-დან IV-მდე, შემდეგ კი ერთი დომინანტა პიესას დიდი ტერციით მაღლა, ახალ ტონალობაში აიყვანს.",
+    "from": "08310b6745"
+  },
+  "lib.lady-bird-changes.name": {
+    "text": "თექვსმეტტაქტიანი backdoor ფორმა",
+    "from": "3db6ffec5d"
+  },
+  "lib.lady-bird-changes.why": {
+    "text": "backdoor ii-V-ები ბემოლურ ტონალობებს სტუმრობს, დამამთავრებელი დეიმერონის ტერნარაუნდი კი სახლისკენ სრიალებს - თექვსმეტტაქტიანი ციკლი, სავსე რბილი ქრომატული ფერებით.",
+    "from": "4ea2e418bb"
+  },
+  "lib.solar-changes.name": {
+    "text": "მინორული თორმეტტაქტიანი ii-V ჯაჭვი",
+    "from": "be90604571"
+  },
+  "lib.solar-changes.why": {
+    "text": "მინორ-მაჟორული ტონიკა ii-V-I კადანსების ჯაჭვს იწყებს, რომელიც სულ ახალ ტონალობებზე ეშვება, სანამ მინორული ii-V არ დააბრუნებს.",
+    "from": "a57fc15a48"
+  },
+  "lib.so-what-form.name": {
+    "text": "დორიული AABA, ნახევარი ტონით მაღლა",
+    "from": "a729f02f3b"
+  },
+  "lib.so-what-form.why": {
+    "text": "თექვსმეტი ტაქტი ერთ დორიულ მინორულ სეპტაკორდზე, რვა ნახევარი ტონით მაღლა და რვა ისევ უკან, ამიტომ ფერი კილოდან მოდის და არა აკორდების ცვლიდან.",
+    "from": "3cdbdc5eb7"
+  },
+  "lib.maiden-voyage-changes.name": {
+    "text": "მოდალური ფორმა sus-აკორდებით",
+    "from": "380f5c1ec7"
+  },
+  "lib.maiden-voyage-changes.why": {
+    "text": "sus-დომინანტები ოთხტაქტიანი ბლოკებით მოძრაობს, ამიტომ ჰარმონია ცურავს და კადანსამდე არასოდეს მიდის.",
+    "from": "48680eeafc"
+  },
+  "lib.take-the-a-train-a.name": {
+    "text": "სვინგის A ნაწილი II7-ით",
+    "from": "763fae735f"
+  },
+  "lib.take-the-a-train-a.why": {
+    "text": "II7-ის ორი ტაქტი, მელოდიაში ამაღლებული IV საფეხურით, ტონიკას ნათელ, მთელტონიან აწევას აძლევს, სანამ ii-V სახლში დააბრუნებს.",
+    "from": "4aded290f3"
+  },
+  "lib.minor-line-cliche.name": {
+    "text": "მინორული კლიშე",
+    "from": "df42a4a5cf"
+  },
+  "lib.minor-line-cliche.why": {
+    "text": "ერთი ხმა მთავარი ტონიდან ნახევარტონებით ეშვება გაბმული მინორული აკორდის შიგნით - პირქუში შესავლის კლასიკური ჟღერადობა.",
+    "from": "b154dd0017"
+  },
+  "lib.twelve-bar-blues.name": {
+    "text": "თორმეტტაქტიანი ბლუზი",
+    "from": "1d5cfac704"
+  },
+  "lib.twelve-bar-blues.why": {
+    "text": "ოთხი ტაქტი ტონიკა, ორი სუბდომინანტა და დომინანტა-სუბდომინანტის ტერნარაუნდი - ბლუზის კითხვა-პასუხის ჩარჩო.",
+    "from": "950f02f9dd"
+  },
+  "lib.twelve-bar-quick-change.name": {
+    "text": "თორმეტტაქტიანი ბლუზი, სწრაფი ცვლა",
+    "from": "37bbf6a26a"
+  },
+  "lib.twelve-bar-quick-change.why": {
+    "text": "მე-2 ტაქტი IV-ზე ხტება და ბრუნდება, ამიტომ ფორმა უფრო ადრე იძვრის და უფრო მძაფრად სვინგავს, ვიდრე ნელი ცვლისას.",
+    "from": "ea5fcd74fa"
+  },
+  "lib.bebop-blues.name": {
+    "text": "ბიბოპ-ბლუზი",
+    "from": "dbcc8e20d2"
+  },
+  "lib.bebop-blues.why": {
+    "text": "თორმეტტაქტიანი ფორმა ii-V მიდგომებით, ამაღლებული IV საფეხურის შემცირებული აკორდითა და მეორეული დომინანტებით, ამიტომ ყოველი ტაქტი მომდევნოზე მიუთითებს.",
+    "from": "66703aa07c"
+  },
+  "lib.bird-blues.name": {
+    "text": "ბლუზი დაღმავალი ii-V-ებით",
+    "from": "810180ec32"
+  },
+  "lib.bird-blues.why": {
+    "text": "დაღმავალი ii-V წყვილები ბლუზის უბრალო აკორდებს ცვლის და მთელი და ნახევარი ტონებით სპირალურად ეშვება ტერნარაუნდამდე.",
+    "from": "765d13c028"
+  },
+  "lib.minor-blues.name": {
+    "text": "მინორული ბლუზი",
+    "from": "e734ff379b"
+  },
+  "lib.minor-blues.why": {
+    "text": "ბლუზის ფორმა მინორულ ტონალობაში, სადაც bVI7 ნახევარი ტონით ეშვება დომინანტაზე უფრო ბნელი ტერნარაუნდისთვის.",
+    "from": "e114b865fa"
+  },
+  "lib.eight-bar-key-to-the-highway.name": {
+    "text": "რვატაქტიანი ბლუზი",
+    "from": "96c363ce4a"
+  },
+  "lib.eight-bar-key-to-the-highway.why": {
+    "text": "დომინანტა მე-2 ტაქტში ჩნდება, ამიტომ მოკლე ფორმა I-ს, V-სა და IV-ს შორის ირხევა სწრაფ, სასაუბრო ფრაზებში.",
+    "from": "0e20380679"
+  },
+  "lib.eight-bar-worried-life.name": {
+    "text": "რვატაქტიანი ბლუზი, IV მე-3 ტაქტში",
+    "from": "b6788affdf"
+  },
+  "lib.eight-bar-worried-life.why": {
+    "text": "ორ-ორი ტაქტი ტონიკასა და სუბდომინანტაზე, შემდეგ სწრაფი I-IV, I-V ტერნარაუნდი - ალბათ ყველაზე გავრცელებული რვატაქტიანი ბლუზი.",
+    "from": "5ed822b842"
+  },
+  "lib.eight-bar-heartbreak-hotel.name": {
+    "text": "რვატაქტიანი ბლუზი, გრძელი ტონიკა",
+    "from": "5a3267ad16"
+  },
+  "lib.eight-bar-heartbreak-hotel.why": {
+    "text": "ოთხი ტაქტი პირქუში ტონიკისა მოკლე IV-V-I დასასრულამდე - მკაცრი რვატაქტიანი ბლუზი, რომლის მთელი სიმძიმე დასაწყისშია.",
+    "from": "8ad811190d"
+  },
+  "lib.eight-bar-walkin-by-myself.name": {
+    "text": "რვატაქტიანი ბლუზი, სწრაფი დასასრული",
+    "from": "77adafd334"
+  },
+  "lib.eight-bar-walkin-by-myself.why": {
+    "text": "ოთხი ტაქტი ტონიკაზე, შემდეგ თითო ტაქტი IV-ზე, V-ზე, I-ზე და V-ზე - არატრადიციული რვატაქტიანი ფორმა, რომელიც დასასრულს აჩქარებს.",
+    "from": "b68071f8da"
+  },
+  "lib.eight-bar-trouble-in-mind.name": {
+    "text": "რვატაქტიანი ბლუზი, მინორული iv, VI7",
+    "from": "f1979e67b4"
+  },
+  "lib.eight-bar-trouble-in-mind.why": {
+    "text": "მინორული iv და მეორეული დომინანტა ამ გოსპელის ელფერის რვატაქტიან ბლუზს უფრო ტკბილ, სიმღერისებურ მოხვევას აძლევს.",
+    "from": "bc1ba36fb2"
+  },
+  "lib.eight-bar-sitting-on-top.name": {
+    "text": "რვატაქტიანი ბლუზი, მინორული iv",
+    "from": "c4c52b0c3e"
+  },
+  "lib.eight-bar-sitting-on-top.why": {
+    "text": "ტონიკის სეპტაკორდი IV-ზე გადადის, შემდეგ ნასესხებ iv-ზე, მერე მოდის დომინანტა და ორმაგი ტერნარაუნდი - ქანთრი-ბლუზის რვატაქტიანი ფორმა.",
+    "from": "14af4432fc"
+  },
+  "lib.eight-bar-aint-nobodys-business.name": {
+    "text": "რვატაქტიანი ბლუზი, მაჟორული III",
+    "from": "5f04b9047c"
+  },
+  "lib.eight-bar-aint-nobodys-business.why": {
+    "text": "მაჟორული III, ნასესხები iv და vi-ii-V ტერნარაუნდი რვა ტაქტს სევდიანი სასიყვარულო ბალადის ფორმას აძლევს.",
+    "from": "0cdbd91b33"
+  },
+  "lib.eight-bar-twelve-minus-four.name": {
+    "text": "რვატაქტიანი ბლუზი, იწყება IV-ით",
+    "from": "eebb4df724"
+  },
+  "lib.eight-bar-twelve-minus-four.why": {
+    "text": "სუბდომინანტით დაწყება მსმენელს პირდაპირ თორმეტტაქტიანი ბლუზის მეორე სტრიქონში აგდებს.",
+    "from": "dbc5e9fd74"
+  },
+  "lib.sixteen-bar-extended-tonic.name": {
+    "text": "თექვსმეტტაქტიანი ბლუზი, გრძელი ტონიკა",
+    "from": "5c60446274"
+  },
+  "lib.sixteen-bar-extended-tonic.why": {
+    "text": "რვა ტაქტი ტონიკაზე წყვეტილი რიტმით (stop-time) ჩვეულებრივ თორმეტტაქტიან დასასრულამდე, ამიტომ დაძაბულობა ერთ აკორდზე იზრდება.",
+    "from": "301e05f25a"
+  },
+  "lib.sixteen-bar-repeated-middle.name": {
+    "text": "თექვსმეტტაქტიანი ბლუზი, შუა ნაწილი ორჯერ",
+    "from": "0263596e1a"
+  },
+  "lib.sixteen-bar-repeated-middle.why": {
+    "text": "IV-დან I-მდე სტრიქონი ტერნარაუნდამდე ორჯერ იმღერება - ფოლკ-ბლუზის ფორმა, რომელიც შუა ნაწილს აგრძელებს.",
+    "from": "dbbd59c66c"
+  },
+  "lib.sixteen-bar-repeated-turnaround.name": {
+    "text": "თექვსმეტტაქტიანი ბლუზი, გრძელი ტერნარაუნდი",
+    "from": "48e5d5e585"
+  },
+  "lib.sixteen-bar-repeated-turnaround.why": {
+    "text": "V-IV ტერნარაუნდი სამჯერ ზედიზედ ჟღერს, ამიტომ ფორმის დასასრული გრუვში ეკიდება, სანამ დაეშვება.",
+    "from": "e0a65bed76"
+  },
+  "lib.i-iv-vamp.name": {
+    "text": "პლაგალური ვამპი",
+    "from": "7bbc9dd5ab"
+  },
+  "lib.i-iv-vamp.why": {
+    "text": "ტონიკა და სუბდომინანტა წინ და უკან ირხევა - ღია, ეკლესიური გრუვი გოსპელის ვამპებისა და სოულის კუპლეტების უკან.",
+    "from": "5a795527ae"
+  },
+  "lib.gospel-four-five-flat-six-flat-seven-one.name": {
+    "text": "გოსპელის აღმავალი დასასრული",
+    "from": "675d1adf36"
+  },
+  "lib.gospel-four-five-flat-six-flat-seven-one.why": {
+    "text": "ორი დიატონური და ორი ნასესხები ნაბიჯი თანდათან ადის ტონიკამდე - დრამატული გოსპელ-დასასრული.",
+    "from": "5359668631"
+  },
+  "lib.minor-three-chord.name": {
+    "text": "მინორული სამაკორდიანი სიმღერა",
+    "from": "398de47393"
+  },
+  "lib.minor-three-chord.why": {
+    "text": "მინორული ტონიკა და სუბდომინანტა მაჟორული დომინანტით - ჰარმონიული მინორის ძრავა ნელი R&B-ბალადებისთვისაც და ქუჩის გიტარის სიმღერებისთვისაც.",
+    "from": "27f630eab7"
+  },
+  "lib.i-vi-two-chord.name": {
+    "text": "ვამპი პარალელური მინორით",
+    "from": "0b41ad3883"
+  },
+  "lib.i-vi-two-chord.why": {
+    "text": "ტონიკასა და პარალელურ მინორს ორი საერთო ბგერა აქვს, ამიტომ ვამპი რბილად ირხევა ნათელსა და ნაზს შორის.",
+    "from": "ae291d450e"
+  },
+  "lib.pachelbel-canon.name": {
+    "text": "პახელბელის კანონის მიმდევრობა",
+    "from": "0d4877cc64"
+  },
+  "lib.pachelbel-canon.why": {
+    "text": "ბანი კვარტით ეშვება და სეკუნდით ადის განმეორებადი ნიმუშით, ამიტომ აკორდები მოხდენილად ეშვება და ნათლად ჟღერს.",
+    "from": "b579924b0e"
+  },
+  "lib.galant-romanesca.name": {
+    "text": "რომანესკას სქემა",
+    "from": "f1c1e11c49"
+  },
+  "lib.galant-romanesca.why": {
+    "text": "საფეხურებრივად დაღმავალი ბანი, რომელზეც ძირითადი სახის და პირველი შებრუნების აკორდები მონაცვლეობს - გალანტური სტილის კეთილშობილი გამხსნელი სვლა.",
+    "from": "6318bd2f81"
+  },
+  "lib.prinner.name": {
+    "text": "პრინერის სქემა",
+    "from": "1dc7ef36d7"
+  },
+  "lib.prinner.why": {
+    "text": "ბანი ეშვება 4-3-2-1 დაღმავალი ზედა ხმის ქვეშ - გალანტური სტილის ნაზი პასუხი გამხსნელ ფრაზაზე.",
+    "from": "d720eb3370"
+  },
+  "lib.fonte.name": {
+    "text": "ფონტეს სქემა",
+    "from": "d9d1b97d2f"
+  },
+  "lib.fonte.why": {
+    "text": "კადანსი მინორულ ii-ზე მეორდება ერთი საფეხურით დაბლა, უკვე მაჟორში, ამიტომ ფრაზა შადრევნის წყალივით ეშვება.",
+    "from": "c2f31c3d75"
+  },
+  "lib.monte.name": {
+    "text": "მონტეს სქემა",
+    "from": "582d9083b9"
+  },
+  "lib.monte.why": {
+    "text": "ყოველი მეორეული დომინანტა ერთი საფეხურით მაღლა გადადის, ამიტომ ფრაზა მთის ბილიკივით ადის დომინანტისკენ.",
+    "from": "47e492a19f"
+  },
+  "lib.ponte.name": {
+    "text": "პონტეს სქემა",
+    "from": "0fe359f393"
+  },
+  "lib.ponte.why": {
+    "text": "დომინანტა ორღანული პუნქტივით ჟღერს, მელოდია კი ადის - ხიდი, რომელიც ტონიკის დაბრუნების მოლოდინს ზრდის.",
+    "from": "acae835bbb"
+  },
+  "lib.galant-do-re-mi.name": {
+    "text": "დო-რე-მი სქემა",
+    "from": "399e77a362"
+  },
+  "lib.galant-do-re-mi.why": {
+    "text": "მელოდია ადის 1-2-3 საფეხურებზე ტონიკის, დომინანტისა და ისევ ტონიკის თავზე - მარტივი და თავდაჯერებული დასაწყისი.",
+    "from": "a822283799"
+  },
+  "lib.meyer.name": {
+    "text": "მეიერის სქემა",
+    "from": "eea7baf3cb"
+  },
+  "lib.meyer.why": {
+    "text": "ტონიკა დომინანტაზე გადადის და ბრუნდება, ბანი კი მოძრაობს 1-2-7-1 - დაბალანსებული კითხვა-პასუხის დასაწყისი.",
+    "from": "0c4d6be593"
+  },
+  "lib.sol-fa-mi.name": {
+    "text": "სოლ-ფა-მი სქემა",
+    "from": "3e5efd963e"
+  },
+  "lib.sol-fa-mi.why": {
+    "text": "მელოდია ეშვება 5-4-4-3, ბანი კი ii-მდე ადის და შემავალი ტონის გავლით ბრუნდება - სასახლის სტილის გამხსნელი სვლა.",
+    "from": "6d41c9bd6e"
+  },
+  "lib.fenaroli.name": {
+    "text": "ფენაროლის სქემა",
+    "from": "8fa83d8486"
+  },
+  "lib.fenaroli.why": {
+    "text": "დომინანტა-ტონიკის ორი წყვილი, ბანი ადის 7-1-2-3 - წრიული ფიგურა, რომელიც ტონიკის გარშემო ტრიალებს.",
+    "from": "4205fae486"
+  },
+  "lib.quiescenza.name": {
+    "text": "კვიეშენცას სქემა",
+    "from": "95a3db525b"
+  },
+  "lib.quiescenza.why": {
+    "text": "ტონიკურ ორღანულ პუნქტზე ზედა ხმა დადაბლებულ VII საფეხურამდე ეშვება და ისევ ადის - მშვიდი დამამთავრებელი ჟესტი კადანსის შემდეგ.",
+    "from": "1fd5406e3f"
+  },
+  "lib.indugio.name": {
+    "text": "ინდუჯოს სქემა",
+    "from": "91a752be5f"
+  },
+  "lib.indugio.why": {
+    "text": "ჰარმონია სუბდომინანტაზე ყოვნდება, სანამ ბანი ამაღლებულ IV საფეხურზე ავა - შეგნებული შეყოვნება კადანსის წინ.",
+    "from": "a9f94daca3"
+  },
+  "lib.cadenza-semplice.name": {
+    "text": "კადენცა სემპლიჩე",
+    "from": "9371c9c3eb"
+  },
+  "lib.cadenza-semplice.why": {
+    "text": "ბანი ადის 3-4-5 დომინანტამდე და ტონიკაზე ეშვება - უბრალო გალანტური კადანსი.",
+    "from": "c3baafa3a3"
+  },
+  "lib.cadenza-composta.name": {
+    "text": "კადანსური კვარტსექსტაკორდი",
+    "from": "cbc2c46ab0"
+  },
+  "lib.cadenza-composta.why": {
+    "text": "ტონიკის კვარტსექსტაკორდი დომინანტის ბანზე V7-ს აყოვნებს - კლასიკური მუსიკის დიდებული რთული კადანსი.",
+    "from": "4eeb9ddc18"
+  },
+  "lib.cadenza-doppia.name": {
+    "text": "კადენცა დოპია",
+    "from": "d6c3d0482f"
+  },
+  "lib.cadenza-doppia.why": {
+    "text": "დომინანტა გაბმულია, მის თავზე კი კვარტსექსტაკორდი და დაყოვნებული კვარტა გადადის - მორთული, საზეიმო კადანსი.",
+    "from": "ec3a8b3268"
+  },
+  "lib.converging-cadence.name": {
+    "text": "შემხვედრი კადანსი",
+    "from": "034fef7597"
+  },
+  "lib.converging-cadence.why": {
+    "text": "ბანი ქრომატულად ადის 3-4-#4-5 ნახევარ კადანსამდე, მელოდია კი ეშვება - ხმები დომინანტაზე ერთმანეთს ხვდება.",
+    "from": "0276cd1399"
+  },
+  "lib.galant-deceptive-cadence.name": {
+    "text": "შეწყვეტილი კადანსი",
+    "from": "5c69278bf1"
+  },
+  "lib.galant-deceptive-cadence.why": {
+    "text": "ბანი დომინანტამდე ადის, შემდეგ კი I-ზე დაშვების ნაცვლად vi-ზე ადის - კადანსი, რომელიც მიზანს გვერდს უვლის.",
+    "from": "36555ddd1e"
+  },
+  "lib.circle-of-fifths-major.name": {
+    "text": "დიატონური კვინტური წრე (მაჟორი)",
+    "from": "1a8e019485"
+  },
+  "lib.circle-of-fifths-major.why": {
+    "text": "დაღმავალი კვინტებით ყოველი დიატონური აკორდი ჟღერს - სეკვენცია, რომელიც შეუჩერებლად მიდის და თავის დასაწყისს უბრუნდება.",
+    "from": "5a776c849b"
+  },
+  "lib.circle-of-fifths-minor.name": {
+    "text": "დიატონური კვინტური წრე (მინორი)",
+    "from": "f34cc13ecb"
+  },
+  "lib.circle-of-fifths-minor.why": {
+    "text": "მინორული წრე პარალელურ მაჟორს გაივლის, სანამ დომინანტა მინორულ ტონიკაზე არ დააბრუნებს.",
+    "from": "fef2fc8ec4"
+  },
+  "lib.rule-of-the-octave-ascending.name": {
+    "text": "ოქტავის წესი (აღმავალი)",
+    "from": "3b9069ff1b"
+  },
+  "lib.rule-of-the-octave-ascending.why": {
+    "text": "აღმავალი მაჟორული გამის ბანის ყოველ საფეხურს თავისი სტანდარტული ბაროკოს აკორდი აქვს, ამიტომ უბრალო გამა სრულ მიმდევრობად იქცევა.",
+    "from": "2970c752b6"
+  },
+  "lib.rule-of-the-octave-descending.name": {
+    "text": "ოქტავის წესი (დაღმავალი)",
+    "from": "8e5677dfd0"
+  },
+  "lib.rule-of-the-octave-descending.why": {
+    "text": "დაღმავალი გამა ჰარმონიზებულია VI საფეხურზე V-ში ხანმოკლე გადახრით - მოდელი ნებისმიერი დაღმავალი ბანის აკომპანემენტისთვის.",
+    "from": "fee813a810"
+  },
+  "lib.lament-bass-diatonic.name": {
+    "text": "დიატონური ლამენტოს ბანი",
+    "from": "95a26c4976"
+  },
+  "lib.lament-bass-diatonic.why": {
+    "text": "ბანი ოთხი საფეხურით ეშვება ტონიკიდან დომინანტამდე რბილი მინორული შებრუნებების ქვეშ - ბაროკოში მწუხარების ემბლემა.",
+    "from": "473696fc34"
+  },
+  "lib.lament-bass-chromatic.name": {
+    "text": "ქრომატული ლამენტოს ბანი",
+    "from": "1c18d91759"
+  },
+  "lib.lament-bass-chromatic.why": {
+    "text": "ბანი ნახევარტონებით ეშვება ტონიკიდან დომინანტამდე და ყოველი ქრომატული ნაბიჯი გლოვას სიმძიმეს მატებს.",
+    "from": "2d67899696"
+  },
+  "lib.phrygian-half-cadence.name": {
+    "text": "ფრიგიული ნახევარი კადანსი",
+    "from": "28144204f2"
+  },
+  "lib.phrygian-half-cadence.why": {
+    "text": "ბანი ნახევარი ტონით ეშვება დადაბლებული VI საფეხურიდან დომინანტაზე - არქაული, კითხვითი დასასრული მინორში.",
+    "from": "b4a352a5e4"
+  },
+  "lib.ascending-5-6-sequence.name": {
+    "text": "აღმავალი 5-6 სეკვენცია",
+    "from": "dbf45fd38b"
+  },
+  "lib.ascending-5-6-sequence.why": {
+    "text": "ყოველ აკორდს მომდევნოსთან საერთო ბანი აქვს, შემდეგ ბანი ერთი საფეხურით ადის, ამიტომ მუსიკა საფეხურ-საფეხურ მაღლა მიიწევს.",
+    "from": "9daa4a1ad2"
+  },
+  "lib.descending-5-6-sequence.name": {
+    "text": "დაღმავალი 5-6 სეკვენცია",
+    "from": "ef489fe644"
+  },
+  "lib.descending-5-6-sequence.why": {
+    "text": "ძირითადი სახის აკორდები პირველ შებრუნებებს ენაცვლება საფეხურებრივად დაღმავალ ბანზე - გლუვი, მღერადი დაღმასვლა.",
+    "from": "bba791ae33"
+  },
+  "lib.rosalia-sequence.name": {
+    "text": "სეკვენცია: კვარტით მაღლა, ტერციით დაბლა",
+    "from": "e7bf538e6e"
+  },
+  "lib.rosalia-sequence.why": {
+    "text": "მთავარი ტონები კვარტით ადის და ტერციით ეშვება, ამიტომ აკორდების ყოველი წყვილი წინაზე ერთი საფეხურით მაღლაა - მხიარული აღმასვლა.",
+    "from": "371ee46492"
+  },
+  "lib.la-folia.name": {
+    "text": "ლა ფოლია",
+    "from": "b8621e1795"
+  },
+  "lib.la-folia.why": {
+    "text": "ნელი სარაბანდის ბასო ოსტინატო, რომელიც მინორულ ტონიკას, დომინანტასა და პარალელურ მაჟორს შორის ირხევა - შექმნილი უსასრულო ვარიაციებისთვის.",
+    "from": "ba610929ef"
+  },
+  "lib.romanesca-ground.name": {
+    "text": "რომანესკას ბასო ოსტინატო",
+    "from": "47c3e86f9a"
+  },
+  "lib.romanesca-ground.why": {
+    "text": "ბასო ოსტინატო, რომელიც პარალელურ მაჟორში იწყება, მინორში გადადის და ბრუნდება - მეთექვსმეტე საუკუნის იმპროვიზაციის საფუძველი.",
+    "from": "2154407893"
+  },
+  "lib.passamezzo-antico.name": {
+    "text": "პასამეცო ანტიკო",
+    "from": "b2852e3ab7"
+  },
+  "lib.passamezzo-antico.why": {
+    "text": "მინორული ტონიკა და VII საფეხურის აკორდი მონაცვლეობს, შემდეგ პარალელური მაჟორი და დომინანტა - რენესანსის ბასო ოსტინატო უამრავი ცეკვის საფუძველში.",
+    "from": "35afc604aa"
+  },
+  "lib.passamezzo-moderno.name": {
+    "text": "პასამეცო მოდერნო",
+    "from": "b22721de89"
+  },
+  "lib.passamezzo-moderno.why": {
+    "text": "ტონიკა სუბდომინანტასა და დომინანტას ენაცვლება ორ დაბალანსებულ ნაწილში - რენესანსის მაჟორული ბასო ოსტინატო, რომელიც ხალხურმა სიმღერამ მემკვიდრეობით მიიღო.",
+    "from": "da9f324a26"
+  },
+  "lib.neapolitan-cadence.name": {
+    "text": "ნეაპოლიტანური კადანსი",
+    "from": "761ac51492"
+  },
+  "lib.neapolitan-cadence.why": {
+    "text": "დადაბლებული II საფეხური IV საფეხურის ბანზე დომინანტისკენ მიდგომას ამუქებს მძაფრი ნახევარტონიანი დაშვებით.",
+    "from": "aa71238ce7"
+  },
+  "lib.italian-sixth-cadence.name": {
+    "text": "კადანსი იტალიური სექსტით",
+    "from": "f7b5f83c56"
+  },
+  "lib.italian-sixth-cadence.why": {
+    "text": "დადაბლებული VI საფეხური ბანში და ამაღლებული IV მის თავზე ნახევარი ტონით გარეთ იშლება დომინანტაზე.",
+    "from": "bf09ed895d"
+  },
+  "lib.german-sixth-cadence.name": {
+    "text": "კადანსი გერმანული სექსტით",
+    "from": "dc7aa26aa8"
+  },
+  "lib.german-sixth-cadence.why": {
+    "text": "აკორდი, რომელიც დადაბლებულ VI საფეხურზე დომინანტსეპტაკორდივით ჟღერს, კადანსური კვარტსექსტაკორდის გავლით გადადის - V-ისკენ მდიდრული მიდგომა.",
+    "from": "0c9b055c1b"
+  },
+  "lib.picardy-third.name": {
+    "text": "კადანსი პიკარდიული ტერციით",
+    "from": "2951f85f2a"
+  },
+  "lib.picardy-third.why": {
+    "text": "მინორული მიმდევრობა, რომელიც მაჟორულ ტონიკაზე მთავრდება, ამიტომ ბოლო აკორდი ჩრდილის შემდეგ სინათლესავით მოდის.",
+    "from": "f995c4a41f"
+  },
+  "lib.tristan-progression.name": {
+    "text": "ტრისტანის აკორდი",
+    "from": "ac01a8a41f"
+  },
+  "lib.tristan-progression.why": {
+    "text": "ნახევრად შემცირებული აკორდი დომინანტსეპტაკორდში დნება, რომელიც ტონიკამდე ვერასოდეს აღწევს - რომანტიკული ლტოლვის ემბლემა.",
+    "from": "b659818117"
+  },
+  "lib.moravian-cadence.name": {
+    "text": "მორავიული კადანსი",
+    "from": "8918548872"
+  },
+  "lib.moravian-cadence.why": {
+    "text": "დამატებული სექსტის მქონე სუბდომინანტის კიდურა ბგერები ტონით შიგნით მოძრაობს ტონიკის პირველ შებრუნებაზე - რბილი, ხალხურისებრი დასასრული.",
+    "from": "058ea68f15"
+  },
+  "lib.dorian-shuttle.name": {
+    "text": "i7-IV7 (დორიული რხევა)",
+    "from": "e11a35a528"
+  },
+  "lib.dorian-shuttle.why": {
+    "text": "მაჟორულ IV-ს დორიული კილოს ამაღლებული VI საფეხური მოაქვს, ამიტომ მინორული ვამპი თავისუფლად და რიტმულად ჟღერს და არა სევდიანად.",
+    "from": "9f6cd15512"
+  },
+  "lib.dorian-i-biii-bvii-iv.name": {
+    "text": "დორიული ოთხაკორდიანი ციკლი",
+    "from": "a0a7bceb87"
+  },
+  "lib.dorian-i-biii-bvii-iv.why": {
+    "text": "მინორულ ტონიკას ბოლოს მაჟორული IV პასუხობს, ამიტომ ციკლი მინორულ სიბნელესა და დორიულ სინათლეს შორის ირხევა.",
+    "from": "97aa6f2952"
+  },
+  "lib.aeolian-i-bvi-shuttle.name": {
+    "text": "მინორული რხევა bVI-ით",
+    "from": "26377a9f9e"
+  },
+  "lib.aeolian-i-bvi-shuttle.why": {
+    "text": "მინორულ ტონიკასა და დადაბლებული VI საფეხურის მაჟორულ აკორდს ორი საერთო ბგერა აქვს - მკაცრი, მწუხარე ორაკორდიანი რხევა.",
+    "from": "803045c7e7"
+  },
+  "lib.mixolydian-subtonic-shuttle.name": {
+    "text": "I-bVII (რხევა VII საფეხურით)",
+    "from": "f7936da18a"
+  },
+  "lib.mixolydian-subtonic-shuttle.why": {
+    "text": "ტონიკა და მთელი ტონით დაბლა მდგომი მაჟორული აკორდი მონაცვლეობს დომინანტის გარეშე - მიქსოლიდიური როკის თავისუფალი, თავდაჯერებული ჟღერადობა.",
+    "from": "255c078a83"
+  },
+  "lib.lydian-shuttle.name": {
+    "text": "I-II (ლიდიური რხევა)",
+    "from": "95fc20d0ad"
+  },
+  "lib.lydian-shuttle.why": {
+    "text": "მაჟორულ II-ს ამაღლებული IV საფეხური მოაქვს, ამიტომ ტონიკა თითქოს გაოცებით მაღლა ცურავს.",
+    "from": "a08503bdd6"
+  },
+  "lib.lydian-cadence.name": {
+    "text": "II-IV-I (ლიდიური კადანსი)",
+    "from": "469d221122"
+  },
+  "lib.lydian-cadence.why": {
+    "text": "ლიდიური II IV-ზე ეშვება, შემდეგ სახლში - მზიანი კადანსი, რომელიც დომინანტას საერთოდ არიდებს თავს.",
+    "from": "f2d7c65cf4"
+  },
+  "lib.phrygian-vamp.name": {
+    "text": "i-bII (ფრიგიული ვამპი)",
+    "from": "a0a6675be7"
+  },
+  "lib.phrygian-vamp.why": {
+    "text": "ნახევარი ტონი მინორული ტონიკის ზემოთ მუქარით სავსე, ეგზოტიკურ მიზიდულობას ქმნის - ფრიგიული მეტალ-რიფების საფუძველი.",
+    "from": "d0ced3e5a3"
+  },
+  "lib.phrygian-i-bii-biii.name": {
+    "text": "i-bII-bIII (ფრიგიული აღმასვლა)",
+    "from": "f9e2722ec9"
+  },
+  "lib.phrygian-i-bii-biii.why": {
+    "text": "რიფი მინორული ტონიკიდან ჯერ ნახევარი ტონით, შემდეგ მთელი ტონით ადის - ბნელი, მძიმედ მოქანავე ფრიგიული ფიგურა.",
+    "from": "9c62067e71"
+  },
+  "lib.aeolian-i-bvi-iv-bvii.name": {
+    "text": "ეოლიური მეტალ-ციკლი",
+    "from": "57e700a933"
+  },
+  "lib.aeolian-i-bvi-iv-bvii.why": {
+    "text": "მინორული ტონიკა bVI-ზე ეშვება და iv-ისა და bVII-ის გავლით ბრუნდება - მოდალური ციკლი შემავალი ტონის გარეშე.",
+    "from": "ddcacba351"
+  },
+  "lib.aeolian-cadence.name": {
+    "text": "bVI-bVII-i (ეოლიური კადანსი)",
+    "from": "4ce22e6a15"
+  },
+  "lib.aeolian-cadence.why": {
+    "text": "ორი მაჟორული აკორდი მთელი ტონით ადის მინორულ ტონიკამდე - გმირული, მაგრამ პირქუში მისვლა.",
+    "from": "b746d630d4"
+  },
+  "lib.chromatic-mediant-bvi.name": {
+    "text": "ქრომატული მედიანტა, დიდი ტერცია",
+    "from": "d179b8fd1e"
+  },
+  "lib.chromatic-mediant-bvi.why": {
+    "text": "დიდი ტერციით დაბლა მდგომ მაჟორულ აკორდს ტონიკასთან ერთი საერთო ბგერა აქვს - ფერის უეცარი, მოკაშკაშე ცვლა.",
+    "from": "48532bb08d"
+  },
+  "lib.chromatic-mediant-biii.name": {
+    "text": "ქრომატული მედიანტა, პატარა ტერცია",
+    "from": "f2653aebf2"
+  },
+  "lib.chromatic-mediant-biii.why": {
+    "text": "ტონიკაზე პატარა ტერციით მაღლა მდგომ მაჟორულ აკორდს მასთან ერთი საერთო ბგერა აქვს - თამამი, კინემატოგრაფიული ბიძგი.",
+    "from": "b29658ecdc"
+  },
+  "lib.hexatonic-pole.name": {
+    "text": "ჰექსატონური პოლუსი",
+    "from": "1a6d1c30a6"
+  },
+  "lib.hexatonic-pole.why": {
+    "text": "მაჟორულ ტონიკაზე დიდი ტერციით დაბლა მდგომ მინორულ აკორდს მასთან არცერთი საერთო ბგერა არ აქვს - უცნაური, არამიწიერი ცვლა.",
+    "from": "b829e42759"
+  },
+  "lib.doubly-chromatic-biii.name": {
+    "text": "I-biii (ორმაგად ქრომატული მედიანტა)",
+    "from": "f44d4dc006"
+  },
+  "lib.doubly-chromatic-biii.why": {
+    "text": "მაჟორულ ტონიკაზე პატარა ტერციით მაღლა მდგომ მინორულ აკორდს საერთო ბგერები არ აქვს - ბნელი, დამაბნეველი ბიძგი.",
+    "from": "73a486e227"
+  },
+  "lib.imperial-march-mediant.name": {
+    "text": "i-bvi (მინორული ქრომატული მედიანტა)",
+    "from": "d0c1d7a446"
+  },
+  "lib.imperial-march-mediant.why": {
+    "text": "დიდი ტერციით დაშორებულ ორ მინორულ აკორდს ერთი საერთო ბგერა აქვს - მიმდევრობა, რომელსაც კინომუსიკა ბოროტების, ძალაუფლებისა და მუქარისთვის იყენებს.",
+    "from": "872ee7f430"
+  },
+  "lib.minor-plagal-shuttle.name": {
+    "text": "მინორული პლაგალური კადანსი",
+    "from": "98c1225723"
+  },
+  "lib.minor-plagal-shuttle.why": {
+    "text": "ნასესხები მინორული iv გაბმულ ტონიკაზე ტკბილ-მწარე, ლტოლვით სავსე ნათებას იძლევა.",
+    "from": "d1895ed87d"
+  },
+  "lib.man-of-steel-progression.name": {
+    "text": "გმირული ციკლი bVI-ით",
+    "from": "b4f49bb943"
+  },
+  "lib.man-of-steel-progression.why": {
+    "text": "ნასესხები bVI ტონიკასა და IV-ს შორის გმირულ მაჟორს ჩრდილს აყენებს - გმირობა, რომლის ქვეშაც საფრთხე იმალება.",
+    "from": "5c96701354"
+  },
+  "lib.interstellar-progression.name": {
+    "text": "ემბიენტური მინორული ციკლი",
+    "from": "2e352db010"
+  },
+  "lib.interstellar-progression.why": {
+    "text": "bVImaj7 და მინორული v მინორულ ტონალობას არბილებს, ამიტომ ციკლი უსაზღვროდ და ნაკლებად მარტოსულად ჟღერს.",
+    "from": "5212f45dd2"
+  },
+  "lib.mario-cadence.name": {
+    "text": "ეოლიური კადანსი, მაჟორული დასასრული",
+    "from": "8fb900c0f7"
+  },
+  "lib.mario-cadence.why": {
+    "text": "მინორიდან ნასესხები ორი აკორდი მთელი ტონებით ადის მაჟორულ ტონიკამდე - ტრიუმფალური ფანფარული დასასრული.",
+    "from": "6a02d21b77"
+  },
+  "lib.andalusian-cadence.name": {
+    "text": "ანდალუზიური კადანსი",
+    "from": "5f7443024e"
+  },
+  "lib.andalusian-cadence.why": {
+    "text": "ოთხი აკორდი მინორულ ტეტრაქორდზე ეშვება V საფეხურის მაჟორულ აკორდამდე, რომელსაც ფლამენკო ფრიგიულ სახლად აღიქვამს.",
+    "from": "591c628118"
+  },
+  "lib.andalusian-minor-bvii.name": {
+    "text": "i-bvii-bVI-V7 (ანდალუზიური მინორული bvii-ით)",
+    "from": "a342e4641c"
+  },
+  "lib.andalusian-minor-bvii.why": {
+    "text": "როცა მეორე აკორდი მინორულია, დაღმასვლა უფრო გლუვია, კადანსი კი უფრო ბნელ, მოდალურ ელფერს იძენს.",
+    "from": "e233f6a61b"
+  },
+  "lib.solea-por-arriba-letra.name": {
+    "text": "სოლეა, letra",
+    "from": "4de29b138f"
+  },
+  "lib.solea-por-arriba-letra.why": {
+    "text": "ორი თორმეტდარტყმიანი compás-ის განმავლობაში ტონიკა თავისი სეპტიმის გავლით iv-მდე ადის და ფრიგიულ ტეტრაქორდზე ბრუნდება ქვემოთ - ფლამენკოს საზეიმო გული.",
+    "from": "3c9c4496f7"
+  },
+  "lib.flamenco-cambio.name": {
+    "text": "ფლამენკოს cambio",
+    "from": "7b2c25e22f"
+  },
+  "lib.flamenco-cambio.why": {
+    "text": "bII-დან bVI-ზე გადასვლა წამით პარალელურ მაჟორად ჟღერს, სანამ ნახევარი ტონით ფრიგიულ ტონიკაზე დაბრუნდება.",
+    "from": "04264cbb8d"
+  },
+  "lib.farruca-compas.name": {
+    "text": "ფარუკა, compás",
+    "from": "74b57d8af7"
+  },
+  "lib.farruca-compas.why": {
+    "text": "დომინანტსეპტაკორდი და მინორული ტონიკა ოთხდარტყმიან ტაქტებში მონაცვლეობს - მკაცრი, ამაყი მინორული პულსი.",
+    "from": "06d2ce4436"
+  },
+  "lib.farruca-llamada.name": {
+    "text": "ფარუკა, llamada",
+    "from": "644b886e29"
+  },
+  "lib.farruca-llamada.why": {
+    "text": "სუბდომინანტა უბრალო მინორულ კადანსში გადადის - ლა მინორის დასასრული, რომლითაც ფარუკას ფრაზები მთავრდება.",
+    "from": "10d9d3e947"
+  },
+  "lib.fandango-de-huelva-copla.name": {
+    "text": "ფანდანგო დე უელვა, copla",
+    "from": "fef76387a4"
+  },
+  "lib.fandango-de-huelva-copla.why": {
+    "text": "ნამღერი copla ფრიგიულ ტონიკას პარალელური მაჟორის სფეროსკენ ტოვებს და bII-ის გავლით ბრუნდება - ფანდანგოს კლასიკური ფორმა.",
+    "from": "d87e58d890"
+  },
+  "lib.flamenco-guajira.name": {
+    "text": "ფლამენკოს გუახირა, letra",
+    "from": "55efa4bf4f"
+  },
+  "lib.flamenco-guajira.why": {
+    "text": "კუბური ელფერის მაჟორული სიმღერის ფორმა ფლამენკოს თორმეტდარტყმიან compás-ში, ტონიკასა და დომინანტას შორის რხევით და vi-ii მოხვევით.",
+    "from": "71f152f047"
+  },
+  "lib.girl-from-ipanema-a.name": {
+    "text": "ბოსას A ნაწილი II7-ით",
+    "from": "a33fd76aa2"
+  },
+  "lib.girl-from-ipanema-a.why": {
+    "text": "ლიდიური ელფერის II7 ტონიკის თავზე ცურავს, სანამ ii და ტრიტონული შემცვლელი დომინანტა ნახევარი ტონით სახლისკენ ჩასრიალდება.",
+    "from": "dfd28517f1"
+  },
+  "lib.blue-bossa-changes.name": {
+    "text": "თექვსმეტტაქტიანი მინორული ბოსა",
+    "from": "a1bd709712"
+  },
+  "lib.blue-bossa-changes.why": {
+    "text": "მინორული ii-V-i კადანსები ჩარჩოში სვამს ნახევარი ტონით მაღლა მდგომ მოკლე ii-V-I-ს - მშვიდი, მზით განათებული მინორული ბოსა.",
+    "from": "43ea0dcbf0"
+  },
+  "lib.i-iv-v-iv.name": {
+    "text": "სამაკორდიანი საცეკვაო ციკლი",
+    "from": "8b9a78f38d"
+  },
+  "lib.i-iv-v-iv.why": {
+    "text": "V ტონიკაზე გადასვლის ნაცვლად IV-ზე ბრუნდება, ამიტომ ციკლი უსასრულოდ ტრიალებს - იდეალურია საცეკვაო გრუვისა თუ მონტუნოსთვის.",
+    "from": "6f418571f6"
+  },
+  "lib.double-tonic.name": {
+    "text": "i-bVII (ორმაგი ტონიკა)",
+    "from": "9849f26184"
+  },
+  "lib.double-tonic.why": {
+    "text": "მელოდია მინორულ ტონიკასა და მთელი ტონით დაბლა მდგომ აკორდს შორის ირხევა - ინგლისური, შოტლანდიური და ირლანდიური სიმღერის მოდალური გულისცემა.",
+    "from": "b419be09aa"
+  },
+  "lib.double-tonic-with-dominant.name": {
+    "text": "ორმაგი ტონიკა დომინანტური დასასრულით",
+    "from": "e16261dd1f"
+  },
+  "lib.double-tonic-with-dominant.why": {
+    "text": "ორმაგი ტონიკის რხევა ნამდვილი დომინანტით სრულდება - მელოდიის ფორმა, რომელიც პირდაპირ პასამეცო ანტიკოსკენ მიდის.",
+    "from": "ed96ac3e49"
+  },
+  "lib.tonic-dominant-vamp.name": {
+    "text": "ტონიკა-დომინანტის ვამპი",
+    "from": "88c5e928b8"
+  },
+  "lib.tonic-dominant-vamp.why": {
+    "text": "მხოლოდ სახლი და დომინანტსეპტაკორდი - ხალხური ცეკვების, პოლკების, ქანთრისა და ალეგრიასის compás-ის უმარტივესი ჰარმონიული რხევა.",
+    "from": "85a7e5994b"
+  },
+  "lib.freygish-vamp.name": {
+    "text": "ფრეიგიშის ვამპი",
+    "from": "0437432feb"
+  },
+  "lib.freygish-vamp.why": {
+    "text": "ფრეიგიშის მაჟორული ტონიკა მონაცვლეობს მთელი ტონით დაბლა მდგომ მინორულ აკორდთან, რომლის ტერცია ნახევარი ტონით უბიძგებს ტონიკისკენ.",
+    "from": "bb00c6ad68"
+  },
+  "lib.hijaz-vamp.name": {
+    "text": "ჰიჯაზის ვამპი",
+    "from": "3ed9ee61f7"
+  },
+  "lib.hijaz-vamp.why": {
+    "text": "დადაბლებული II საფეხური მაჟორულ ტონიკაზე ჰიჯაზის გადიდებულ სეკუნდას გამოკვეთს - ჰიპნოტური, ეგზოტიკური რხევა.",
+    "from": "e6e3777ba7"
+  },
+  "lib.royal-road.name": {
+    "text": "„სამეფო გზის“ მიმდევრობა",
+    "from": "b903656b58"
+  },
+  "lib.royal-road.why": {
+    "text": "სუბდომინანტა და დომინანტა ადის, შემდეგ კი მოსალოდნელ ტონიკას iii და vi ცვლის - ტკბილ-მწარე აწევა, რომელიც J-pop-ის მისამღერებს უყვართ.",
+    "from": "4dd9783781"
+  },
+  "lib.royal-road-cadence.name": {
+    "text": "„სამეფო გზა“ ii-V-I-ით",
+    "from": "6ebab98bf1"
+  },
+  "lib.royal-road-cadence.why": {
+    "text": "„სამეფო გზა“ vi-ის შემდეგაც კვინტებით ეშვება, სანამ ტონიკას არ მიაღწევს, და ციკლს სრულ კადანსად აქცევს.",
+    "from": "368ae297a9"
+  },
+  "lib.royal-road-secondary-dominants.name": {
+    "text": "„სამეფო გზა“ მეორეული დომინანტებით",
+    "from": "e404ff49bf"
+  },
+  "lib.royal-road-secondary-dominants.why": {
+    "text": "როცა iii და vi დომინანტსეპტაკორდებად იქცევა, „სამეფო გზა“ წინ მიიწევს უფრო ნათელი, დაჟინებული დაძაბულობით.",
+    "from": "bffa7357cb"
+  },
+  "lib.just-the-two-of-us.name": {
+    "text": "სოულ-ჯაზის III7 ციკლი",
+    "from": "c7ac912ad9"
+  },
+  "lib.just-the-two-of-us.why": {
+    "text": "მეორეული დომინანტა III7 ტონალობას პარალელური მინორისკენ ხრის, შემდეგ v7-I7 ისევ მაღლა ასრიალებს - ბურუსიანი, ურბანული ციკლი.",
+    "from": "f82f6c75b9"
+  },
+  "lib.four-five-six-one.name": {
+    "text": "„კლასობანას“ ციკლი",
+    "from": "43f7724dd5"
+  },
+  "lib.four-five-six-one.why": {
+    "text": "IV და V ტონიკის ნაცვლად vi-ზე ადის, ტონიკა კი ერთი ტაქტით გვიან მოდის - იმედიანი ციკლი, რომელიც სულ მაღლა მიიწევს.",
+    "from": "8101271eef"
+  },
+  "lib.interstate-love-song-descent.name": {
+    "text": "ნახევრად შემცირებული ქრომატული ლამენტო",
+    "from": "f6312a1bbd"
+  },
+  "lib.interstate-love-song-descent.why": {
+    "text": "ქრომატული ლამენტოს ბანი ამაღლებულ VI საფეხურზე ნახევრად შემცირებული აკორდის გავლით იღუნება, სანამ დადაბლებულ VI საფეხურზე დაეშვება.",
+    "from": "8710768310"
+  },
+  "lib.andalusian-secondary-dominant.name": {
+    "text": "i-bVII7-bIII-bVI-V (ანდალუზიური მეორეული დომინანტით)",
+    "from": "cd0571af72"
+  },
+  "lib.andalusian-secondary-dominant.why": {
+    "text": "დომინანტსეპტაკორდი bVII-ზე პარალელურ მაჟორში გადახრას ქმნის, ამიტომ ლამენტო ფრიგიულ დასასრულამდე ნათელ აკორდებზე უხვევს.",
+    "from": "4c4c4dad6b"
+  },
+  "lib.fandango-estribillo-circle.name": {
+    "text": "ფანდანგოს estribillo კვინტებით",
+    "from": "907dba3d38"
+  },
+  "lib.fandango-estribillo-circle.why": {
+    "text": "iv-ის შემდეგ ჰარმონია დომინანტსეპტაკორდების ჯაჭვით ეშვება კვინტურ წრეზე და bII-ის გავლით ფრიგიულ ტონიკაზე ჩადის.",
+    "from": "1cab8d552d"
+  },
+  "lib.farruca-letra-close.name": {
+    "text": "i-bVI-V7-i (ფარუკას letra-ს დასასრული)",
+    "from": "6c819bf281"
+  },
+  "lib.farruca-letra-close.why": {
+    "text": "დადაბლებული VI საფეხური ნახევარი ტონით ჩადის დომინანტსეპტაკორდზე - მკაცრი ესპანური მინორული კადანსი.",
+    "from": "8bfc8f63f6"
+  },
+  "lib.royal-road-minor-form.name": {
+    "text": "„სამეფო გზა“, მინორული ფორმა",
+    "from": "ca003c953b"
+  },
+  "lib.royal-road-minor-form.why": {
+    "text": "„სამეფო გზის“ აღმასვლა მინორში გადატანილი: iv-დან და v-დან პარალელურ მაჟორამდე ადის და bVI-ზე ჩერდება.",
+    "from": "c581ac046a"
+  },
+  "lib.beethoven-lament-german-sixth.name": {
+    "text": "ქრომატული ლამენტო გერმანული სექსტით",
+    "from": "44d1b23ea1"
+  },
+  "lib.beethoven-lament-german-sixth.why": {
+    "text": "ქრომატული ბანი დადაბლებულ VI საფეხურამდე ეშვება, სადაც გერმანული სექსტა და კადანსური კვარტსექსტაკორდი ძლიერად მიემართება დომინანტისკენ.",
+    "from": "d30b0f2fd5"
+  },
+  "lib.jupiter.name": {
+    "text": "იუპიტერის სქემა",
+    "from": "4fc996ca41"
+  },
+  "lib.jupiter.why": {
+    "text": "მელოდია ადის 1-2 საფეხურებზე, ხტება მე-4-ზე და მე-3-ზე ჩერდება, ბანი კი მე-7-ზე ეშვება და მე-5-ზე ჩადის - ნათელი და თავდაჯერებული დასაწყისი.",
+    "from": "85b7ddcfb1"
+  },
+  "lib.pastorella.name": {
+    "text": "პასტორელას სქემა",
+    "from": "d19a438d4f"
+  },
+  "lib.pastorella.why": {
+    "text": "ბანზე, რომელიც 1-დან 5-ზე ჩადის და იქ რჩება, მელოდია ირხევა 3-2, შემდეგ 4-3 - ნაზი სოფლური დასაწყისი, ტონიკასა და დომინანტას შორის მერხევი.",
+    "from": "73289c5982"
+  },
+  "lib.modulating-prinner.name": {
+    "text": "მოდულაციური პრინერის სქემა",
+    "from": "c49c4aac14"
+  },
+  "lib.modulating-prinner.why": {
+    "text": "პრინერის დაღმავალი ხაზი კვინტით მაღლა გადადის, ამიტომ ბანი ეშვება 1-7-6-5, ამაღლებული IV საფეხური კი დომინანტას ახალ ტონიკად აქცევს.",
+    "from": "e0618697c1"
+  },
+  "lib.passo-indietro.name": {
+    "text": "პასო ინდიეტროს სქემა",
+    "from": "6f1df905bb"
+  },
+  "lib.passo-indietro.why": {
+    "text": "ბანი დომინანტსეპტაკორდის ქვეშ ერთ ნაბიჯს უკან დგამს, მე-4-დან მე-3-ზე - პატარა უკუსვლა, რომელიც ფრაზას ძლიერი კადანსის წინ თავიდან აწყობს.",
+    "from": "ae9233fb44"
+  },
+  "lib.galant-comma.name": {
+    "text": "მძიმის სქემა",
+    "from": "23c29ffbba"
+  },
+  "lib.galant-comma.why": {
+    "text": "მელოდია ეშვება 4-3, ბანი კი ადის 7-1 - ყველაზე პატარა გალანტური დასასრული, მსუბუქი მძიმე მოკლე ფრაზის ბოლოს და არა წერტილი.",
+    "from": "07ec7ee31b"
+  },
+  "lib.galant-evaded-cadence.name": {
+    "text": "აცილებული კადანსი",
+    "from": "557165d07c"
+  },
+  "lib.galant-evaded-cadence.why": {
+    "text": "სტანდარტული კადანსური მიდგომა V-ს აღწევს, მაგრამ ბანი უკან, მე-3 საფეხურზე ბრუნდება ტონიკის პირველი შებრუნების ქვეშ, ამიტომ ფრაზა დასრულებას გვერდს უვლის და გრძელდება.",
+    "from": "9a1210ac4a"
+  },
+  "lib.chan-chan-son-vamp.name": {
+    "text": "კუბური სონის მინორული ციკლი",
+    "from": "dd453b83ff"
+  },
+  "lib.chan-chan-son-vamp.why": {
+    "text": "მინორული ტონიკა ადის პარალელურ მაჟორზე და მინორულ სუბდომინანტაზე, სანამ მაჟორული დომინანტა უკან დააბრუნებს - აუჩქარებელი, ნაღვლიანი სონის ციკლი ტრესისა და ხმისთვის.",
+    "from": "636aaf16f8"
+  },
+  "lib.salsa-minor-montuno.name": {
+    "text": "სალსას მინორული მონტუნო",
+    "from": "70293c434e"
+  },
+  "lib.salsa-minor-montuno.why": {
+    "text": "მონტუნოს ციკლის მინორული ფორმა: მაჟორული დომინანტა ტონიკაზე გადასვლის ნაცვლად მინორულ სუბდომინანტაზე ბრუნდება, ამიტომ ფორტეპიანოს ვამპი ბოლომდე ვერასოდეს ისვენებს.",
+    "from": "1abc543cdc"
+  },
+  "lib.how-insensitive-descent.name": {
+    "text": "ბოსას მინორული ქრომატული დაღმასვლა",
+    "from": "d920310382"
+  },
+  "lib.how-insensitive-descent.why": {
+    "text": "ნახევარტონებით დაღმავალ ბანზე მინორული ტონიკა შემცირებულ სეპტაკორდსა და მინორულ აკორდს სექსტით გაივლის და ნათელ დიდ მაჟორულ სეპტაკორდებზე გადადის, შემდეგ კი მინორული ii-V ასრულებს.",
+    "from": "768cc30e48"
+  },
+  "lib.wave-a-section.name": {
+    "text": "ბოსას A ნაწილი მინორული iv-ით",
+    "from": "774ac1b7a2"
+  },
+  "lib.wave-a-section.why": {
+    "text": "შემცირებული აკორდი დადაბლებულ VI საფეხურზე v7-სა და I7-ში გადადის, რომ IV-ში გადახრა მოხდეს; IV მინორად იქცევა, სანამ დომინანტების ჯაჭვი და მინორული პლაგალური მოხვევა სახლში მიიყვანს.",
+    "from": "8d7f2d2e4f"
+  },
+  "lib.choro-iv-iio-i-cadence.name": {
+    "text": "შოროს კადანსი",
+    "from": "28b31b2c98"
+  },
+  "lib.choro-iv-iio-i-cadence.why": {
+    "text": "მინორული სუბდომინანტა ნახევრად შემცირებულ II საფეხურზე გადადის და მინორულ ტონიკაზე ჩერდება დომინანტის გარეშე - რბილი, ოხვრიანი დასასრული, რომელსაც შორო ნაწილების ბოლოს იყენებს.",
+    "from": "665d9a0b5f"
+  },
+  "lib.tsyganochka-circle.name": {
+    "text": "ციგანოჩკას წრე",
+    "from": "51673667e9"
+  },
+  "lib.tsyganochka-circle.why": {
+    "text": "მინორული სუბდომინანტა ტონიკაზე ეშვება, დომინანტსეპტაკორდი კი მაჟორულ ტონიკურ სეპტაკორდზე გადადის, რომელიც პირდაპირ iv-ში აბრუნებს, ამიტომ წრე ტრიალებს და ჩქარდება.",
+    "from": "8d4c6c913a"
+  },
+  "lib.vengerka-dve-gitary-verse.name": {
+    "text": "ვენგერკას კუპლეტი",
+    "from": "b11969d537"
+  },
+  "lib.vengerka-dve-gitary-verse.why": {
+    "text": "ყოველი ნახევარი მინორული სუბდომინანტით იწყება, პირველი დომინანტა შეწყვეტილი კადანსივით bVI-ზე ადის, მეორე კი სახლში გადადის, სანამ მაჟორული ტონიკური სეპტაკორდი კუპლეტს თავიდან დაიწყებს.",
+    "from": "ff44126caa"
+  },
+  "lib.marabi-cycle.name": {
+    "text": "მარაბის ციკლი",
+    "from": "9608c43799"
+  },
+  "lib.marabi-cycle.why": {
+    "text": "ტონიკა და სუბდომინანტა მიდის ტონიკაზე, რომლის ბანში კვინტაა, ის კი პირდაპირ დომინანტისკენ იხრება - ოთხტაქტიანი ციკლი, რომელიც იმდენ ხანს მეორდება, რამდენ ხანსაც ხალხი ცეკვავს.",
+    "from": "27151d416f"
+  },
+  "lib.freygish-i-iv-bvii-cadence.name": {
+    "text": "ფრეიგიშის კადანსი",
+    "from": "ff1c96ff67"
+  },
+  "lib.freygish-i-iv-bvii-cadence.why": {
+    "text": "ფრეიგიშის მაჟორული ტონიკა IV საფეხურის მინორულ აკორდზე გადადის, შემდეგ კი ტონიკაზე მთელი ტონით დაბლა მდგომ მინორულ აკორდზე, რომლის დადაბლებული II საფეხური ნახევარი ტონით ბრუნდება სახლში.",
+    "from": "38b0427b7f"
+  },
+  "lib.freygish-iv-i-bvii-i.name": {
+    "text": "ფრეიგიშის ბულგარის მოხვევა",
+    "from": "acac28f5b4"
+  },
+  "lib.freygish-iv-i-bvii-i.why": {
+    "text": "მინორულ IV აკორდზე ხანგრძლივი შეჩერება მაჟორულ ტონიკას უთმობს ადგილს, მთელი ტონით დაბლა მდგომი მინორული აკორდი კი ნახევარი ტონით უკან აბრუნებს.",
+    "from": "3f1228ef9a"
+  },
+  "lib.mi-sheberakh-bulgar-turn.name": {
+    "text": "მი შებერახის მოხვევა",
+    "from": "58ff9018b7"
+  },
+  "lib.mi-sheberakh-bulgar-turn.why": {
+    "text": "II საფეხურის დომინანტსეპტაკორდს კილოს ამაღლებული IV საფეხური მოაქვს, მინორულ v-ს ეყრდნობა და მინორულ ტონიკაზე ბრუნდება, სანამ ჰარმონიული მინორის V7 ფრაზას დაასრულებს.",
+    "from": "98fd62ba41"
+  },
+  "lib.mogen-ovos-bvii-return.name": {
+    "text": "კლეზმერული მინორული დაბრუნება",
+    "from": "4ca6346dbd"
+  },
+  "lib.mogen-ovos-bvii-return.why": {
+    "text": "პარალელურ მაჟორში მონაკვეთის შემდეგ მინორულ აკორდს VII საფეხურზე დადაბლებული II საფეხური შემოაქვს, რომელიც ნახევარი ტონით ეშვება მინორულ ტონიკაზე.",
+    "from": "bc1102095f"
+  },
+  "lib.omnibus-progression.name": {
+    "text": "ომნიბუსის მიმდევრობა",
+    "from": "9ca9e98169"
+  },
+  "lib.omnibus-progression.why": {
+    "text": "ბანი ნახევარტონებით ეშვება, ზედა ხმა კი საპირისპიროდ ადის, ამიტომ დომინანტსეპტაკორდი მეორე დომინანტისა და მინორული კვარტსექსტაკორდის გავლით დნება და ბრუნდება, თითქოს გაბმული აკორდის ქვეშ იატაკი გადაადგილდა.",
+    "from": "95a60183b8"
+  },
+  "lib.common-tone-diminished-seventh.name": {
+    "text": "შემცირებული სეპტაკორდი საერთო ბგერით",
+    "from": "2ec14b6ac9"
+  },
+  "lib.common-tone-diminished-seventh.why": {
+    "text": "შემცირებული სეპტაკორდი გაბმული ტონიკური ბგერის თავზე ჩნდება, ყველა სხვა ხმა კი ნახევარი ტონით ბრუნდება იმავე აკორდში - ფერის ელვა ფუნქციის შეუცვლელად.",
+    "from": "899aad3522"
+  },
+  "lib.ciaccona.name": {
+    "text": "ჩაკონა",
+    "from": "ea4905d9e1"
+  },
+  "lib.ciaccona.why": {
+    "text": "ტონიკა და დომინანტა ჩარჩოში სვამს დაშვებას პარალელურ მინორზე და დაბრუნებას დომინანტაზე - სამდარტყმიანი მოკლე ციკლი, რომელიც არასოდეს სრულდება და პირდაპირ მომდევნო გამეორებაში გადადის.",
+    "from": "8f65b3488e"
+  },
+  "lib.bergamasca.name": {
+    "text": "ბერგამასკა",
+    "from": "fc35ff3b9d"
+  },
+  "lib.bergamasca.why": {
+    "text": "ტონიკა, სუბდომინანტა, დომინანტა და სახლი ორ ტაქტში - ყველაზე უბრალო სრული კადანსი, ბასო ოსტინატოდ ქცეული, რომელსაც მოცეკვავეები და მუსიკოსები რამდენჯერაც სურდათ, იმდენჯერ იმეორებდნენ.",
+    "from": "f75184dcf3"
+  },
+  "lib.fantasy-fifth.name": {
+    "text": "ფანტაზიის კვინტა",
+    "from": "c6bd1ebb3c"
+  },
+  "lib.fantasy-fifth.why": {
+    "text": "ამაღლებული VI საფეხური მინორული ტონალობის IV აკორდს მაჟორულად აქცევს, ამიტომ ბნელი ტონიკა კვარტით მაღლა მდგომ ნათელ აკორდზე იხსნება - სხვა სამყაროში გამავალი კარის ჟღერადობა.",
+    "from": "c1a7ee1cee"
+  },
+  "lib.hexatonic-cycle.name": {
+    "text": "ჰექსატონური ციკლი",
+    "from": "bdbcfde0f7"
+  },
+  "lib.hexatonic-cycle.why": {
+    "text": "ყოველ ნაბიჯზე ერთი ბგერა ნახევარი ტონით იცვლება, მაჟორი და მინორი მონაცვლეობს, ამიტომ ექვსი ტრიადა დასაწყისს უბრუნდება ისე, რომ არცერთი ტონალობა არ მყარდება.",
+    "from": "bc9ba9a820"
+  },
+  "lib.shona-mbira-cycle.name": {
+    "text": "შონას მბირას ციკლი",
+    "from": "e615d520de"
+  },
+  "lib.shona-mbira-cycle.why": {
+    "text": "ოთხი სამაკორდიანი ფრაზიდან თითოეული ერთ მთავარ ტონს ერთი საფეხურით მაღლა სწევს, ამიტომ ციკლი ნელა ადის გამაზე და ისევ დასაწყისს უბრუნდება - ციკლი ძლიერი კადანსის გარეშე, რომელიც საათობით შეიძლება ტრიალებდეს.",
+    "from": "8decf66a5b"
+  },
+  "lib.tritone-sub-two-turnaround.name": {
+    "text": "ტერნარაუნდი ტრიტონული ჩანაცვლებით",
+    "from": "3558c76169"
+  },
+  "lib.tritone-sub-two-turnaround.why": {
+    "text": "მეორეულ დომინანტას II7-ს ტრიტონით დაშორებული დომინანტა ცვლის, ამიტომ ბანი ნახევარტონებით ეშვება vi-დან V-მდე და ტერნარაუნდი ქრომატულად ბრუნდება სახლში.",
+    "from": "8c53c0383c"
+  },
+  "lib.ascending-passing-diminished-turnaround.name": {
+    "text": "აღმავალი შემცირებული ტერნარაუნდი",
+    "from": "cfeb1c03f9"
+  },
+  "lib.ascending-passing-diminished-turnaround.why": {
+    "text": "შემცირებული სეპტაკორდი ამაღლებულ I საფეხურზე VI7-ს ცვლის და ბანს ნახევარი ტონით ii-მდე აიყვანს - მეორეული დომინანტის მიზიდულობა უფრო გლუვი ხაზით.",
+    "from": "95bd9a347d"
+  },
+  "lib.minor-i-vi-ii-v-turnaround.name": {
+    "text": "მინორული ნახევრად შემცირებული ტერნარაუნდი",
+    "from": "ffa951fc30"
+  },
+  "lib.minor-i-vi-ii-v-turnaround.why": {
+    "text": "I-vi-ii-V ციკლის მინორული ფორმა: ნახევრად შემცირებული აკორდები ამაღლებულ VI და II საფეხურებზე კვინტებით ეშვება დომინანტამდე - ბნელი, მაგრამ მაინც მბრუნავი.",
+    "from": "d4fd773848"
+  },
+  "lib.gospel-walk-up-to-five.name": {
+    "text": "გოსპელის აღმასვლა V-მდე",
+    "from": "11fb00991e"
+  },
+  "lib.gospel-walk-up-to-five.why": {
+    "text": "ბანი ადის 3, 4, ამაღლებული 4, 5 აკორდების ქვეშ, ამიტომ ყოველი ნაბიჯი მიზიდულობას ამძაფრებს და დომინანტა აღმასვლის მწვერვალზე დგება.",
+    "from": "3be60a3822"
+  },
+  "lib.le-sol-fi-sol.name": {
+    "text": "ლე-სოლ-ფი-სოლ",
+    "from": "ad040609b1"
+  },
+  "lib.le-sol-fi-sol.why": {
+    "text": "ბანი დადაბლებული VI საფეხურიდან V-ზე ეშვება, ამაღლებულ IV-ზე ჩასრიალდება და ისევ ადის, ამიტომ პირველი სამი აკორდი გადიდებული სექსტის მიდგომასავით მოქმედებს, რომელიც დომინანტას ჩრდილში ახვევს.",
+    "from": "107ca17024"
+  }
+}

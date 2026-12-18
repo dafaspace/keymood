@@ -1,0 +1,3662 @@
+{
+  "meta.title": {
+    "text": "Keymood - Quintenzirkel",
+    "from": "ff5c49b98c"
+  },
+  "app.getProAria": {
+    "text": "Keymood Pro holen",
+    "from": "7b795cfcbe"
+  },
+  "app.getPro": {
+    "text": "Pro holen",
+    "from": "c3a96fb818"
+  },
+  "app.quizTip": {
+    "text": "Quiz zur Gehörbildung",
+    "from": "e9ebab2b71"
+  },
+  "app.quiz": {
+    "text": "Quiz",
+    "from": "25c86f6a92"
+  },
+  "app.shareTip": {
+    "text": "Link zu dieser Tonart kopieren",
+    "from": "328c81a29c"
+  },
+  "app.share": {
+    "text": "Teilen",
+    "from": "09ca55ca52"
+  },
+  "app.themeTip": {
+    "text": "Hell/Dunkel umschalten",
+    "from": "4a6e11dc55"
+  },
+  "app.theme": {
+    "text": "Design",
+    "from": "a797e30923"
+  },
+  "app.settings": {
+    "text": "Einstellungen",
+    "from": "c7f73bb54d"
+  },
+  "set.language": {
+    "text": "Sprache",
+    "from": "89b86ab0e6"
+  },
+  "set.noteNames": {
+    "text": "Notennamen",
+    "from": "8c110f6b8a"
+  },
+  "set.chordSymbols": {
+    "text": "Akkordsymbole",
+    "from": "016784427f"
+  },
+  "set.notation": {
+    "text": "Notation",
+    "from": "9f3163ffda"
+  },
+  "set.notesTip": {
+    "text": "Übliche Notennamen",
+    "from": "3936b1d7b0"
+  },
+  "set.notes": {
+    "text": "Noten",
+    "from": "70440046a3"
+  },
+  "set.camelotTip": {
+    "text": "Camelot-Notation für DJs",
+    "from": "0ade680d0a"
+  },
+  "set.camelot": {
+    "text": "Camelot",
+    "from": "b856282cad"
+  },
+  "set.keySigs": {
+    "text": "Vorzeichen",
+    "from": "5b9874ad31"
+  },
+  "set.keySigsAria": {
+    "text": "Vorzeichenring",
+    "from": "634830228b"
+  },
+  "set.showTip": {
+    "text": "Die Zahl der Vorzeichen jeder Tonart im inneren Ring zeigen",
+    "from": "a39e42873f"
+  },
+  "set.show": {
+    "text": "Ein",
+    "from": "d97d1ee339"
+  },
+  "set.hideTip": {
+    "text": "Im Kreis nur die Tonarten zeigen",
+    "from": "0a1a2e492f"
+  },
+  "set.hide": {
+    "text": "Aus",
+    "from": "34d8b60fe2"
+  },
+  "set.awake": {
+    "text": "Display anlassen",
+    "from": "d984efac3b"
+  },
+  "set.awakeAria": {
+    "text": "Display anlassen, solange Keymood geöffnet ist",
+    "from": "2db78d1167"
+  },
+  "set.on": {
+    "text": "Ein",
+    "from": "e0049a6651"
+  },
+  "set.off": {
+    "text": "Aus",
+    "from": "e3de5ab0ca"
+  },
+  "set.version": {
+    "text": "Version",
+    "from": "2da600bf94"
+  },
+  "set.madeBy": {
+    "text": "Gemacht von",
+    "from": "eae192773b"
+  },
+  "set.piano": {
+    "text": "Klavier",
+    "from": "71e5b1f872"
+  },
+  "set.pianoCredit": {
+    "text": "Salamander Grand Piano von Alexander Holm,",
+    "from": "7697064188"
+  },
+  "set.progSources": {
+    "text": "Quellen der Akkordfolgen",
+    "from": "ef998388eb"
+  },
+  "set.palette": {
+    "text": "Farbpalette",
+    "from": "bd6f1035d2"
+  },
+  "pal.ittenTip": {
+    "text": "Standard - echte Komplementärfarben: Gegenüberliegende Farben liegen einen Tritonus auseinander",
+    "from": "32aafe91bd"
+  },
+  "pal.itten": {
+    "text": "Itten",
+    "from": "39d7a50fb9"
+  },
+  "pal.pastelTip": {
+    "text": "Ruhig - die Farbe folgt dem Kreis, eine Quinte ist also nur ein kleiner Farbschritt",
+    "from": "70150615c8"
+  },
+  "pal.pastel": {
+    "text": "Pastell",
+    "from": "5beab5ad64"
+  },
+  "pal.scriabinTip": {
+    "text": "Skrjabins eigene Farben für jede Tonart (1910) - historisch, keine Geometrie",
+    "from": "02acd691e6"
+  },
+  "pal.scriabin": {
+    "text": "Skrjabin",
+    "from": "df35531cbb"
+  },
+  "pal.zodiacTip": {
+    "text": "Eine Farbe pro Großterz-Familie - jeder Farbton ist ein übermäßiger Dreiklang (C-E-A♭)",
+    "from": "0394d096b3"
+  },
+  "pal.zodiac": {
+    "text": "Zodiak",
+    "from": "d1628e5e6e"
+  },
+  "pal.zebraTip": {
+    "text": "Graustufen - maximaler Kontrast der Beschriftung, keine Farbcodierung",
+    "from": "1c56c20b92"
+  },
+  "pal.zebra": {
+    "text": "Zebra",
+    "from": "b2d43dc84d"
+  },
+  "pro.close": {
+    "text": "Schließen",
+    "from": "bbfa773e5a"
+  },
+  "pro.sub": {
+    "text": "Üben, das frisch bleibt.",
+    "from": "7373344777"
+  },
+  "pro.libText": {
+    "text": "Jazz, Barock und galanter Stil, Blues, Modal, Flamenco, Film, Folk und mehr, jeweils mit dem Grund, warum sie funktioniert.",
+    "from": "15d899d608"
+  },
+  "pro.loop": {
+    "text": "Loop und Klick",
+    "from": "88469d7e99"
+  },
+  "pro.loopText": {
+    "text": "Spiel zu einer Akkordfolge oder zum Würfel in Dauerschleife mit, in deinem Tempo.",
+    "from": "29a583c753"
+  },
+  "pro.drone": {
+    "text": "Bordun",
+    "from": "7816c4fc58"
+  },
+  "pro.droneText": {
+    "text": "Eine gehaltene Tonika mit der eigenen Quinte des Modus, unter der Tonart, die du im Kreis wählst.",
+    "from": "e98767c407"
+  },
+  "pro.twist": {
+    "text": "Twist",
+    "from": "737f29e4fc"
+  },
+  "pro.twistText": {
+    "text": "Dieselbe Akkordfolge noch einmal, mit einer unerwarteten Wendung.",
+    "from": "7e0dbde6d7"
+  },
+  "pro.oneOff": {
+    "text": "Einmal kaufen, für immer, mit deinem Apple Account.",
+    "from": "eba3596f91"
+  },
+  "pro.restore": {
+    "text": "Kauf wiederherstellen",
+    "from": "deed233450"
+  },
+  "pro.notOnSale": {
+    "text": "Noch nicht erhältlich.",
+    "from": "f9598699bb"
+  },
+  "pro.tellMe": {
+    "text": "Benachrichtige mich",
+    "from": "0e5ac630d8"
+  },
+  "pro.opensEmail": {
+    "text": "Öffnet eine E-Mail an hello@dafaspace.com.",
+    "from": "59dff5384f"
+  },
+  "pro.haveCode": {
+    "text": "Hast du einen Code?",
+    "from": "740c0cbac1"
+  },
+  "pro.codePlaceholder": {
+    "text": "Code oder Link einfügen",
+    "from": "cf101beb39"
+  },
+  "pro.use": {
+    "text": "Einlösen",
+    "from": "1d4d43cc6f"
+  },
+  "tab.view": {
+    "text": "Ansicht",
+    "from": "69bd4ef9fb"
+  },
+  "tab.tonal": {
+    "text": "Tonal",
+    "from": "db35de686a"
+  },
+  "tab.modal": {
+    "text": "Modal",
+    "from": "d44c2c5216"
+  },
+  "tab.assist": {
+    "text": "Assistent",
+    "from": "04503968ec"
+  },
+  "app.loadingPiano": {
+    "text": "Klavier wird geladen",
+    "from": "cb48801922"
+  },
+  "panel.info": {
+    "text": "Info",
+    "from": "4b631f6984"
+  },
+  "panel.clickKey": {
+    "text": "Klicke auf eine Tonart im Kreis",
+    "from": "df82c36ef3"
+  },
+  "key.major": {
+    "text": "{note}-Dur",
+    "from": "8f5ce3343a"
+  },
+  "key.minor": {
+    "text": "{note}-Moll",
+    "from": "017a843e3c"
+  },
+  "key.mode": {
+    "text": "{note} {mode}",
+    "from": "2b99ba4d31"
+  },
+  "key.shortMinor": {
+    "text": "{note}",
+    "from": "b2ca0b7495"
+  },
+  "mode.ionian": {
+    "text": "Ionisch",
+    "from": "4af4ab5a56"
+  },
+  "mode.ionian.mood": {
+    "text": "Hell",
+    "from": "8d87070201"
+  },
+  "mode.lydian": {
+    "text": "Lydisch",
+    "from": "253fa34d4b"
+  },
+  "mode.lydian.mood": {
+    "text": "Verträumt",
+    "from": "130b1227d5"
+  },
+  "mode.mixolydian": {
+    "text": "Mixolydisch",
+    "from": "5ff73f848c"
+  },
+  "mode.mixolydian.mood": {
+    "text": "Groovig",
+    "from": "9c53c00c11"
+  },
+  "mode.dorian": {
+    "text": "Dorisch",
+    "from": "53f03649fc"
+  },
+  "mode.dorian.mood": {
+    "text": "Gefühlvoll",
+    "from": "f32927e094"
+  },
+  "mode.aeolian": {
+    "text": "Äolisch",
+    "from": "ab27162fc1"
+  },
+  "mode.aeolian.mood": {
+    "text": "Traurig",
+    "from": "8057f8b2a5"
+  },
+  "mode.phrygian": {
+    "text": "Phrygisch",
+    "from": "5b7d43cee6"
+  },
+  "mode.phrygian.mood": {
+    "text": "Dunkel",
+    "from": "ae1ef01432"
+  },
+  "mode.locrian": {
+    "text": "Lokrisch",
+    "from": "316f7fdda8"
+  },
+  "mode.locrian.mood": {
+    "text": "Instabil",
+    "from": "ef59cb131d"
+  },
+  "pmode.major": {
+    "text": "Dur",
+    "from": "18c9d4621e"
+  },
+  "pmode.minor": {
+    "text": "Moll",
+    "from": "fee63d97ca"
+  },
+  "pmode.dorian": {
+    "text": "Dorisch",
+    "from": "53f03649fc"
+  },
+  "pmode.mixolydian": {
+    "text": "Mixolydisch",
+    "from": "5ff73f848c"
+  },
+  "pmode.lydian": {
+    "text": "Lydisch",
+    "from": "253fa34d4b"
+  },
+  "pmode.phrygian": {
+    "text": "Phrygisch",
+    "from": "5b7d43cee6"
+  },
+  "pmode.phrygian-dominant": {
+    "text": "Phrygisch-dominant",
+    "from": "2337c2e1b8"
+  },
+  "pmode.harmonic-minor": {
+    "text": "harmonisch Moll",
+    "from": "7540a39e22"
+  },
+  "pmode.locrian": {
+    "text": "Lokrisch",
+    "from": "316f7fdda8"
+  },
+  "pmode.blues": {
+    "text": "Blues",
+    "from": "2e00f41599"
+  },
+  "num.flat": {
+    "text": "{num} erniedrigt",
+    "from": "32dabf51c4"
+  },
+  "num.sharp": {
+    "text": "{num} erhöht",
+    "from": "5eb36e42f7"
+  },
+  "wheel.aria": {
+    "text": "Quintenzirkel. Ausgewählt: {key} {mode}. Die Pfeiltasten wechseln die Tonart, Pfeil nach oben und unten wechselt zwischen Dur und Moll, die Eingabetaste spielt sie noch einmal.",
+    "from": "1acd3727ac"
+  },
+  "wheel.ariaNone": {
+    "text": "Quintenzirkel. Keine Tonart ausgewählt. Die Pfeiltasten wechseln die Tonart, Pfeil nach oben und unten wechselt zwischen Dur und Moll, die Eingabetaste spielt sie noch einmal.",
+    "from": "b1092d17cc"
+  },
+  "say.accShown": {
+    "text": "Vorzeichen eingeblendet",
+    "from": "0216e4ac1d"
+  },
+  "say.accHidden": {
+    "text": "Vorzeichen ausgeblendet",
+    "from": "cf8f6bde31"
+  },
+  "say.key": {
+    "text": "{key}, {acc}",
+    "from": "bb7adf8131"
+  },
+  "say.noAcc": {
+    "text": "keine Vorzeichen",
+    "from": "9d4ea1e6ef"
+  },
+  "say.nothing": {
+    "text": "Nichts ausgewählt",
+    "from": "3d95f46c04"
+  },
+  "say.dice.one": {
+    "text": "{key}, {n} Schlag pro Minute",
+    "from": "4360d0a2b6"
+  },
+  "say.dice.other": {
+    "text": "{key}, {n} Schläge pro Minute",
+    "from": "4360d0a2b6"
+  },
+  "say.proOn": {
+    "text": "Keymood Pro ist aktiv",
+    "from": "d63524cfe9"
+  },
+  "say.proOnDevice": {
+    "text": "Keymood Pro ist auf diesem Gerät aktiv",
+    "from": "5cc4a536f7"
+  },
+  "say.proOnUntil": {
+    "text": "Keymood Pro ist auf diesem Gerät bis {date} aktiv",
+    "from": "e98bb27a89"
+  },
+  "say.proEnded": {
+    "text": "Dieser Testcode für Keymood Pro ist am {date} abgelaufen",
+    "from": "d336d2b544"
+  },
+  "say.moodCleared": {
+    "text": "Stimmung entfernt",
+    "from": "a58ec47d23"
+  },
+  "say.moodPicked": {
+    "text": "{mood} ausgewählt. Vorschläge aktualisiert.",
+    "from": "f2f7b76f8a"
+  },
+  "say.backTo": {
+    "text": "Zurück zu {key}",
+    "from": "106e700cb3"
+  },
+  "say.twistMax": {
+    "text": "Mehr als vier Twists gehen nicht; mit „Twists entfernen“ fängst du neu an",
+    "from": "68ce5b4793"
+  },
+  "say.twistAll": {
+    "text": "Mehr Twists verträgt diese Folge nicht; mit „Twists entfernen“ fängst du neu an",
+    "from": "4c75dfc666"
+  },
+  "say.twistNone": {
+    "text": "Hier passt kein Twist, der noch gewollt klingen würde",
+    "from": "2d61615232"
+  },
+  "app.mute": {
+    "text": "Stumm",
+    "from": "0f0973483d"
+  },
+  "app.unmuteTip": {
+    "text": "Ton ist AUS - zum Einschalten tippen",
+    "from": "c4c3ee4cb6"
+  },
+  "app.unmute": {
+    "text": "Ton ist aus, zum Einschalten tippen",
+    "from": "4d3400a98f"
+  },
+  "share.copied": {
+    "text": "Kopiert!",
+    "from": "b7c3ca0ee3"
+  },
+  "share.failed": {
+    "text": "Nicht kopiert",
+    "from": "bd5acbff63"
+  },
+  "set.solfege": {
+    "text": "Solmisation",
+    "from": "620c639942"
+  },
+  "set.solfegeTip": {
+    "text": "Relative Solmisation: Do ist die Tonika, Kreis und Tonleiter zeigen also Stufen",
+    "from": "90d59e251b"
+  },
+  "set.degrees": {
+    "text": "Stufen",
+    "from": "f36756a237"
+  },
+  "set.degreesTip": {
+    "text": "Tonleiterstufen: 1 ist die Tonika, Kreis und Tonleiter zeigen also Stufen",
+    "from": "52088e70b2"
+  },
+  "set.awakeNo": {
+    "text": "Dieser Browser kann das Display nicht anlassen. Auf dem iPhone: Einstellungen, Anzeige & Helligkeit, Automatische Sperre.",
+    "from": "4daf15588b"
+  },
+  "panel.tapKey": {
+    "text": "Tippe auf eine Tonart im Kreis",
+    "from": "751a509713"
+  },
+  "panel.keyParen": {
+    "text": "{key} ({mode})",
+    "from": "301cb3e622"
+  },
+  "panel.modeOf": {
+    "text": "{num}. Modus von <strong>{key}</strong>",
+    "from": "6983306db5"
+  },
+  "panel.sig": {
+    "text": "{acc} ({notes}) · {mood}",
+    "from": "cc7acba469"
+  },
+  "panel.minorRing": {
+    "text": "Moll-Ring",
+    "from": "d828c5d20e"
+  },
+  "panel.minorRingTip": {
+    "text": "Den Moll-Ring (innen) zeigen",
+    "from": "96bfe4f21a"
+  },
+  "panel.scale": {
+    "text": "Tonleiter",
+    "from": "a29f025627"
+  },
+  "panel.chords": {
+    "text": "Leitereigene Akkorde",
+    "from": "a2994de29d"
+  },
+  "panel.more": {
+    "text": "Mehr",
+    "from": "4bab2d8fe1"
+  },
+  "panel.less": {
+    "text": "Weniger",
+    "from": "526cb7425a"
+  },
+  "panel.quickNav": {
+    "text": "Schnellwahl",
+    "from": "23988645f6"
+  },
+  "panel.parMinor": {
+    "text": "Mollvariante",
+    "from": "0dd839dc20"
+  },
+  "panel.parMajor": {
+    "text": "Durvariante",
+    "from": "1884318273"
+  },
+  "panel.dominant": {
+    "text": "Dominante",
+    "from": "afa7e9c38b"
+  },
+  "panel.subdominant": {
+    "text": "Subdominante",
+    "from": "44cdfdb0f7"
+  },
+  "panel.secDoms": {
+    "text": "Zwischendominanten",
+    "from": "471ca3f083"
+  },
+  "panel.playNote": {
+    "text": "{note} spielen",
+    "from": "25ddaac0e2"
+  },
+  "panel.playNoteRole": {
+    "text": "{note} spielen, {role}",
+    "from": "ff9c016b0c"
+  },
+  "panel.roleTonic": {
+    "text": "die Tonika",
+    "from": "6887711caa"
+  },
+  "panel.roleThird": {
+    "text": "die Terz des Tonikaakkords",
+    "from": "6b5ef4d877"
+  },
+  "panel.roleFifth": {
+    "text": "die Quinte des Tonikaakkords",
+    "from": "b8dea759f9"
+  },
+  "panel.playChord": {
+    "text": "{chord} spielen, Stufe {num}",
+    "from": "6a9dd006fa"
+  },
+  "panel.playSecDom": {
+    "text": "{chord} spielen, {num}, löst sich nach {target} auf",
+    "from": "94818a70b1"
+  },
+  "panel.transpose": {
+    "text": "Transponieren",
+    "from": "fa257429d8"
+  },
+  "panel.transposeUp": {
+    "text": "Einen Halbton höher transponieren",
+    "from": "9dfd503788"
+  },
+  "panel.transposeDown": {
+    "text": "Einen Halbton tiefer transponieren",
+    "from": "9e1acb2585"
+  },
+  "quiz.title": {
+    "text": "Quiz",
+    "from": "25c86f6a92"
+  },
+  "quiz.exit": {
+    "text": "Beenden",
+    "from": "f83b6fe3ae"
+  },
+  "quiz.exitAria": {
+    "text": "Quiz beenden",
+    "from": "819f4555e6"
+  },
+  "quiz.next": {
+    "text": "Weiter",
+    "from": "bc981983e7"
+  },
+  "quiz.right": {
+    "text": "Richtig!",
+    "from": "d7a7079239"
+  },
+  "quiz.shownAbove": {
+    "text": "Richtige Antwort oben angezeigt",
+    "from": "a780575e86"
+  },
+  "quiz.onWheel": {
+    "text": "Richtige Antwort im Kreis markiert",
+    "from": "6e70bb4223"
+  },
+  "quiz.saidRight": {
+    "text": "Richtig. Punkte: {score} von {total}.",
+    "from": "4f2949734e"
+  },
+  "quiz.saidWrong": {
+    "text": "Nicht ganz. Die Antwort ist {answer}. Punkte: {score} von {total}.",
+    "from": "72603a51ee"
+  },
+  "quiz.accCount": {
+    "text": "Wie viele Vorzeichen hat {key}?",
+    "from": "1452ff737d"
+  },
+  "quiz.none": {
+    "text": "keine",
+    "from": "71f8e7976e"
+  },
+  "quiz.dominant": {
+    "text": "Was ist die Dominanttonart von {key}?",
+    "from": "ba9fc428fe"
+  },
+  "quiz.subdominant": {
+    "text": "Was ist die Subdominanttonart von {key}?",
+    "from": "133aca4e66"
+  },
+  "quiz.relMinor": {
+    "text": "Was ist die Mollparallele von {key}?",
+    "from": "1ec1ebec5d"
+  },
+  "quiz.dorian": {
+    "text": "{key} ist der II. Modus welcher Durtonart?",
+    "from": "5c58919b7f"
+  },
+  "quiz.mixolydian": {
+    "text": "{key} ist der V. Modus welcher Durtonart?",
+    "from": "abeb0ab464"
+  },
+  "quiz.aeolian": {
+    "text": "{key} ist der VI. Modus welcher Durtonart?",
+    "from": "36d2de723b"
+  },
+  "quiz.tritone": {
+    "text": "Welche Tonart liegt einen Tritonus von {key} entfernt?",
+    "from": "f84503321e"
+  },
+  "quiz.fifthChord": {
+    "text": "Nenne den leitereigenen V-Akkord in {key}.",
+    "from": "fdcacea613"
+  },
+  "quiz.parMinor": {
+    "text": "Was ist die Mollvariante von {key}?",
+    "from": "45019f9aad"
+  },
+  "quiz.parMajor": {
+    "text": "Was ist die Durvariante von {key}?",
+    "from": "dac908adbf"
+  },
+  "quiz.relMajor": {
+    "text": "Durparallele von {key}?",
+    "from": "23b2df0f9a"
+  },
+  "quiz.lydian": {
+    "text": "Welche Stufe ist in Lydisch gegenüber Dur erhöht?",
+    "from": "02ef557e2b"
+  },
+  "quiz.mixoLow": {
+    "text": "Welche Stufe ist in Mixolydisch gegenüber Dur erniedrigt?",
+    "from": "4539b2b433"
+  },
+  "quiz.phrygian": {
+    "text": "Was macht Phrygisch dunkler als Äolisch?",
+    "from": "03f3a6af86"
+  },
+  "quiz.low2": {
+    "text": "Erniedrigte 2. Stufe (b2)",
+    "from": "d062c68e2c"
+  },
+  "quiz.low4": {
+    "text": "Erniedrigte 4. Stufe (b4)",
+    "from": "783f351ef9"
+  },
+  "quiz.low5": {
+    "text": "Erniedrigte 5. Stufe (b5)",
+    "from": "017985b05f"
+  },
+  "quiz.low6": {
+    "text": "Erniedrigte 6. Stufe (b6)",
+    "from": "c12e6ed9fb"
+  },
+  "quiz.neapolitan": {
+    "text": "Was ist der Neapolitaner (bII) in {key}?",
+    "from": "0a6e9c2463"
+  },
+  "pro.paste": {
+    "text": "Füge den Code oder den Link ein, den du bekommen hast.",
+    "from": "0baf847711"
+  },
+  "pro.ended": {
+    "text": "Dieser Code ist am {date} abgelaufen.",
+    "from": "e136676ca7"
+  },
+  "pro.invalid": {
+    "text": "Dieser Code ist ungültig.",
+    "from": "03530aade5"
+  },
+  "pro.label": {
+    "text": "Pro",
+    "from": "66d0c5e6b1"
+  },
+  "pro.on": {
+    "text": "Aktiv",
+    "from": "e0049a6651"
+  },
+  "pro.onUntil": {
+    "text": "Aktiv bis {date}",
+    "from": "26b5033ec3"
+  },
+  "pro.see": {
+    "text": "Keymood Pro ansehen",
+    "from": "5de9b02fbc"
+  },
+  "pro.count.one": {
+    "text": "{n} Akkordfolge in jeder Tonart",
+    "from": "09325d2ca3"
+  },
+  "pro.count.other": {
+    "text": "{n} Akkordfolgen in jeder Tonart",
+    "from": "09325d2ca3"
+  },
+  "pro.get": {
+    "text": "Keymood Pro holen",
+    "from": "7b795cfcbe"
+  },
+  "pro.buyFor": {
+    "text": "Für {price} kaufen",
+    "from": "b3ad466711"
+  },
+  "pro.pending": {
+    "text": "Wartet auf Freigabe. Pro schaltet sich von selbst ein, sobald der Kauf abgeschlossen ist.",
+    "from": "fd6cd6328d"
+  },
+  "pro.unverified": {
+    "text": "Der App Store konnte diesen Kauf nicht bestätigen. Versuch es mit „Kauf wiederherstellen“.",
+    "from": "57eafca921"
+  },
+  "pro.noAnswer": {
+    "text": "Der App Store antwortet nicht. Prüfe die Verbindung und versuch es noch einmal.",
+    "from": "b1bd8308bc"
+  },
+  "pro.checking": {
+    "text": "Wird beim App Store geprüft …",
+    "from": "29b5560450"
+  },
+  "pro.noPurchase": {
+    "text": "Mit diesem Apple Account wurde Keymood Pro nicht gekauft.",
+    "from": "d8685e4633"
+  },
+  "tools.aria": {
+    "text": "Werkzeuge",
+    "from": "4fa8cc860c"
+  },
+  "tools.dice": {
+    "text": "Würfel",
+    "from": "7927f13871"
+  },
+  "tools.metro": {
+    "text": "Metronom",
+    "from": "470aedded4"
+  },
+  "tools.prog": {
+    "text": "Akkordfolgen",
+    "from": "3cb48ad52b"
+  },
+  "tools.progLocked": {
+    "text": "Akkordfolgen, Keymood Pro",
+    "from": "3567fb3cf3"
+  },
+  "tools.slower": {
+    "text": "Langsamer",
+    "from": "cf606d0913"
+  },
+  "tools.faster": {
+    "text": "Schneller",
+    "from": "adc7ac2ae5"
+  },
+  "unit.bpm": {
+    "text": "bpm",
+    "from": "46e490cac4"
+  },
+  "unit.nbpm": {
+    "text": "{n} bpm",
+    "from": "ff82795a08"
+  },
+  "ctl.loop": {
+    "text": "Loop",
+    "from": "dc7f77b4cc"
+  },
+  "ctl.roll": {
+    "text": "Würfeln",
+    "from": "03d4b05666"
+  },
+  "ctl.tap": {
+    "text": "Tap",
+    "from": "6aeb017fb9"
+  },
+  "ctl.drone": {
+    "text": "Bordun",
+    "from": "7816c4fc58"
+  },
+  "ctl.twist": {
+    "text": "Twist",
+    "from": "737f29e4fc"
+  },
+  "ctl.loopDiceAria": {
+    "text": "Akkordfolge als Loop spielen",
+    "from": "4c3581f989"
+  },
+  "ctl.rollAria": {
+    "text": "Würfeln",
+    "from": "a255233a00"
+  },
+  "ctl.tapAria": {
+    "text": "Tempo tippen",
+    "from": "bee03e8bbf"
+  },
+  "ctl.droneAria": {
+    "text": "Bordun auf der Tonika",
+    "from": "02779b5fb0"
+  },
+  "ctl.loopAria": {
+    "text": "Loop",
+    "from": "dc7f77b4cc"
+  },
+  "ctl.twistAria": {
+    "text": "Twist: noch einmal spielen, mit einer überraschenden Änderung",
+    "from": "00cd03fa3c"
+  },
+  "grip.more": {
+    "text": "Mehr von der Liste zeigen",
+    "from": "baf591e149"
+  },
+  "grip.less": {
+    "text": "Den ganzen Kreis zeigen",
+    "from": "22298b45e2"
+  },
+  "hub.tapRoll": {
+    "text": "Hier würfeln",
+    "from": "0069d10fe7"
+  },
+  "hub.diceSub": {
+    "text": "{mode} · {n} bpm",
+    "from": "249c27e786"
+  },
+  "hub.pick": {
+    "text": "Akkordfolge wählen",
+    "from": "29a91fd865"
+  },
+  "hub.metroSub": {
+    "text": "BPM · {meter}",
+    "from": "77fe875e1c"
+  },
+  "dice.changeOnRoll": {
+    "text": "Beim Würfeln ändern",
+    "from": "8213b11d2c"
+  },
+  "dice.key": {
+    "text": "Tonart",
+    "from": "c67dd20ee8"
+  },
+  "dice.majmin": {
+    "text": "Dur/Moll",
+    "from": "8e3e8e34fc"
+  },
+  "dice.majminName": {
+    "text": "Dur oder Moll",
+    "from": "6072adde6d"
+  },
+  "dice.mode": {
+    "text": "Modus",
+    "from": "a7b93d2128"
+  },
+  "dice.chords": {
+    "text": "Akkorde",
+    "from": "34ec58a8e1"
+  },
+  "dice.tempo": {
+    "text": "Tempo",
+    "from": "899658e27a"
+  },
+  "dice.changes": {
+    "text": "Ändert sich beim nächsten Wurf",
+    "from": "8c331928fe"
+  },
+  "dice.stays": {
+    "text": "Bleibt, wie es ist",
+    "from": "2f853d9cca"
+  },
+  "dice.chipOn": {
+    "text": "{name}, ändert sich beim nächsten Wurf",
+    "from": "f52901526c"
+  },
+  "dice.chipOff": {
+    "text": "{name}, bleibt, wie es ist",
+    "from": "ac083877b9"
+  },
+  "dice.roll": {
+    "text": "Würfeln",
+    "from": "03d4b05666"
+  },
+  "dice.stop": {
+    "text": "Stopp",
+    "from": "9e253470c8"
+  },
+  "dice.again": {
+    "text": "Noch mal spielen",
+    "from": "576766d387"
+  },
+  "dice.continue": {
+    "text": "Weiter",
+    "from": "2e02623966"
+  },
+  "dice.help": {
+    "text": "Eine Tonart, ein Modus, vier Akkorde und ein Tempo, bevorzugt solche, die du länger nicht gespielt hast. Tippe auf „Würfeln“ oder in die Mitte des Kreises.",
+    "from": "f41bb19b9f"
+  },
+  "metro.tempoAria": {
+    "text": "Tempo in Schlägen pro Minute",
+    "from": "c8a51f596e"
+  },
+  "metro.meter": {
+    "text": "Taktart",
+    "from": "df8fad2cc2"
+  },
+  "metro.groupedAria": {
+    "text": "{meter}, gruppiert als {full}, tippen für eine andere Gruppierung",
+    "from": "ded0b40887"
+  },
+  "metro.groupingsAria": {
+    "text": "{meter}, mehrere Gruppierungen",
+    "from": "3cca2cfde9"
+  },
+  "metro.placeholder": {
+    "text": "3+3+2/8 oder 6/8 3/4",
+    "from": "5af6a8bee3"
+  },
+  "metro.anyAria": {
+    "text": "Beliebige Taktart, zum Beispiel 3+3+2/8 oder 6/8 3/4",
+    "from": "9f85762ff3"
+  },
+  "metro.invalid": {
+    "text": "Schreib es als 7/8, 2+2+3/8 oder 6/8 3/4 - insgesamt bis zu 64 Zählzeiten.",
+    "from": "b40837104e"
+  },
+  "metro.start": {
+    "text": "Start",
+    "from": "952f375412"
+  },
+  "metro.stop": {
+    "text": "Stopp",
+    "from": "9e253470c8"
+  },
+  "metro.tapTempo": {
+    "text": "Tap Tempo",
+    "from": "bee03e8bbf"
+  },
+  "metro.counts.1": {
+    "text": "Das Tempo zählt Ganze.",
+    "from": "6a703b37b1"
+  },
+  "metro.counts.2": {
+    "text": "Das Tempo zählt Halbe.",
+    "from": "b0faaf8bdc"
+  },
+  "metro.counts.4": {
+    "text": "Das Tempo zählt Viertel.",
+    "from": "e55b1f9626"
+  },
+  "metro.counts.8": {
+    "text": "Das Tempo zählt Achtel.",
+    "from": "60284e6bd1"
+  },
+  "metro.counts.16": {
+    "text": "Das Tempo zählt Sechzehntel.",
+    "from": "8cade84d38"
+  },
+  "metro.counts.32": {
+    "text": "Das Tempo zählt Zweiunddreißigstel.",
+    "from": "8e56667b75"
+  },
+  "metro.counts.64": {
+    "text": "Das Tempo zählt Vierundsechzigstel.",
+    "from": "d3cda7f3e0"
+  },
+  "metro.dotted.1": {
+    "text": "Das Tempo zählt punktierte Ganze.",
+    "from": "42ef600399"
+  },
+  "metro.dotted.2": {
+    "text": "Das Tempo zählt punktierte Halbe.",
+    "from": "bf35a42ee9"
+  },
+  "metro.dotted.4": {
+    "text": "Das Tempo zählt punktierte Viertel.",
+    "from": "109d70a25a"
+  },
+  "metro.dotted.8": {
+    "text": "Das Tempo zählt punktierte Achtel.",
+    "from": "6db67f6435"
+  },
+  "metro.dotted.16": {
+    "text": "Das Tempo zählt punktierte Sechzehntel.",
+    "from": "6c7942f224"
+  },
+  "metro.dotted.32": {
+    "text": "Das Tempo zählt punktierte Zweiunddreißigstel.",
+    "from": "d416a980e8"
+  },
+  "metro.dotted.64": {
+    "text": "Das Tempo zählt punktierte Vierundsechzigstel.",
+    "from": "81c0b0bf2c"
+  },
+  "metro.tuplet": {
+    "text": "Das Tempo zählt 1/{n}-Noten.",
+    "from": "0b26683508"
+  },
+  "metro.beats": {
+    "text": "Das Tempo zählt Schläge.",
+    "from": "581ed27fc0"
+  },
+  "drone.label": {
+    "text": "Bordun",
+    "from": "7816c4fc58"
+  },
+  "drone.on": {
+    "text": "Ein",
+    "from": "e0049a6651"
+  },
+  "drone.off": {
+    "text": "Aus",
+    "from": "e3de5ab0ca"
+  },
+  "drone.fifth": {
+    "text": "Mit Quinte",
+    "from": "1a54d1be5d"
+  },
+  "drone.note": {
+    "text": "Hält {note}, die Tonika von {key}. Wähl eine andere Tonart im Kreis, und der Bordun folgt.",
+    "from": "105988ad16"
+  },
+  "pg.style": {
+    "text": "Stil",
+    "from": "99a0efc6cf"
+  },
+  "pg.fam.pop": {
+    "text": "Pop und Rock",
+    "from": "eb99377fcf"
+  },
+  "pg.fam.jazz": {
+    "text": "Jazz",
+    "from": "0f940a4107"
+  },
+  "pg.fam.blues": {
+    "text": "Blues und Soul",
+    "from": "832c0c6049"
+  },
+  "pg.fam.classical": {
+    "text": "Klassik",
+    "from": "1dd4129242"
+  },
+  "pg.fam.modal": {
+    "text": "Modal",
+    "from": "d44c2c5216"
+  },
+  "pg.fam.flamenco": {
+    "text": "Flamenco und Latin",
+    "from": "78703fa0ea"
+  },
+  "pg.fam.film": {
+    "text": "Film",
+    "from": "b9aec11128"
+  },
+  "pg.fam.folk": {
+    "text": "Folk und Weltmusik",
+    "from": "f190bc40c3"
+  },
+  "pg.fam.jpop": {
+    "text": "J-Pop",
+    "from": "873152e5dc"
+  },
+  "pg.bars.one": {
+    "text": "{n} Takt",
+    "from": "c254146c32"
+  },
+  "pg.bars.other": {
+    "text": "{n} Takte",
+    "from": "c254146c32"
+  },
+  "pg.beats.one": {
+    "text": "{n} Schlag",
+    "from": "44b77191a0"
+  },
+  "pg.beats.other": {
+    "text": "{n} Schläge",
+    "from": "44b77191a0"
+  },
+  "pg.playFrom": {
+    "text": "Ab {chord} spielen ({label})",
+    "from": "eb19b49324"
+  },
+  "pg.playFromTwist": {
+    "text": "Ab {chord} spielen ({label}), {twist}",
+    "from": "c1f75898fd"
+  },
+  "pg.secondTime": {
+    "text": "Beim zweiten Durchgang: {list}",
+    "from": "effd5724bc"
+  },
+  "pg.twistIn": {
+    "text": "{name} in Takt {bar}",
+    "from": "8bfd15fb1d"
+  },
+  "pg.undo": {
+    "text": "Twists entfernen",
+    "from": "1d5cfb0c38"
+  },
+  "pg.common.3": {
+    "text": "Sehr häufig",
+    "from": "3ed1117a78"
+  },
+  "pg.common.2": {
+    "text": "Häufig",
+    "from": "7de90a6524"
+  },
+  "pg.common.1": {
+    "text": "Selten",
+    "from": "cce370d2f9"
+  },
+  "pg.commonMid.3": {
+    "text": "sehr häufig",
+    "from": "9be1509ba1"
+  },
+  "pg.commonMid.2": {
+    "text": "häufig",
+    "from": "94c8c21d08"
+  },
+  "pg.commonMid.1": {
+    "text": "selten",
+    "from": "d5e62fc1fc"
+  },
+  "pg.dots": {
+    "text": "Die Punkte zeigen grob, wie häufig eine Akkordfolge im Vergleich zu den anderen ihres Stils ist, nach Akkordanalysen von rund 28.000 Songs und Stücken (Quellen in den Einstellungen). Eine Akkordfolge ohne Punkte kommt in diesen Analysen zu selten vor, um etwas darüber zu sagen.",
+    "from": "acf08f1c54"
+  },
+  "pg.noDots": {
+    "text": "Keine Punkte in diesem Stil: Die Akkordanalysen dahinter enthalten zu wenig von seiner eigenen Musik.",
+    "from": "54518321ea"
+  },
+  "pg.click": {
+    "text": "Klick auf jedem Schlag",
+    "from": "863ad5e970"
+  },
+  "pg.help": {
+    "text": "Tippe auf eine Akkordfolge, um sie zu spielen, oder auf einen ihrer Akkorde, um ab dort zu spielen; die Mitte des Kreises startet und stoppt sie. Twist oben rechts spielt sie noch einmal mit einer überraschenden Änderung, jedes Tippen bringt eine weitere. Sie erklingt in der Tonart, die du im Kreis wählst, und folgt, wenn du die Tonart wechselst.",
+    "from": "eb7f8eb506"
+  },
+  "tw.seventh": {
+    "text": "Septime",
+    "from": "4716f06a93"
+  },
+  "tw.seventh.in": {
+    "text": "Septime",
+    "from": "11aee24917"
+  },
+  "tw.seventh.tag": {
+    "text": "Septime",
+    "from": "4716f06a93"
+  },
+  "tw.ext": {
+    "text": "None",
+    "from": "77fce1a6ed"
+  },
+  "tw.ext.in": {
+    "text": "None",
+    "from": "a511b41abd"
+  },
+  "tw.ext.tag": {
+    "text": "None",
+    "from": "77fce1a6ed"
+  },
+  "tw.flat9": {
+    "text": "Kleine None",
+    "from": "aa39568fa2"
+  },
+  "tw.flat9.in": {
+    "text": "kleine None",
+    "from": "4a0b5d7066"
+  },
+  "tw.flat9.tag": {
+    "text": "♭9",
+    "from": "aa39568fa2"
+  },
+  "tw.add9": {
+    "text": "Hinzugefügte None",
+    "from": "e35c390c04"
+  },
+  "tw.add9.in": {
+    "text": "hinzugefügte None",
+    "from": "e182c75aa2"
+  },
+  "tw.add9.tag": {
+    "text": "Add9",
+    "from": "dfa971bbd1"
+  },
+  "tw.sixth": {
+    "text": "Sixte ajoutée",
+    "from": "212e6bf39f"
+  },
+  "tw.sixth.in": {
+    "text": "Sixte ajoutée",
+    "from": "04053a7b8a"
+  },
+  "tw.sixth.tag": {
+    "text": "Sixte",
+    "from": "212e6bf39f"
+  },
+  "tw.sub": {
+    "text": "Diatonischer Stellvertreter",
+    "from": "7bffab85b4"
+  },
+  "tw.sub.in": {
+    "text": "diatonischer Stellvertreter",
+    "from": "cff52093e5"
+  },
+  "tw.sub.tag": {
+    "text": "Vertreter",
+    "from": "8017bd7de9"
+  },
+  "tw.sus": {
+    "text": "Vorhalt",
+    "from": "1e88c1effb"
+  },
+  "tw.sus.in": {
+    "text": "Vorhalt",
+    "from": "066b4eb7b4"
+  },
+  "tw.sus.tag": {
+    "text": "Sus4",
+    "from": "ea0cac7774"
+  },
+  "tw.susdom": {
+    "text": "Sus-Dominante",
+    "from": "73fabd18b4"
+  },
+  "tw.susdom.in": {
+    "text": "Sus-Dominante",
+    "from": "c6c3d3de4b"
+  },
+  "tw.susdom.tag": {
+    "text": "Sus-V",
+    "from": "af33489f54"
+  },
+  "tw.inv": {
+    "text": "Umkehrung",
+    "from": "9cd2bd97c2"
+  },
+  "tw.inv.in": {
+    "text": "Umkehrung",
+    "from": "6b348594e0"
+  },
+  "tw.inv.tag": {
+    "text": "Umkehrung",
+    "from": "9cd2bd97c2"
+  },
+  "tw.borrow": {
+    "text": "Modal Interchange",
+    "from": "99c2063db4"
+  },
+  "tw.borrow.in": {
+    "text": "Modal Interchange",
+    "from": "5a757f2c31"
+  },
+  "tw.borrow.tag": {
+    "text": "Interchange",
+    "from": "50d58ef5d0"
+  },
+  "tw.borrowMajor": {
+    "text": "Aus Dur entlehnt",
+    "from": "eae11badfc"
+  },
+  "tw.borrowMajor.in": {
+    "text": "aus Dur entlehnt",
+    "from": "e69fef7096"
+  },
+  "tw.borrowHarm": {
+    "text": "Aus harmonisch Moll entlehnt",
+    "from": "a49b3cc139"
+  },
+  "tw.borrowHarm.in": {
+    "text": "aus harmonisch Moll entlehnt",
+    "from": "ae14d6068e"
+  },
+  "tw.borrowPhryg": {
+    "text": "Aus Phrygisch entlehnt",
+    "from": "8e0daaeb97"
+  },
+  "tw.borrowPhryg.in": {
+    "text": "aus Phrygisch entlehnt",
+    "from": "b762930544"
+  },
+  "tw.borrowLyd": {
+    "text": "Aus Lydisch entlehnt",
+    "from": "1f0c72a603"
+  },
+  "tw.borrowLyd.in": {
+    "text": "aus Lydisch entlehnt",
+    "from": "57da84eedd"
+  },
+  "tw.borrowMinor": {
+    "text": "Aus Moll entlehnt",
+    "from": "1144cbc3b6"
+  },
+  "tw.borrowMinor.in": {
+    "text": "aus Moll entlehnt",
+    "from": "cb2faafa20"
+  },
+  "tw.picardy": {
+    "text": "Picardische Terz",
+    "from": "1533d6e2dd"
+  },
+  "tw.picardy.in": {
+    "text": "picardische Terz",
+    "from": "1533d6e2dd"
+  },
+  "tw.picardy.tag": {
+    "text": "Picardie",
+    "from": "a1f48e0606"
+  },
+  "tw.lyddom": {
+    "text": "Lydisch-Dominant",
+    "from": "30b25d3992"
+  },
+  "tw.lyddom.in": {
+    "text": "Lydisch-Dominant",
+    "from": "30b25d3992"
+  },
+  "tw.lyddom.tag": {
+    "text": "Lydisch 7",
+    "from": "015737eb19"
+  },
+  "tw.appl": {
+    "text": "Zwischendominante",
+    "from": "647d464591"
+  },
+  "tw.appl.in": {
+    "text": "Zwischendominante",
+    "from": "7327a90020"
+  },
+  "tw.appl.tag": {
+    "text": "Zwischen-V",
+    "from": "3016ec8728"
+  },
+  "tw.twofive": {
+    "text": "Zwei-Fünf",
+    "from": "44e15973c8"
+  },
+  "tw.twofive.in": {
+    "text": "Zwei-Fünf",
+    "from": "9a930ee56d"
+  },
+  "tw.twofive.tag": {
+    "text": "II-V",
+    "from": "44e15973c8"
+  },
+  "tw.deceptive": {
+    "text": "Trugschluss",
+    "from": "5c69278bf1"
+  },
+  "tw.deceptive.in": {
+    "text": "Trugschluss",
+    "from": "e0dac405da"
+  },
+  "tw.deceptive.tag": {
+    "text": "Trugschluss",
+    "from": "1476e6f86b"
+  },
+  "tw.pedal": {
+    "text": "Orgelpunkt",
+    "from": "b346b135eb"
+  },
+  "tw.pedal.in": {
+    "text": "Orgelpunkt",
+    "from": "9aaee1c834"
+  },
+  "tw.pedal.tag": {
+    "text": "Orgelpunkt",
+    "from": "40744d6322"
+  },
+  "tw.tritone": {
+    "text": "Tritonussubstitution",
+    "from": "a6dd1e8fad"
+  },
+  "tw.tritone.in": {
+    "text": "Tritonussubstitution",
+    "from": "1cdf1d07ac"
+  },
+  "tw.tritone.tag": {
+    "text": "Tritonus-Sub",
+    "from": "0570384e43"
+  },
+  "tw.extdom": {
+    "text": "Dominantkette",
+    "from": "cf392b0f4e"
+  },
+  "tw.extdom.in": {
+    "text": "Dominantkette",
+    "from": "28ae0ddbb1"
+  },
+  "tw.extdom.tag": {
+    "text": "Dominantkette",
+    "from": "3da1fc7cfa"
+  },
+  "tw.ltdim": {
+    "text": "Verminderter Septakkord (Leitton)",
+    "from": "5fc94db3f7"
+  },
+  "tw.ltdim.in": {
+    "text": "verminderter Septakkord (Leitton)",
+    "from": "8dfbe848cb"
+  },
+  "tw.ltdim.tag": {
+    "text": "Vermindert",
+    "from": "2e7d43d0bf"
+  },
+  "tw.ctdim": {
+    "text": "Verminderter Septakkord mit Liegeton",
+    "from": "a57474861c"
+  },
+  "tw.ctdim.in": {
+    "text": "verminderter Septakkord mit Liegeton",
+    "from": "13714d822c"
+  },
+  "tw.ctdim.tag": {
+    "text": "°7 Liegeton",
+    "from": "ad5a374bbb"
+  },
+  "tw.passdim": {
+    "text": "Verminderter Durchgangsakkord",
+    "from": "c72cc23211"
+  },
+  "tw.passdim.in": {
+    "text": "verminderter Durchgangsakkord",
+    "from": "7ce2b1712a"
+  },
+  "tw.passdim.tag": {
+    "text": "Durchgangs-°7",
+    "from": "369debe7c2"
+  },
+  "tw.backdoor": {
+    "text": "Backdoor",
+    "from": "0a67ce5c67"
+  },
+  "tw.backdoor.in": {
+    "text": "Backdoor",
+    "from": "21bf21f8a9"
+  },
+  "tw.backdoor.tag": {
+    "text": "Backdoor",
+    "from": "0a67ce5c67"
+  },
+  "tw.neap": {
+    "text": "Neapolitanischer Sextakkord",
+    "from": "60e2f095e9"
+  },
+  "tw.neap.in": {
+    "text": "neapolitanischer Sextakkord",
+    "from": "60e2f095e9"
+  },
+  "tw.neap.tag": {
+    "text": "Neapolitaner",
+    "from": "1aba4bbde1"
+  },
+  "tw.cliche": {
+    "text": "Line Cliché",
+    "from": "d406f82760"
+  },
+  "tw.cliche.in": {
+    "text": "Line Cliché",
+    "from": "ddca75ef7f"
+  },
+  "tw.cliche.tag": {
+    "text": "Cliché",
+    "from": "45fa30ca74"
+  },
+  "tw.mediant": {
+    "text": "Chromatische Mediante",
+    "from": "ed59388483"
+  },
+  "tw.mediant.in": {
+    "text": "chromatische Mediante",
+    "from": "171d2dbecb"
+  },
+  "tw.mediant.tag": {
+    "text": "Mediante",
+    "from": "fa288d1bbc"
+  },
+  "tw.aug6": {
+    "text": "Übermäßiger Sextakkord",
+    "from": "67b8b12784"
+  },
+  "tw.aug6.in": {
+    "text": "übermäßiger Sextakkord",
+    "from": "0ab6441d6c"
+  },
+  "tw.aug6.tag": {
+    "text": "Übermäßige 6",
+    "from": "b9589f3df9"
+  },
+  "tw.it6": {
+    "text": "Italienischer Sextakkord",
+    "from": "f90e358931"
+  },
+  "tw.it6.in": {
+    "text": "italienischer Sextakkord",
+    "from": "f90e358931"
+  },
+  "tw.it6.tag": {
+    "text": "It+6",
+    "from": "93a323fd6e"
+  },
+  "tw.ger6": {
+    "text": "Übermäßiger Quintsextakkord",
+    "from": "5c3094ad75"
+  },
+  "tw.ger6.in": {
+    "text": "übermäßiger Quintsextakkord",
+    "from": "5c3094ad75"
+  },
+  "tw.ger6.tag": {
+    "text": "Ger+6",
+    "from": "c838d71758"
+  },
+  "tw.fr6": {
+    "text": "Französischer Sextakkord",
+    "from": "ad5c6eeb2d"
+  },
+  "tw.fr6.in": {
+    "text": "französischer Sextakkord",
+    "from": "ad5c6eeb2d"
+  },
+  "tw.fr6.tag": {
+    "text": "Fr+6",
+    "from": "490fb0d8bf"
+  },
+  "tw.planing": {
+    "text": "Chromatische Mixtur",
+    "from": "751c5990f0"
+  },
+  "tw.planing.in": {
+    "text": "chromatische Mixtur",
+    "from": "55bdc7ef4e"
+  },
+  "tw.planing.tag": {
+    "text": "Mixtur",
+    "from": "f8ab3e921c"
+  },
+  "tw.tt25": {
+    "text": "Tritonus-II-V",
+    "from": "feb9924ec7"
+  },
+  "tw.tt25.in": {
+    "text": "Tritonus-II-V",
+    "from": "e659c9b1eb"
+  },
+  "tw.tt25.tag": {
+    "text": "Tritonus-II-V",
+    "from": "dd6ab058ac"
+  },
+  "tw.slide": {
+    "text": "Slide (S)",
+    "from": "a5d5b46a77"
+  },
+  "tw.slide.in": {
+    "text": "Slide (S)",
+    "from": "e75e1be665"
+  },
+  "tw.slide.tag": {
+    "text": "Slide",
+    "from": "a5d5b46a77"
+  },
+  "tw.coltrane": {
+    "text": "Coltrane-Changes",
+    "from": "778bfb4027"
+  },
+  "tw.coltrane.in": {
+    "text": "Coltrane-Changes",
+    "from": "778bfb4027"
+  },
+  "tw.coltrane.tag": {
+    "text": "Coltrane",
+    "from": "d8fcbb6b36"
+  },
+  "tw.hexpole": {
+    "text": "Hexatonaler Pol",
+    "from": "1a6d1c30a6"
+  },
+  "tw.hexpole.in": {
+    "text": "hexatonaler Pol",
+    "from": "605b9f55ab"
+  },
+  "tw.hexpole.tag": {
+    "text": "Hex-Pol",
+    "from": "d47c99f2d3"
+  },
+  "assist.title": {
+    "text": "Übergangs-Assistent",
+    "from": "b9e50dd471"
+  },
+  "assist.moods": {
+    "text": "Stimmungen",
+    "from": "ba8c0defc9"
+  },
+  "assist.moodsTip": {
+    "text": "Stimmungs-Tags - für Video und Nichtmusiker",
+    "from": "1ef386fd52"
+  },
+  "assist.relations": {
+    "text": "Beziehungen",
+    "from": "6519fe11ef"
+  },
+  "assist.relationsTip": {
+    "text": "Benannte harmonische Beziehungen - für Komponisten",
+    "from": "e48ae295c5"
+  },
+  "assist.dj": {
+    "text": "DJ",
+    "from": "9f46ca3ef6"
+  },
+  "assist.djTip": {
+    "text": "Camelot-Übergänge - für DJs",
+    "from": "2e17474b2f"
+  },
+  "assist.empty": {
+    "text": "Tippe im Kreis auf die Tonart, die gerade läuft.",
+    "from": "afb68d1eea"
+  },
+  "assist.nowPlaying": {
+    "text": "Läuft gerade",
+    "from": "1c388f146f"
+  },
+  "assist.backTo": {
+    "text": "Zurück zu {key}",
+    "from": "e0139cf7d0"
+  },
+  "assist.relation": {
+    "text": "Beziehung",
+    "from": "33a5a7571b"
+  },
+  "assist.move": {
+    "text": "Mix-Übergang",
+    "from": "efeb941e06"
+  },
+  "assist.pickMood": {
+    "text": "Stimmung wählen …",
+    "from": "7cf77a3496"
+  },
+  "assist.close": {
+    "text": "Schließen",
+    "from": "bbfa773e5a"
+  },
+  "assist.change": {
+    "text": "Ändern",
+    "from": "64fbd995d3"
+  },
+  "assist.choose": {
+    "text": "Wählen",
+    "from": "78b7c9f6d6"
+  },
+  "assist.intense": {
+    "text": "Intensiv",
+    "from": "42b74e4d07"
+  },
+  "assist.calm": {
+    "text": "Ruhig",
+    "from": "7930bf9fc2"
+  },
+  "assist.dark": {
+    "text": "Dunkel",
+    "from": "ae1ef01432"
+  },
+  "assist.bright": {
+    "text": "Hell",
+    "from": "8d87070201"
+  },
+  "assist.sound": {
+    "text": "Der Klang",
+    "from": "3a4d00fdf6"
+  },
+  "assist.tempoTip": {
+    "text": "Tippen, um das Tempo dieser Stimmung zu hören",
+    "from": "543c136940"
+  },
+  "assist.bpmRange": {
+    "text": "{lo}-{hi} BPM",
+    "from": "de37661ac6"
+  },
+  "assist.pickMove": {
+    "text": "Wähle oben einen Schritt, um zu sehen, wohin es als Nächstes geht.",
+    "from": "cad8f861d0"
+  },
+  "assist.nextKey": {
+    "text": "Nächste Tonart",
+    "from": "3d880772f1"
+  },
+  "assist.legend": {
+    "text": "heller/dunkler = Klangfarbe &nbsp;·&nbsp; Nahtlos{arrow}Schnitt = wie groß der Sprung ist",
+    "from": "6298d93295"
+  },
+  "assist.moreBolder": {
+    "text": "Mehr - kühnere Tonarten",
+    "from": "0f079ec47a"
+  },
+  "assist.less": {
+    "text": "Weniger",
+    "from": "526cb7425a"
+  },
+  "move.muchBrighter": {
+    "text": "viel heller",
+    "from": "da921c44a2"
+  },
+  "move.brighter": {
+    "text": "heller",
+    "from": "f545eda98f"
+  },
+  "move.same": {
+    "text": "gleiches Licht",
+    "from": "059518684c"
+  },
+  "move.darker": {
+    "text": "dunkler",
+    "from": "520f62c5b9"
+  },
+  "move.muchDarker": {
+    "text": "viel dunkler",
+    "from": "84e98b9fec"
+  },
+  "hard.0": {
+    "text": "Nahtlos",
+    "from": "662a2c3a94"
+  },
+  "hard.1": {
+    "text": "Weich",
+    "from": "968c009e49"
+  },
+  "hard.2": {
+    "text": "Mittel",
+    "from": "d404968ea9"
+  },
+  "hard.3": {
+    "text": "Hart",
+    "from": "20a89915f1"
+  },
+  "hard.4": {
+    "text": "Sehr hart",
+    "from": "4008178087"
+  },
+  "hard.5": {
+    "text": "Schnitt",
+    "from": "38d13bda5c"
+  },
+  "tip.relMinor": {
+    "text": "Mollparallele - gleiche Vorzeichen",
+    "from": "1c988d7075"
+  },
+  "tip.relMajor": {
+    "text": "Durparallele - gleiche Vorzeichen",
+    "from": "e829a2c024"
+  },
+  "tip.dominant": {
+    "text": "Dominante - ein Vorzeichen Unterschied",
+    "from": "bb6768ce87"
+  },
+  "tip.subdominant": {
+    "text": "Subdominante - ein Vorzeichen Unterschied",
+    "from": "40952ffd27"
+  },
+  "tip.two": {
+    "text": "zwei Schritte im Kreis",
+    "from": "3c220d0d41"
+  },
+  "tip.three": {
+    "text": "entfernt - deutlicher Farbwechsel",
+    "from": "533f636e3d"
+  },
+  "tip.far": {
+    "text": "weit - kühner Sprung",
+    "from": "779f53cd8e"
+  },
+  "tip.samePitch": {
+    "text": "gleiche Tonhöhe",
+    "from": "f61b871485"
+  },
+  "tip.pitch.one": {
+    "text": "Tonhöhe {n} Halbton",
+    "from": "6dc979e91c"
+  },
+  "tip.pitch.other": {
+    "text": "Tonhöhe {n} Halbtöne",
+    "from": "6dc979e91c"
+  },
+  "tip.colour": {
+    "text": "Farbe: {mode}",
+    "from": "9aa871b815"
+  },
+  "rel.neighbours": {
+    "text": "Quintverwandte",
+    "from": "4788fa9e4a"
+  },
+  "rel.neighbours.text": {
+    "text": "Dominante und Subdominante - die Tonarten eine Quinte entfernt (V und IV). Der grundlegendste Schritt; jeder Blues und jeder Pop-Refrain, der abhebt, nutzt ihn. Von C aus: G und F.",
+    "from": "ccb00a76de"
+  },
+  "rel.minmed": {
+    "text": "Kleinterzverwandtschaft",
+    "from": "1c2d5b5889"
+  },
+  "rel.minmed.text": {
+    "text": "Eine kleine Terz entfernt (C↔E♭ / C↔A). Ein sanfter, aber überraschender Wechsel für Staunen oder Größe, ganz ohne Dominante. Filmisch - der Aufschwung in einen letzten Refrain eine kleine Terz höher.",
+    "from": "aca4dd4e55"
+  },
+  "rel.majmed": {
+    "text": "Großterzverwandtschaft",
+    "from": "00154126e8"
+  },
+  "rel.majmed.text": {
+    "text": "Eine große Terz entfernt (C↔E / C↔A♭). Die epische chromatische Mediante - erhebend, entrückt. Star-Wars-Musik; Coltranes Giant Steps kreist durch sie hindurch.",
+    "from": "b0c347c111"
+  },
+  "rel.tritone": {
+    "text": "Tritonus",
+    "from": "2903321f3c"
+  },
+  "rel.tritone.text": {
+    "text": "Einen Tritonus entfernt (C↔F♯). Tritonussubstitution im Jazz: Tausche über einer ii-V-I G7 gegen D♭7, und der Bass läuft chromatisch. Dazu die klassische Farbe der Bedrohung.",
+    "from": "514c85b805"
+  },
+  "rel.dim7": {
+    "text": "Dim7-Drehakkord",
+    "from": "c7f72e85fa"
+  },
+  "rel.dim7.text": {
+    "text": "Der symmetrische verminderte Septakkord gehört zu mehreren Tonarten zugleich - setz ihn ein und moduliere fast überallhin. Der Teleport der Romantik; die Schreckmomente des Stummfilms.",
+    "from": "f91c2fc15b"
+  },
+  "rel.neapolitan": {
+    "text": "Neapolitaner",
+    "from": "1aba4bbde1"
+  },
+  "rel.neapolitan.text": {
+    "text": "♭II, einen Halbton über der Tonika (C→D♭), meist vor einer Kadenz. Dunkles, dramatisches Gewicht - Beethoven; der spanische Klang des Flamenco.",
+    "from": "824770512d"
+  },
+  "rel.nrlP": {
+    "text": "Variante (P)",
+    "from": "66ebbec453"
+  },
+  "rel.nrlP.text": {
+    "text": "Gleicher Grundton, Dur ↔ Moll (C↔Cm). Der direkteste Stimmungswechsel: Das Thema des Helden kippt nach Moll, wenn er fällt. Dieselbe Melodie, das entgegengesetzte Gefühl.",
+    "from": "387966d138"
+  },
+  "rel.nrlR": {
+    "text": "Parallele (R)",
+    "from": "80bd66a3a7"
+  },
+  "rel.nrlR.text": {
+    "text": "Dur- und Mollparallele, gleiche Vorzeichen (C↔Am). Der sanfteste Schritt - alle sieben Töne gemeinsam. Unzählige Paare aus Strophe und Refrain.",
+    "from": "94252ce315"
+  },
+  "rel.nrlL": {
+    "text": "Leittonwechsel (L)",
+    "from": "d2c7f1c4c5"
+  },
+  "rel.nrlL.text": {
+    "text": "C↔Em - zwei gemeinsame Töne (E und G). Ein bittersüßer, sparsamer Schritt der Stimmführung; Ketten aus P, L und R ergeben glatte chromatische Filmharmonik.",
+    "from": "61d9a5e809"
+  },
+  "dj.lift": {
+    "text": "Mehr Energie",
+    "from": "ac87cd240a"
+  },
+  "dj.lift.sub": {
+    "text": "+1 Schritt · sanft",
+    "from": "3291ed567d"
+  },
+  "dj.drop": {
+    "text": "Weniger Energie",
+    "from": "2e34b7a0a6"
+  },
+  "dj.drop.sub": {
+    "text": "-1 Schritt · sanft",
+    "from": "ca519720d1"
+  },
+  "dj.bigLift": {
+    "text": "Deutlich mehr",
+    "from": "ff156f6d3d"
+  },
+  "dj.bigLift.sub": {
+    "text": "+2 Schritte · kühner",
+    "from": "f4db918e97"
+  },
+  "dj.bigDrop": {
+    "text": "Deutlich weniger",
+    "from": "a90a77ca8c"
+  },
+  "dj.bigDrop.sub": {
+    "text": "-2 Schritte · kühner",
+    "from": "df5aeff7c2"
+  },
+  "dj.switch": {
+    "text": "Stimmung wechseln",
+    "from": "d55aac765a"
+  },
+  "dj.switch.sub": {
+    "text": "Wechsel Dur / Moll",
+    "from": "8e7a892962"
+  },
+  "mood.action.name": {
+    "text": "Action",
+    "from": "97c89a4d66"
+  },
+  "mood.action.traj": {
+    "text": "Explosion maximaler Energie",
+    "from": "a1963da9dd"
+  },
+  "mood.tension.name": {
+    "text": "Spannung",
+    "from": "471e1c6039"
+  },
+  "mood.tension.traj": {
+    "text": "verharrt am Höhepunkt, löst sich nie",
+    "from": "5ee8937147"
+  },
+  "mood.suspense.name": {
+    "text": "Suspense",
+    "from": "abd40b2a3a"
+  },
+  "mood.suspense.traj": {
+    "text": "baut sich langsam zum dramatischen Höhepunkt auf",
+    "from": "f46e62a0d9"
+  },
+  "mood.horror.name": {
+    "text": "Horror",
+    "from": "cf80dcfced"
+  },
+  "mood.horror.traj": {
+    "text": "plötzlicher Schrecken, unberechenbar",
+    "from": "31186772c5"
+  },
+  "mood.detective.name": {
+    "text": "Krimi",
+    "from": "4306cdbf11"
+  },
+  "mood.detective.traj": {
+    "text": "aktive Suche - dramatische Enthüllung",
+    "from": "2578513514"
+  },
+  "mood.sneaky.name": {
+    "text": "Schleichend",
+    "from": "809395b6dc"
+  },
+  "mood.sneaky.traj": {
+    "text": "vorsichtiges Anschleichen, kein Höhepunkt",
+    "from": "6a96c04493"
+  },
+  "mood.mysterious.name": {
+    "text": "Geheimnisvoll",
+    "from": "89f329e471"
+  },
+  "mood.mysterious.traj": {
+    "text": "eine stehende, unbeantwortete Frage",
+    "from": "93073a2d1c"
+  },
+  "mood.sad.name": {
+    "text": "Traurig",
+    "from": "8057f8b2a5"
+  },
+  "mood.sad.traj": {
+    "text": "anhaltende Trauer, fallender Bogen",
+    "from": "88dddad656"
+  },
+  "mood.nostalgic.name": {
+    "text": "Nostalgisch",
+    "from": "07f3547aef"
+  },
+  "mood.nostalgic.traj": {
+    "text": "nachdenkliche, ungestillte Sehnsucht",
+    "from": "ae0cf60ec3"
+  },
+  "mood.running.name": {
+    "text": "Verfolgung",
+    "from": "73989d9c59"
+  },
+  "mood.running.traj": {
+    "text": "gleichmäßige, neutrale Energie, kein erzählerischer Höhepunkt",
+    "from": "a3fda677e0"
+  },
+  "mood.peaceful.name": {
+    "text": "Friedlich",
+    "from": "049d15a482"
+  },
+  "mood.peaceful.traj": {
+    "text": "erholsame Stille, keine Steigerung",
+    "from": "b6baa11a1d"
+  },
+  "mood.romantic.name": {
+    "text": "Romantisch",
+    "from": "b0c22e56bf"
+  },
+  "mood.romantic.traj": {
+    "text": "sehnsüchtiges Steigen und Fallen, zärtlich",
+    "from": "270a485cdb"
+  },
+  "mood.hopeful.name": {
+    "text": "Hoffnungsvoll",
+    "from": "2fc428d1a5"
+  },
+  "mood.hopeful.traj": {
+    "text": "nach vorn gerichtet, steigt zum Licht auf",
+    "from": "01b747d7ff"
+  },
+  "mood.quirky.name": {
+    "text": "Schrullig",
+    "from": "735224ad8a"
+  },
+  "mood.quirky.traj": {
+    "text": "unberechenbar, verspielt",
+    "from": "f85691486c"
+  },
+  "mood.magical.name": {
+    "text": "Magisch",
+    "from": "1265b5fc7a"
+  },
+  "mood.magical.traj": {
+    "text": "Neugier, die sich zum Staunen öffnet",
+    "from": "028b46632a"
+  },
+  "mood.happy.name": {
+    "text": "Fröhlich",
+    "from": "be31a86c98"
+  },
+  "mood.happy.traj": {
+    "text": "helle, festliche Energie, anhaltend",
+    "from": "9b007e6996"
+  },
+  "mood.heroic.name": {
+    "text": "Heldenhaft",
+    "from": "5b617bc29a"
+  },
+  "mood.heroic.traj": {
+    "text": "steigender Kampf, das Ringen noch nicht gewonnen",
+    "from": "9971876fbf"
+  },
+  "mood.triumph.name": {
+    "text": "Triumph",
+    "from": "1f04a67e44"
+  },
+  "mood.triumph.traj": {
+    "text": "Sieg errungen, auf dem Gipfel gehalten",
+    "from": "7c2f50ed7e"
+  },
+  "mood.epic.name": {
+    "text": "Episch",
+    "from": "b3efd0d2dd"
+  },
+  "mood.epic.traj": {
+    "text": "weite Präsenz, gehaltene Größe",
+    "from": "dfe34d52d1"
+  },
+  "lib.axis-progression.name": {
+    "text": "Pop-Loop mit vier Akkorden",
+    "from": "e2dea63d9e"
+  },
+  "lib.axis-progression.why": {
+    "text": "Drei Durakkorde rahmen einen einzigen Mollakkord ein, so klingt der Loop hoffnungsvoll mit nur einem Schatten, und jede Drehung kann am Anfang stehen.",
+    "from": "e35d93ae17"
+  },
+  "lib.fifties-progression.name": {
+    "text": "50er-Jahre-Folge",
+    "from": "2b79ee82ac"
+  },
+  "lib.fifties-progression.why": {
+    "text": "Die Tonika sinkt zur Mollparallele und steigt über IV und V zurück, das sanfte Wiegen der Balladen aus den 1950ern.",
+    "from": "d6d4c6714a"
+  },
+  "lib.i-iv-vi-v.name": {
+    "text": "50er-Jahre-Folge, IV zuerst",
+    "from": "5c9f7876c9"
+  },
+  "lib.i-iv-vi-v.why": {
+    "text": "Der 50er-Loop mit vertauschten vi und IV: Der Mollakkord kommt spät, und V zieht direkt zurück zur Tonika.",
+    "from": "1ae8b6e431"
+  },
+  "lib.sleep-walk-changes.name": {
+    "text": "50er-Jahre-Folge, Moll-iv",
+    "from": "2ba2d9cc3a"
+  },
+  "lib.sleep-walk-changes.why": {
+    "text": "Der 50er-Loop mit der IV in Moll, die vor der Dominante einen verträumten, bittersüßen Seufzer einfügt.",
+    "from": "e1b49d7d0d"
+  },
+  "lib.three-chord-i-iv-v.name": {
+    "text": "I-IV-V (Drei-Akkord-Song)",
+    "from": "c28a0cbdd8"
+  },
+  "lib.three-chord-i-iv-v.why": {
+    "text": "Tonika, Subdominante und Dominante in ihrer schlichtesten Reihenfolge, der Drei-Akkord-Motor von Rock 'n' Roll, Folk und Country.",
+    "from": "23c7ef5115"
+  },
+  "lib.sonics-i-biii-iv-biii.name": {
+    "text": "Garage-Rock-Loop mit bIII",
+    "from": "01007ba3c4"
+  },
+  "lib.sonics-i-biii-iv-biii.why": {
+    "text": "Statt der V im Louie-Louie-Loop eine entlehnte bIII: Das gibt dem Garage-Rock-Riff eine dunklere, bluesigere Kante.",
+    "from": "dbbee64467"
+  },
+  "lib.double-plagal.name": {
+    "text": "I-bVII-IV (doppelt plagal)",
+    "from": "f9f9ffe63c"
+  },
+  "lib.double-plagal.why": {
+    "text": "bVII fällt eine Quarte zur IV und IV eine Quarte zur I, zwei plagale Schritte hintereinander, so wirkt der Loop offen und hymnisch statt aufgelöst.",
+    "from": "9b00a69049"
+  },
+  "lib.mixolydian-i-bvii-iv-v.name": {
+    "text": "Mixolydischer Loop zur V",
+    "from": "b5d26a00ed"
+  },
+  "lib.mixolydian-i-bvii-iv-v.why": {
+    "text": "Ein mixolydischer Abstieg über bVII und IV, der wieder zur V hinaufführt: Rock-Lässigkeit mit einer echten Kadenz.",
+    "from": "934ec5c835"
+  },
+  "lib.chromatic-descending-5-6.name": {
+    "text": "Doppelt plagal mit V",
+    "from": "95e78e647a"
+  },
+  "lib.chromatic-descending-5-6.why": {
+    "text": "Zwei Akkordpaare im Quintabstand, das zweite einen Ganzton unter dem ersten, so gleitet der Loop entspannt und offen abwärts.",
+    "from": "c2a3680ce8"
+  },
+  "lib.aeolian-shuttle.name": {
+    "text": "i-bVII-bVI-bVII (äolisches Pendel)",
+    "from": "8d86ae59ac"
+  },
+  "lib.aeolian-shuttle.why": {
+    "text": "Die Molltonika steigt zwei Ganztöne ab und wieder hinauf, ein grüblerischer Rock-Loop ohne Leitton.",
+    "from": "f88f2d5b23"
+  },
+  "lib.aeolian-descent.name": {
+    "text": "i-bVII-bVI (äolischer Abstieg)",
+    "from": "396bb72bd0"
+  },
+  "lib.aeolian-descent.why": {
+    "text": "Drei Akkorde schreiten die natürliche Molltonleiter geradewegs hinab, ein schwerer, schicksalhafter Fall, der wieder zur Tonika hinaufführt.",
+    "from": "34fa27ca2b"
+  },
+  "lib.creep-progression.name": {
+    "text": "Mediantenaufstieg, Dur-III",
+    "from": "a555e2e5ff"
+  },
+  "lib.creep-progression.why": {
+    "text": "Eine Dur-III hellt den Loop auf, dann wird die IV zu Moll, so tauschen Hoffnung und Enttäuschung in jedem Takt die Plätze.",
+    "from": "dd1e16ba01"
+  },
+  "lib.major-line-cliche.name": {
+    "text": "Line Cliché in Dur",
+    "from": "4f99f70e30"
+  },
+  "lib.major-line-cliche.why": {
+    "text": "Eine Mittelstimme kriecht über einem gehaltenen Tonikabass von der Quinte zur Sexte und zurück und bringt Bewegung in einen einzigen Akkord.",
+    "from": "1c5f1d44f3"
+  },
+  "lib.extended-plagal.name": {
+    "text": "bVI-bIII-bVII-IV-I (erweitert plagal)",
+    "from": "98baa0c1d9"
+  },
+  "lib.extended-plagal.why": {
+    "text": "Fünf Durakkorde im Quartabstand reihen plagale Schritte bis nach Hause, ein langer, rollender Fall in die Tonika.",
+    "from": "ac6355d679"
+  },
+  "lib.hotel-california.name": {
+    "text": "Moll-Loop in fallenden Quarten",
+    "from": "9e8023ee35"
+  },
+  "lib.hotel-california.why": {
+    "text": "Jedes Akkordpaar fällt eine Quarte, so treibt der Moll-Loop durch helle Durakkorde, bis die Dominante ihn zurückholt.",
+    "from": "c7311cd189"
+  },
+  "lib.bvii-v7-i-cadence.name": {
+    "text": "bVII-V7-I-Kadenz",
+    "from": "9ba709df36"
+  },
+  "lib.bvii-v7-i-cadence.why": {
+    "text": "Eine entlehnte bVII lehnt sich vor der Rückkehr an den Dominantseptakkord, die Twang-Kadenz des 60er-Rocks und der Western-Soundtracks.",
+    "from": "c1a793a2e8"
+  },
+  "lib.biii-v7-i-cadence.name": {
+    "text": "bIII-V7-I-Kadenz",
+    "from": "596c0ac0e4"
+  },
+  "lib.biii-v7-i-cadence.why": {
+    "text": "Eine entlehnte bIII bereitet die Dominante mit einem überraschenden, leicht dunklen Aufschwung vor, bevor sie sich auflöst.",
+    "from": "bb78b595bf"
+  },
+  "lib.plagal-sigh.name": {
+    "text": "IV-iv-I (plagaler Seufzer)",
+    "from": "40c7babc17"
+  },
+  "lib.plagal-sigh.why": {
+    "text": "Die IV verdunkelt sich zur iv, ihre Sexte sinkt einen Halbton auf die Quinte der Tonika, ein sentimentaler Seufzer vor der Heimkehr.",
+    "from": "f463de6578"
+  },
+  "lib.i-i7-iv-iv.name": {
+    "text": "Plagaler Seufzer ab I7",
+    "from": "936dc17cbf"
+  },
+  "lib.i-i7-iv-iv.why": {
+    "text": "Die Tonika bekommt eine Septime, die sie zur IV zieht, dann wird die IV zu Moll, ein kirchlicher, bittersüßer Weg zurück zum Anfang.",
+    "from": "b44d3b88aa"
+  },
+  "lib.puff.name": {
+    "text": "Mediantenaufstieg",
+    "from": "1ed9567346"
+  },
+  "lib.puff.why": {
+    "text": "Der Dreiklang auf der Mediante schiebt sich zwischen Tonika und Subdominante, ein sanfter, folkiger Schritt, der den Aufschwung zur IV hinauszögert.",
+    "from": "399c4c2145"
+  },
+  "lib.minor-puff.name": {
+    "text": "Mediantenaufstieg in Moll",
+    "from": "98c1325d6a"
+  },
+  "lib.minor-puff.why": {
+    "text": "Die Molltonika steigt zur Durparallele und weiter zur iv, eine Balladenform, die zugleich warm und schicksalhaft klingt.",
+    "from": "8afa4da5e3"
+  },
+  "lib.aeolian-lament.name": {
+    "text": "i-bVII-bVI-v (äolisches Lamento)",
+    "from": "4c6e0ea057"
+  },
+  "lib.aeolian-lament.why": {
+    "text": "Der andalusische Abstieg endet auf einer Moll-v, so bleibt die Kadenz modal und bekommt nie einen Leitton.",
+    "from": "d10892bb60"
+  },
+  "lib.comfortably-numb-descent.name": {
+    "text": "Äolischer Abstieg zur iv",
+    "from": "5317b1bb7c"
+  },
+  "lib.comfortably-numb-descent.why": {
+    "text": "Der Lamento-Abstieg überspringt die Dominante und landet auf der iv, so sinkt der Loop, ohne zur Tonika zurückzudrängen.",
+    "from": "84a57d6582"
+  },
+  "lib.pentatonic-minor-ascent.name": {
+    "text": "Mediantenaufstieg in Moll, Dur-IV",
+    "from": "059a7862ba"
+  },
+  "lib.pentatonic-minor-ascent.why": {
+    "text": "Die Grundtöne steigen i, bIII, IV, bVI, und die Dur-IV bringt auf dem Weg nach oben dorische Helligkeit.",
+    "from": "07ecf72cca"
+  },
+  "lib.minor-hopscotch.name": {
+    "text": "Hüpf-Loop in Moll",
+    "from": "dc1318707f"
+  },
+  "lib.minor-hopscotch.why": {
+    "text": "Der Hüpf-Loop in Moll mit echter Dominante, so bekommt der Aufstieg in die Tonika einen scharfen Leittonzug.",
+    "from": "3067d49e20"
+  },
+  "lib.major-descending-tetrachord.name": {
+    "text": "Diatonisches Lamento in Dur",
+    "from": "81de7bc49d"
+  },
+  "lib.major-descending-tetrachord.why": {
+    "text": "Der Bass schreitet unter sanften Umkehrungen 1-7-6-5 abwärts, ein Dur-Verwandter des Lamentos, der auf einem Halbschluss endet.",
+    "from": "a010f3391b"
+  },
+  "lib.magical-mystery-descent.name": {
+    "text": "Chromatisches Lamento in Dur",
+    "from": "d4430ba8c7"
+  },
+  "lib.magical-mystery-descent.why": {
+    "text": "Der Bass gleitet chromatisch unter der Tonika abwärts, während die IV zu Moll wird, ein wehmütiger Dur-Verwandter des Lamentos.",
+    "from": "9757ff7af9"
+  },
+  "lib.stairway-descent.name": {
+    "text": "Chromatischer Bassabstieg",
+    "from": "d3b12b8ca2"
+  },
+  "lib.stairway-descent.why": {
+    "text": "Der Bass kriecht in Halbtönen unter einer gehaltenen Molltonika abwärts und macht aus einem Akkord einen langsamen, gespenstischen Abstieg.",
+    "from": "054afcfa2f"
+  },
+  "lib.while-my-guitar-descent.name": {
+    "text": "Dorischer Bassabstieg",
+    "from": "2cb0ba2b88"
+  },
+  "lib.while-my-guitar-descent.why": {
+    "text": "Der Bass steigt von der Molltonika über eine dorische IV7 zur kleinen Sexte ab, ein müdes, gleitendes Lamento.",
+    "from": "718f1b3abc"
+  },
+  "lib.dream-on-descent.name": {
+    "text": "Bassabstieg in melodisch Moll",
+    "from": "3fbbe74426"
+  },
+  "lib.dream-on-descent.why": {
+    "text": "Ein halbverminderter Akkord auf der erhöhten Sexte steht mitten im fallenden Bass und leiht sich auf dem Weg nach unten die Farbe von melodisch Moll.",
+    "from": "5e06804e0d"
+  },
+  "lib.ii-v-i-major.name": {
+    "text": "II-V-I",
+    "from": "3569df9d21"
+  },
+  "lib.ii-v-i-major.why": {
+    "text": "Die Septakkorde der II. und V. Stufe fallen in Quinten auf eine Tonika mit großer Septime, die Grundkadenz des Jazz.",
+    "from": "c20de0d8bb"
+  },
+  "lib.minor-ii-v-i.name": {
+    "text": "II-V-I in Moll",
+    "from": "0f52d2741d"
+  },
+  "lib.minor-ii-v-i.why": {
+    "text": "Eine halbverminderte ii und eine alterierte Dominante fallen in eine Molltonika, dunkler und drängender als die Kadenz in Dur.",
+    "from": "6dd06f8b7e"
+  },
+  "lib.tritone-substitution.name": {
+    "text": "ii-bII7-I (Tritonussubstitution)",
+    "from": "3a5fe31ca5"
+  },
+  "lib.tritone-substitution.why": {
+    "text": "Die Dominante wird gegen die Dominante einen Tritonus entfernt getauscht, so gleitet der Bass in Halbtönen in die Tonika.",
+    "from": "83d245bbd5"
+  },
+  "lib.backdoor-progression.name": {
+    "text": "Backdoor-Progression",
+    "from": "338e4a1138"
+  },
+  "lib.backdoor-progression.why": {
+    "text": "Die Tonika wird von der b-Seite her über entlehnte Mollakkorde erreicht, eine weichere, wehmütigere Ankunft als V-I.",
+    "from": "bb27b8aa82"
+  },
+  "lib.i-vi-ii-v.name": {
+    "text": "I-vi-ii-V-Turnaround",
+    "from": "e9912af844"
+  },
+  "lib.i-vi-ii-v.why": {
+    "text": "Ein zweitaktiger Quintenzirkel, der die Tonika verlässt und wieder auf der Dominante ankommt, der Standardweg, ein Stück am Laufen zu halten.",
+    "from": "bcb1932c6d"
+  },
+  "lib.i-vi7-ii7-v7.name": {
+    "text": "Turnaround mit Zwischendominante",
+    "from": "ea91fd2a9e"
+  },
+  "lib.i-vi7-ii7-v7.why": {
+    "text": "Wird vi zum Dominantseptakkord, zieht der Turnaround als Zwischendominante in die ii, ein hellerer, drängenderer Swing.",
+    "from": "125b56f89e"
+  },
+  "lib.iii-vi-ii-v.name": {
+    "text": "Medianten-Turnaround",
+    "from": "f3d615953c"
+  },
+  "lib.iii-vi-ii-v.why": {
+    "text": "Der Quintenzirkel beginnt auf der Mediante, so meidet der Turnaround die Tonika bis ganz zum Schluss.",
+    "from": "bd903f625b"
+  },
+  "lib.ragtime-progression.name": {
+    "text": "Ragtime-Progression",
+    "from": "521a2c17ce"
+  },
+  "lib.ragtime-progression.why": {
+    "text": "Eine Kette von Dominantseptakkorden, jeder löst sich eine Quinte abwärts in den nächsten auf, federt zurück zur Tonika.",
+    "from": "69d5104338"
+  },
+  "lib.ragtime-three-chord.name": {
+    "text": "Ragtime-Progression mit drei Akkorden",
+    "from": "a449c2085c"
+  },
+  "lib.ragtime-three-chord.why": {
+    "text": "Die II. Stufe wird zum Dominantseptakkord und drängt so wie ein zweiter Leitakkord in die V, bevor es nach Hause geht.",
+    "from": "a120e71202"
+  },
+  "lib.raised-four-diminished-cadence.name": {
+    "text": "Verminderte #IV-Kadenz",
+    "from": "9bf66fa47f"
+  },
+  "lib.raised-four-diminished-cadence.why": {
+    "text": "Ein verminderter Septakkord auf der erhöhten vierten Stufe lehnt sich im Halbton an die Dominante, eine Kadenz aus Ragtime und Salonmusik.",
+    "from": "d24a5f28b3"
+  },
+  "lib.ii-biii-aug-i.name": {
+    "text": "Übermäßiger Dominantersatz",
+    "from": "8885669199"
+  },
+  "lib.ii-biii-aug-i.why": {
+    "text": "Ein übermäßiger Akkord auf bIII teilt den Leitton der Dominante und fügt eine erhöhte Quinte hinzu, ein rauchiger Ersatz für V.",
+    "from": "1dd3476386"
+  },
+  "lib.back-cycled-ii-v-chain.name": {
+    "text": "Rückläufige II-V-Kette",
+    "from": "70ee0fccb2"
+  },
+  "lib.back-cycled-ii-v-chain.why": {
+    "text": "Jede Dominante der Ragtime-Kette bekommt ihre eigene ii, so fallen Akkordpaare in einer langen Spirale in Quinten nach Hause.",
+    "from": "cf6ec26c13"
+  },
+  "lib.chromatic-ii-v-chain.name": {
+    "text": "Abstieg mit Tritonus-Subs",
+    "from": "952afef15e"
+  },
+  "lib.chromatic-ii-v-chain.why": {
+    "text": "Tritonus-Substitute setzen jeden zweiten Akkord einen Halbton tiefer, so läuft der Bass chromatisch hinab zur Tonika.",
+    "from": "85bc6a1ef4"
+  },
+  "lib.rhythm-changes-a.name": {
+    "text": "Swing-Turnaround, A-Teil",
+    "from": "c5cbe9a831"
+  },
+  "lib.rhythm-changes-a.why": {
+    "text": "Schnelle Turnarounds über je zwei Schläge umkreisen die Tonika, dann leiht sich eine Wendung I7-IV-iv vor der Kadenz den plagalen Seufzer.",
+    "from": "f55008175d"
+  },
+  "lib.rhythm-changes-bridge.name": {
+    "text": "Bridge als Dominantkette",
+    "from": "ac6f7534fd"
+  },
+  "lib.rhythm-changes-bridge.why": {
+    "text": "Je zwei Takte auf jedem Dominantseptakkord laufen den Quintenzirkel zurück zur Grundtonart.",
+    "from": "c6f0dd2dd9"
+  },
+  "lib.montgomery-ward-bridge.name": {
+    "text": "Steigende II-V-Bridge",
+    "from": "0a1a80df81"
+  },
+  "lib.montgomery-ward-bridge.why": {
+    "text": "Zwei II-V-Paare steigen einen Ganzton von IV zu V, der Jazz-Nachfahre der galanten Monte-Sequenz.",
+    "from": "3b10a4642b"
+  },
+  "lib.stomp-progression.name": {
+    "text": "Stomp-Progression",
+    "from": "58d3faf55e"
+  },
+  "lib.stomp-progression.why": {
+    "text": "Ein Shuffle aus IV7, vermindertem Akkord auf der erhöhten Quarte und Tonika-Quartsextakkord endet in einem Ragtime-Turnaround, der Riff-Chorus der Swing-Ära.",
+    "from": "a0b80602df"
+  },
+  "lib.coltrane-changes.name": {
+    "text": "Großterz-Zyklus",
+    "from": "30802f18bd"
+  },
+  "lib.coltrane-changes.why": {
+    "text": "Tonarten im Großterzabstand werden jeweils von ihrer eigenen Dominante angesteuert, so wirbelt eine Kadenz durch drei tonale Zentren.",
+    "from": "e54e0a7288"
+  },
+  "lib.tune-up-changes.name": {
+    "text": "Fallende II-V-I-Sequenz",
+    "from": "6b4122084a"
+  },
+  "lib.tune-up-changes.why": {
+    "text": "Dieselbe II-V-I wird gespielt und dann einen Ganzton tiefer gesetzt, so sinkt das tonale Zentrum wie eine Treppe.",
+    "from": "f8719a3de7"
+  },
+  "lib.tadd-dameron-turnaround.name": {
+    "text": "Turnaround von der b-Seite",
+    "from": "24de8c220f"
+  },
+  "lib.tadd-dameron-turnaround.why": {
+    "text": "Von der b-Seite entlehnte Akkorde fallen in Quinten und dann im Halbton, ein üppiger chromatischer Weg zurück zur Tonika.",
+    "from": "e99b0ac5e6"
+  },
+  "lib.chromatic-turnaround.name": {
+    "text": "Chromatischer Turnaround",
+    "from": "6a6739d287"
+  },
+  "lib.chromatic-turnaround.why": {
+    "text": "Tritonus-Substitute für vi und V lassen den Bass in Halbtönen von bIII zur Tonika gleiten.",
+    "from": "b43e6c4cbe"
+  },
+  "lib.passing-diminished-turnaround.name": {
+    "text": "Turnaround mit vermindertem Durchgang",
+    "from": "949c343767"
+  },
+  "lib.passing-diminished-turnaround.why": {
+    "text": "Ein verminderter Septakkord gleitet im Halbton abwärts in die ii, ein gospelgefärbter Durchgangsakkord im Turnaround.",
+    "from": "cb1b91e94c"
+  },
+  "lib.autumn-leaves-a.name": {
+    "text": "II-V-I erst in Dur, dann in Moll",
+    "from": "97749dca2b"
+  },
+  "lib.autumn-leaves-a.why": {
+    "text": "Einer II-V-I in der Durparallele antwortet eine II-V-I in Moll, zwei Kadenzen, verbunden durch den Quintenzirkel.",
+    "from": "ffce7a9609"
+  },
+  "lib.all-the-things-a.name": {
+    "text": "Quintfall in eine neue Tonart",
+    "from": "3949926f90"
+  },
+  "lib.all-the-things-a.why": {
+    "text": "Die Grundtöne fallen in Quinten von vi bis IV, dann hebt eine einzige Dominante das Stück eine große Terz höher in eine neue Tonart.",
+    "from": "08310b6745"
+  },
+  "lib.lady-bird-changes.name": {
+    "text": "16-taktige Backdoor-Form",
+    "from": "3db6ffec5d"
+  },
+  "lib.lady-bird-changes.why": {
+    "text": "Backdoor-II-Vs besuchen die b-Tonarten, und ein abschließender Dameron-Turnaround gleitet nach Hause, ein 16-taktiger Loop voller weicher chromatischer Farben.",
+    "from": "4ea2e418bb"
+  },
+  "lib.solar-changes.name": {
+    "text": "Zwölftaktige II-V-Kette in Moll",
+    "from": "be90604571"
+  },
+  "lib.solar-changes.why": {
+    "text": "Eine Molltonika mit großer Septime eröffnet eine Kette von II-V-I-Kadenzen, die immer weiter in neue Tonarten absteigt, bis eine II-V in Moll sie zurückbringt.",
+    "from": "a57fc15a48"
+  },
+  "lib.so-what-form.name": {
+    "text": "Dorisches AABA, einen Halbton höher",
+    "from": "a729f02f3b"
+  },
+  "lib.so-what-form.why": {
+    "text": "Sechzehn Takte auf einem dorischen Moll-Septakkord, acht einen Halbton höher und acht wieder zurück, so kommt die Farbe aus dem Modus statt aus Akkordwechseln.",
+    "from": "3cdbdc5eb7"
+  },
+  "lib.maiden-voyage-changes.name": {
+    "text": "Modale Form mit Sus-Akkorden",
+    "from": "380f5c1ec7"
+  },
+  "lib.maiden-voyage-changes.why": {
+    "text": "Sus-Dominantakkorde bewegen sich in Blöcken von vier Takten, so schwebt die Harmonik, ohne je zu kadenzieren.",
+    "from": "48680eeafc"
+  },
+  "lib.take-the-a-train-a.name": {
+    "text": "Swing-A-Teil mit II7",
+    "from": "763fae735f"
+  },
+  "lib.take-the-a-train-a.why": {
+    "text": "Zwei Takte II7 mit erhöhter Quarte in der Melodie geben der Tonika einen hellen Ganzton-Aufschwung, bevor eine ii-V sie nach Hause bringt.",
+    "from": "4aded290f3"
+  },
+  "lib.minor-line-cliche.name": {
+    "text": "Line Cliché in Moll",
+    "from": "df42a4a5cf"
+  },
+  "lib.minor-line-cliche.why": {
+    "text": "Eine Stimme gleitet innerhalb eines gehaltenen Mollakkords in Halbtönen vom Grundton abwärts, der klassische Klang eines grüblerischen Intros.",
+    "from": "b154dd0017"
+  },
+  "lib.twelve-bar-blues.name": {
+    "text": "Zwölftaktiger Blues",
+    "from": "1d5cfac704"
+  },
+  "lib.twelve-bar-blues.why": {
+    "text": "Vier Takte Tonika, zwei Subdominante und ein Turnaround aus Dominante und Subdominante, der Rahmen für Ruf und Antwort im Blues.",
+    "from": "950f02f9dd"
+  },
+  "lib.twelve-bar-quick-change.name": {
+    "text": "Zwölftaktiger Blues, Quick Change",
+    "from": "37bbf6a26a"
+  },
+  "lib.twelve-bar-quick-change.why": {
+    "text": "Takt 2 springt zur IV und zurück, so kommt die Form früher in Bewegung und swingt härter als beim Slow Change.",
+    "from": "ea5fcd74fa"
+  },
+  "lib.bebop-blues.name": {
+    "text": "Bebop-Blues",
+    "from": "dbcc8e20d2"
+  },
+  "lib.bebop-blues.why": {
+    "text": "Die Zwölftaktform mit II-V-Ansteuerungen, einem verminderten Akkord auf der erhöhten Quarte und Zwischendominanten, so weist jeder Takt auf den nächsten.",
+    "from": "66703aa07c"
+  },
+  "lib.bird-blues.name": {
+    "text": "Blues mit fallenden II-Vs",
+    "from": "810180ec32"
+  },
+  "lib.bird-blues.why": {
+    "text": "Fallende II-V-Paare ersetzen die schlichten Blues-Akkorde und winden sich in Ganz- und Halbtönen hinab bis zum Turnaround.",
+    "from": "765d13c028"
+  },
+  "lib.minor-blues.name": {
+    "text": "Moll-Blues",
+    "from": "e734ff379b"
+  },
+  "lib.minor-blues.why": {
+    "text": "Die Bluesform in Moll, mit einer bVI7, die im Halbton auf die Dominante fällt, für einen dunkleren Turnaround.",
+    "from": "e114b865fa"
+  },
+  "lib.eight-bar-key-to-the-highway.name": {
+    "text": "Achttaktiger Blues",
+    "from": "96c363ce4a"
+  },
+  "lib.eight-bar-key-to-the-highway.why": {
+    "text": "Die Dominante kommt schon in Takt 2, so pendelt die kurze Form in schnellen, gesprächigen Phrasen zwischen I, V und IV.",
+    "from": "0e20380679"
+  },
+  "lib.eight-bar-worried-life.name": {
+    "text": "Achttaktiger Blues, IV in Takt 3",
+    "from": "b6788affdf"
+  },
+  "lib.eight-bar-worried-life.why": {
+    "text": "Je zwei Takte Tonika und Subdominante, dann ein schneller Turnaround I-IV, I-V, wohl der häufigste achttaktige Blues.",
+    "from": "5ed822b842"
+  },
+  "lib.eight-bar-heartbreak-hotel.name": {
+    "text": "Achttaktiger Blues, lange Tonika",
+    "from": "5a3267ad16"
+  },
+  "lib.eight-bar-heartbreak-hotel.why": {
+    "text": "Vier Takte grüblerische Tonika vor einem kurzen Schluss IV-V-I, ein karger achttaktiger Blues mit allem Gewicht am Anfang.",
+    "from": "8ad811190d"
+  },
+  "lib.eight-bar-walkin-by-myself.name": {
+    "text": "Achttaktiger Blues, schneller Schluss",
+    "from": "77adafd334"
+  },
+  "lib.eight-bar-walkin-by-myself.why": {
+    "text": "Vier Takte auf der Tonika, dann je ein Takt IV, V, I und V, eine ungewöhnliche achttaktige Form, die das Ende beschleunigt.",
+    "from": "b68071f8da"
+  },
+  "lib.eight-bar-trouble-in-mind.name": {
+    "text": "Achttaktiger Blues, Moll-iv, VI7",
+    "from": "f1979e67b4"
+  },
+  "lib.eight-bar-trouble-in-mind.why": {
+    "text": "Eine Moll-iv und eine Zwischendominante geben diesem gospelgefärbten achttaktigen Blues eine süßere, liedhaftere Wendung.",
+    "from": "bc1ba36fb2"
+  },
+  "lib.eight-bar-sitting-on-top.name": {
+    "text": "Achttaktiger Blues, Moll-iv",
+    "from": "c4c52b0c3e"
+  },
+  "lib.eight-bar-sitting-on-top.why": {
+    "text": "Die Tonika mit Septime führt zur IV und zu einer entlehnten iv, dann folgen eine Dominante und ein doppelter Turnaround, ein achttaktiger Country-Blues.",
+    "from": "14af4432fc"
+  },
+  "lib.eight-bar-aint-nobodys-business.name": {
+    "text": "Achttaktiger Blues, Dur-III",
+    "from": "5f04b9047c"
+  },
+  "lib.eight-bar-aint-nobodys-business.why": {
+    "text": "Eine Dur-III, eine entlehnte iv und ein Turnaround vi-ii-V geben den acht Takten die Form eines Torch Songs.",
+    "from": "0cdbd91b33"
+  },
+  "lib.eight-bar-twelve-minus-four.name": {
+    "text": "Achttaktiger Blues, beginnt auf IV",
+    "from": "eebb4df724"
+  },
+  "lib.eight-bar-twelve-minus-four.why": {
+    "text": "Der Beginn auf der Subdominante versetzt den Hörer direkt in die zweite Zeile eines zwölftaktigen Blues.",
+    "from": "dbc5e9fd74"
+  },
+  "lib.sixteen-bar-extended-tonic.name": {
+    "text": "16-taktiger Blues, lange Tonika",
+    "from": "5c60446274"
+  },
+  "lib.sixteen-bar-extended-tonic.why": {
+    "text": "Acht Takte Stop-Time auf der Tonika vor dem üblichen zwölftaktigen Schluss, so baut sich die Spannung auf einem einzigen Akkord auf.",
+    "from": "301e05f25a"
+  },
+  "lib.sixteen-bar-repeated-middle.name": {
+    "text": "16-taktiger Blues, Mitte doppelt",
+    "from": "0263596e1a"
+  },
+  "lib.sixteen-bar-repeated-middle.why": {
+    "text": "Die Zeile von IV nach I wird vor dem Turnaround zweimal gesungen, eine Folk-Blues-Form, die die Mitte dehnt.",
+    "from": "dbbd59c66c"
+  },
+  "lib.sixteen-bar-repeated-turnaround.name": {
+    "text": "16-taktiger Blues, langer Turnaround",
+    "from": "48e5d5e585"
+  },
+  "lib.sixteen-bar-repeated-turnaround.why": {
+    "text": "Der Turnaround V-IV wird dreimal hintereinander gespielt, so hängt das Ende der Form in einem Groove, bevor es landet.",
+    "from": "e0a65bed76"
+  },
+  "lib.i-iv-vamp.name": {
+    "text": "Plagaler Vamp",
+    "from": "7bbc9dd5ab"
+  },
+  "lib.i-iv-vamp.why": {
+    "text": "Tonika und Subdominante wiegen hin und her, der offene, kirchliche Groove hinter Gospel-Vamps und Soul-Strophen.",
+    "from": "5a795527ae"
+  },
+  "lib.gospel-four-five-flat-six-flat-seven-one.name": {
+    "text": "Gospel-Schluss, stufenweise aufwärts",
+    "from": "675d1adf36"
+  },
+  "lib.gospel-four-five-flat-six-flat-seven-one.why": {
+    "text": "Zwei diatonische und zwei entlehnte Schritte steigen stufenweise in die Tonika, ein dramatischer Gospel-Schluss.",
+    "from": "5359668631"
+  },
+  "lib.minor-three-chord.name": {
+    "text": "Drei-Akkord-Song in Moll",
+    "from": "398de47393"
+  },
+  "lib.minor-three-chord.why": {
+    "text": "Molltonika und Mollsubdominante mit einer Durdominante, der Motor aus harmonisch Moll für Slow Jams ebenso wie für Straßengitarren-Songs.",
+    "from": "27f630eab7"
+  },
+  "lib.i-vi-two-chord.name": {
+    "text": "Vamp mit Mollparallele",
+    "from": "0b41ad3883"
+  },
+  "lib.i-vi-two-chord.why": {
+    "text": "Tonika und Mollparallele teilen zwei Töne, so wiegt der Vamp sanft zwischen hell und weich.",
+    "from": "ae291d450e"
+  },
+  "lib.pachelbel-canon.name": {
+    "text": "Pachelbel-Kanon",
+    "from": "0d4877cc64"
+  },
+  "lib.pachelbel-canon.why": {
+    "text": "Der Bass fällt eine Quarte und steigt eine Stufe in einem wiederkehrenden Muster, so steigen die Akkorde anmutig ab und bleiben dabei hell.",
+    "from": "b579924b0e"
+  },
+  "lib.galant-romanesca.name": {
+    "text": "Romanesca-Modell",
+    "from": "f1c1e11c49"
+  },
+  "lib.galant-romanesca.why": {
+    "text": "Ein stufenweise fallender Bass unter wechselnden Grundstellungen und Sextakkorden, der noble Eröffnungszug des galanten Stils.",
+    "from": "6318bd2f81"
+  },
+  "lib.prinner.name": {
+    "text": "Prinner-Modell",
+    "from": "1dc7ef36d7"
+  },
+  "lib.prinner.why": {
+    "text": "Der Bass schreitet 4-3-2-1 abwärts unter einer fallenden Oberstimme, die sanfte Antwort des galanten Stils auf eine Eröffnungsphrase.",
+    "from": "d720eb3370"
+  },
+  "lib.fonte.name": {
+    "text": "Fonte-Modell",
+    "from": "d9d1b97d2f"
+  },
+  "lib.fonte.why": {
+    "text": "Eine Kadenz zur Moll-ii wird eine Stufe tiefer in Dur wiederholt, so fällt die Phrase wie Wasser aus einem Brunnen.",
+    "from": "c2f31c3d75"
+  },
+  "lib.monte.name": {
+    "text": "Monte-Modell",
+    "from": "582d9083b9"
+  },
+  "lib.monte.why": {
+    "text": "Jede Zwischendominante löst sich eine Stufe aufwärts auf, so steigt die Phrase wie ein Bergpfad zur Dominante.",
+    "from": "47e492a19f"
+  },
+  "lib.ponte.name": {
+    "text": "Ponte-Modell",
+    "from": "0fe359f393"
+  },
+  "lib.ponte.why": {
+    "text": "Die Dominante wird wie ein Orgelpunkt gehalten, während die Melodie steigt, eine Brücke, die die Erwartung auf die Rückkehr der Tonika aufbaut.",
+    "from": "acae835bbb"
+  },
+  "lib.galant-do-re-mi.name": {
+    "text": "Do-Re-Mi-Modell",
+    "from": "399e77a362"
+  },
+  "lib.galant-do-re-mi.why": {
+    "text": "Die Melodie steigt do-re-mi (Stufen 1-2-3) über Tonika, Dominante und wieder Tonika, eine einfache, selbstbewusste Eröffnung.",
+    "from": "a822283799"
+  },
+  "lib.meyer.name": {
+    "text": "Meyer-Modell",
+    "from": "eea7baf3cb"
+  },
+  "lib.meyer.why": {
+    "text": "Die Tonika geht zur Dominante und zurück, während der Bass 1-2-7-1 schreitet, eine ausgewogene Eröffnung aus Frage und Antwort.",
+    "from": "0c4d6be593"
+  },
+  "lib.sol-fa-mi.name": {
+    "text": "Sol-Fa-Mi-Modell",
+    "from": "3e5efd963e"
+  },
+  "lib.sol-fa-mi.why": {
+    "text": "Die Melodie fällt 5-4-4-3, während der Bass zur ii steigt und über den Leitton zurückkehrt, ein höfischer Eröffnungszug.",
+    "from": "6d41c9bd6e"
+  },
+  "lib.fenaroli.name": {
+    "text": "Fenaroli-Modell",
+    "from": "8fa83d8486"
+  },
+  "lib.fenaroli.why": {
+    "text": "Zwei Paare aus Dominante und Tonika, der Bass steigt 7-1-2-3, eine kreisende Figur, die sich immer wieder um die Tonika dreht.",
+    "from": "4205fae486"
+  },
+  "lib.quiescenza.name": {
+    "text": "Quiescenza-Modell",
+    "from": "95a3db525b"
+  },
+  "lib.quiescenza.why": {
+    "text": "Über einem Orgelpunkt auf der Tonika sinkt die Oberstimme zur kleinen Septime und steigt zurück, eine ruhige Schlussgeste nach einer Kadenz.",
+    "from": "1fd5406e3f"
+  },
+  "lib.indugio.name": {
+    "text": "Indugio-Modell",
+    "from": "91a752be5f"
+  },
+  "lib.indugio.why": {
+    "text": "Auf der Subdominante wird verweilt, bevor der Bass zur erhöhten Quarte steigt, eine bewusste Verzögerung vor der Kadenz.",
+    "from": "a9f94daca3"
+  },
+  "lib.cadenza-semplice.name": {
+    "text": "Cadenza semplice",
+    "from": "9371c9c3eb"
+  },
+  "lib.cadenza-semplice.why": {
+    "text": "Der Bass steigt 3-4-5 in die Dominante und fällt zur Tonika, die schlichte galante Kadenz.",
+    "from": "c3baafa3a3"
+  },
+  "lib.cadenza-composta.name": {
+    "text": "Kadenzierender Quartsextakkord",
+    "from": "cbc2c46ab0"
+  },
+  "lib.cadenza-composta.why": {
+    "text": "Ein Tonika-Quartsextakkord über dem Bass der Dominante verzögert die V7, die große zusammengesetzte Kadenz der Klassik.",
+    "from": "4eeb9ddc18"
+  },
+  "lib.cadenza-doppia.name": {
+    "text": "Cadenza doppia",
+    "from": "d6c3d0482f"
+  },
+  "lib.cadenza-doppia.why": {
+    "text": "Die Dominante wird gehalten, während sich darüber ein Quartsextakkord und ein Quartvorhalt auflösen, eine kunstvolle, feierliche Kadenz.",
+    "from": "ec3a8b3268"
+  },
+  "lib.converging-cadence.name": {
+    "text": "Konvergierende Kadenz",
+    "from": "034fef7597"
+  },
+  "lib.converging-cadence.why": {
+    "text": "Der Bass steigt chromatisch 3-4-#4-5 zu einem Halbschluss, während die Melodie fällt, und die Stimmen laufen auf der Dominante zusammen.",
+    "from": "0276cd1399"
+  },
+  "lib.galant-deceptive-cadence.name": {
+    "text": "Trugschluss",
+    "from": "5c69278bf1"
+  },
+  "lib.galant-deceptive-cadence.why": {
+    "text": "Der Bass steigt zur Dominante und dann eine Stufe weiter zur vi, statt zur I zu fallen, eine Kadenz, die ihr Ziel umgeht.",
+    "from": "36555ddd1e"
+  },
+  "lib.circle-of-fifths-major.name": {
+    "text": "Diatonische Quintfallsequenz (Dur)",
+    "from": "1a8e019485"
+  },
+  "lib.circle-of-fifths-major.why": {
+    "text": "Jeder leitereigene Akkord wird in fallenden Quinten besucht, eine Sequenz, die unaufhaltsam wirkt und zu ihrem Anfang zurückkehrt.",
+    "from": "5a776c849b"
+  },
+  "lib.circle-of-fifths-minor.name": {
+    "text": "Diatonische Quintfallsequenz (Moll)",
+    "from": "f34cc13ecb"
+  },
+  "lib.circle-of-fifths-minor.why": {
+    "text": "Der Quintfall in Moll führt durch die Durparallele, bevor die Dominante ihn zur Molltonika zurückzieht.",
+    "from": "fef2fc8ec4"
+  },
+  "lib.rule-of-the-octave-ascending.name": {
+    "text": "Oktavregel (aufwärts)",
+    "from": "3b9069ff1b"
+  },
+  "lib.rule-of-the-octave-ascending.why": {
+    "text": "Jede Stufe eines steigenden Durtonleiter-Basses bekommt ihren barocken Standardakkord, so wird aus einer schlichten Tonleiter eine volle Akkordfolge.",
+    "from": "2970c752b6"
+  },
+  "lib.rule-of-the-octave-descending.name": {
+    "text": "Oktavregel (abwärts)",
+    "from": "8e5677dfd0"
+  },
+  "lib.rule-of-the-octave-descending.why": {
+    "text": "Die fallende Tonleiter wird mit einer kurzen Tonikalisierung der V auf der sechsten Stufe harmonisiert, ein Muster für die Begleitung jedes fallenden Basses.",
+    "from": "fee813a810"
+  },
+  "lib.lament-bass-diatonic.name": {
+    "text": "Diatonischer Lamentobass",
+    "from": "95a26c4976"
+  },
+  "lib.lament-bass-diatonic.why": {
+    "text": "Der Bass steigt unter weichen Umkehrungen in Moll vier Stufen von der Tonika zur Dominante ab, das barocke Sinnbild der Trauer.",
+    "from": "473696fc34"
+  },
+  "lib.lament-bass-chromatic.name": {
+    "text": "Chromatischer Lamentobass",
+    "from": "1c18d91759"
+  },
+  "lib.lament-bass-chromatic.why": {
+    "text": "Der Bass sinkt in Halbtönen von der Tonika zur Dominante, jeder chromatische Schritt gibt der Klage mehr Gewicht.",
+    "from": "2d67899696"
+  },
+  "lib.phrygian-half-cadence.name": {
+    "text": "Phrygischer Halbschluss",
+    "from": "28144204f2"
+  },
+  "lib.phrygian-half-cadence.why": {
+    "text": "Der Bass fällt einen Halbton von der kleinen Sexte zur Dominante, ein archaischer, fragender Schluss in Moll.",
+    "from": "b4a352a5e4"
+  },
+  "lib.ascending-5-6-sequence.name": {
+    "text": "Steigende 5-6-Sequenz",
+    "from": "dbf45fd38b"
+  },
+  "lib.ascending-5-6-sequence.why": {
+    "text": "Jeder Akkord teilt seinen Bass mit dem nächsten, dann steigt der Bass eine Stufe, so klettert die Musik Stufe für Stufe nach oben.",
+    "from": "9daa4a1ad2"
+  },
+  "lib.descending-5-6-sequence.name": {
+    "text": "Fallende 5-6-Sequenz",
+    "from": "ef489fe644"
+  },
+  "lib.descending-5-6-sequence.why": {
+    "text": "Akkorde in Grundstellung wechseln mit Sextakkorden über einem stufenweise fallenden Bass, ein glatter, singender Abstieg.",
+    "from": "bba791ae33"
+  },
+  "lib.rosalia-sequence.name": {
+    "text": "Sequenz Quarte auf, Terz ab",
+    "from": "e7bf538e6e"
+  },
+  "lib.rosalia-sequence.why": {
+    "text": "Die Grundtöne steigen eine Quarte und fallen eine Terz, so liegt jedes Akkordpaar eine Stufe über dem vorigen, ein fröhlicher Aufstieg.",
+    "from": "371ee46492"
+  },
+  "lib.la-folia.name": {
+    "text": "La Folia",
+    "from": "b8621e1795"
+  },
+  "lib.la-folia.why": {
+    "text": "Ein langsamer Sarabanden-Ground, der zwischen Molltonika, Dominante und Durparallele pendelt, gemacht für endlose Variation.",
+    "from": "ba610929ef"
+  },
+  "lib.romanesca-ground.name": {
+    "text": "Romanesca-Ground",
+    "from": "47c3e86f9a"
+  },
+  "lib.romanesca-ground.why": {
+    "text": "Ein Ground, der in der Durparallele beginnt, nach Moll gleitet und zurück, ein Grundpfeiler der Improvisation im 16. Jahrhundert.",
+    "from": "2154407893"
+  },
+  "lib.passamezzo-antico.name": {
+    "text": "Passamezzo antico",
+    "from": "b2852e3ab7"
+  },
+  "lib.passamezzo-antico.why": {
+    "text": "Molltonika und bVII wechseln sich ab, dann Durparallele und Dominante, der Renaissance-Ground hinter unzähligen Tänzen.",
+    "from": "35afc604aa"
+  },
+  "lib.passamezzo-moderno.name": {
+    "text": "Passamezzo moderno",
+    "from": "b22721de89"
+  },
+  "lib.passamezzo-moderno.why": {
+    "text": "Die Tonika wechselt in zwei ausgewogenen Teilen mit Subdominante und Dominante, der Renaissance-Ground in Dur, den das Volkslied geerbt hat.",
+    "from": "da9f324a26"
+  },
+  "lib.neapolitan-cadence.name": {
+    "text": "Kadenz mit Neapolitaner",
+    "from": "761ac51492"
+  },
+  "lib.neapolitan-cadence.why": {
+    "text": "Die erniedrigte zweite Stufe über der vierten im Bass verdunkelt den Weg zur Dominante mit einem ergreifenden Halbtonfall.",
+    "from": "aa71238ce7"
+  },
+  "lib.italian-sixth-cadence.name": {
+    "text": "Kadenz mit italienischem Sextakkord",
+    "from": "f7b5f83c56"
+  },
+  "lib.italian-sixth-cadence.why": {
+    "text": "Die kleine Sexte im Bass und eine erhöhte Quarte darüber weiten sich im Halbton nach außen auf die Dominante.",
+    "from": "bf09ed895d"
+  },
+  "lib.german-sixth-cadence.name": {
+    "text": "Kadenz mit übermäßigem Quintsextakkord",
+    "from": "dc7aa26aa8"
+  },
+  "lib.german-sixth-cadence.why": {
+    "text": "Ein Akkord, der wie ein Dominantseptakkord auf der kleinen Sexte klingt, löst sich über einen kadenzierenden Quartsextakkord auf, ein satter Weg zur V.",
+    "from": "0c9b055c1b"
+  },
+  "lib.picardy-third.name": {
+    "text": "Schluss mit picardischer Terz",
+    "from": "2951f85f2a"
+  },
+  "lib.picardy-third.why": {
+    "text": "Eine Mollfolge, die auf einer Durtonika endet, so kommt der Schlussakkord wie Licht nach dem Schatten.",
+    "from": "f995c4a41f"
+  },
+  "lib.tristan-progression.name": {
+    "text": "Auflösung des Tristanakkords",
+    "from": "ac01a8a41f"
+  },
+  "lib.tristan-progression.why": {
+    "text": "Ein halbverminderter Akkord schmilzt in einen Dominantseptakkord, der seine Tonika nie erreicht, das Sinnbild romantischer Sehnsucht.",
+    "from": "b659818117"
+  },
+  "lib.moravian-cadence.name": {
+    "text": "Mährische Kadenz",
+    "from": "8918548872"
+  },
+  "lib.moravian-cadence.why": {
+    "text": "Die Außenstimmen einer Subdominante mit Sixte ajoutée gehen je einen Ganzton nach innen auf eine Tonika in Sextakkordstellung, ein weicher, volksliedhafter Schluss.",
+    "from": "058ea68f15"
+  },
+  "lib.dorian-shuttle.name": {
+    "text": "i7-IV7 (dorisches Pendel)",
+    "from": "e11a35a528"
+  },
+  "lib.dorian-shuttle.why": {
+    "text": "Die Dur-IV trägt die große Sexte des dorischen Modus, so klingt der Moll-Vamp cool und groovig statt traurig.",
+    "from": "9f6cd15512"
+  },
+  "lib.dorian-i-biii-bvii-iv.name": {
+    "text": "Dorischer Vier-Akkord-Loop",
+    "from": "a0a7bceb87"
+  },
+  "lib.dorian-i-biii-bvii-iv.why": {
+    "text": "Einer Molltonika antwortet am Ende eine Dur-IV, so schwebt der Loop zwischen Moll-Düsternis und dorischer Helligkeit.",
+    "from": "97aa6f2952"
+  },
+  "lib.aeolian-i-bvi-shuttle.name": {
+    "text": "Moll-Pendel mit bVI",
+    "from": "26377a9f9e"
+  },
+  "lib.aeolian-i-bvi-shuttle.why": {
+    "text": "Die Molltonika und der Durakkord auf der kleinen Sexte teilen zwei Töne, ein karges, trauriges Wiegen zwischen zwei Akkorden.",
+    "from": "803045c7e7"
+  },
+  "lib.mixolydian-subtonic-shuttle.name": {
+    "text": "I-bVII (Pendel zur bVII)",
+    "from": "f7936da18a"
+  },
+  "lib.mixolydian-subtonic-shuttle.why": {
+    "text": "Die Tonika und der Durakkord einen Ganzton darunter wechseln sich ohne Dominante ab, der lockere, großspurige Sound des mixolydischen Rocks.",
+    "from": "255c078a83"
+  },
+  "lib.lydian-shuttle.name": {
+    "text": "I-II (lydisches Pendel)",
+    "from": "95fc20d0ad"
+  },
+  "lib.lydian-shuttle.why": {
+    "text": "Die Dur-II bringt die erhöhte Quarte, so scheint die Tonika staunend nach oben zu schweben.",
+    "from": "a08503bdd6"
+  },
+  "lib.lydian-cadence.name": {
+    "text": "II-IV-I (lydische Kadenz)",
+    "from": "469d221122"
+  },
+  "lib.lydian-cadence.why": {
+    "text": "Die lydische II fällt zur IV und dann nach Hause, eine sonnige Kadenz, die die Dominante ganz meidet.",
+    "from": "f2d7c65cf4"
+  },
+  "lib.phrygian-vamp.name": {
+    "text": "i-bII (phrygischer Vamp)",
+    "from": "a0a6675be7"
+  },
+  "lib.phrygian-vamp.why": {
+    "text": "Der Halbton über der Molltonika erzeugt einen bedrohlichen, exotischen Sog, das Herz phrygischer Metal-Riffs.",
+    "from": "d0ced3e5a3"
+  },
+  "lib.phrygian-i-bii-biii.name": {
+    "text": "i-bII-bIII (phrygischer Aufstieg)",
+    "from": "f9e2722ec9"
+  },
+  "lib.phrygian-i-bii-biii.why": {
+    "text": "Das Riff steigt von der Molltonika einen Halbton und dann einen Ganzton, eine dunkle, wuchtige phrygische Figur.",
+    "from": "9c62067e71"
+  },
+  "lib.aeolian-i-bvi-iv-bvii.name": {
+    "text": "Äolischer Metal-Loop",
+    "from": "57e700a933"
+  },
+  "lib.aeolian-i-bvi-iv-bvii.why": {
+    "text": "Die Molltonika fällt zur bVI und steigt über iv und bVII zurück, ein modaler Loop ohne Leitton.",
+    "from": "ddcacba351"
+  },
+  "lib.aeolian-cadence.name": {
+    "text": "bVI-bVII-i (äolische Kadenz)",
+    "from": "4ce22e6a15"
+  },
+  "lib.aeolian-cadence.why": {
+    "text": "Zwei Durakkorde steigen in Ganztönen in eine Molltonika, eine heroische, aber düstere Ankunft.",
+    "from": "b746d630d4"
+  },
+  "lib.chromatic-mediant-bvi.name": {
+    "text": "Chromatische Mediante, große Terz",
+    "from": "d179b8fd1e"
+  },
+  "lib.chromatic-mediant-bvi.why": {
+    "text": "Ein Durakkord eine große Terz tiefer teilt einen Ton mit der Tonika, ein plötzlicher, leuchtender Farbwechsel.",
+    "from": "48532bb08d"
+  },
+  "lib.chromatic-mediant-biii.name": {
+    "text": "Chromatische Mediante, kleine Terz",
+    "from": "f2653aebf2"
+  },
+  "lib.chromatic-mediant-biii.why": {
+    "text": "Ein Durakkord eine kleine Terz über der Tonika teilt einen Ton mit ihr, ein kühner, filmischer Ruck.",
+    "from": "b29658ecdc"
+  },
+  "lib.hexatonic-pole.name": {
+    "text": "Hexatonaler Pol",
+    "from": "1a6d1c30a6"
+  },
+  "lib.hexatonic-pole.why": {
+    "text": "Ein Mollakkord eine große Terz unter der Durtonika hat keinen Ton mit ihr gemeinsam, ein unheimlicher, entrückter Wechsel.",
+    "from": "b829e42759"
+  },
+  "lib.doubly-chromatic-biii.name": {
+    "text": "I-biii (doppelt chromatische Mediante)",
+    "from": "f44d4dc006"
+  },
+  "lib.doubly-chromatic-biii.why": {
+    "text": "Ein Mollakkord eine kleine Terz über der Durtonika hat keinen gemeinsamen Ton mit ihr, ein dunkler, verwirrender Ruck.",
+    "from": "73a486e227"
+  },
+  "lib.imperial-march-mediant.name": {
+    "text": "i-bvi (chromatische Mediante in Moll)",
+    "from": "d0c1d7a446"
+  },
+  "lib.imperial-march-mediant.why": {
+    "text": "Zwei Mollakkorde im Großterzabstand teilen einen Ton, eine Folge, die Filmmusik für das Böse, für Macht und Bedrohung nutzt.",
+    "from": "872ee7f430"
+  },
+  "lib.minor-plagal-shuttle.name": {
+    "text": "Plagalschluss in Moll",
+    "from": "98c1225723"
+  },
+  "lib.minor-plagal-shuttle.why": {
+    "text": "Eine entlehnte Moll-iv über einer gehaltenen Tonika gibt ein bittersüßes, sehnsüchtiges Leuchten.",
+    "from": "d1895ed87d"
+  },
+  "lib.man-of-steel-progression.name": {
+    "text": "Heroischer Loop mit bVI",
+    "from": "b4f49bb943"
+  },
+  "lib.man-of-steel-progression.why": {
+    "text": "Eine entlehnte bVI zwischen Tonika und IV wirft einen Schatten auf eine heldenhafte Durtonart, Heldentum mit einer Drohung darunter.",
+    "from": "5c96701354"
+  },
+  "lib.interstellar-progression.name": {
+    "text": "Ambient-Loop in Moll",
+    "from": "2e352db010"
+  },
+  "lib.interstellar-progression.why": {
+    "text": "Eine bVI mit großer Septime und eine Moll-v machen die Molltonart weicher, so wirkt der Loop weit und weniger einsam.",
+    "from": "5212f45dd2"
+  },
+  "lib.mario-cadence.name": {
+    "text": "Äolische Kadenz, Schluss in Dur",
+    "from": "8fb900c0f7"
+  },
+  "lib.mario-cadence.why": {
+    "text": "Zwei aus Moll entlehnte Akkorde steigen in Ganztönen in eine Durtonika, ein triumphaler Fanfarenschluss.",
+    "from": "6a02d21b77"
+  },
+  "lib.andalusian-cadence.name": {
+    "text": "Andalusische Kadenz",
+    "from": "5f7443024e"
+  },
+  "lib.andalusian-cadence.why": {
+    "text": "Vier Akkorde steigen das Moll-Tetrachord hinab zu einem Durakkord auf der Quinte, den der Flamenco als phrygisches Zuhause hört.",
+    "from": "591c628118"
+  },
+  "lib.andalusian-minor-bvii.name": {
+    "text": "i-bvii-bVI-V7 (andalusisch mit Moll-bvii)",
+    "from": "a342e4641c"
+  },
+  "lib.andalusian-minor-bvii.why": {
+    "text": "Wird der zweite Akkord zu Moll, glättet das den Abstieg und gibt der Kadenz eine dunklere, modalere Farbe.",
+    "from": "e233f6a61b"
+  },
+  "lib.solea-por-arriba-letra.name": {
+    "text": "Solea letra",
+    "from": "4de29b138f"
+  },
+  "lib.solea-por-arriba-letra.why": {
+    "text": "Über zwei Compases zu je zwölf Schlägen steigt die Tonika über ihre Septime zur iv und fällt das phrygische Tetrachord wieder hinab, das feierliche Herz des Flamenco.",
+    "from": "3c9c4496f7"
+  },
+  "lib.flamenco-cambio.name": {
+    "text": "Flamenco-Cambio",
+    "from": "7b2c25e22f"
+  },
+  "lib.flamenco-cambio.why": {
+    "text": "Der Schritt von bII zu bVI klingt kurz wie die Durparallele, bevor es einen Halbton hinab zur phrygischen Tonika zurückgeht.",
+    "from": "04264cbb8d"
+  },
+  "lib.farruca-compas.name": {
+    "text": "Farruca-Compas",
+    "from": "74b57d8af7"
+  },
+  "lib.farruca-compas.why": {
+    "text": "Dominantseptakkord und Molltonika wechseln sich in Vierertakten ab, ein strenger, stolzer Puls in Moll.",
+    "from": "06d2ce4436"
+  },
+  "lib.farruca-llamada.name": {
+    "text": "Farruca-Llamada",
+    "from": "644b886e29"
+  },
+  "lib.farruca-llamada.why": {
+    "text": "Die Subdominante führt in eine schlichte Mollkadenz, der a-Moll-Schluss, mit dem Farruca-Phrasen enden.",
+    "from": "10d9d3e947"
+  },
+  "lib.fandango-de-huelva-copla.name": {
+    "text": "Copla des Fandango de Huelva",
+    "from": "fef76387a4"
+  },
+  "lib.fandango-de-huelva-copla.why": {
+    "text": "Die gesungene Copla verlässt die phrygische Tonika in Richtung Durparallele und fällt über bII zurück, die klassische Form des Fandango.",
+    "from": "d87e58d890"
+  },
+  "lib.flamenco-guajira.name": {
+    "text": "Guajira-Letra (Flamenco)",
+    "from": "55efa4bf4f"
+  },
+  "lib.flamenco-guajira.why": {
+    "text": "Eine kubanisch gefärbte Liedform in Dur im zwölfschlägigen Compás des Flamenco, die zwischen Tonika und Dominante pendelt, mit einer Wendung vi-ii.",
+    "from": "71f152f047"
+  },
+  "lib.girl-from-ipanema-a.name": {
+    "text": "Bossa-A-Teil mit II7",
+    "from": "a33fd76aa2"
+  },
+  "lib.girl-from-ipanema-a.why": {
+    "text": "Eine lydisch gefärbte II7 schwebt über der Tonika, bevor eine ii und eine Tritonus-Substitut-Dominante im Halbton nach Hause gleiten.",
+    "from": "dfd28517f1"
+  },
+  "lib.blue-bossa-changes.name": {
+    "text": "16-taktige Bossa in Moll",
+    "from": "a1bd709712"
+  },
+  "lib.blue-bossa-changes.why": {
+    "text": "II-V-I-Kadenzen in Moll rahmen eine kurze II-V-I einen Halbton höher, eine kühle, sonnige Bossa in Moll.",
+    "from": "43ea0dcbf0"
+  },
+  "lib.i-iv-v-iv.name": {
+    "text": "Tanz-Loop mit drei Akkorden",
+    "from": "8b9a78f38d"
+  },
+  "lib.i-iv-v-iv.why": {
+    "text": "Die V fällt zurück zur IV, statt sich aufzulösen, so kreist der Loop endlos, ideal für einen Tanz-Groove oder einen Montuno.",
+    "from": "6f418571f6"
+  },
+  "lib.double-tonic.name": {
+    "text": "i-bVII (Doppeltonika)",
+    "from": "9849f26184"
+  },
+  "lib.double-tonic.why": {
+    "text": "Die Melodie pendelt zwischen einer Molltonika und dem Akkord einen Ganzton darunter, der modale Herzschlag englischer, schottischer und irischer Lieder.",
+    "from": "b419be09aa"
+  },
+  "lib.double-tonic-with-dominant.name": {
+    "text": "Doppeltonika mit Dominantschluss",
+    "from": "e16261dd1f"
+  },
+  "lib.double-tonic-with-dominant.why": {
+    "text": "Das Doppeltonika-Pendel schließt mit einer echten Dominante, eine Melodieform, die direkt in den Passamezzo antico führt.",
+    "from": "ed96ac3e49"
+  },
+  "lib.tonic-dominant-vamp.name": {
+    "text": "Tonika-Dominant-Vamp",
+    "from": "88c5e928b8"
+  },
+  "lib.tonic-dominant-vamp.why": {
+    "text": "Nur die Tonika und der Dominantseptakkord, das einfachste harmonische Pendeln in Volkstänzen, Polkas, Country und im Compás der Alegrías.",
+    "from": "85a7e5994b"
+  },
+  "lib.freygish-vamp.name": {
+    "text": "Freygish-Vamp",
+    "from": "0437432feb"
+  },
+  "lib.freygish-vamp.why": {
+    "text": "Die Durtonika des Freygish wechselt mit einem Mollakkord einen Ganzton darunter, dessen Terz im Halbton zurück zur Tonika zieht.",
+    "from": "bb00c6ad68"
+  },
+  "lib.hijaz-vamp.name": {
+    "text": "Hijaz-Vamp",
+    "from": "3ed9ee61f7"
+  },
+  "lib.hijaz-vamp.why": {
+    "text": "Die bII über einer Durtonika umreißt die übermäßige Sekunde des Hijaz, ein hypnotisches, exotisches Wiegen.",
+    "from": "e6e3777ba7"
+  },
+  "lib.royal-road.name": {
+    "text": "Royal-Road-Progression",
+    "from": "b903656b58"
+  },
+  "lib.royal-road.why": {
+    "text": "Subdominante und Dominante steigen, dann wird die erwartete Tonika durch iii und vi ersetzt, ein bittersüßer Aufschwung, den J-Pop-Refrains lieben.",
+    "from": "4dd9783781"
+  },
+  "lib.royal-road-cadence.name": {
+    "text": "Royal Road mit II-V-I",
+    "from": "6ebab98bf1"
+  },
+  "lib.royal-road-cadence.why": {
+    "text": "Die Royal Road fällt nach der vi weiter in Quinten, bis sie die Tonika erreicht, und macht aus dem Loop eine volle Kadenz.",
+    "from": "368ae297a9"
+  },
+  "lib.royal-road-secondary-dominants.name": {
+    "text": "Royal Road mit Zwischendominanten",
+    "from": "e404ff49bf"
+  },
+  "lib.royal-road-secondary-dominants.why": {
+    "text": "Werden iii und vi zu Dominantseptakkorden, drängt die Royal Road mit hellerer, eindringlicherer Spannung nach vorn.",
+    "from": "bffa7357cb"
+  },
+  "lib.just-the-two-of-us.name": {
+    "text": "Soul-Jazz-Loop mit III7",
+    "from": "c7ac912ad9"
+  },
+  "lib.just-the-two-of-us.why": {
+    "text": "Eine III7 als Zwischendominante neigt die Tonart zur Mollparallele, dann gleitet v7-I7 zurück hinauf, ein rauchiger, urbaner Loop.",
+    "from": "f82f6c75b9"
+  },
+  "lib.four-five-six-one.name": {
+    "text": "Hüpf-Loop",
+    "from": "43f7724dd5"
+  },
+  "lib.four-five-six-one.why": {
+    "text": "IV und V steigen zur vi statt zur Tonika, und die Tonika folgt einen Takt später, ein hoffnungsvoller Loop, der immer weiter nach oben schreitet.",
+    "from": "8101271eef"
+  },
+  "lib.interstate-love-song-descent.name": {
+    "text": "Chromatisches Lamento, halbvermindert",
+    "from": "f6312a1bbd"
+  },
+  "lib.interstate-love-song-descent.why": {
+    "text": "Der chromatische Lamentobass wird über einen halbverminderten Akkord auf der erhöhten Sexte umgelenkt, bevor er auf der kleinen Sexte landet.",
+    "from": "8710768310"
+  },
+  "lib.andalusian-secondary-dominant.name": {
+    "text": "i-bVII7-bIII-bVI-V (andalusisch mit Zwischendominante)",
+    "from": "cd0571af72"
+  },
+  "lib.andalusian-secondary-dominant.why": {
+    "text": "Ein Dominantseptakkord auf bVII tonikalisiert die Durparallele, so macht das Lamento vor dem phrygischen Schluss einen Umweg über helle Akkorde.",
+    "from": "4c4c4dad6b"
+  },
+  "lib.fandango-estribillo-circle.name": {
+    "text": "Fandango-Estribillo im Quintfall",
+    "from": "907dba3d38"
+  },
+  "lib.fandango-estribillo-circle.why": {
+    "text": "Nach der iv läuft die Harmonik in einer Kette von Dominantseptakkorden den Quintenzirkel hinab und fällt über bII auf die phrygische Tonika.",
+    "from": "1cab8d552d"
+  },
+  "lib.farruca-letra-close.name": {
+    "text": "i-bVI-V7-i (Schluss der Farruca-Letra)",
+    "from": "6c819bf281"
+  },
+  "lib.farruca-letra-close.why": {
+    "text": "Die kleine Sexte rutscht einen Halbton hinab auf den Dominantseptakkord, eine karge spanische Mollkadenz.",
+    "from": "8bfc8f63f6"
+  },
+  "lib.royal-road-minor-form.name": {
+    "text": "Royal Road in Moll",
+    "from": "ca003c953b"
+  },
+  "lib.royal-road-minor-form.why": {
+    "text": "Der Aufstieg der Royal Road, nach Moll verpflanzt: von iv und v hinauf zur Durparallele, mit dem Ruhepunkt auf bVI.",
+    "from": "c581ac046a"
+  },
+  "lib.beethoven-lament-german-sixth.name": {
+    "text": "Chromatisches Lamento mit übermäßigem Quintsextakkord",
+    "from": "44d1b23ea1"
+  },
+  "lib.beethoven-lament-german-sixth.why": {
+    "text": "Der chromatische Bass steigt zur kleinen Sexte ab, wo ein übermäßiger Quintsextakkord und ein kadenzierender Quartsextakkord mit Wucht auf die Dominante treiben.",
+    "from": "d30b0f2fd5"
+  },
+  "lib.jupiter.name": {
+    "text": "Jupiter-Modell",
+    "from": "4fc996ca41"
+  },
+  "lib.jupiter.why": {
+    "text": "Die Melodie steigt do-re und springt hinauf zum fa, bevor sie sich auf mi setzt, während der Bass zum ti absteigt und zum sol fällt, eine helle, selbstbewusste Eröffnung.",
+    "from": "85b7ddcfb1"
+  },
+  "lib.pastorella.name": {
+    "text": "Pastorella-Modell",
+    "from": "d19a438d4f"
+  },
+  "lib.pastorella.why": {
+    "text": "Über einem Bass, der von do zu sol fällt und dort bleibt, wiegt sich die Melodie mi-re und dann fa-mi, eine sanfte ländliche Eröffnung, die zwischen Tonika und Dominante schaukelt.",
+    "from": "73289c5982"
+  },
+  "lib.modulating-prinner.name": {
+    "text": "Modulierendes Prinner-Modell",
+    "from": "c49c4aac14"
+  },
+  "lib.modulating-prinner.why": {
+    "text": "Die fallende Linie des Prinner wird eine Quinte höher gesetzt, so schreitet der Bass do-ti-la-sol hinab, und eine erhöhte Quarte macht die Dominante zur neuen Tonika.",
+    "from": "e0618697c1"
+  },
+  "lib.passo-indietro.name": {
+    "text": "Passo-indietro-Modell",
+    "from": "6f1df905bb"
+  },
+  "lib.passo-indietro.why": {
+    "text": "Der Bass macht unter einem Dominantseptakkord einen Schritt zurück von fa zu mi, eine kleine Rückwärtsbewegung, die die Phrase kurz vor einer starken Kadenz neu ansetzt.",
+    "from": "ae9233fb44"
+  },
+  "lib.galant-comma.name": {
+    "text": "Comma-Modell",
+    "from": "23c29ffbba"
+  },
+  "lib.galant-comma.why": {
+    "text": "Die Melodie fällt fa-mi, während der Bass ti-do steigt, der kleinste galante Schluss, ein leichtes Komma am Ende einer kurzen Phrase statt eines Punkts.",
+    "from": "07ec7ee31b"
+  },
+  "lib.galant-evaded-cadence.name": {
+    "text": "Vermiedene Kadenz",
+    "from": "557165d07c"
+  },
+  "lib.galant-evaded-cadence.why": {
+    "text": "Eine übliche Kadenzanlage erreicht die V, aber der Bass rutscht unter einer Tonika in Sextakkordstellung zurück zum mi, so weicht die Phrase ihrem Schluss aus und läuft weiter.",
+    "from": "9a1210ac4a"
+  },
+  "lib.chan-chan-son-vamp.name": {
+    "text": "Kubanischer Son-Loop in Moll",
+    "from": "dd453b83ff"
+  },
+  "lib.chan-chan-son-vamp.why": {
+    "text": "Die Molltonika steigt zur Durparallele und zur Mollsubdominante, bevor eine Durdominante zurückzieht, ein gelassener, wehmütiger Son-Loop für Tres und Stimme.",
+    "from": "636aaf16f8"
+  },
+  "lib.salsa-minor-montuno.name": {
+    "text": "Salsa-Montuno in Moll",
+    "from": "70293c434e"
+  },
+  "lib.salsa-minor-montuno.why": {
+    "text": "Die Mollform des Montuno-Loops: Die Durdominante fällt zurück zur Mollsubdominante, statt sich aufzulösen, so kommt der Klavier-Vamp nie ganz zur Ruhe.",
+    "from": "1abc543cdc"
+  },
+  "lib.how-insensitive-descent.name": {
+    "text": "Chromatischer Bossa-Abstieg in Moll",
+    "from": "d920310382"
+  },
+  "lib.how-insensitive-descent.why": {
+    "text": "Über einem Bass, der in Halbtönen sinkt, geht die Molltonika durch einen verminderten Septakkord und einen Mollakkord mit Sexte in helle Durakkorde mit großer Septime, dann schließt eine II-V in Moll.",
+    "from": "768cc30e48"
+  },
+  "lib.wave-a-section.name": {
+    "text": "Bossa-A-Teil mit Moll-iv",
+    "from": "774ac1b7a2"
+  },
+  "lib.wave-a-section.why": {
+    "text": "Ein verminderter Akkord auf bVI gleitet in v7 und I7 und tonikalisiert die IV, die zu Moll wird, bevor eine Kette von Dominanten und eine plagale Wendung in Moll nach Hause führen.",
+    "from": "8d7f2d2e4f"
+  },
+  "lib.choro-iv-iio-i-cadence.name": {
+    "text": "Choro-Kadenz",
+    "from": "28b31b2c98"
+  },
+  "lib.choro-iv-iio-i-cadence.why": {
+    "text": "Die Mollsubdominante geht zur halbverminderten II. Stufe und kommt ganz ohne Dominante auf der Molltonika zur Ruhe, ein weicher, seufzender Schluss, den der Choro an Teilenden nutzt.",
+    "from": "665d9a0b5f"
+  },
+  "lib.tsyganochka-circle.name": {
+    "text": "Tsyganochka-Kreis",
+    "from": "51673667e9"
+  },
+  "lib.tsyganochka-circle.why": {
+    "text": "Die Mollsubdominante fällt zur Tonika, und der Dominantseptakkord landet auf einer Durtonika mit Septime, die direkt zurück in die iv zieht, so dreht sich der Kreis und wird immer schneller.",
+    "from": "8d4c6c913a"
+  },
+  "lib.vengerka-dve-gitary-verse.name": {
+    "text": "Vengerka-Strophe",
+    "from": "b11969d537"
+  },
+  "lib.vengerka-dve-gitary-verse.why": {
+    "text": "Jede Hälfte beginnt auf der Mollsubdominante, die erste Dominante weicht trügerisch hinauf zur bVI aus, die zweite löst sich nach Hause auf, bevor eine Durtonika mit Septime die Strophe neu startet.",
+    "from": "ff44126caa"
+  },
+  "lib.marabi-cycle.name": {
+    "text": "Marabi-Zyklus",
+    "from": "9608c43799"
+  },
+  "lib.marabi-cycle.why": {
+    "text": "Tonika und Subdominante führen zur Tonika über ihrer Quinte, die direkt in die Dominante drängt, ein viertaktiger Zyklus, gebaut, um sich zu wiederholen, solange getanzt wird.",
+    "from": "27151d416f"
+  },
+  "lib.freygish-i-iv-bvii-cadence.name": {
+    "text": "Freygish-Kadenz",
+    "from": "ff1c96ff67"
+  },
+  "lib.freygish-i-iv-bvii-cadence.why": {
+    "text": "Die Durtonika des Freygish geht zum Mollakkord auf ihrer Quarte, dann zum Mollakkord einen Ganzton unter der Tonika, dessen erniedrigte zweite Stufe im Halbton nach Hause fällt.",
+    "from": "38b0427b7f"
+  },
+  "lib.freygish-iv-i-bvii-i.name": {
+    "text": "Freygish-Bulgar-Wendung",
+    "from": "acac28f5b4"
+  },
+  "lib.freygish-iv-i-bvii-i.why": {
+    "text": "Ein langes Verweilen auf dem Mollakkord der vierten Stufe weicht der Durtonika, und der Mollakkord einen Ganzton darunter zieht im Halbton zu ihr zurück.",
+    "from": "3f1228ef9a"
+  },
+  "lib.mi-sheberakh-bulgar-turn.name": {
+    "text": "Mi-Sheberakh-Wendung",
+    "from": "58ff9018b7"
+  },
+  "lib.mi-sheberakh-bulgar-turn.why": {
+    "text": "Der Dominantseptakkord auf der zweiten Stufe trägt die erhöhte Quarte des Modus, lehnt sich an die Moll-v und fällt zurück zur Molltonika, bevor eine V7 aus harmonisch Moll die Phrase schließt.",
+    "from": "98fd62ba41"
+  },
+  "lib.mogen-ovos-bvii-return.name": {
+    "text": "Klezmer-Rückkehr in Moll",
+    "from": "4ca6346dbd"
+  },
+  "lib.mogen-ovos-bvii-return.why": {
+    "text": "Nach einer Passage in der Durparallele bringt ein Mollakkord auf der siebten Stufe die erniedrigte zweite Stufe, die im Halbton auf die Molltonika fällt.",
+    "from": "bc1102095f"
+  },
+  "lib.omnibus-progression.name": {
+    "text": "Omnibus-Progression",
+    "from": "9ca9e98169"
+  },
+  "lib.omnibus-progression.why": {
+    "text": "Der Bass gleitet in Halbtönen hinab, während eine Oberstimme dagegen steigt, so schmilzt der Dominantseptakkord durch eine zweite Dominante und einen Moll-Quartsextakkord und kehrt zurück, als hätte sich unter einem gehaltenen Akkord der Boden bewegt.",
+    "from": "95a60183b8"
+  },
+  "lib.common-tone-diminished-seventh.name": {
+    "text": "Verminderter Septakkord mit Liegeton",
+    "from": "2ec14b6ac9"
+  },
+  "lib.common-tone-diminished-seventh.why": {
+    "text": "Ein verminderter Septakkord schiebt sich über den gehaltenen Ton der Tonika, und jede andere Stimme kehrt im Halbton in denselben Akkord zurück, ein Farbblitz ohne Funktionswechsel.",
+    "from": "899aad3522"
+  },
+  "lib.ciaccona.name": {
+    "text": "Ciaccona",
+    "from": "ea4905d9e1"
+  },
+  "lib.ciaccona.why": {
+    "text": "Tonika und Dominante rahmen einen Abstecher zur Mollparallele und eine Rückkehr zur Dominante, ein kurzer Loop im Dreiertakt, der nie schließt und so direkt in seine nächste Wiederholung läuft.",
+    "from": "8f65b3488e"
+  },
+  "lib.bergamasca.name": {
+    "text": "Bergamasca",
+    "from": "fc35ff3b9d"
+  },
+  "lib.bergamasca.why": {
+    "text": "Tonika, Subdominante, Dominante und zurück in zwei Takten, die schlichteste vollständige Kadenz überhaupt, zu einem Ground gemacht, den Tänzer und Spieler beliebig lange wiederholen konnten.",
+    "from": "f75184dcf3"
+  },
+  "lib.fantasy-fifth.name": {
+    "text": "Fantasy Fifth",
+    "from": "c6bd1ebb3c"
+  },
+  "lib.fantasy-fifth.why": {
+    "text": "Die erhöhte Sexte macht den Akkord auf der vierten Stufe der Molltonart zu Dur, so öffnet sich eine dunkle Tonika auf einen hellen Akkord eine Quarte höher, der Klang einer Tür in eine andere Welt.",
+    "from": "c1a7ee1cee"
+  },
+  "lib.hexatonic-cycle.name": {
+    "text": "Hexatonaler Zyklus",
+    "from": "bdbcfde0f7"
+  },
+  "lib.hexatonic-cycle.why": {
+    "text": "Jeder Schritt verändert einen Ton um einen Halbton, abwechselnd Dur und Moll, so kreisen sechs Dreiklänge zurück zum Anfang, ohne dass eine Tonart Fuß fasst.",
+    "from": "bc9ba9a820"
+  },
+  "lib.shona-mbira-cycle.name": {
+    "text": "Shona-Mbira-Zyklus",
+    "from": "e615d520de"
+  },
+  "lib.shona-mbira-cycle.why": {
+    "text": "Vier Phrasen aus je drei Akkorden heben jeweils einen Grundton um eine Stufe, so steigt der Zyklus sanft durch die Tonleiter und fällt zum Anfang zurück, ein Loop ohne starke Kadenz, der sich stundenlang drehen kann.",
+    "from": "8decf66a5b"
+  },
+  "lib.tritone-sub-two-turnaround.name": {
+    "text": "Turnaround mit Tritonus-Substitut",
+    "from": "3558c76169"
+  },
+  "lib.tritone-sub-two-turnaround.why": {
+    "text": "Die Zwischendominante II7 wird gegen die Dominante einen Tritonus entfernt getauscht, so fällt der Bass in Halbtönen von vi zu V, und der Turnaround gleitet chromatisch nach Hause.",
+    "from": "8c53c0383c"
+  },
+  "lib.ascending-passing-diminished-turnaround.name": {
+    "text": "Steigender Turnaround, vermindert",
+    "from": "cfeb1c03f9"
+  },
+  "lib.ascending-passing-diminished-turnaround.why": {
+    "text": "Ein verminderter Septakkord auf der erhöhten Tonika vertritt die VI7 und schiebt den Bass einen Halbton hinauf in die ii, der Zug einer Zwischendominante mit glatterer Linie.",
+    "from": "95bd9a347d"
+  },
+  "lib.minor-i-vi-ii-v-turnaround.name": {
+    "text": "Halbverminderter Turnaround in Moll",
+    "from": "ffa951fc30"
+  },
+  "lib.minor-i-vi-ii-v-turnaround.why": {
+    "text": "Die Mollform des Zyklus I-vi-ii-V: Halbverminderte Akkorde auf der erhöhten Sexte und auf der zweiten Stufe fallen in Quinten in die Dominante, dunkel, aber immer in Bewegung.",
+    "from": "d4fd773848"
+  },
+  "lib.gospel-walk-up-to-five.name": {
+    "text": "Gospel-Walk-up zur V",
+    "from": "11fb00991e"
+  },
+  "lib.gospel-walk-up-to-five.why": {
+    "text": "Der Bass steigt unter den Akkorden 3, 4, erhöhte 4, 5, so verstärkt jeder Schritt den Zug, und die Dominante landet oben am Ende des Aufstiegs.",
+    "from": "3be60a3822"
+  },
+  "lib.le-sol-fi-sol.name": {
+    "text": "Le-Sol-Fi-Sol",
+    "from": "ad040609b1"
+  },
+  "lib.le-sol-fi-sol.why": {
+    "text": "Der Bass steigt von der kleinen Sexte zur Quinte ab, rutscht zur erhöhten Quarte und steigt zurück, so wirken die ersten drei Akkorde wie eine Ansteuerung mit übermäßigem Sextakkord, die die Dominante in Schatten hüllt.",
+    "from": "107ca17024"
+  }
+}
