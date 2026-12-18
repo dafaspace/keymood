@@ -908,7 +908,13 @@ canvas:focus-visible { outline-offset: 3px; }
       <div class="set-row pro-row" id="pro-row"></div>
       <div class="set-row" style="border-top:0.5px solid var(--bd);padding-top:11px">
         <span class="set-label" data-t="set.version">Version</span>
-        <span style="font-size:11px;color:var(--text3)">v2.21.0</span>
+        <span style="font-size:11px;color:var(--text3)">v2.21.1</span>
+      </div>
+      <!-- Made by dafaspace (portfolio rule, Dafa 2 Dec 2026, answer 169): the link is always
+           dafaspace.com/about, never a language path; "dafaspace" is never translated. -->
+      <div class="set-row">
+        <span class="set-label" data-t="set.madeBy">Made by</span>
+        <a href="https://dafaspace.com/about" target="_blank" rel="noopener" class="tap-link" style="font-size:13px">dafaspace</a>
       </div>
       <!-- Required by the sample licence (CC BY 3.0): name the work, the author and the
            licence, with a link to it. -->
@@ -987,7 +993,7 @@ canvas:focus-visible { outline-offset: 3px; }
          label is written by _paintBuyBtn() (pro.get, pro.buyFor). -->
     <div class="pro-buy" id="pro-buy-store" hidden>
       <button type="button" class="pro-notify" id="pro-buy-btn" onclick="proBuy()">Get Keymood Pro</button>
-      <p class="pro-free"><span data-t="pro.oneOff">One purchase, for good, on your Apple account.</span><br><span data-t="pro.allFree">Everything free in Keymood stays free.</span></p>
+      <p class="pro-free"><span data-t="pro.oneOff">One purchase, for good, on your Apple account.</span></p>
       <button type="button" class="pro-restore" onclick="proRestore()" data-t="pro.restore">Restore purchase</button>
       <p class="pro-msg" id="pro-smsg" role="status"></p>
     </div>
@@ -997,7 +1003,7 @@ canvas:focus-visible { outline-offset: 3px; }
       <p class="pro-price" data-t="pro.notOnSale">Not on sale yet.</p>
       <a class="pro-notify" href="mailto:hello@dafaspace.com?subject=Keymood%20Pro&amp;body=Please%20tell%20me%20when%20Keymood%20Pro%20is%20on%20sale." data-t="pro.tellMe">Tell me when it is</a>
       <!-- The address in words too: on a computer with no mail app the button does nothing. -->
-      <p class="pro-free"><span data-t="pro.opensEmail">Opens an email to hello@dafaspace.com.</span><br><span data-t="pro.allFree">Everything free in Keymood stays free.</span></p>
+      <p class="pro-free"><span data-t="pro.opensEmail">Opens an email to hello@dafaspace.com.</span></p>
     </div>
     <div class="pro-codebox" id="pro-codebox">
       <label class="pro-lbl" for="pro-code" data-t="pro.haveCode">Have a code?</label>

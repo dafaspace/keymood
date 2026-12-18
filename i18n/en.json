@@ -115,6 +115,10 @@
     "text": "Version",
     "hash": "2da600bf94"
   },
+  "set.madeBy": {
+    "text": "Made by",
+    "hash": "eae192773b"
+  },
   "set.piano": {
     "text": "Piano",
     "hash": "71e5b1f872"
@@ -210,10 +214,6 @@
   "pro.oneOff": {
     "text": "One purchase, for good, on your Apple account.",
     "hash": "eba3596f91"
-  },
-  "pro.allFree": {
-    "text": "Everything free in Keymood stays free.",
-    "hash": "27e1a6bf8f"
   },
   "pro.restore": {
     "text": "Restore purchase",
