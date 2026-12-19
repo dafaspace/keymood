@@ -674,9 +674,11 @@ canvas:focus-visible { outline-offset: 3px; }
 .tl-btn { flex:1; padding:12px 8px; border-radius:999px; background:var(--bg2); color:var(--text); font-size:12px; }
 .tl-btn.pri { background:var(--text); color:var(--bg); font-weight:600; }
 /* The dice's four chips share one row down to a 360px phone: 7px side padding instead of
-   11 gives back 32px (measured: 336px needed, 325 available at 375). */
-.tools .tl-dice { flex-wrap: nowrap; }
-.tools .tl-dice .tl-chip { padding-left: 7px; padding-right: 7px; flex: 0 1 auto; }
+   11 gives back 32px (measured: 336px needed, 325 available at 375). A longer language
+   (Georgian, Spanish) takes a second row instead of squeezing a chip or running off the
+   screen (18 Dec). */
+.tools .tl-dice { flex-wrap: wrap; }
+.tools .tl-dice .tl-chip { padding-left: 7px; padding-right: 7px; flex: 0 1 auto; white-space: nowrap; }
 /* A switch, not an action: lit by a ring, so it never reads as a second primary. */
 .tl-btn.tog.on { box-shadow: inset 0 0 0 1.5px var(--text); font-weight:600; }
 .tl-prog div i { display:block; font-style:normal; font-size:9px; color:var(--text3); margin-top:1px; }
@@ -911,7 +913,7 @@ canvas:focus-visible { outline-offset: 3px; }
       <div class="set-row pro-row" id="pro-row"></div>
       <div class="set-row" style="border-top:0.5px solid var(--bd);padding-top:11px">
         <span class="set-label" data-t="set.version">Version</span>
-        <span style="font-size:11px;color:var(--text3)">v2.21.1</span>
+        <span style="font-size:11px;color:var(--text3)">v2.22.0</span>
       </div>
       <!-- Made by dafaspace (portfolio rule, Dafa 2 Dec 2026, answer 169): the link is always
            dafaspace.com/about, never a language path; "dafaspace" is never translated. -->
@@ -1170,8 +1172,8 @@ var I18N_EN = {
 "num.sharp": "sharp {num}",
 
 // The wheel
-"wheel.aria": "Circle of fifths. Selected: {key} {mode}. Arrow keys change key, up and down switch major and minor, Enter replays it.",
-"wheel.ariaNone": "Circle of fifths. No key selected. Arrow keys change key, up and down switch major and minor, Enter replays it.",
+"wheel.aria": "Circle of fifths. Selected: {key} {mode}. Left and right arrows change key, up and down switch major and minor, Enter replays it.",
+"wheel.ariaNone": "Circle of fifths. No key selected. Left and right arrows change key, up and down switch major and minor, Enter replays it.",
 
 // Spoken (screen reader only)
 "say.accShown": "Key signatures shown",
@@ -1183,15 +1185,15 @@ var I18N_EN = {
 "say.dice.one": "{key}, {n} beat per minute",
 "say.dice.other": "{key}, {n} beats per minute",
 "say.proOn": "Keymood Pro is on",
-"say.proOnDevice": "Keymood Pro is on on this device",
+"say.proOnDevice": "Keymood Pro is now on for this device",
 //: {date} is the last day a test code works, written 2026-12-25.
 "say.proOnUntil": "Keymood Pro is on until {date} on this device",
 "say.proEnded": "This Keymood Pro test code ended on {date}",
 "say.moodCleared": "Mood cleared",
 "say.moodPicked": "{mood} selected. Suggestions updated.",
 "say.backTo": "Back to {key}",
-"say.twistMax": "Four twists is the most; Undo starts again",
-"say.twistAll": "That is all the twists this one takes; Undo starts again",
+"say.twistMax": "Four twists is the most; Undo twists starts again",
+"say.twistAll": "That is all the twists this one takes; Undo twists starts again",
 "say.twistNone": "No twist fits here that would still sound chosen",
 
 // App bar
@@ -1265,7 +1267,7 @@ var I18N_EN = {
 "quiz.fifthChord": "Name the diatonic V chord in {key}.",
 "quiz.parMinor": "What is the parallel minor of {key}?",
 "quiz.parMajor": "What is the parallel major of {key}?",
-"quiz.relMajor": "Relative major of {key}?",
+"quiz.relMajor": "What is the relative major of {key}?",
 "quiz.lydian": "Which degree is raised in Lydian compared to major?",
 "quiz.mixoLow": "Which degree is lowered in Mixolydian compared to major?",
 "quiz.phrygian": "What makes Phrygian darker than Aeolian?",
@@ -1413,7 +1415,7 @@ var I18N_EN = {
 "pg.commonMid.1": "rare",
 "pg.dots": "The dots say roughly how common a progression is next to the others in its style, from chord analyses of about 28,000 songs and tunes (sources in Settings). A progression without dots has too little in those analyses to say.",
 "pg.noDots": "No dots in this style: the chord analyses behind them hold too little of its own music.",
-"pg.click": "Click on the beats",
+"pg.click": "Metronome click",
 "pg.help": "Tap a progression to play it, or any of its chords to play from there; the middle of the wheel plays and stops it. Twist, at the top right, plays it again with a surprising change - each press one more. It plays in the key you pick on the wheel, and follows when you change key.",
 
 // Twist: each device (or a form of one) has a name, the same name inside a sentence
@@ -1574,7 +1576,7 @@ var I18N_EN = {
 "hard.1": "Soft",
 "hard.2": "Medium",
 "hard.3": "Hard",
-"hard.4": "Very Hard",
+"hard.4": "Very hard",
 "hard.5": "Cut",
 "tip.relMinor": "relative minor - same key signature",
 "tip.relMajor": "relative major - same key signature",
@@ -5569,7 +5571,7 @@ var PROG_LIB = [{"id":"axis-progression","name":"Four-chord pop loop","family":"
 {"id":"i-vi7-ii7-v7","name":"Secondary-dominant turnaround","family":"jazz","tonic":"major","chords":["Imaj7:2","VI7:2","ii7:2","V7:2"],"meter":"4/4","bpm":140,"why":"Turning vi into a dominant seventh gives the turnaround a secondary-dominant pull into ii, a brighter, more urgent swing.","ex":"","c":3},
 {"id":"iii-vi-ii-v","name":"Mediant turnaround","family":"jazz","tonic":"major","chords":["iii7:2","vi7:2","ii7:2","V7:2"],"meter":"4/4","bpm":130,"why":"The circle of fifths started from the mediant, so the turnaround avoids the tonic until the very end.","ex":"","c":2},
 {"id":"ragtime-progression","name":"Ragtime progression","family":"jazz","tonic":"major","chords":["VI7","II7","V7","I"],"meter":"4/4","bpm":160,"why":"A chain of dominant sevenths, each resolving down a fifth to the next, bounces back to the tonic.","ex":"Charleston - James P. Johnson","c":3},
-{"id":"ragtime-three-chord","name":"Three-chord ragtime progression","family":"jazz","tonic":"major","chords":["II7","V7","I:8"],"meter":"4/4","bpm":140,"why":"The supertonic becomes a dominant seventh, so it pushes into V like a second leading chord before home.","ex":"","c":3},
+{"id":"ragtime-three-chord","name":"Three-chord ragtime progression","family":"jazz","tonic":"major","chords":["II7","V7","I:8"],"meter":"4/4","bpm":140,"why":"The supertonic becomes a dominant seventh, so it pushes into V as the dominant of the dominant before home.","ex":"","c":3},
 {"id":"raised-four-diminished-cadence","name":"Sharp-four diminished cadence","family":"jazz","tonic":"major","chords":["#iv°7","V","I:8"],"meter":"4/4","bpm":120,"why":"A diminished seventh on the raised fourth leans onto the dominant by half step, a ragtime and parlour cadence.","ex":"","c":2},
 {"id":"ii-biii-aug-i","name":"Augmented dominant substitute","family":"jazz","tonic":"major","chords":["ii7","bIII+","Imaj7:8"],"meter":"4/4","bpm":120,"why":"An augmented chord on bIII shares the dominant's leading tone and adds a raised fifth, a smoky substitute for V.","ex":"","c":1},
 {"id":"back-cycled-ii-v-chain","name":"Back-cycled ii-V chain","family":"jazz","tonic":"major","chords":["vii7:2","III7:2","iii7:2","VI7:2","vi7:2","II7:2","ii7:2","V7:2","Imaj7:8"],"meter":"4/4","bpm":140,"why":"Each dominant of the ragtime chain gets its own ii, so pairs of chords fall by fifths in a long spiral home.","ex":"","c":2},
@@ -5653,7 +5655,7 @@ var PROG_LIB = [{"id":"axis-progression","name":"Four-chord pop loop","family":"
 {"id":"aeolian-i-bvi-shuttle","name":"Minor flat-six shuttle","family":"modal","tonic":"minor","chords":["i","bVI"],"meter":"4/4","bpm":136,"why":"The minor tonic and the major chord on the flat sixth share two notes, a stark, sorrowful two-chord rock.","ex":"Eleanor Rigby - The Beatles","c":2},
 {"id":"mixolydian-subtonic-shuttle","name":"I-bVII (subtonic shuttle)","family":"modal","tonic":"mixolydian","chords":["I","bVII"],"meter":"4/4","bpm":137,"why":"Tonic and the major chord a whole step below alternate with no dominant, the loose, swaggering sound of Mixolydian rock.","ex":"Tired of Waiting for You - The Kinks","c":3},
 {"id":"lydian-shuttle","name":"I-II (Lydian shuttle)","family":"modal","tonic":"lydian","chords":["I","II"],"meter":"4/4","bpm":90,"why":"The major II brings in the raised fourth, so the tonic seems to float upward with wonder.","ex":"E.T. the Extra-Terrestrial (main theme) - John Williams","c":1},
-{"id":"lydian-cadence","name":"II-IV-I (Lydian cadence)","family":"modal","tonic":"lydian","chords":["II","IV","I:8"],"meter":"4/4","bpm":128,"why":"The Lydian II falls to IV and then home, a sunny cadence that avoids the dominant entirely.","ex":"Forget You - CeeLo Green","c":2},
+{"id":"lydian-cadence","name":"II-IV-I (Lydian cadence)","family":"modal","tonic":"lydian","chords":["II","IV","I:8"],"meter":"4/4","bpm":128,"why":"The Lydian II moves to IV, its raised fourth sinking a half step, and then home, a sunny cadence that avoids the dominant entirely.","ex":"Forget You - CeeLo Green","c":2},
 {"id":"phrygian-vamp","name":"i-bII (Phrygian vamp)","family":"metal","tonic":"phrygian","chords":["i","bII"],"meter":"4/4","bpm":120,"why":"The half step above the minor tonic gives a dark, menacing pull, the core of Phrygian metal riffs.","ex":""},
 {"id":"phrygian-i-bii-biii","name":"i-bII-bIII (Phrygian climb)","family":"metal","tonic":"phrygian","chords":["i","bII","bIII:8"],"meter":"4/4","bpm":120,"why":"The riff climbs a half step and then a whole step from the minor tonic, a dark, heaving Phrygian figure.","ex":""},
 {"id":"aeolian-i-bvi-iv-bvii","name":"Aeolian metal loop","family":"metal","tonic":"minor","chords":["i","bVI","iv","bVII"],"meter":"4/4","bpm":120,"why":"The minor tonic falls to bVI and climbs back through iv and bVII, a modal loop with no leading tone.","ex":""},
@@ -5697,7 +5699,7 @@ var PROG_LIB = [{"id":"axis-progression","name":"Four-chord pop loop","family":"
 {"id":"jupiter","name":"Jupiter schema","family":"baroque-galant","tonic":"major","chords":["I","V/7","V","I"],"meter":"4/4","bpm":80,"why":"The melody climbs do-re and leaps up to fa before settling on mi, while the bass steps down to ti and drops to sol, a bright and confident opening.","ex":"Symphony No. 41 \"Jupiter\", finale - Wolfgang Amadeus Mozart"},
 {"id":"pastorella","name":"Pastorella schema","family":"baroque-galant","tonic":"major","chords":["I","V","V7","I"],"meter":"4/4","bpm":80,"why":"Over a bass that drops from do to sol and stays there, the melody sways mi-re and then fa-mi, a gentle rustic opening rocking between tonic and dominant.","ex":""},
 {"id":"modulating-prinner","name":"Modulating Prinner schema","family":"baroque-galant","tonic":"major","chords":["I","V/7","vi7:2","#iv°/6:2","V"],"meter":"4/4","bpm":90,"why":"The Prinner's falling line is moved up a fifth, so the bass walks down do-ti-la-sol and a raised fourth turns the dominant into the new tonic.","ex":""},
-{"id":"passo-indietro","name":"Passo Indietro schema","family":"baroque-galant","tonic":"major","chords":["V7/4","I/3"],"meter":"4/4","bpm":90,"why":"The bass takes a step back from fa to mi under a dominant seventh, a small backward move that resets the phrase just before a strong cadence.","ex":""},
+{"id":"passo-indietro","name":"Passo indietro schema","family":"baroque-galant","tonic":"major","chords":["V7/4","I/3"],"meter":"4/4","bpm":90,"why":"The bass takes a step back from fa to mi under a dominant seventh, a small backward move that resets the phrase just before a strong cadence.","ex":""},
 {"id":"galant-comma","name":"Comma schema","family":"baroque-galant","tonic":"major","chords":["V7/7","I"],"meter":"4/4","bpm":90,"why":"The melody falls fa-mi while the bass rises ti-do, the smallest galant close, a light comma at the end of a short phrase rather than a full stop.","ex":""},
 {"id":"galant-evaded-cadence","name":"Evaded cadence","family":"baroque-galant","tonic":"major","chords":["I/3","ii7/4","V","I/3"],"meter":"4/4","bpm":90,"why":"A standard cadence approach reaches V, but the bass slips back to mi under a first-inversion tonic, so the phrase dodges its close and keeps going.","ex":""},
 {"id":"chan-chan-son-vamp","name":"Cuban son minor loop","family":"flamenco-latin","tonic":"minor","chords":["i","bIII","iv","V7"],"meter":"2/2","bpm":87,"why":"The minor tonic rises to its relative major and the minor subdominant before a major dominant pulls back, an unhurried, wistful son loop for tres and voice.","ex":"Chan Chan - Compay Segundo / Buena Vista Social Club"},
@@ -5713,7 +5715,7 @@ var PROG_LIB = [{"id":"axis-progression","name":"Four-chord pop loop","family":"
 {"id":"mi-sheberakh-bulgar-turn","name":"Mi sheberakh turn","family":"klezmer-eastern","tonic":"dorian","chords":["i:4","II7:2","v:2","II7:2","i:2","V7:4","i:4","V7:4","i:4"],"meter":"2/4","bpm":126,"why":"The dominant seventh on the second degree carries the raised fourth of the mode, leans on the minor fifth and falls back to the minor tonic before a harmonic-minor V7 closes the phrase.","ex":"Odessa Bulgar #1 (part B) - Abe Schwartz Orchestra, 1922"},
 {"id":"mogen-ovos-bvii-return","name":"Klezmer minor return","family":"klezmer-eastern","tonic":"minor","chords":["bIII:4","bVII7:4","bIII:1","bvii:1","i:2"],"meter":"2/4","bpm":120,"why":"After a passage in the relative major, a minor chord on the subtonic brings in the flat second, which falls by half step onto the minor tonic.","ex":"Russian Sher (end of part B) - Abe Schwartz"},
 {"id":"omnibus-progression","name":"Omnibus progression","family":"classical-romantic","tonic":"major","chords":["I:2","V7/7:2","bVII7:2","ii/6:2","bVII7/b6:2","V7:2","I:4"],"meter":"4/4","bpm":72,"why":"The bass slides down by half steps while an upper voice climbs against it, so the dominant seventh melts through a second dominant and a minor six-four and comes back, as if the floor moved under a held chord.","ex":"Piano Sonata in A minor D 845, first movement (transition) - Franz Schubert"},
-{"id":"common-tone-diminished-seventh","name":"Common-tone diminished seventh","family":"classical-romantic","tonic":"major","chords":["I:4","#ii°7/1:4","I:8"],"meter":"4/4","bpm":76,"why":"A diminished seventh slips in over the held tonic note and every other voice moves by half step back into the same chord, a flash of color with no change of function.","ex":"The Sycamore, bars 1-4 - Scott Joplin (around the cadential six-four)"},
+{"id":"common-tone-diminished-seventh","name":"Common-tone diminished seventh","family":"classical-romantic","tonic":"major","chords":["I:4","#ii°7/1:4","I:8"],"meter":"4/4","bpm":76,"why":"A diminished seventh slips in over the held tonic note and every other voice moves by half step back into the same chord, a flash of colour with no change of function.","ex":"The Sycamore, bars 1-4 - Scott Joplin (around the cadential six-four)"},
 {"id":"ciaccona","name":"Ciaccona","family":"baroque-galant","tonic":"major","chords":["I:3","V:3","vi:3","V:3"],"meter":"3/4","bpm":132,"why":"Tonic and dominant frame a dip to the relative minor and a return to the dominant, a short triple-time loop that never closes, so it runs straight into its next repeat.","ex":"Su la cetra amorosa - Tarquinio Merula"},
 {"id":"bergamasca","name":"Bergamasca","family":"renaissance","tonic":"major","chords":["I:2","IV:2","V:2","I:2"],"meter":"4/4","bpm":120,"why":"Tonic, subdominant, dominant and home in two bars, the plainest full cadence there is, turned into a ground that dancers and players could repeat as long as they liked.","ex":"Laetatus sum a 5 istrumenti, et 6 voci (1650) - Claudio Monteverdi (the I-IV-V-I ostinato, 186 times)"},
 {"id":"fantasy-fifth","name":"Fantasy fourth","family":"film-epic","tonic":"minor","chords":["i:8","IV:8"],"meter":"4/4","bpm":70,"why":"The raised sixth turns the minor key's fourth chord major, so a dark tonic opens onto a bright chord a fourth up, the sound of a door into another world.","ex":"Binary Sunset (Star Wars: A New Hope) - John Williams"},
@@ -7555,6 +7557,9 @@ function hardLabel(cs,ts){ return t('hard.'+Math.min(5,notesChanged(cs,ts))); }
 function moveTip(cs,cm,ts,tm,modeLabel){
   var semi=(MROOT[ts]-MROOT[cs]+12)%12; if(semi>6) semi-=12;
   var p = semi===0 ? t('tip.samePitch') : tn('tip.pitch', Math.abs(semi), { n: (semi>0?'+':'')+fmtN(semi) });
+  // Spanish, French, Italian and Portuguese capitalise a mode's name on its button but not
+  // inside a phrase ("couleur du mode phrygien").
+  if (modeLabel && { es: 1, fr: 1, it: 1, 'pt-BR': 1 }[LANG]) modeLabel = modeLabel.toLocaleLowerCase(langLocale());
   return smoothWhy(cs,cm,ts,tm)+' · '+p+(modeLabel?' · '+t('tip.colour', { mode: modeLabel }):'');
 }
 function assistSuggest(cs,cm,emoIdx){

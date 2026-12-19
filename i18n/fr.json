@@ -393,11 +393,11 @@
   },
   "wheel.aria": {
     "text": "Cycle des quintes. Sélection : {key} {mode}. Les flèches changent de tonalité, haut et bas passent du majeur au mineur, Entrée la rejoue.",
-    "from": "1acd3727ac"
+    "from": "fd32523c7f"
   },
   "wheel.ariaNone": {
     "text": "Cycle des quintes. Aucune tonalité sélectionnée. Les flèches changent de tonalité, haut et bas passent du majeur au mineur, Entrée la rejoue.",
-    "from": "b1092d17cc"
+    "from": "258c711c23"
   },
   "say.accShown": {
     "text": "Armures affichées",
@@ -437,7 +437,7 @@
   },
   "say.proOnDevice": {
     "text": "Keymood Pro est activé sur cet appareil",
-    "from": "5cc4a536f7"
+    "from": "9a685a7b92"
   },
   "say.proOnUntil": {
     "text": "Keymood Pro est activé jusqu’au {date} sur cet appareil",
@@ -461,11 +461,11 @@
   },
   "say.twistMax": {
     "text": "Quatre détours au maximum ; Annuler pour recommencer",
-    "from": "68ce5b4793"
+    "from": "46f7bb8e8f"
   },
   "say.twistAll": {
     "text": "Cette progression n’accepte pas d’autre détour ; Annuler pour recommencer",
-    "from": "4c75dfc666"
+    "from": "0d4385a19b"
   },
   "say.twistNone": {
     "text": "Ici, aucun détour ne sonnerait comme un choix voulu",
@@ -701,7 +701,7 @@
   },
   "quiz.relMajor": {
     "text": "Relatif majeur de {key} ?",
-    "from": "23b2df0f9a"
+    "from": "3d6a9d536e"
   },
   "quiz.lydian": {
     "text": "Quel degré est haussé en lydien par rapport au majeur ?",
@@ -1213,7 +1213,7 @@
   },
   "pg.click": {
     "text": "Clic sur les temps",
-    "from": "863ad5e970"
+    "from": "c7c0bf4ac0"
   },
   "pg.help": {
     "text": "Touchez une progression pour la jouer, ou l’un de ses accords pour jouer à partir de là ; le centre du cercle la lance et l’arrête. Détour, en haut à droite, la rejoue avec un changement surprenant, un de plus à chaque pression. Elle se joue dans la tonalité choisie sur le cercle et suit quand vous en changez.",
@@ -1817,7 +1817,7 @@
   },
   "hard.4": {
     "text": "Très dur",
-    "from": "4008178087"
+    "from": "5017214025"
   },
   "hard.5": {
     "text": "Cut",
@@ -2444,8 +2444,8 @@
     "from": "a449c2085c"
   },
   "lib.ragtime-three-chord.why": {
-    "text": "La sus-tonique devient une septième de dominante et pousse vers V comme une seconde dominante avant le retour.",
-    "from": "a120e71202"
+    "text": "La sus-tonique devient une septième de dominante et pousse vers V comme dominante de la dominante avant le retour.",
+    "from": "d0129ca46f"
   },
   "lib.raised-four-diminished-cadence.name": {
     "text": "Cadence avec diminué sur le 4e degré haussé",
@@ -3116,8 +3116,8 @@
     "from": "469d221122"
   },
   "lib.lydian-cadence.why": {
-    "text": "Le II lydien descend vers IV puis vers la tonique : une cadence ensoleillée qui évite complètement la dominante.",
-    "from": "f2d7c65cf4"
+    "text": "Le II lydien passe à IV, sa quarte haussée descendant d’un demi-ton, puis à la tonique : une cadence ensoleillée qui évite complètement la dominante.",
+    "from": "1853f5fd48"
   },
   "lib.phrygian-vamp.name": {
     "text": "i-bII (vamp phrygien)",
@@ -3464,8 +3464,8 @@
     "from": "e0618697c1"
   },
   "lib.passo-indietro.name": {
-    "text": "Schème Passo Indietro",
-    "from": "6f1df905bb"
+    "text": "Schème Passo indietro",
+    "from": "6561a266c0"
   },
   "lib.passo-indietro.why": {
     "text": "La basse fait un pas en arrière, du degré 4 au 3, sous une septième de dominante : un petit recul qui relance la phrase juste avant une cadence forte.",
@@ -3597,7 +3597,7 @@
   },
   "lib.common-tone-diminished-seventh.why": {
     "text": "Une septième diminuée se glisse sur la tonique tenue, et toutes les autres voix reviennent par demi-ton au même accord : un éclair de couleur sans changement de fonction.",
-    "from": "899aad3522"
+    "from": "8acb27b957"
   },
   "lib.ciaccona.name": {
     "text": "Ciaccona",

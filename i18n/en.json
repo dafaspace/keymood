@@ -398,12 +398,12 @@
     "hash": "5eb36e42f7"
   },
   "wheel.aria": {
-    "text": "Circle of fifths. Selected: {key} {mode}. Arrow keys change key, up and down switch major and minor, Enter replays it.",
-    "hash": "1acd3727ac"
+    "text": "Circle of fifths. Selected: {key} {mode}. Left and right arrows change key, up and down switch major and minor, Enter replays it.",
+    "hash": "fd32523c7f"
   },
   "wheel.ariaNone": {
-    "text": "Circle of fifths. No key selected. Arrow keys change key, up and down switch major and minor, Enter replays it.",
-    "hash": "b1092d17cc"
+    "text": "Circle of fifths. No key selected. Left and right arrows change key, up and down switch major and minor, Enter replays it.",
+    "hash": "258c711c23"
   },
   "say.accShown": {
     "text": "Key signatures shown",
@@ -441,8 +441,8 @@
     "hash": "d63524cfe9"
   },
   "say.proOnDevice": {
-    "text": "Keymood Pro is on on this device",
-    "hash": "5cc4a536f7"
+    "text": "Keymood Pro is now on for this device",
+    "hash": "9a685a7b92"
   },
   "say.proOnUntil": {
     "text": "Keymood Pro is on until {date} on this device",
@@ -466,12 +466,12 @@
     "hash": "106e700cb3"
   },
   "say.twistMax": {
-    "text": "Four twists is the most; Undo starts again",
-    "hash": "68ce5b4793"
+    "text": "Four twists is the most; Undo twists starts again",
+    "hash": "46f7bb8e8f"
   },
   "say.twistAll": {
-    "text": "That is all the twists this one takes; Undo starts again",
-    "hash": "4c75dfc666"
+    "text": "That is all the twists this one takes; Undo twists starts again",
+    "hash": "0d4385a19b"
   },
   "say.twistNone": {
     "text": "No twist fits here that would still sound chosen",
@@ -714,8 +714,8 @@
     "hash": "dac908adbf"
   },
   "quiz.relMajor": {
-    "text": "Relative major of {key}?",
-    "hash": "23b2df0f9a"
+    "text": "What is the relative major of {key}?",
+    "hash": "3d6a9d536e"
   },
   "quiz.lydian": {
     "text": "Which degree is raised in Lydian compared to major?",
@@ -1233,8 +1233,8 @@
     "hash": "54518321ea"
   },
   "pg.click": {
-    "text": "Click on the beats",
-    "hash": "863ad5e970"
+    "text": "Metronome click",
+    "hash": "c7c0bf4ac0"
   },
   "pg.help": {
     "text": "Tap a progression to play it, or any of its chords to play from there; the middle of the wheel plays and stops it. Twist, at the top right, plays it again with a surprising change - each press one more. It plays in the key you pick on the wheel, and follows when you change key.",
@@ -1841,8 +1841,8 @@
     "hash": "20a89915f1"
   },
   "hard.4": {
-    "text": "Very Hard",
-    "hash": "4008178087"
+    "text": "Very hard",
+    "hash": "5017214025"
   },
   "hard.5": {
     "text": "Cut",
@@ -2472,8 +2472,8 @@
     "hash": "a449c2085c"
   },
   "lib.ragtime-three-chord.why": {
-    "text": "The supertonic becomes a dominant seventh, so it pushes into V like a second leading chord before home.",
-    "hash": "a120e71202"
+    "text": "The supertonic becomes a dominant seventh, so it pushes into V as the dominant of the dominant before home.",
+    "hash": "d0129ca46f"
   },
   "lib.raised-four-diminished-cadence.name": {
     "text": "Sharp-four diminished cadence",
@@ -3144,8 +3144,8 @@
     "hash": "469d221122"
   },
   "lib.lydian-cadence.why": {
-    "text": "The Lydian II falls to IV and then home, a sunny cadence that avoids the dominant entirely.",
-    "hash": "f2d7c65cf4"
+    "text": "The Lydian II moves to IV, its raised fourth sinking a half step, and then home, a sunny cadence that avoids the dominant entirely.",
+    "hash": "1853f5fd48"
   },
   "lib.phrygian-vamp.name": {
     "text": "i-bII (Phrygian vamp)",
@@ -3492,8 +3492,8 @@
     "hash": "e0618697c1"
   },
   "lib.passo-indietro.name": {
-    "text": "Passo Indietro schema",
-    "hash": "6f1df905bb"
+    "text": "Passo indietro schema",
+    "hash": "6561a266c0"
   },
   "lib.passo-indietro.why": {
     "text": "The bass takes a step back from fa to mi under a dominant seventh, a small backward move that resets the phrase just before a strong cadence.",
@@ -3624,8 +3624,8 @@
     "hash": "2ec14b6ac9"
   },
   "lib.common-tone-diminished-seventh.why": {
-    "text": "A diminished seventh slips in over the held tonic note and every other voice moves by half step back into the same chord, a flash of color with no change of function.",
-    "hash": "899aad3522"
+    "text": "A diminished seventh slips in over the held tonic note and every other voice moves by half step back into the same chord, a flash of colour with no change of function.",
+    "hash": "8acb27b957"
   },
   "lib.ciaccona.name": {
     "text": "Ciaccona",

@@ -393,11 +393,11 @@
   },
   "wheel.aria": {
     "text": "Quintenzirkel. Ausgewählt: {key} {mode}. Die Pfeiltasten wechseln die Tonart, Pfeil nach oben und unten wechselt zwischen Dur und Moll, die Eingabetaste spielt sie noch einmal.",
-    "from": "1acd3727ac"
+    "from": "fd32523c7f"
   },
   "wheel.ariaNone": {
     "text": "Quintenzirkel. Keine Tonart ausgewählt. Die Pfeiltasten wechseln die Tonart, Pfeil nach oben und unten wechselt zwischen Dur und Moll, die Eingabetaste spielt sie noch einmal.",
-    "from": "b1092d17cc"
+    "from": "258c711c23"
   },
   "say.accShown": {
     "text": "Vorzeichen eingeblendet",
@@ -433,7 +433,7 @@
   },
   "say.proOnDevice": {
     "text": "Keymood Pro ist auf diesem Gerät aktiv",
-    "from": "5cc4a536f7"
+    "from": "9a685a7b92"
   },
   "say.proOnUntil": {
     "text": "Keymood Pro ist auf diesem Gerät bis {date} aktiv",
@@ -457,11 +457,11 @@
   },
   "say.twistMax": {
     "text": "Mehr als vier Twists gehen nicht; mit „Twists entfernen“ fängst du neu an",
-    "from": "68ce5b4793"
+    "from": "46f7bb8e8f"
   },
   "say.twistAll": {
     "text": "Mehr Twists verträgt diese Folge nicht; mit „Twists entfernen“ fängst du neu an",
-    "from": "4c75dfc666"
+    "from": "0d4385a19b"
   },
   "say.twistNone": {
     "text": "Hier passt kein Twist, der noch gewollt klingen würde",
@@ -697,7 +697,7 @@
   },
   "quiz.relMajor": {
     "text": "Durparallele von {key}?",
-    "from": "23b2df0f9a"
+    "from": "3d6a9d536e"
   },
   "quiz.lydian": {
     "text": "Welche Stufe ist in Lydisch gegenüber Dur erhöht?",
@@ -1197,7 +1197,7 @@
   },
   "pg.click": {
     "text": "Klick auf jedem Schlag",
-    "from": "863ad5e970"
+    "from": "c7c0bf4ac0"
   },
   "pg.help": {
     "text": "Tippe auf eine Akkordfolge, um sie zu spielen, oder auf einen ihrer Akkorde, um ab dort zu spielen; die Mitte des Kreises startet und stoppt sie. Twist oben rechts spielt sie noch einmal mit einer überraschenden Änderung, jedes Tippen bringt eine weitere. Sie erklingt in der Tonart, die du im Kreis wählst, und folgt, wenn du die Tonart wechselst.",
@@ -1801,7 +1801,7 @@
   },
   "hard.4": {
     "text": "Sehr hart",
-    "from": "4008178087"
+    "from": "5017214025"
   },
   "hard.5": {
     "text": "Schnitt",
@@ -2424,8 +2424,8 @@
     "from": "a449c2085c"
   },
   "lib.ragtime-three-chord.why": {
-    "text": "Die II. Stufe wird zum Dominantseptakkord und drängt so wie ein zweiter Leitakkord in die V, bevor es nach Hause geht.",
-    "from": "a120e71202"
+    "text": "Die II. Stufe wird zum Dominantseptakkord und drängt so als Doppeldominante in die V, bevor es nach Hause geht.",
+    "from": "d0129ca46f"
   },
   "lib.raised-four-diminished-cadence.name": {
     "text": "Verminderte #IV-Kadenz",
@@ -3096,8 +3096,8 @@
     "from": "469d221122"
   },
   "lib.lydian-cadence.why": {
-    "text": "Die lydische II fällt zur IV und dann nach Hause, eine sonnige Kadenz, die die Dominante ganz meidet.",
-    "from": "f2d7c65cf4"
+    "text": "Die lydische II geht zur IV über, wobei ihre erhöhte Quarte einen Halbton sinkt, und dann nach Hause, eine sonnige Kadenz, die die Dominante ganz meidet.",
+    "from": "1853f5fd48"
   },
   "lib.phrygian-vamp.name": {
     "text": "i-bII (phrygischer Vamp)",
@@ -3445,7 +3445,7 @@
   },
   "lib.passo-indietro.name": {
     "text": "Passo-indietro-Modell",
-    "from": "6f1df905bb"
+    "from": "6561a266c0"
   },
   "lib.passo-indietro.why": {
     "text": "Der Bass macht unter einem Dominantseptakkord einen Schritt zurück von fa zu mi, eine kleine Rückwärtsbewegung, die die Phrase kurz vor einer starken Kadenz neu ansetzt.",
@@ -3577,7 +3577,7 @@
   },
   "lib.common-tone-diminished-seventh.why": {
     "text": "Ein verminderter Septakkord schiebt sich über den gehaltenen Ton der Tonika, und jede andere Stimme kehrt im Halbton in denselben Akkord zurück, ein Farbblitz ohne Funktionswechsel.",
-    "from": "899aad3522"
+    "from": "8acb27b957"
   },
   "lib.ciaccona.name": {
     "text": "Ciaccona",

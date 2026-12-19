@@ -1321,7 +1321,7 @@
   "meter": "4/4",
   "bpm": 140,
   "examples": [],
-  "why": "The supertonic becomes a dominant seventh, so it pushes into V like a second leading chord before home.",
+  "why": "The supertonic becomes a dominant seventh, so it pushes into V as the dominant of the dominant before home.",
   "moods": [
    "Happy",
    "Quirky",
@@ -4266,7 +4266,7 @@
   "examples": [
    "Forget You - CeeLo Green"
   ],
-  "why": "The Lydian II falls to IV and then home, a sunny cadence that avoids the dominant entirely.",
+  "why": "The Lydian II moves to IV, its raised fourth sinking a half step, and then home, a sunny cadence that avoids the dominant entirely.",
   "moods": [
    "Happy",
    "Hopeful",
@@ -5705,7 +5705,7 @@
  },
  {
   "id": "passo-indietro",
-  "name": "Passo Indietro schema",
+  "name": "Passo indietro schema",
   "aka": [
    "Passo Indietro",
    "Step back",
@@ -6309,7 +6309,7 @@
   "examples": [
    "The Sycamore, bars 1-4 - Scott Joplin (around the cadential six-four)"
   ],
-  "why": "A diminished seventh slips in over the held tonic note and every other voice moves by half step back into the same chord, a flash of color with no change of function.",
+  "why": "A diminished seventh slips in over the held tonic note and every other voice moves by half step back into the same chord, a flash of colour with no change of function.",
   "moods": [
    "Romantic",
    "Nostalgic",

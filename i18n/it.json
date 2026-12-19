@@ -393,11 +393,11 @@
   },
   "wheel.aria": {
     "text": "Circolo delle quinte. Selezione: {key} {mode}. Le frecce cambiano tonalità, su e giù passano da maggiore a minore, Invio la fa risentire.",
-    "from": "1acd3727ac"
+    "from": "fd32523c7f"
   },
   "wheel.ariaNone": {
     "text": "Circolo delle quinte. Nessuna tonalità selezionata. Le frecce cambiano tonalità, su e giù passano da maggiore a minore, Invio la fa risentire.",
-    "from": "b1092d17cc"
+    "from": "258c711c23"
   },
   "say.accShown": {
     "text": "Armature visibili",
@@ -437,7 +437,7 @@
   },
   "say.proOnDevice": {
     "text": "Keymood Pro è attivo su questo dispositivo",
-    "from": "5cc4a536f7"
+    "from": "9a685a7b92"
   },
   "say.proOnUntil": {
     "text": "Keymood Pro è attivo su questo dispositivo fino al {date}",
@@ -461,11 +461,11 @@
   },
   "say.twistMax": {
     "text": "Quattro svolte al massimo; Annulla per ricominciare",
-    "from": "68ce5b4793"
+    "from": "46f7bb8e8f"
   },
   "say.twistAll": {
     "text": "Questo giro non accetta altre svolte; Annulla per ricominciare",
-    "from": "4c75dfc666"
+    "from": "0d4385a19b"
   },
   "say.twistNone": {
     "text": "Qui nessuna svolta suonerebbe come una scelta voluta",
@@ -701,7 +701,7 @@
   },
   "quiz.relMajor": {
     "text": "Relativa maggiore di {key}?",
-    "from": "23b2df0f9a"
+    "from": "3d6a9d536e"
   },
   "quiz.lydian": {
     "text": "Quale grado è alzato nel lidio rispetto al maggiore?",
@@ -1213,7 +1213,7 @@
   },
   "pg.click": {
     "text": "Click sui tempi",
-    "from": "863ad5e970"
+    "from": "c7c0bf4ac0"
   },
   "pg.help": {
     "text": "Tocca un giro per suonarlo, o uno dei suoi accordi per suonare da lì; il centro del cerchio lo avvia e lo ferma. Svolta, in alto a destra, lo risuona con un cambio a sorpresa, uno in più a ogni tocco. Suona nella tonalità che scegli sul cerchio e la segue quando cambi tonalità.",
@@ -1817,7 +1817,7 @@
   },
   "hard.4": {
     "text": "Molto duro",
-    "from": "4008178087"
+    "from": "5017214025"
   },
   "hard.5": {
     "text": "Stacco",
@@ -2444,8 +2444,8 @@
     "from": "a449c2085c"
   },
   "lib.ragtime-three-chord.why": {
-    "text": "La sopratonica diventa una settima di dominante e spinge verso il V come una seconda dominante prima di tornare a casa.",
-    "from": "a120e71202"
+    "text": "La sopratonica diventa una settima di dominante e spinge verso il V come dominante della dominante prima di tornare a casa.",
+    "from": "d0129ca46f"
   },
   "lib.raised-four-diminished-cadence.name": {
     "text": "Cadenza con diminuito sul quarto grado alzato",
@@ -3116,8 +3116,8 @@
     "from": "469d221122"
   },
   "lib.lydian-cadence.why": {
-    "text": "Il II lidio scende al IV e poi a casa, una cadenza solare che evita del tutto la dominante.",
-    "from": "f2d7c65cf4"
+    "text": "Il II lidio passa al IV, con il suo quarto grado alzato che scende di un semitono, e poi a casa, una cadenza solare che evita del tutto la dominante.",
+    "from": "1853f5fd48"
   },
   "lib.phrygian-vamp.name": {
     "text": "i-bII (vamp frigio)",
@@ -3465,7 +3465,7 @@
   },
   "lib.passo-indietro.name": {
     "text": "Schema Passo indietro",
-    "from": "6f1df905bb"
+    "from": "6561a266c0"
   },
   "lib.passo-indietro.why": {
     "text": "Il basso fa un passo indietro dal grado 4 al 3 sotto una settima di dominante, un piccolo arretramento che rilancia la frase appena prima di una cadenza forte.",
@@ -3597,7 +3597,7 @@
   },
   "lib.common-tone-diminished-seventh.why": {
     "text": "Una settima diminuita si infila sopra la nota di tonica tenuta e tutte le altre voci tornano per semitono allo stesso accordo, un lampo di colore senza cambio di funzione.",
-    "from": "899aad3522"
+    "from": "8acb27b957"
   },
   "lib.ciaccona.name": {
     "text": "Ciaccona",

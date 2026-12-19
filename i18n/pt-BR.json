@@ -393,11 +393,11 @@
   },
   "wheel.aria": {
     "text": "Círculo das quintas. Selecionado: {key} {mode}. As setas mudam a tonalidade, para cima e para baixo alternam entre maior e menor, Enter toca de novo.",
-    "from": "1acd3727ac"
+    "from": "fd32523c7f"
   },
   "wheel.ariaNone": {
     "text": "Círculo das quintas. Nenhuma tonalidade selecionada. As setas mudam a tonalidade, para cima e para baixo alternam entre maior e menor, Enter toca de novo.",
-    "from": "b1092d17cc"
+    "from": "258c711c23"
   },
   "say.accShown": {
     "text": "Armaduras de clave visíveis",
@@ -437,7 +437,7 @@
   },
   "say.proOnDevice": {
     "text": "Keymood Pro ativado neste dispositivo",
-    "from": "5cc4a536f7"
+    "from": "9a685a7b92"
   },
   "say.proOnUntil": {
     "text": "Keymood Pro ativado até {date} neste dispositivo",
@@ -461,11 +461,11 @@
   },
   "say.twistMax": {
     "text": "No máximo quatro viradas; Desfazer recomeça",
-    "from": "68ce5b4793"
+    "from": "46f7bb8e8f"
   },
   "say.twistAll": {
     "text": "Esta progressão não aceita mais viradas; Desfazer recomeça",
-    "from": "4c75dfc666"
+    "from": "0d4385a19b"
   },
   "say.twistNone": {
     "text": "Aqui não cabe nenhuma virada que ainda soe intencional",
@@ -701,7 +701,7 @@
   },
   "quiz.relMajor": {
     "text": "Relativa maior de {key}?",
-    "from": "23b2df0f9a"
+    "from": "3d6a9d536e"
   },
   "quiz.lydian": {
     "text": "Qual grau é elevado no lídio em comparação com a escala maior?",
@@ -1213,7 +1213,7 @@
   },
   "pg.click": {
     "text": "Clique de metrônomo",
-    "from": "863ad5e970"
+    "from": "c7c0bf4ac0"
   },
   "pg.help": {
     "text": "Toque em uma progressão para ouvi-la, ou em qualquer acorde dela para tocar a partir dali; o centro da roda toca e para a progressão. A Virada, no canto superior direito, toca de novo com uma mudança surpreendente, uma a mais a cada toque. A progressão soa na tonalidade que você escolher na roda e acompanha quando você muda de tonalidade.",
@@ -1817,7 +1817,7 @@
   },
   "hard.4": {
     "text": "Muito brusco",
-    "from": "4008178087"
+    "from": "5017214025"
   },
   "hard.5": {
     "text": "Corte",
@@ -2444,8 +2444,8 @@
     "from": "a449c2085c"
   },
   "lib.ragtime-three-chord.why": {
-    "text": "A supertônica vira sétima da dominante e empurra para o V como uma segunda dominante antes de chegar em casa.",
-    "from": "a120e71202"
+    "text": "A supertônica vira sétima da dominante e empurra para o V como dominante da dominante antes de chegar em casa.",
+    "from": "d0129ca46f"
   },
   "lib.raised-four-diminished-cadence.name": {
     "text": "Cadência com diminuto no #4",
@@ -3116,8 +3116,8 @@
     "from": "469d221122"
   },
   "lib.lydian-cadence.why": {
-    "text": "O II lídio desce para o IV e depois para casa, uma cadência ensolarada que evita a dominante por completo.",
-    "from": "f2d7c65cf4"
+    "text": "O II lídio passa para o IV, com seu quarto grau elevado descendo meio tom, e depois para casa, uma cadência ensolarada que evita a dominante por completo.",
+    "from": "1853f5fd48"
   },
   "lib.phrygian-vamp.name": {
     "text": "i-bII (vamp frígio)",
@@ -3464,8 +3464,8 @@
     "from": "e0618697c1"
   },
   "lib.passo-indietro.name": {
-    "text": "Esquema Passo Indietro",
-    "from": "6f1df905bb"
+    "text": "Esquema Passo indietro",
+    "from": "6561a266c0"
   },
   "lib.passo-indietro.why": {
     "text": "O baixo dá um passo atrás, do 4 para o 3, sob uma sétima da dominante, um pequeno recuo que reinicia a frase logo antes de uma cadência forte.",
@@ -3597,7 +3597,7 @@
   },
   "lib.common-tone-diminished-seventh.why": {
     "text": "Uma sétima diminuta entra sobre a nota da tônica sustentada e todas as outras vozes se movem por semitom de volta ao mesmo acorde, um lampejo de cor sem mudança de função.",
-    "from": "899aad3522"
+    "from": "8acb27b957"
   },
   "lib.ciaccona.name": {
     "text": "Chacona",

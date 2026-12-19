@@ -393,11 +393,11 @@
   },
   "wheel.aria": {
     "text": "Beşliler çemberi. Seçili: {key} {mode}. Ok tuşları tonu değiştirir, yukarı ve aşağı tuşları majör ile minör arasında geçiş yapar, Enter yeniden çalar.",
-    "from": "1acd3727ac"
+    "from": "fd32523c7f"
   },
   "wheel.ariaNone": {
     "text": "Beşliler çemberi. Ton seçilmedi. Ok tuşları tonu değiştirir, yukarı ve aşağı tuşları majör ile minör arasında geçiş yapar, Enter yeniden çalar.",
-    "from": "b1092d17cc"
+    "from": "258c711c23"
   },
   "say.accShown": {
     "text": "Değiştiriciler gösteriliyor",
@@ -433,7 +433,7 @@
   },
   "say.proOnDevice": {
     "text": "Keymood Pro bu cihazda açık",
-    "from": "5cc4a536f7"
+    "from": "9a685a7b92"
   },
   "say.proOnUntil": {
     "text": "Keymood Pro bu cihazda {date} tarihine kadar açık",
@@ -457,11 +457,11 @@
   },
   "say.twistMax": {
     "text": "En fazla dört sürpriz olabilir; “Sürprizleri geri al” ile baştan başlayın",
-    "from": "68ce5b4793"
+    "from": "46f7bb8e8f"
   },
   "say.twistAll": {
     "text": "Bu dizi bu kadar sürpriz alabiliyor; “Sürprizleri geri al” ile baştan başlayın",
-    "from": "4c75dfc666"
+    "from": "0d4385a19b"
   },
   "say.twistNone": {
     "text": "Burada kulağa yerinde gelecek bir sürpriz yok",
@@ -697,7 +697,7 @@
   },
   "quiz.relMajor": {
     "text": "{key} tonunun ilgili majörü?",
-    "from": "23b2df0f9a"
+    "from": "3d6a9d536e"
   },
   "quiz.lydian": {
     "text": "Lidyen modda majöre göre hangi derece yükseltilmiştir?",
@@ -1197,7 +1197,7 @@
   },
   "pg.click": {
     "text": "Vuruşlarda klik",
-    "from": "863ad5e970"
+    "from": "c7c0bf4ac0"
   },
   "pg.help": {
     "text": "Çalmak için bir akor dizisine, oradan başlatmak için akorlarından birine dokunun; çemberin ortası çalar ve durdurur. Sağ üstteki Sürpriz, diziyi şaşırtıcı bir değişiklikle yeniden çalar; her basışta bir tane daha eklenir. Dizi çemberde seçtiğiniz tonda çalar ve tonu değiştirdiğinizde onu izler.",
@@ -1801,7 +1801,7 @@
   },
   "hard.4": {
     "text": "Çok sert",
-    "from": "4008178087"
+    "from": "5017214025"
   },
   "hard.5": {
     "text": "Kesme",
@@ -2424,8 +2424,8 @@
     "from": "a449c2085c"
   },
   "lib.ragtime-three-chord.why": {
-    "text": "II. derece dominant yediliye dönüşür; böylece toniğe varmadan önce ikinci bir yeden akor gibi V'ye doğru iter.",
-    "from": "a120e71202"
+    "text": "II. derece dominant yediliye dönüşür; böylece toniğe varmadan önce dominantın dominantı olarak V'ye doğru iter.",
+    "from": "d0129ca46f"
   },
   "lib.raised-four-diminished-cadence.name": {
     "text": "#IV eksik akorlu kadans",
@@ -3096,8 +3096,8 @@
     "from": "469d221122"
   },
   "lib.lydian-cadence.why": {
-    "text": "Lidyen II, IV akoruna ve oradan toniğe iner; dominanttan tamamen kaçınan güneşli bir kadans.",
-    "from": "f2d7c65cf4"
+    "text": "Lidyen II, IV akoruna geçer (yükseltilmiş dördüncü derece yarım ses iner), oradan da toniğe; dominanttan tamamen kaçınan güneşli bir kadans.",
+    "from": "1853f5fd48"
   },
   "lib.phrygian-vamp.name": {
     "text": "i-bII (Frigyen vamp)",
@@ -3445,7 +3445,7 @@
   },
   "lib.passo-indietro.name": {
     "text": "Passo indietro şeması",
-    "from": "6f1df905bb"
+    "from": "6561a266c0"
   },
   "lib.passo-indietro.why": {
     "text": "Bas bir dominant yedilinin altında 4. dereceden 3. dereceye bir adım geri atar; güçlü bir kadanstan hemen önce cümleyi yeniden kuran küçük bir geri hareket.",
@@ -3577,7 +3577,7 @@
   },
   "lib.common-tone-diminished-seventh.why": {
     "text": "Tutulan tonik sesin üzerine bir eksik yedili sızar ve diğer her ses yarım sesle aynı akora geri döner; işlev değiştirmeyen bir renk parlaması.",
-    "from": "899aad3522"
+    "from": "8acb27b957"
   },
   "lib.ciaccona.name": {
     "text": "Ciaccona",
