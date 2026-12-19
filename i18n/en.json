@@ -160,8 +160,8 @@
     "hash": "df35531cbb"
   },
   "pal.zodiacTip": {
-    "text": "One colour per major-third family - each shade is an augmented triad (C-E-A♭)",
-    "hash": "0394d096b3"
+    "text": "One colour per major-third family - each shade is an augmented triad",
+    "hash": "10a4e1dd38"
   },
   "pal.zodiac": {
     "text": "Zodiac",
@@ -1901,32 +1901,33 @@
     "hash": "4788fa9e4a"
   },
   "rel.neighbours.text": {
-    "text": "Dominant & subdominant - the keys a fifth away (V and IV). The most basic move; every blues and pop chorus-lift uses them. From C: G and F.",
-    "hash": "ccb00a76de"
+    "text": "Dominant & subdominant - the keys a fifth away (V and IV). The most basic move; every blues and pop chorus-lift uses them. From {c}: {g} and {f}.",
+    "hash": "fd0f4e974e",
+    "note": "{c}, {g} and the like are key names from C, written in the reader's note names (\"C\", \"Do\", \"до\"); {cm}, {am}, {em} minor keys; {g7}, {db7} chord symbols; {nE}, {nG} single notes. Keep each one as it is."
   },
   "rel.minmed": {
     "text": "Minor mediant",
     "hash": "1c2d5b5889"
   },
   "rel.minmed.text": {
-    "text": "A minor third away (C↔E♭ / C↔A). A smooth-but-surprising shift for wonder or scale, no dominant needed. Cinematic - the lift to a final chorus up a minor third.",
-    "hash": "aca4dd4e55"
+    "text": "A minor third away ({c}↔{eb} / {c}↔{a}). A smooth-but-surprising shift for wonder or scale, no dominant needed. Cinematic - the lift to a final chorus up a minor third.",
+    "hash": "1194ec8189"
   },
   "rel.majmed": {
     "text": "Major mediant",
     "hash": "00154126e8"
   },
   "rel.majmed.text": {
-    "text": "A major third away (C↔E / C↔A♭). The epic chromatic mediant - soaring, otherworldly. Star Wars cues; Coltrane’s Giant Steps cycles through them.",
-    "hash": "b0c347c111"
+    "text": "A major third away ({c}↔{e} / {c}↔{ab}). The epic chromatic mediant - soaring, otherworldly. Star Wars cues; Coltrane’s Giant Steps cycles through them.",
+    "hash": "533b727f72"
   },
   "rel.tritone": {
     "text": "Tritone",
     "hash": "2903321f3c"
   },
   "rel.tritone.text": {
-    "text": "A tritone away (C↔F♯). Jazz tritone substitution: swap G7 for D♭7 over a ii-V-I for a chromatic bass. Also the classic menace colour.",
-    "hash": "514c85b805"
+    "text": "A tritone away ({c}↔{fs}). Jazz tritone substitution: swap {g7} for {db7} over a ii-V-I for a chromatic bass. Also the classic menace colour.",
+    "hash": "6edc86311b"
   },
   "rel.dim7": {
     "text": "Dim7 pivot",
@@ -1941,32 +1942,32 @@
     "hash": "1aba4bbde1"
   },
   "rel.neapolitan.text": {
-    "text": "♭II, a half-step above the tonic (C→D♭), usually before a cadence. Dark, dramatic weight - Beethoven; the flamenco Spanish sound.",
-    "hash": "824770512d"
+    "text": "♭II, a half-step above the tonic ({c}→{db}), usually before a cadence. Dark, dramatic weight - Beethoven; the flamenco Spanish sound.",
+    "hash": "5defc0085c"
   },
   "rel.nrlP": {
     "text": "Parallel (P)",
     "hash": "66ebbec453"
   },
   "rel.nrlP.text": {
-    "text": "Same root, major ↔ minor (C↔Cm). The most direct mood-flip: a hero’s theme turns minor when they fall. Same melody, opposite feeling.",
-    "hash": "387966d138"
+    "text": "Same root, major ↔ minor ({c}↔{cm}). The most direct mood-flip: a hero’s theme turns minor when they fall. Same melody, opposite feeling.",
+    "hash": "3a5cd28592"
   },
   "rel.nrlR": {
     "text": "Relative (R)",
     "hash": "80bd66a3a7"
   },
   "rel.nrlR.text": {
-    "text": "Relative major/minor, same key signature (C↔Am). The smoothest move - all seven notes shared. Countless verse/chorus pairs.",
-    "hash": "94252ce315"
+    "text": "Relative major/minor, same key signature ({c}↔{am}). The smoothest move - all seven notes shared. Countless verse/chorus pairs.",
+    "hash": "cbdd2e732d"
   },
   "rel.nrlL": {
     "text": "Leading-tone (L)",
     "hash": "d2c7f1c4c5"
   },
   "rel.nrlL.text": {
-    "text": "C↔Em - shares two notes (E and G). A bittersweet, economical voice-leading move; P-L-R chains give smooth chromatic film harmony.",
-    "hash": "61d9a5e809"
+    "text": "{c}↔{em} - shares two notes ({nE} and {nG}). A bittersweet, economical voice-leading move; P-L-R chains give smooth chromatic film harmony.",
+    "hash": "159d125a6c"
   },
   "dj.lift": {
     "text": "Lift energy",
@@ -2259,8 +2260,8 @@
     "hash": "dd1e16ba01"
   },
   "lib.major-line-cliche.name": {
-    "text": "Major line cliche",
-    "hash": "4f99f70e30"
+    "text": "Major line cliché",
+    "hash": "4bb4ef138c"
   },
   "lib.major-line-cliche.why": {
     "text": "One inner voice creeps up from the fifth to the sixth and back over a held tonic bass, giving a single chord a sense of motion.",
@@ -2303,8 +2304,8 @@
     "hash": "40c7babc17"
   },
   "lib.plagal-sigh.why": {
-    "text": "The IV darkens to iv, its sixth sinking a half step onto the fifth of the tonic, a sentimental sigh before home.",
-    "hash": "f463de6578"
+    "text": "The IV darkens to iv: the scale's sixth degree sinks a half step and then onto the fifth of the tonic, a sentimental sigh before home.",
+    "hash": "15228028a4"
   },
   "lib.i-i7-iv-iv.name": {
     "text": "Plagal sigh from I7",
@@ -2635,8 +2636,8 @@
     "hash": "4aded290f3"
   },
   "lib.minor-line-cliche.name": {
-    "text": "Minor line cliche",
-    "hash": "df42a4a5cf"
+    "text": "Minor line cliché",
+    "hash": "bcbf2a5cf6"
   },
   "lib.minor-line-cliche.why": {
     "text": "One voice slides down by half steps from the root inside a held minor chord, the classic sound of a brooding intro.",
@@ -2831,8 +2832,8 @@
     "hash": "d9d1b97d2f"
   },
   "lib.fonte.why": {
-    "text": "A cadence onto minor ii is repeated a step lower in the major, so the phrase descends like water from a fountain.",
-    "hash": "c2f31c3d75"
+    "text": "A cadence onto the minor ii is answered by the same cadence a step lower, onto the major I, so the phrase descends like water from a fountain.",
+    "hash": "db8d4ddf06"
   },
   "lib.monte.name": {
     "text": "Monte schema",
@@ -3151,8 +3152,8 @@
     "hash": "a0a6675be7"
   },
   "lib.phrygian-vamp.why": {
-    "text": "The half step above the minor tonic gives a menacing, exotic pull, the core of Phrygian metal riffs.",
-    "hash": "d0ced3e5a3"
+    "text": "The half step above the minor tonic gives a dark, menacing pull, the core of Phrygian metal riffs.",
+    "hash": "b861b01d5b"
   },
   "lib.phrygian-i-bii-biii.name": {
     "text": "i-bII-bIII (Phrygian climb)",
@@ -3267,8 +3268,8 @@
     "hash": "e233f6a61b"
   },
   "lib.solea-por-arriba-letra.name": {
-    "text": "Solea letra",
-    "hash": "4de29b138f"
+    "text": "Soleá letra",
+    "hash": "9088ca9703"
   },
   "lib.solea-por-arriba-letra.why": {
     "text": "Over two twelve-count compases the tonic rises through its seventh to iv and falls back down the Phrygian tetrachord, the solemn heart of flamenco.",
@@ -3283,8 +3284,8 @@
     "hash": "04264cbb8d"
   },
   "lib.farruca-compas.name": {
-    "text": "Farruca compas",
-    "hash": "74b57d8af7"
+    "text": "Farruca compás",
+    "hash": "27187528ae"
   },
   "lib.farruca-compas.why": {
     "text": "Dominant seventh and minor tonic alternate in four-count bars, a stern, proud minor pulse.",
@@ -3295,8 +3296,8 @@
     "hash": "644b886e29"
   },
   "lib.farruca-llamada.why": {
-    "text": "The subdominant leads into a plain minor cadence, the A-minor close that ends farruca phrases.",
-    "hash": "10d9d3e947"
+    "text": "The subdominant leads into a plain minor cadence, the close that ends farruca phrases.",
+    "hash": "fe7a812c5d"
   },
   "lib.fandango-de-huelva-copla.name": {
     "text": "Fandango de Huelva copla",
@@ -3311,8 +3312,8 @@
     "hash": "55efa4bf4f"
   },
   "lib.flamenco-guajira.why": {
-    "text": "A Cuban-flavoured major song form in flamenco's twelve-count compas, swinging between tonic and dominant with a vi-ii turn.",
-    "hash": "71f152f047"
+    "text": "A Cuban-flavoured major song form in flamenco's twelve-count compás, swinging between tonic and dominant with a vi-ii turn.",
+    "hash": "7d0a735475"
   },
   "lib.girl-from-ipanema-a.name": {
     "text": "Bossa A section with II7",
@@ -3359,8 +3360,8 @@
     "hash": "88c5e928b8"
   },
   "lib.tonic-dominant-vamp.why": {
-    "text": "Just home and the dominant seventh, the simplest harmonic swing of folk dances, polkas, country and the alegrias compas.",
-    "hash": "85a7e5994b"
+    "text": "Just home and the dominant seventh, the simplest harmonic swing of folk dances, polkas, country and the alegrías compás.",
+    "hash": "4884c00e06"
   },
   "lib.freygish-vamp.name": {
     "text": "Freygish vamp",
@@ -3375,8 +3376,8 @@
     "hash": "3ed9ee61f7"
   },
   "lib.hijaz-vamp.why": {
-    "text": "The flat second over a major tonic outlines the Hijaz augmented second, a hypnotic, exotic sway.",
-    "hash": "e6e3777ba7"
+    "text": "The flat second over a major tonic outlines the Hijaz augmented second, a hypnotic sway.",
+    "hash": "c2ded0788e"
   },
   "lib.royal-road.name": {
     "text": "Royal road progression",
@@ -3643,8 +3644,8 @@
     "hash": "f75184dcf3"
   },
   "lib.fantasy-fifth.name": {
-    "text": "Fantasy Fifth",
-    "hash": "c6bd1ebb3c"
+    "text": "Fantasy fourth",
+    "hash": "0d67ea77b1"
   },
   "lib.fantasy-fifth.why": {
     "text": "The raised sixth turns the minor key's fourth chord major, so a dark tonic opens onto a bright chord a fourth up, the sound of a door into another world.",

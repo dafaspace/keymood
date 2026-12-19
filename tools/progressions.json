@@ -429,7 +429,7 @@
  },
  {
   "id": "major-line-cliche",
-  "name": "Major line cliche",
+  "name": "Major line cliché",
   "aka": [
    "Major line cliche (I-I+-vi-I+)",
    "Ascending line cliche"
@@ -611,7 +611,7 @@
    "Wake Me Up When September Ends - Green Day",
    "In My Life - The Beatles"
   ],
-  "why": "The IV darkens to iv, its sixth sinking a half step onto the fifth of the tonic, a sentimental sigh before home.",
+  "why": "The IV darkens to iv: the scale's sixth degree sinks a half step and then onto the fifth of the tonic, a sentimental sigh before home.",
   "moods": [
    "Nostalgic",
    "Sad",
@@ -2095,7 +2095,7 @@
  },
  {
   "id": "minor-line-cliche",
-  "name": "Minor line cliche",
+  "name": "Minor line cliché",
   "aka": [
    "i-im(maj7)-i7-i6"
   ],
@@ -3003,7 +3003,7 @@
   "meter": "4/4",
   "bpm": 90,
   "examples": [],
-  "why": "A cadence onto minor ii is repeated a step lower in the major, so the phrase descends like water from a fountain.",
+  "why": "A cadence onto the minor ii is answered by the same cadence a step lower, onto the major I, so the phrase descends like water from a fountain.",
   "moods": [
    "Romantic",
    "Nostalgic",
@@ -4290,7 +4290,7 @@
   "meter": "4/4",
   "bpm": 120,
   "examples": [],
-  "why": "The half step above the minor tonic gives a menacing, exotic pull, the core of Phrygian metal riffs.",
+  "why": "The half step above the minor tonic gives a dark, menacing pull, the core of Phrygian metal riffs.",
   "moods": [
    "Tension",
    "Horror",
@@ -4746,7 +4746,7 @@
  },
  {
   "id": "solea-por-arriba-letra",
-  "name": "Solea letra",
+  "name": "Soleá letra",
   "aka": [
    "Solea por arriba (letra accompaniment)",
    "Soleares in E"
@@ -4816,7 +4816,7 @@
  },
  {
   "id": "farruca-compas",
-  "name": "Farruca compas",
+  "name": "Farruca compás",
   "aka": [
    "Farruca compas (V7-i)",
    "Minor tonic-dominant vamp"
@@ -4861,7 +4861,7 @@
   "meter": "4/4",
   "bpm": 100,
   "examples": [],
-  "why": "The subdominant leads into a plain minor cadence, the A-minor close that ends farruca phrases.",
+  "why": "The subdominant leads into a plain minor cadence, the close that ends farruca phrases.",
   "moods": [
    "Sad",
    "Tension",
@@ -4936,7 +4936,7 @@
   "meter": "12/8",
   "bpm": 150,
   "examples": [],
-  "why": "A Cuban-flavoured major song form in flamenco's twelve-count compas, swinging between tonic and dominant with a vi-ii turn.",
+  "why": "A Cuban-flavoured major song form in flamenco's twelve-count compás, swinging between tonic and dominant with a vi-ii turn.",
   "moods": [
    "Happy",
    "Nostalgic",
@@ -5154,7 +5154,7 @@
   "examples": [
    "Achy Breaky Heart - Billy Ray Cyrus"
   ],
-  "why": "Just home and the dominant seventh, the simplest harmonic swing of folk dances, polkas, country and the alegrias compas.",
+  "why": "Just home and the dominant seventh, the simplest harmonic swing of folk dances, polkas, country and the alegrías compás.",
   "moods": [
    "Happy",
    "Quirky",
@@ -5228,7 +5228,7 @@
   "examples": [
    "Misirlou (verse) - Dick Dale"
   ],
-  "why": "The flat second over a major tonic outlines the Hijaz augmented second, a hypnotic, exotic sway.",
+  "why": "The flat second over a major tonic outlines the Hijaz augmented second, a hypnotic sway.",
   "moods": [
    "Mysterious",
    "Tension",
@@ -6395,7 +6395,7 @@
  },
  {
   "id": "fantasy-fifth",
-  "name": "Fantasy Fifth",
+  "name": "Fantasy fourth",
   "aka": [
    "m5M (Murphy's tonal-triadic class)",
    "i-IV",
