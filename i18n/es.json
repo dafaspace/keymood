@@ -160,8 +160,8 @@
     "from": "df35531cbb"
   },
   "pal.zodiacTip": {
-    "text": "Un color por cada familia de terceras mayores - cada matiz es una tríada aumentada (Do-Mi-La♭)",
-    "from": "0394d096b3"
+    "text": "Un color por cada familia de terceras mayores - cada matiz es una tríada aumentada",
+    "from": "10a4e1dd38"
   },
   "pal.zodiac": {
     "text": "Zodiaco",
@@ -1168,7 +1168,7 @@
     "from": "c1f75898fd"
   },
   "pg.secondTime": {
-    "text": "La segunda vuelta: {list}",
+    "text": "En la segunda vuelta: {list}",
     "from": "effd5724bc"
   },
   "pg.twistIn": {
@@ -1208,7 +1208,7 @@
     "from": "acf08f1c54"
   },
   "pg.noDots": {
-    "text": "Sin puntos en este estilo: los análisis armónicos en que se basan contienen muy poca música propia de él.",
+    "text": "Sin puntos en este estilo: los análisis armónicos en que se basan recogen muy poca música de este tipo.",
     "from": "54518321ea"
   },
   "pg.click": {
@@ -1676,7 +1676,7 @@
     "from": "ba8c0defc9"
   },
   "assist.moodsTip": {
-    "text": "Etiquetas de emoción - para audiovisuales y no músicos",
+    "text": "Etiquetas de emoción - para creadores audiovisuales y no músicos",
     "from": "1ef386fd52"
   },
   "assist.relations": {
@@ -1876,32 +1876,32 @@
     "from": "4788fa9e4a"
   },
   "rel.neighbours.text": {
-    "text": "Dominante y subdominante: las tonalidades a una quinta (V y IV). El movimiento más básico; lo usan todos los blues y cada subida al estribillo del pop. Desde Do: Sol y Fa.",
-    "from": "ccb00a76de"
+    "text": "Dominante y subdominante: las tonalidades a una quinta (V y IV). El movimiento más básico: lo usan todos los blues y todas las subidas al estribillo del pop. Desde {c}: {g} y {f}.",
+    "from": "fd0f4e974e"
   },
   "rel.minmed": {
     "text": "Mediante a tercera menor",
     "from": "1c2d5b5889"
   },
   "rel.minmed.text": {
-    "text": "A una tercera menor (Do↔Mi♭ / Do↔La). Un cambio suave pero sorprendente para el asombro o la grandeza, sin necesidad de dominante. Cinematográfico: la subida de una tercera menor hacia el último estribillo.",
-    "from": "aca4dd4e55"
+    "text": "A una tercera menor ({c}↔{eb} / {c}↔{a}). Un cambio suave pero sorprendente para el asombro o la grandeza, sin necesidad de dominante. Cinematográfico: la subida de una tercera menor hacia el último estribillo.",
+    "from": "1194ec8189"
   },
   "rel.majmed": {
     "text": "Mediante a tercera mayor",
     "from": "00154126e8"
   },
   "rel.majmed.text": {
-    "text": "A una tercera mayor (Do↔Mi / Do↔La♭). La épica mediante cromática: elevada, de otro mundo. La música de Star Wars; Giant Steps de Coltrane recorre un ciclo de ellas.",
-    "from": "b0c347c111"
+    "text": "A una tercera mayor ({c}↔{e} / {c}↔{ab}). La épica mediante cromática: elevada, de otro mundo. La música de Star Wars; Giant Steps de Coltrane las recorre en ciclo.",
+    "from": "533b727f72"
   },
   "rel.tritone": {
     "text": "Tritono",
     "from": "2903321f3c"
   },
   "rel.tritone.text": {
-    "text": "A un tritono (Do↔Fa♯). La sustitución tritonal del jazz: cambia G7 por D♭7 en un II-V-I para lograr un bajo cromático. También el clásico color de amenaza.",
-    "from": "514c85b805"
+    "text": "A un tritono ({c}↔{fs}). La sustitución tritonal del jazz: cambia {g7} por {db7} en un II-V-I para lograr un bajo cromático. También el clásico color de amenaza.",
+    "from": "6edc86311b"
   },
   "rel.dim7": {
     "text": "Pivote de séptima disminuida",
@@ -1916,32 +1916,32 @@
     "from": "1aba4bbde1"
   },
   "rel.neapolitan.text": {
-    "text": "♭II, un semitono por encima de la tónica (Do→Re♭), normalmente antes de una cadencia. Peso oscuro y dramático: Beethoven; el sonido español del flamenco.",
-    "from": "824770512d"
+    "text": "♭II, un semitono por encima de la tónica ({c}→{db}), normalmente antes de una cadencia. Peso oscuro y dramático: Beethoven; el sonido español del flamenco.",
+    "from": "5defc0085c"
   },
   "rel.nrlP": {
     "text": "Homónima (P)",
     "from": "66ebbec453"
   },
   "rel.nrlP.text": {
-    "text": "Misma fundamental, mayor ↔ menor (Do↔Do menor). El cambio de ánimo más directo: el tema del héroe pasa a menor cuando cae. Misma melodía, sentimiento opuesto.",
-    "from": "387966d138"
+    "text": "Misma fundamental, mayor ↔ menor ({c}↔{cm}). El cambio de ánimo más directo: el tema del héroe pasa a menor cuando cae. Misma melodía, sentimiento opuesto.",
+    "from": "3a5cd28592"
   },
   "rel.nrlR": {
     "text": "Relativa (R)",
     "from": "80bd66a3a7"
   },
   "rel.nrlR.text": {
-    "text": "Relativa mayor/menor, misma armadura (Do↔La menor). El movimiento más suave: comparten las siete notas. Incontables parejas de estrofa y estribillo.",
-    "from": "94252ce315"
+    "text": "Relativa mayor/menor, misma armadura ({c}↔{am}). El movimiento más suave: comparten las siete notas. Incontables parejas de estrofa y estribillo.",
+    "from": "cbdd2e732d"
   },
   "rel.nrlL": {
     "text": "Intercambio de sensible (L)",
     "from": "d2c7f1c4c5"
   },
   "rel.nrlL.text": {
-    "text": "Do↔Mi menor: comparten dos notas (Mi y Sol). Un movimiento agridulce y económico de conducción de voces; las cadenas P-L-R dan una armonía cromática fluida de cine.",
-    "from": "61d9a5e809"
+    "text": "{c}↔{em}: comparten dos notas ({nE} y {nG}). Un movimiento agridulce y económico de conducción de voces; las cadenas P-L-R dan una armonía cromática fluida de cine.",
+    "from": "159d125a6c"
   },
   "dj.lift": {
     "text": "Subir energía",
@@ -2180,7 +2180,7 @@
     "from": "01007ba3c4"
   },
   "lib.sonics-i-biii-iv-biii.why": {
-    "text": "Cambiar el V del loop de Louie Louie por un bIII prestado da al riff de garage rock un filo más oscuro y más blues.",
+    "text": "Cambiar el V del loop de Louie Louie por un bIII prestado da al riff de garage rock un toque más oscuro y más cercano al blues.",
     "from": "dbbee64467"
   },
   "lib.double-plagal.name": {
@@ -2188,7 +2188,7 @@
     "from": "f9f9ffe63c"
   },
   "lib.double-plagal.why": {
-    "text": "bVII baja una cuarta a IV y IV una cuarta a I, dos pasos plagales seguidos, así que el loop suena abierto y de himno más que resuelto.",
+    "text": "bVII baja una cuarta a IV y IV una cuarta a I, dos pasos plagales seguidos, así que el loop suena abierto, como un himno, más que resuelto.",
     "from": "9b00a69049"
   },
   "lib.mixolydian-i-bvii-iv-v.name": {
@@ -2233,7 +2233,7 @@
   },
   "lib.major-line-cliche.name": {
     "text": "Línea cliché en mayor",
-    "from": "4f99f70e30"
+    "from": "4bb4ef138c"
   },
   "lib.major-line-cliche.why": {
     "text": "Una voz interior sube poco a poco de la quinta a la sexta y vuelve sobre un bajo de tónica mantenido, y da movimiento a un solo acorde.",
@@ -2276,15 +2276,15 @@
     "from": "40c7babc17"
   },
   "lib.plagal-sigh.why": {
-    "text": "El IV se oscurece en iv: su sexto grado baja un semitono hasta la quinta de la tónica, un suspiro sentimental antes de llegar a casa.",
-    "from": "f463de6578"
+    "text": "El IV se oscurece y pasa a iv: el sexto grado de la escala baja un semitono y después hasta la quinta de la tónica, un suspiro sentimental antes de llegar a casa.",
+    "from": "15228028a4"
   },
   "lib.i-i7-iv-iv.name": {
     "text": "Suspiro plagal desde I7",
     "from": "936dc17cbf"
   },
   "lib.i-i7-iv-iv.why": {
-    "text": "La tónica gana una séptima que la lleva a IV, y luego IV pasa a menor, un regreso agridulce y de iglesia al comienzo.",
+    "text": "La tónica gana una séptima que la lleva a IV, y luego IV pasa a menor, un regreso agridulce, con aire de iglesia, al comienzo.",
     "from": "b44d3b88aa"
   },
   "lib.puff.name": {
@@ -2588,7 +2588,7 @@
     "from": "a729f02f3b"
   },
   "lib.so-what-form.why": {
-    "text": "Dieciséis compases sobre un único acorde menor con séptima dórico, ocho un semitono más arriba y ocho de vuelta, así que el color viene del modo y no de los cambios de acordes.",
+    "text": "Dieciséis compases sobre un único acorde menor con séptima en dórico, ocho un semitono más arriba y ocho de vuelta, así que el color viene del modo y no de los cambios de acordes.",
     "from": "3cdbdc5eb7"
   },
   "lib.maiden-voyage-changes.name": {
@@ -2609,7 +2609,7 @@
   },
   "lib.minor-line-cliche.name": {
     "text": "Línea cliché en menor",
-    "from": "df42a4a5cf"
+    "from": "bcbf2a5cf6"
   },
   "lib.minor-line-cliche.why": {
     "text": "Una voz baja por semitonos desde la fundamental dentro de un acorde menor mantenido, el sonido clásico de una introducción sombría.",
@@ -2728,7 +2728,7 @@
     "from": "301e05f25a"
   },
   "lib.sixteen-bar-repeated-middle.name": {
-    "text": "Blues de dieciséis compases, centro doble",
+    "text": "Blues de dieciséis compases, centro repetido",
     "from": "0263596e1a"
   },
   "lib.sixteen-bar-repeated-middle.why": {
@@ -2748,7 +2748,7 @@
     "from": "7bbc9dd5ab"
   },
   "lib.i-iv-vamp.why": {
-    "text": "Tónica y subdominante se mecen de un lado a otro, el groove abierto y de iglesia de los vamps de gospel y las estrofas de soul.",
+    "text": "Tónica y subdominante se mecen de un lado a otro, el groove abierto, con aire de iglesia, de los vamps de gospel y las estrofas de soul.",
     "from": "5a795527ae"
   },
   "lib.gospel-four-five-flat-six-flat-seven-one.name": {
@@ -2804,8 +2804,8 @@
     "from": "d9d1b97d2f"
   },
   "lib.fonte.why": {
-    "text": "Una cadencia sobre ii menor se repite un grado más abajo, en mayor, así que la frase desciende como el agua de una fuente.",
-    "from": "c2f31c3d75"
+    "text": "Una cadencia al ii menor tiene como respuesta la misma cadencia un grado más abajo, al I mayor, así que la frase desciende como el agua de una fuente.",
+    "from": "db8d4ddf06"
   },
   "lib.monte.name": {
     "text": "Esquema Monte",
@@ -3124,8 +3124,8 @@
     "from": "a0a6675be7"
   },
   "lib.phrygian-vamp.why": {
-    "text": "El semitono por encima de la tónica menor da una atracción amenazante y exótica, el núcleo de los riffs frigios del metal.",
-    "from": "d0ced3e5a3"
+    "text": "El semitono por encima de la tónica menor da una atracción oscura y amenazante, el núcleo de los riffs frigios del metal.",
+    "from": "b861b01d5b"
   },
   "lib.phrygian-i-bii-biii.name": {
     "text": "i-bII-bIII (subida frigia)",
@@ -3241,7 +3241,7 @@
   },
   "lib.solea-por-arriba-letra.name": {
     "text": "Letra por soleá",
-    "from": "4de29b138f"
+    "from": "9088ca9703"
   },
   "lib.solea-por-arriba-letra.why": {
     "text": "A lo largo de dos compases de doce tiempos, la tónica sube por su séptima hasta iv y vuelve a bajar por el tetracordo frigio, el corazón solemne del flamenco.",
@@ -3257,7 +3257,7 @@
   },
   "lib.farruca-compas.name": {
     "text": "Compás de farruca",
-    "from": "74b57d8af7"
+    "from": "27187528ae"
   },
   "lib.farruca-compas.why": {
     "text": "Séptima de dominante y tónica menor alternan en compases de cuatro tiempos, un pulso menor severo y orgulloso.",
@@ -3268,8 +3268,8 @@
     "from": "644b886e29"
   },
   "lib.farruca-llamada.why": {
-    "text": "La subdominante lleva a una cadencia menor sencilla, el cierre en La menor con el que terminan las frases de la farruca.",
-    "from": "10d9d3e947"
+    "text": "La subdominante lleva a una cadencia menor sencilla, el cierre con el que terminan las frases de la farruca.",
+    "from": "fe7a812c5d"
   },
   "lib.fandango-de-huelva-copla.name": {
     "text": "Copla de fandango de Huelva",
@@ -3285,7 +3285,7 @@
   },
   "lib.flamenco-guajira.why": {
     "text": "Una forma de canción en mayor con sabor cubano dentro del compás flamenco de doce tiempos, que oscila entre tónica y dominante con una vuelta vi-ii.",
-    "from": "71f152f047"
+    "from": "7d0a735475"
   },
   "lib.girl-from-ipanema-a.name": {
     "text": "Sección A de bossa con II7",
@@ -3333,7 +3333,7 @@
   },
   "lib.tonic-dominant-vamp.why": {
     "text": "Solo la tónica y la séptima de dominante, el vaivén armónico más simple de las danzas populares, las polcas, el country y el compás de alegrías.",
-    "from": "85a7e5994b"
+    "from": "4884c00e06"
   },
   "lib.freygish-vamp.name": {
     "text": "Vamp freygish",
@@ -3348,8 +3348,8 @@
     "from": "3ed9ee61f7"
   },
   "lib.hijaz-vamp.why": {
-    "text": "El segundo grado rebajado sobre una tónica mayor dibuja la segunda aumentada del hijaz, un vaivén hipnótico y exótico.",
-    "from": "e6e3777ba7"
+    "text": "El segundo grado rebajado sobre una tónica mayor dibuja la segunda aumentada del hijaz, un vaivén hipnótico.",
+    "from": "c2ded0788e"
   },
   "lib.royal-road.name": {
     "text": "Progresión del camino real",
@@ -3616,8 +3616,8 @@
     "from": "f75184dcf3"
   },
   "lib.fantasy-fifth.name": {
-    "text": "Quinta fantástica",
-    "from": "c6bd1ebb3c"
+    "text": "Cuarta de fantasía",
+    "from": "0d67ea77b1"
   },
   "lib.fantasy-fifth.why": {
     "text": "La sexta elevada convierte en mayor el acorde del cuarto grado de la tonalidad menor, así que una tónica oscura se abre a un acorde luminoso una cuarta más arriba, el sonido de una puerta a otro mundo.",
@@ -3636,7 +3636,7 @@
     "from": "e615d520de"
   },
   "lib.shona-mbira-cycle.why": {
-    "text": "Cuatro frases de tres acordes suben cada una una fundamental un grado, así que el ciclo asciende suavemente por la escala y vuelve al inicio, un loop sin cadencia fuerte que puede girar durante horas.",
+    "text": "Cada una de las cuatro frases de tres acordes sube una fundamental un grado, así que el ciclo asciende suavemente por la escala y vuelve al inicio, un loop sin cadencia fuerte que puede girar durante horas.",
     "from": "8decf66a5b"
   },
   "lib.tritone-sub-two-turnaround.name": {

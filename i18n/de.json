@@ -116,7 +116,7 @@
     "from": "2da600bf94"
   },
   "set.madeBy": {
-    "text": "Gemacht von",
+    "text": "Erstellt von",
     "from": "eae192773b"
   },
   "set.piano": {
@@ -160,8 +160,8 @@
     "from": "df35531cbb"
   },
   "pal.zodiacTip": {
-    "text": "Eine Farbe pro Großterz-Familie - jeder Farbton ist ein übermäßiger Dreiklang (C-E-A♭)",
-    "from": "0394d096b3"
+    "text": "Eine Farbe pro Großterz-Familie - jeder Farbton ist ein übermäßiger Dreiklang",
+    "from": "10a4e1dd38"
   },
   "pal.zodiac": {
     "text": "Zodiak",
@@ -184,7 +184,7 @@
     "from": "7373344777"
   },
   "pro.libText": {
-    "text": "Jazz, Barock und galanter Stil, Blues, Modal, Flamenco, Film, Folk und mehr, jeweils mit dem Grund, warum sie funktioniert.",
+    "text": "Jazz, Barock und galanter Stil, Blues, Modal, Flamenco, Film, Folk und mehr, zu jeder Akkordfolge mit dem Grund, warum sie funktioniert.",
     "from": "15d899d608"
   },
   "pro.loop": {
@@ -1660,7 +1660,7 @@
     "from": "ba8c0defc9"
   },
   "assist.moodsTip": {
-    "text": "Stimmungs-Tags - für Video und Nichtmusiker",
+    "text": "Stimmungs-Tags - für Videoschaffende und Nichtmusiker",
     "from": "1ef386fd52"
   },
   "assist.relations": {
@@ -1856,32 +1856,32 @@
     "from": "4788fa9e4a"
   },
   "rel.neighbours.text": {
-    "text": "Dominante und Subdominante - die Tonarten eine Quinte entfernt (V und IV). Der grundlegendste Schritt; jeder Blues und jeder Pop-Refrain, der abhebt, nutzt ihn. Von C aus: G und F.",
-    "from": "ccb00a76de"
+    "text": "Dominante und Subdominante - die Tonarten eine Quinte entfernt (V und IV). Der grundlegendste Schritt; jeder Blues und jeder Aufschwung in einen Pop-Refrain nutzt sie. Von {c} aus: {g} und {f}.",
+    "from": "fd0f4e974e"
   },
   "rel.minmed": {
     "text": "Kleinterzverwandtschaft",
     "from": "1c2d5b5889"
   },
   "rel.minmed.text": {
-    "text": "Eine kleine Terz entfernt (C↔E♭ / C↔A). Ein sanfter, aber überraschender Wechsel für Staunen oder Größe, ganz ohne Dominante. Filmisch - der Aufschwung in einen letzten Refrain eine kleine Terz höher.",
-    "from": "aca4dd4e55"
+    "text": "Eine kleine Terz entfernt ({c}↔{eb} / {c}↔{a}). Ein sanfter, aber überraschender Wechsel für Staunen oder Größe, ganz ohne Dominante. Filmisch - der Aufschwung in einen letzten Refrain eine kleine Terz höher.",
+    "from": "1194ec8189"
   },
   "rel.majmed": {
     "text": "Großterzverwandtschaft",
     "from": "00154126e8"
   },
   "rel.majmed.text": {
-    "text": "Eine große Terz entfernt (C↔E / C↔A♭). Die epische chromatische Mediante - erhebend, entrückt. Star-Wars-Musik; Coltranes Giant Steps kreist durch sie hindurch.",
-    "from": "b0c347c111"
+    "text": "Eine große Terz entfernt ({c}↔{e} / {c}↔{ab}). Die epische chromatische Mediante - erhebend, entrückt. Star-Wars-Musik; Coltranes Giant Steps kreist durch sie hindurch.",
+    "from": "533b727f72"
   },
   "rel.tritone": {
     "text": "Tritonus",
     "from": "2903321f3c"
   },
   "rel.tritone.text": {
-    "text": "Einen Tritonus entfernt (C↔F♯). Tritonussubstitution im Jazz: Tausche über einer ii-V-I G7 gegen D♭7, und der Bass läuft chromatisch. Dazu die klassische Farbe der Bedrohung.",
-    "from": "514c85b805"
+    "text": "Einen Tritonus entfernt ({c}↔{fs}). Tritonussubstitution im Jazz: Tausche über einer II-V-I {g7} gegen {db7}, und der Bass läuft chromatisch. Dazu die klassische Farbe der Bedrohung.",
+    "from": "6edc86311b"
   },
   "rel.dim7": {
     "text": "Dim7-Drehakkord",
@@ -1896,32 +1896,32 @@
     "from": "1aba4bbde1"
   },
   "rel.neapolitan.text": {
-    "text": "♭II, einen Halbton über der Tonika (C→D♭), meist vor einer Kadenz. Dunkles, dramatisches Gewicht - Beethoven; der spanische Klang des Flamenco.",
-    "from": "824770512d"
+    "text": "♭II, einen Halbton über der Tonika ({c}→{db}), meist vor einer Kadenz. Dunkles, dramatisches Gewicht - Beethoven; der spanische Klang des Flamenco.",
+    "from": "5defc0085c"
   },
   "rel.nrlP": {
     "text": "Variante (P)",
     "from": "66ebbec453"
   },
   "rel.nrlP.text": {
-    "text": "Gleicher Grundton, Dur ↔ Moll (C↔Cm). Der direkteste Stimmungswechsel: Das Thema des Helden kippt nach Moll, wenn er fällt. Dieselbe Melodie, das entgegengesetzte Gefühl.",
-    "from": "387966d138"
+    "text": "Gleicher Grundton, Dur ↔ Moll ({c}↔{cm}). Der direkteste Stimmungswechsel: Das Thema des Helden kippt nach Moll, wenn er fällt. Dieselbe Melodie, das entgegengesetzte Gefühl.",
+    "from": "3a5cd28592"
   },
   "rel.nrlR": {
     "text": "Parallele (R)",
     "from": "80bd66a3a7"
   },
   "rel.nrlR.text": {
-    "text": "Dur- und Mollparallele, gleiche Vorzeichen (C↔Am). Der sanfteste Schritt - alle sieben Töne gemeinsam. Unzählige Paare aus Strophe und Refrain.",
-    "from": "94252ce315"
+    "text": "Dur- und Mollparallele, gleiche Vorzeichen ({c}↔{am}). Der sanfteste Schritt - alle sieben Töne gemeinsam. Unzählige Paare aus Strophe und Refrain.",
+    "from": "cbdd2e732d"
   },
   "rel.nrlL": {
     "text": "Leittonwechsel (L)",
     "from": "d2c7f1c4c5"
   },
   "rel.nrlL.text": {
-    "text": "C↔Em - zwei gemeinsame Töne (E und G). Ein bittersüßer, sparsamer Schritt der Stimmführung; Ketten aus P, L und R ergeben glatte chromatische Filmharmonik.",
-    "from": "61d9a5e809"
+    "text": "{c}↔{em} - zwei gemeinsame Töne ({nE} und {nG}). Ein bittersüßer, sparsamer Schritt der Stimmführung; Ketten aus P, L und R ergeben glatte chromatische Filmharmonik.",
+    "from": "159d125a6c"
   },
   "dj.lift": {
     "text": "Mehr Energie",
@@ -2213,7 +2213,7 @@
   },
   "lib.major-line-cliche.name": {
     "text": "Line Cliché in Dur",
-    "from": "4f99f70e30"
+    "from": "4bb4ef138c"
   },
   "lib.major-line-cliche.why": {
     "text": "Eine Mittelstimme kriecht über einem gehaltenen Tonikabass von der Quinte zur Sexte und zurück und bringt Bewegung in einen einzigen Akkord.",
@@ -2256,8 +2256,8 @@
     "from": "40c7babc17"
   },
   "lib.plagal-sigh.why": {
-    "text": "Die IV verdunkelt sich zur iv, ihre Sexte sinkt einen Halbton auf die Quinte der Tonika, ein sentimentaler Seufzer vor der Heimkehr.",
-    "from": "f463de6578"
+    "text": "Die IV verdunkelt sich zur iv: Die sechste Stufe der Tonleiter sinkt einen Halbton und dann weiter auf die Quinte der Tonika, ein sentimentaler Seufzer vor der Heimkehr.",
+    "from": "15228028a4"
   },
   "lib.i-i7-iv-iv.name": {
     "text": "Plagaler Seufzer ab I7",
@@ -2584,12 +2584,12 @@
     "from": "763fae735f"
   },
   "lib.take-the-a-train-a.why": {
-    "text": "Zwei Takte II7 mit erhöhter Quarte in der Melodie geben der Tonika einen hellen Ganzton-Aufschwung, bevor eine ii-V sie nach Hause bringt.",
+    "text": "Zwei Takte II7 mit erhöhter Quarte in der Melodie geben der Tonika einen hellen Ganzton-Aufschwung, bevor eine II-V sie nach Hause bringt.",
     "from": "4aded290f3"
   },
   "lib.minor-line-cliche.name": {
     "text": "Line Cliché in Moll",
-    "from": "df42a4a5cf"
+    "from": "bcbf2a5cf6"
   },
   "lib.minor-line-cliche.why": {
     "text": "Eine Stimme gleitet innerhalb eines gehaltenen Mollakkords in Halbtönen vom Grundton abwärts, der klassische Klang eines grüblerischen Intros.",
@@ -2784,8 +2784,8 @@
     "from": "d9d1b97d2f"
   },
   "lib.fonte.why": {
-    "text": "Eine Kadenz zur Moll-ii wird eine Stufe tiefer in Dur wiederholt, so fällt die Phrase wie Wasser aus einem Brunnen.",
-    "from": "c2f31c3d75"
+    "text": "Einer Kadenz zur Moll-ii antwortet dieselbe Kadenz eine Stufe tiefer, zur Dur-I, so fällt die Phrase wie Wasser aus einem Brunnen.",
+    "from": "db8d4ddf06"
   },
   "lib.monte.name": {
     "text": "Monte-Modell",
@@ -3104,8 +3104,8 @@
     "from": "a0a6675be7"
   },
   "lib.phrygian-vamp.why": {
-    "text": "Der Halbton über der Molltonika erzeugt einen bedrohlichen, exotischen Sog, das Herz phrygischer Metal-Riffs.",
-    "from": "d0ced3e5a3"
+    "text": "Der Halbton über der Molltonika erzeugt einen dunklen, bedrohlichen Sog, das Herz phrygischer Metal-Riffs.",
+    "from": "b861b01d5b"
   },
   "lib.phrygian-i-bii-biii.name": {
     "text": "i-bII-bIII (phrygischer Aufstieg)",
@@ -3220,8 +3220,8 @@
     "from": "e233f6a61b"
   },
   "lib.solea-por-arriba-letra.name": {
-    "text": "Solea letra",
-    "from": "4de29b138f"
+    "text": "Soleá-Letra",
+    "from": "9088ca9703"
   },
   "lib.solea-por-arriba-letra.why": {
     "text": "Über zwei Compases zu je zwölf Schlägen steigt die Tonika über ihre Septime zur iv und fällt das phrygische Tetrachord wieder hinab, das feierliche Herz des Flamenco.",
@@ -3236,8 +3236,8 @@
     "from": "04264cbb8d"
   },
   "lib.farruca-compas.name": {
-    "text": "Farruca-Compas",
-    "from": "74b57d8af7"
+    "text": "Farruca-Compás",
+    "from": "27187528ae"
   },
   "lib.farruca-compas.why": {
     "text": "Dominantseptakkord und Molltonika wechseln sich in Vierertakten ab, ein strenger, stolzer Puls in Moll.",
@@ -3248,8 +3248,8 @@
     "from": "644b886e29"
   },
   "lib.farruca-llamada.why": {
-    "text": "Die Subdominante führt in eine schlichte Mollkadenz, der a-Moll-Schluss, mit dem Farruca-Phrasen enden.",
-    "from": "10d9d3e947"
+    "text": "Die Subdominante führt in eine schlichte Mollkadenz, den Schluss, mit dem Farruca-Phrasen enden.",
+    "from": "fe7a812c5d"
   },
   "lib.fandango-de-huelva-copla.name": {
     "text": "Copla des Fandango de Huelva",
@@ -3265,7 +3265,7 @@
   },
   "lib.flamenco-guajira.why": {
     "text": "Eine kubanisch gefärbte Liedform in Dur im zwölfschlägigen Compás des Flamenco, die zwischen Tonika und Dominante pendelt, mit einer Wendung vi-ii.",
-    "from": "71f152f047"
+    "from": "7d0a735475"
   },
   "lib.girl-from-ipanema-a.name": {
     "text": "Bossa-A-Teil mit II7",
@@ -3313,7 +3313,7 @@
   },
   "lib.tonic-dominant-vamp.why": {
     "text": "Nur die Tonika und der Dominantseptakkord, das einfachste harmonische Pendeln in Volkstänzen, Polkas, Country und im Compás der Alegrías.",
-    "from": "85a7e5994b"
+    "from": "4884c00e06"
   },
   "lib.freygish-vamp.name": {
     "text": "Freygish-Vamp",
@@ -3328,8 +3328,8 @@
     "from": "3ed9ee61f7"
   },
   "lib.hijaz-vamp.why": {
-    "text": "Die bII über einer Durtonika umreißt die übermäßige Sekunde des Hijaz, ein hypnotisches, exotisches Wiegen.",
-    "from": "e6e3777ba7"
+    "text": "Die bII über einer Durtonika umreißt die übermäßige Sekunde des Hijaz, ein hypnotisches Wiegen.",
+    "from": "c2ded0788e"
   },
   "lib.royal-road.name": {
     "text": "Royal-Road-Progression",
@@ -3596,8 +3596,8 @@
     "from": "f75184dcf3"
   },
   "lib.fantasy-fifth.name": {
-    "text": "Fantasy Fifth",
-    "from": "c6bd1ebb3c"
+    "text": "Fantasy-Quarte",
+    "from": "0d67ea77b1"
   },
   "lib.fantasy-fifth.why": {
     "text": "Die erhöhte Sexte macht den Akkord auf der vierten Stufe der Molltonart zu Dur, so öffnet sich eine dunkle Tonika auf einen hellen Akkord eine Quarte höher, der Klang einer Tür in eine andere Welt.",

@@ -72,11 +72,11 @@
     "from": "b856282cad"
   },
   "set.keySigs": {
-    "text": "Donanım",
+    "text": "Değiştiriciler",
     "from": "5b9874ad31"
   },
   "set.keySigsAria": {
-    "text": "Donanım halkası",
+    "text": "Değiştirici halkası",
     "from": "634830228b"
   },
   "set.showTip": {
@@ -160,8 +160,8 @@
     "from": "df35531cbb"
   },
   "pal.zodiacTip": {
-    "text": "Her büyük üçlü ailesine bir renk - her renk tonu bir artık üç sesli akordur (C-E-A♭)",
-    "from": "0394d096b3"
+    "text": "Her büyük üçlü ailesine bir renk - her renk tonu bir artık üç sesli akordur",
+    "from": "10a4e1dd38"
   },
   "pal.zodiac": {
     "text": "Zodyak",
@@ -400,11 +400,11 @@
     "from": "b1092d17cc"
   },
   "say.accShown": {
-    "text": "Donanım gösteriliyor",
+    "text": "Değiştiriciler gösteriliyor",
     "from": "0216e4ac1d"
   },
   "say.accHidden": {
-    "text": "Donanım gizlendi",
+    "text": "Değiştiriciler gizlendi",
     "from": "cf8f6bde31"
   },
   "say.key": {
@@ -592,11 +592,11 @@
     "from": "b8dea759f9"
   },
   "panel.playChord": {
-    "text": "{chord} çal, {num} akoru",
+    "text": "{chord} akorunu çal, {num} akoru",
     "from": "6a9dd006fa"
   },
   "panel.playSecDom": {
-    "text": "{chord} çal, {num}, şu akora çözülür: {target}",
+    "text": "{chord} akorunu çal, {num}, şu akora çözülür: {target}",
     "from": "94818a70b1"
   },
   "panel.transpose": {
@@ -1520,11 +1520,11 @@
     "from": "1aba4bbde1"
   },
   "tw.cliche": {
-    "text": "Klişe",
+    "text": "Line cliché",
     "from": "d406f82760"
   },
   "tw.cliche.in": {
-    "text": "klişe",
+    "text": "line cliché",
     "from": "ddca75ef7f"
   },
   "tw.cliche.tag": {
@@ -1808,11 +1808,11 @@
     "from": "38d13bda5c"
   },
   "tip.relMinor": {
-    "text": "ilgili minör - aynı donanım",
+    "text": "ilgili minör - aynı değiştiriciler",
     "from": "1c988d7075"
   },
   "tip.relMajor": {
-    "text": "ilgili majör - aynı donanım",
+    "text": "ilgili majör - aynı değiştiriciler",
     "from": "e829a2c024"
   },
   "tip.dominant": {
@@ -1856,32 +1856,32 @@
     "from": "4788fa9e4a"
   },
   "rel.neighbours.text": {
-    "text": "Dominant ve subdominant - bir beşli uzaktaki tonlar (V ve IV). En temel hamle; her blues ve nakaratta yükselen her pop şarkısı bunları kullanır. Örneğin C için: G ve F.",
-    "from": "ccb00a76de"
+    "text": "Dominant ve subdominant - bir beşli uzaktaki tonlar (V ve IV). En temel hamle; her blues ve nakaratta yükselen her pop şarkısı bunları kullanır. {c} tonundan: {g} ve {f}.",
+    "from": "fd0f4e974e"
   },
   "rel.minmed": {
     "text": "Küçük üçlü mediant",
     "from": "1c2d5b5889"
   },
   "rel.minmed.text": {
-    "text": "Bir küçük üçlü uzakta (C↔E♭ / C↔A). Hayranlık ya da büyüklük için yumuşak ama şaşırtıcı bir geçiş, dominant gerekmez. Sinematik - son nakaratın bir küçük üçlü yukarı çıkması.",
-    "from": "aca4dd4e55"
+    "text": "Bir küçük üçlü uzakta ({c}↔{eb} / {c}↔{a}). Hayranlık ya da görkem için yumuşak ama şaşırtıcı bir geçiş, dominant gerekmez. Sinematik - son nakaratın bir küçük üçlü yukarı çıkması.",
+    "from": "1194ec8189"
   },
   "rel.majmed": {
     "text": "Büyük üçlü mediant",
     "from": "00154126e8"
   },
   "rel.majmed.text": {
-    "text": "Bir büyük üçlü uzakta (C↔E / C↔A♭). Destansı kromatik mediant - yükselen, başka bir dünyadan gelen. Star Wars müzikleri; Coltrane'in Giant Steps'i bunların arasında döner.",
-    "from": "b0c347c111"
+    "text": "Bir büyük üçlü uzakta ({c}↔{e} / {c}↔{ab}). Destansı kromatik mediant - yükselen, başka bir dünyadan gelen. Star Wars müzikleri; Coltrane'in Giant Steps'i bunların arasında döner.",
+    "from": "533b727f72"
   },
   "rel.tritone": {
     "text": "Triton",
     "from": "2903321f3c"
   },
   "rel.tritone.text": {
-    "text": "Bir triton uzakta (C↔F♯). Cazda triton ikamesi: bir ii-V-I üzerinde G7 yerine D♭7 çalın, bas kromatik ilerlesin. Aynı zamanda klasik tehdit rengi.",
-    "from": "514c85b805"
+    "text": "Bir triton uzakta ({c}↔{fs}). Cazda triton ikamesi: bir II-V-I içinde {g7} yerine {db7} çalın, bas kromatik ilerlesin. Aynı zamanda klasik tehdit rengi.",
+    "from": "6edc86311b"
   },
   "rel.dim7": {
     "text": "Eksik yedili köprüsü",
@@ -1896,32 +1896,32 @@
     "from": "1aba4bbde1"
   },
   "rel.neapolitan.text": {
-    "text": "♭II, toniğin yarım ses üstü (C→D♭), genellikle bir kadanstan önce. Karanlık, dramatik bir ağırlık - Beethoven; flamenkonun İspanyol sesi.",
-    "from": "824770512d"
+    "text": "♭II, toniğin yarım ses üstü ({c}→{db}), genellikle bir kadanstan önce. Karanlık, dramatik bir ağırlık - Beethoven; flamenkonun İspanyol sesi.",
+    "from": "5defc0085c"
   },
   "rel.nrlP": {
     "text": "Paralel (P)",
     "from": "66ebbec453"
   },
   "rel.nrlP.text": {
-    "text": "Aynı kök, majör ↔ minör (C↔Cm). En doğrudan duygu dönüşü: kahraman düştüğünde teması minöre döner. Aynı melodi, zıt duygu.",
-    "from": "387966d138"
+    "text": "Aynı kök, majör ↔ minör ({c}↔{cm}). En doğrudan duygu dönüşü: kahraman düştüğünde teması minöre döner. Aynı melodi, zıt duygu.",
+    "from": "3a5cd28592"
   },
   "rel.nrlR": {
     "text": "İlgili (R)",
     "from": "80bd66a3a7"
   },
   "rel.nrlR.text": {
-    "text": "İlgili majör/minör, aynı donanım (C↔Am). En yumuşak hamle - yedi sesin tamamı ortak. Sayısız kıta/nakarat çifti.",
-    "from": "94252ce315"
+    "text": "İlgili majör/minör, aynı değiştiriciler ({c}↔{am}). En yumuşak hamle - yedi sesin tamamı ortak. Sayısız kıta/nakarat çifti.",
+    "from": "cbdd2e732d"
   },
   "rel.nrlL": {
     "text": "Yeden değişimi (L)",
     "from": "d2c7f1c4c5"
   },
   "rel.nrlL.text": {
-    "text": "C↔Em - iki ortak ses (E ve G). Acı tatlı, tutumlu bir ses yürütme hamlesi; P-L-R zincirleri akıcı, kromatik bir film armonisi verir.",
-    "from": "61d9a5e809"
+    "text": "{c}↔{em} - iki ortak ses ({nE} ve {nG}). Acı tatlı, tutumlu bir ses yürütme hamlesi; P-L-R zincirleri akıcı, kromatik bir film armonisi verir.",
+    "from": "159d125a6c"
   },
   "dj.lift": {
     "text": "Enerjiyi yükselt",
@@ -2000,7 +2000,7 @@
     "from": "4306cdbf11"
   },
   "mood.detective.traj": {
-    "text": "etkin arayış - dramatik açığa çıkış",
+    "text": "etkin arayış - dramatik bir ortaya çıkış",
     "from": "2578513514"
   },
   "mood.sneaky.name": {
@@ -2212,8 +2212,8 @@
     "from": "dd1e16ba01"
   },
   "lib.major-line-cliche.name": {
-    "text": "Majör klişe",
-    "from": "4f99f70e30"
+    "text": "Majör line cliché",
+    "from": "4bb4ef138c"
   },
   "lib.major-line-cliche.why": {
     "text": "Tutulan bir tonik bas üzerinde bir iç ses beşliden altılıya çıkıp geri döner; tek bir akora hareket duygusu verir.",
@@ -2256,8 +2256,8 @@
     "from": "40c7babc17"
   },
   "lib.plagal-sigh.why": {
-    "text": "IV akoru iv akoruna kararır; gamın altıncı derecesi yarım ses inip toniğin beşlisine oturur; toniğe dönmeden önce duygusal bir iç çekiş.",
-    "from": "f463de6578"
+    "text": "IV akoru iv akoruna kararır: gamın altıncı derecesi yarım ses iner ve ardından toniğin beşlisine varır; toniğe dönmeden önce duygusal bir iç çekiş.",
+    "from": "15228028a4"
   },
   "lib.i-i7-iv-iv.name": {
     "text": "I7'den plagal iç çekiş",
@@ -2368,7 +2368,7 @@
     "from": "0f52d2741d"
   },
   "lib.minor-ii-v-i.why": {
-    "text": "Yarı eksik bir ii ve altere bir dominant minör bir toniğe iner; majör kadanstan daha karanlık ve daha aceleci.",
+    "text": "Yarı eksik bir ii ve altere bir dominant minör bir toniğe iner; majör kadanstan daha karanlık ve daha gergin.",
     "from": "6dd06f8b7e"
   },
   "lib.tritone-substitution.name": {
@@ -2400,7 +2400,7 @@
     "from": "ea91fd2a9e"
   },
   "lib.i-vi7-ii7-v7.why": {
-    "text": "vi akorunu dominant yediliye çevirmek turnaround'a ii akoruna doğru ikincil dominant çekimi verir; daha parlak, daha aceleci bir swing.",
+    "text": "vi akorunu dominant yediliye çevirmek turnaround'a ii akoruna doğru ikincil dominant çekimi verir; daha parlak, daha itici bir swing.",
     "from": "125b56f89e"
   },
   "lib.iii-vi-ii-v.name": {
@@ -2428,7 +2428,7 @@
     "from": "a120e71202"
   },
   "lib.raised-four-diminished-cadence.name": {
-    "text": "Diyez dördüncü derecede eksik akorlu kadans",
+    "text": "#IV eksik akorlu kadans",
     "from": "9bf66fa47f"
   },
   "lib.raised-four-diminished-cadence.why": {
@@ -2584,12 +2584,12 @@
     "from": "763fae735f"
   },
   "lib.take-the-a-train-a.why": {
-    "text": "Melodide yükseltilmiş dörtlüyle iki ölçü II7, toniğe parlak, tam sesli bir yükseliş verir; ardından bir ii-V onu toniğe getirir.",
+    "text": "Melodide yükseltilmiş dörtlüyle iki ölçü II7, toniğe parlak, tam sesli bir yükseliş verir; ardından bir II-V onu toniğe getirir.",
     "from": "4aded290f3"
   },
   "lib.minor-line-cliche.name": {
-    "text": "Minör klişe",
-    "from": "df42a4a5cf"
+    "text": "Minör line cliché",
+    "from": "bcbf2a5cf6"
   },
   "lib.minor-line-cliche.why": {
     "text": "Tutulan bir minör akorun içinde bir ses kökten yarım seslerle aşağı kayar; karamsar bir girişin klasik sesi.",
@@ -2616,7 +2616,7 @@
     "from": "dbcc8e20d2"
   },
   "lib.bebop-blues.why": {
-    "text": "ii-V yaklaşımları, yükseltilmiş dördüncü derecedeki eksik akor ve ikincil dominantlarla on iki ölçülük form; böylece her ölçü bir sonrakini işaret eder.",
+    "text": "II-V yaklaşımları, yükseltilmiş dördüncü derecedeki eksik akor ve ikincil dominantlarla on iki ölçülük form; böylece her ölçü bir sonrakini işaret eder.",
     "from": "66703aa07c"
   },
   "lib.bird-blues.name": {
@@ -2784,8 +2784,8 @@
     "from": "d9d1b97d2f"
   },
   "lib.fonte.why": {
-    "text": "Minör ii akoruna varan bir kadans majörde bir derece aşağıda tekrarlanır; böylece cümle bir çeşmeden akan su gibi iner.",
-    "from": "c2f31c3d75"
+    "text": "Minör ii akoruna varan bir kadansa, aynı kadans bir derece aşağıda majör I akoruna vararak cevap verir; böylece cümle bir çeşmeden akan su gibi iner.",
+    "from": "db8d4ddf06"
   },
   "lib.monte.name": {
     "text": "Monte şeması",
@@ -2936,7 +2936,7 @@
     "from": "1c18d91759"
   },
   "lib.lament-bass-chromatic.why": {
-    "text": "Bas tonikten dominanta yarım seslerle batar; her kromatik adım yasa biraz daha ağırlık katar.",
+    "text": "Bas tonikten dominanta yarım seslerle batar; her kromatik adım yasın ağırlığını biraz daha artırır.",
     "from": "2d67899696"
   },
   "lib.phrygian-half-cadence.name": {
@@ -3032,7 +3032,7 @@
     "from": "2951f85f2a"
   },
   "lib.picardy-third.why": {
-    "text": "Majör bir tonikle biten minör bir dizi; böylece son akor gölgeden sonra gelen ışık gibi gelir.",
+    "text": "Majör bir tonikle biten minör bir dizi; böylece son akor gölgeden sonra ışık gibi gelir.",
     "from": "f995c4a41f"
   },
   "lib.tristan-progression.name": {
@@ -3104,8 +3104,8 @@
     "from": "a0a6675be7"
   },
   "lib.phrygian-vamp.why": {
-    "text": "Minör toniğin yarım ses üstü tehditkâr, egzotik bir çekim yaratır; Frigyen metal rifflerinin özü.",
-    "from": "d0ced3e5a3"
+    "text": "Minör toniğin yarım ses üstü karanlık, tehditkâr bir çekim yaratır; Frigyen metal rifflerinin özü.",
+    "from": "b861b01d5b"
   },
   "lib.phrygian-i-bii-biii.name": {
     "text": "i-bII-bIII (Frigyen tırmanış)",
@@ -3220,8 +3220,8 @@
     "from": "e233f6a61b"
   },
   "lib.solea-por-arriba-letra.name": {
-    "text": "Solea letra",
-    "from": "4de29b138f"
+    "text": "Soleá letra",
+    "from": "9088ca9703"
   },
   "lib.solea-por-arriba-letra.why": {
     "text": "On iki vuruşluk iki compás boyunca tonik yedilisi üzerinden iv akoruna yükselir ve Frigyen tetrakordu boyunca geri iner; flamenkonun ağırbaşlı kalbi.",
@@ -3236,8 +3236,8 @@
     "from": "04264cbb8d"
   },
   "lib.farruca-compas.name": {
-    "text": "Farruca compas",
-    "from": "74b57d8af7"
+    "text": "Farruca compás",
+    "from": "27187528ae"
   },
   "lib.farruca-compas.why": {
     "text": "Dominant yedili ve minör tonik dört vuruşluk ölçülerde dönüşümlü gelir; sert, gururlu bir minör nabız.",
@@ -3248,8 +3248,8 @@
     "from": "644b886e29"
   },
   "lib.farruca-llamada.why": {
-    "text": "Subdominant yalın bir minör kadansa götürür; farruca cümlelerini bitiren La minör kapanışı.",
-    "from": "10d9d3e947"
+    "text": "Subdominant yalın bir minör kadansa götürür; farruca cümlelerini bitiren kapanış.",
+    "from": "fe7a812c5d"
   },
   "lib.fandango-de-huelva-copla.name": {
     "text": "Fandango de Huelva copla",
@@ -3265,7 +3265,7 @@
   },
   "lib.flamenco-guajira.why": {
     "text": "Flamenkonun on iki vuruşluk compás'ında Küba tadında majör bir şarkı formu; bir vi-ii dönüşüyle tonik ile dominant arasında sallanır.",
-    "from": "71f152f047"
+    "from": "7d0a735475"
   },
   "lib.girl-from-ipanema-a.name": {
     "text": "Bossa A bölümü, II7 ile",
@@ -3313,7 +3313,7 @@
   },
   "lib.tonic-dominant-vamp.why": {
     "text": "Sadece tonik ve dominant yedili; halk danslarının, polkaların, country müziğin ve alegrías compás'ının en basit armonik salınımı.",
-    "from": "85a7e5994b"
+    "from": "4884c00e06"
   },
   "lib.freygish-vamp.name": {
     "text": "Freygish vamp",
@@ -3328,8 +3328,8 @@
     "from": "3ed9ee61f7"
   },
   "lib.hijaz-vamp.why": {
-    "text": "Majör tonik üzerindeki bII, Hicaz'ın artık ikilisini çizer; hipnotik, egzotik bir salınım.",
-    "from": "e6e3777ba7"
+    "text": "Majör tonik üzerindeki bII, Hicaz'ın artık ikilisini çizer; hipnotik bir salınım.",
+    "from": "c2ded0788e"
   },
   "lib.royal-road.name": {
     "text": "Kraliyet yolu dizisi",
@@ -3472,7 +3472,7 @@
     "from": "dd453b83ff"
   },
   "lib.chan-chan-son-vamp.why": {
-    "text": "Minör tonik ilgili majörüne ve minör subdominanta yükselir, sonra majör bir dominant geri çeker; tres ve ses için acelesiz, hüzünlü bir son döngüsü.",
+    "text": "Minör tonik ilgili majörüne ve minör subdominanta yükselir, sonra majör bir dominant geri çeker; tres ve vokal için acelesiz, hüzünlü bir son döngüsü.",
     "from": "636aaf16f8"
   },
   "lib.salsa-minor-montuno.name": {
@@ -3596,8 +3596,8 @@
     "from": "f75184dcf3"
   },
   "lib.fantasy-fifth.name": {
-    "text": "Fantasy Fifth",
-    "from": "c6bd1ebb3c"
+    "text": "Fantastik dörtlü",
+    "from": "0d67ea77b1"
   },
   "lib.fantasy-fifth.why": {
     "text": "Yükseltilmiş altıncı derece, minör tonun dördüncü derece akorunu majöre çevirir; böylece karanlık bir tonik bir dörtlü yukarıdaki parlak bir akora açılır, başka bir dünyaya açılan bir kapının sesi.",
@@ -3644,7 +3644,7 @@
     "from": "d4fd773848"
   },
   "lib.gospel-walk-up-to-five.name": {
-    "text": "Gospel yürüyüşü, V'ye",
+    "text": "V'ye yükselen gospel yürüyüşü",
     "from": "11fb00991e"
   },
   "lib.gospel-walk-up-to-five.why": {

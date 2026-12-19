@@ -48,7 +48,7 @@
     "from": "8c110f6b8a"
   },
   "set.chordSymbols": {
-    "text": "Noms des accords",
+    "text": "Chiffrage des accords",
     "from": "016784427f"
   },
   "set.notation": {
@@ -160,8 +160,8 @@
     "from": "df35531cbb"
   },
   "pal.zodiacTip": {
-    "text": "Une couleur par famille de tierces majeures - chaque teinte est un accord augmenté (do-mi-la♭)",
-    "from": "0394d096b3"
+    "text": "Une couleur par famille de tierces majeures - chaque teinte est un accord augmenté",
+    "from": "10a4e1dd38"
   },
   "pal.zodiac": {
     "text": "Zodiaque",
@@ -1128,7 +1128,7 @@
     "from": "b9aec11128"
   },
   "pg.fam.folk": {
-    "text": "Folk et monde",
+    "text": "Folk et musiques du monde",
     "from": "f190bc40c3"
   },
   "pg.fam.jpop": {
@@ -1876,32 +1876,32 @@
     "from": "4788fa9e4a"
   },
   "rel.neighbours.text": {
-    "text": "Dominante et sous-dominante : les tonalités à une quinte (V et IV). Le mouvement le plus élémentaire ; tous les blues et toutes les montées de refrain pop s’en servent. Depuis do : sol et fa.",
-    "from": "ccb00a76de"
+    "text": "Dominante et sous-dominante : les tonalités à une quinte (V et IV). Le mouvement le plus élémentaire ; tous les blues et toutes les montées de refrain pop s’en servent. Depuis {c} : {g} et {f}.",
+    "from": "fd0f4e974e"
   },
   "rel.minmed": {
     "text": "Médiante mineure",
     "from": "1c2d5b5889"
   },
   "rel.minmed.text": {
-    "text": "À une tierce mineure (do↔mi♭ / do↔la). Un glissement doux mais surprenant, pour l’émerveillement ou le grandiose, sans passer par la dominante. Très cinéma : le dernier refrain qui monte d’une tierce mineure.",
-    "from": "aca4dd4e55"
+    "text": "À une tierce mineure ({c}↔{eb} / {c}↔{a}). Un glissement doux mais surprenant, pour l’émerveillement ou le grandiose, sans passer par la dominante. Très cinéma : le dernier refrain qui monte d’une tierce mineure.",
+    "from": "1194ec8189"
   },
   "rel.majmed": {
     "text": "Médiante majeure",
     "from": "00154126e8"
   },
   "rel.majmed.text": {
-    "text": "À une tierce majeure (do↔mi / do↔la♭). La médiante chromatique épique, qui s’envole vers un autre monde. Les musiques de Star Wars ; Giant Steps de Coltrane les enchaîne en cycle.",
-    "from": "b0c347c111"
+    "text": "À une tierce majeure ({c}↔{e} / {c}↔{ab}). La médiante chromatique épique, qui s’envole vers un autre monde. Les musiques de Star Wars ; Giant Steps de Coltrane les enchaîne en cycle.",
+    "from": "533b727f72"
   },
   "rel.tritone": {
     "text": "Triton",
     "from": "2903321f3c"
   },
   "rel.tritone.text": {
-    "text": "À un triton (do↔fa♯). La substitution tritonique du jazz : remplacez G7 par D♭7 dans un ii-V-I pour obtenir une basse chromatique. C’est aussi la couleur classique de la menace.",
-    "from": "514c85b805"
+    "text": "À un triton ({c}↔{fs}). La substitution tritonique du jazz : remplacez {g7} par {db7} dans un ii-V-I pour obtenir une basse chromatique. C’est aussi la couleur classique de la menace.",
+    "from": "6edc86311b"
   },
   "rel.dim7": {
     "text": "Pivot dim7",
@@ -1916,32 +1916,32 @@
     "from": "1aba4bbde1"
   },
   "rel.neapolitan.text": {
-    "text": "♭II, un demi-ton au-dessus de la tonique (do→ré♭), en général avant une cadence. Un poids sombre et dramatique : Beethoven ; le son espagnol du flamenco.",
-    "from": "824770512d"
+    "text": "♭II, un demi-ton au-dessus de la tonique ({c}→{db}), en général avant une cadence. Un poids sombre et dramatique : Beethoven ; le son espagnol du flamenco.",
+    "from": "5defc0085c"
   },
   "rel.nrlP": {
     "text": "Homonyme (P)",
     "from": "66ebbec453"
   },
   "rel.nrlP.text": {
-    "text": "Même fondamentale, majeur ↔ mineur (C↔Cm). Le basculement d’humeur le plus direct : le thème héroïque passe en mineur au moment de la chute. Même mélodie, sentiment inverse.",
-    "from": "387966d138"
+    "text": "Même fondamentale, majeur ↔ mineur ({c}↔{cm}). Le basculement d’humeur le plus direct : le thème héroïque passe en mineur au moment de la chute. Même mélodie, sentiment inverse.",
+    "from": "3a5cd28592"
   },
   "rel.nrlR": {
     "text": "Relative (R)",
     "from": "80bd66a3a7"
   },
   "rel.nrlR.text": {
-    "text": "Relatif majeur/mineur, même armure (C↔Am). Le mouvement le plus doux : les sept notes sont communes. D’innombrables couples couplet/refrain.",
-    "from": "94252ce315"
+    "text": "Relatif majeur/mineur, même armure ({c}↔{am}). Le mouvement le plus doux : les sept notes sont communes. D’innombrables couples couplet/refrain.",
+    "from": "cbdd2e732d"
   },
   "rel.nrlL": {
     "text": "Échange de sensible (L)",
     "from": "d2c7f1c4c5"
   },
   "rel.nrlL.text": {
-    "text": "C↔Em : deux notes communes (mi et sol). Un mouvement doux-amer et économe en conduite des voix ; les chaînes P-L-R donnent l’harmonie chromatique fluide des musiques de film.",
-    "from": "61d9a5e809"
+    "text": "{c}↔{em} : deux notes communes ({nE} et {nG}). Un mouvement doux-amer et économe en conduite des voix ; les chaînes P-L-R donnent l’harmonie chromatique fluide des musiques de film.",
+    "from": "159d125a6c"
   },
   "dj.lift": {
     "text": "Monter l’énergie",
@@ -1976,7 +1976,7 @@
     "from": "df5aeff7c2"
   },
   "dj.switch": {
-    "text": "Changer d’humeur",
+    "text": "Changer d’ambiance",
     "from": "d55aac765a"
   },
   "dj.switch.sub": {
@@ -2200,7 +2200,7 @@
     "from": "934ec5c835"
   },
   "lib.chromatic-descending-5-6.name": {
-    "text": "Double plagale avec V",
+    "text": "Double cadence plagale avec V",
     "from": "95e78e647a"
   },
   "lib.chromatic-descending-5-6.why": {
@@ -2233,7 +2233,7 @@
   },
   "lib.major-line-cliche.name": {
     "text": "Ligne cliché majeure",
-    "from": "4f99f70e30"
+    "from": "4bb4ef138c"
   },
   "lib.major-line-cliche.why": {
     "text": "Une voix intérieure monte doucement de la quinte à la sixte et revient, sur une basse de tonique tenue : un seul accord prend du mouvement.",
@@ -2276,8 +2276,8 @@
     "from": "40c7babc17"
   },
   "lib.plagal-sigh.why": {
-    "text": "Le IV s’assombrit en iv, le 6e degré glissant d’un demi-ton sur la quinte de la tonique : un soupir sentimental avant le retour.",
-    "from": "f463de6578"
+    "text": "Le IV s’assombrit en iv : le 6e degré de la gamme baisse d’un demi-ton, puis rejoint la quinte de la tonique, comme un soupir sentimental avant le retour.",
+    "from": "15228028a4"
   },
   "lib.i-i7-iv-iv.name": {
     "text": "Soupir plagal depuis I7",
@@ -2448,7 +2448,7 @@
     "from": "a120e71202"
   },
   "lib.raised-four-diminished-cadence.name": {
-    "text": "Cadence diminuée sur le 4e degré haussé",
+    "text": "Cadence avec diminué sur le 4e degré haussé",
     "from": "9bf66fa47f"
   },
   "lib.raised-four-diminished-cadence.why": {
@@ -2609,7 +2609,7 @@
   },
   "lib.minor-line-cliche.name": {
     "text": "Ligne cliché mineure",
-    "from": "df42a4a5cf"
+    "from": "bcbf2a5cf6"
   },
   "lib.minor-line-cliche.why": {
     "text": "Une voix descend par demi-tons depuis la fondamentale au sein d’un accord mineur tenu : le son classique d’une intro sombre.",
@@ -2716,7 +2716,7 @@
     "from": "eebb4df724"
   },
   "lib.eight-bar-twelve-minus-four.why": {
-    "text": "Commencer sur la sous-dominante plonge directement dans la deuxième ligne d’un blues en douze mesures.",
+    "text": "Commencer sur la sous-dominante plonge l’auditeur directement dans la deuxième ligne d’un blues en douze mesures.",
     "from": "dbc5e9fd74"
   },
   "lib.sixteen-bar-extended-tonic.name": {
@@ -2804,8 +2804,8 @@
     "from": "d9d1b97d2f"
   },
   "lib.fonte.why": {
-    "text": "Une cadence sur ii mineur est reprise un degré plus bas, en majeur : la phrase descend comme l’eau d’une fontaine.",
-    "from": "c2f31c3d75"
+    "text": "Une cadence sur le ii mineur reçoit pour réponse la même cadence un degré plus bas, sur le I majeur : la phrase descend comme l’eau d’une fontaine.",
+    "from": "db8d4ddf06"
   },
   "lib.monte.name": {
     "text": "Schème Monte",
@@ -3124,8 +3124,8 @@
     "from": "a0a6675be7"
   },
   "lib.phrygian-vamp.why": {
-    "text": "Le demi-ton au-dessus de la tonique mineure crée une attraction menaçante et exotique : le cœur des riffs metal phrygiens.",
-    "from": "d0ced3e5a3"
+    "text": "Le demi-ton au-dessus de la tonique mineure crée une attraction sombre et menaçante : le cœur des riffs metal phrygiens.",
+    "from": "b861b01d5b"
   },
   "lib.phrygian-i-bii-biii.name": {
     "text": "i-bII-bIII (montée phrygienne)",
@@ -3241,7 +3241,7 @@
   },
   "lib.solea-por-arriba-letra.name": {
     "text": "Letra de soleá",
-    "from": "4de29b138f"
+    "from": "9088ca9703"
   },
   "lib.solea-por-arriba-letra.why": {
     "text": "Sur deux compases de douze temps, la tonique monte par sa septième vers iv puis redescend le tétracorde phrygien : le cœur solennel du flamenco.",
@@ -3257,7 +3257,7 @@
   },
   "lib.farruca-compas.name": {
     "text": "Compás de farruca",
-    "from": "74b57d8af7"
+    "from": "27187528ae"
   },
   "lib.farruca-compas.why": {
     "text": "Septième de dominante et tonique mineure alternent en mesures de quatre temps : une pulsation mineure austère et fière.",
@@ -3268,8 +3268,8 @@
     "from": "644b886e29"
   },
   "lib.farruca-llamada.why": {
-    "text": "La sous-dominante mène à une cadence mineure toute simple : la conclusion en la mineur qui termine les phrases de farruca.",
-    "from": "10d9d3e947"
+    "text": "La sous-dominante mène à une cadence mineure toute simple : la conclusion qui termine les phrases de farruca.",
+    "from": "fe7a812c5d"
   },
   "lib.fandango-de-huelva-copla.name": {
     "text": "Copla du fandango de Huelva",
@@ -3285,7 +3285,7 @@
   },
   "lib.flamenco-guajira.why": {
     "text": "Une forme de chanson majeure au parfum cubain, dans le compás de douze temps du flamenco, qui balance entre tonique et dominante avec un passage par vi-ii.",
-    "from": "71f152f047"
+    "from": "7d0a735475"
   },
   "lib.girl-from-ipanema-a.name": {
     "text": "Section A bossa avec II7",
@@ -3333,7 +3333,7 @@
   },
   "lib.tonic-dominant-vamp.why": {
     "text": "Rien que la tonique et la septième de dominante : le balancement harmonique le plus simple des danses populaires, des polkas, de la country et du compás d’alegrías.",
-    "from": "85a7e5994b"
+    "from": "4884c00e06"
   },
   "lib.freygish-vamp.name": {
     "text": "Vamp freygish",
@@ -3348,8 +3348,8 @@
     "from": "3ed9ee61f7"
   },
   "lib.hijaz-vamp.why": {
-    "text": "Le 2e degré abaissé sur une tonique majeure dessine la seconde augmentée du hijaz : un balancement hypnotique et exotique.",
-    "from": "e6e3777ba7"
+    "text": "Le 2e degré abaissé sur une tonique majeure dessine la seconde augmentée du hijaz : un balancement hypnotique.",
+    "from": "c2ded0788e"
   },
   "lib.royal-road.name": {
     "text": "Progression « voie royale »",
@@ -3484,7 +3484,7 @@
     "from": "557165d07c"
   },
   "lib.galant-evaded-cadence.why": {
-    "text": "Une approche de cadence ordinaire atteint le V, mais la basse glisse sur le degré 3 sous une tonique au premier renversement : la phrase esquive sa conclusion et continue.",
+    "text": "Une approche de cadence ordinaire atteint le V, mais la basse redescend sur le degré 3 sous une tonique au premier renversement : la phrase esquive sa conclusion et continue.",
     "from": "9a1210ac4a"
   },
   "lib.chan-chan-son-vamp.name": {
@@ -3616,8 +3616,8 @@
     "from": "f75184dcf3"
   },
   "lib.fantasy-fifth.name": {
-    "text": "Quinte féerique",
-    "from": "c6bd1ebb3c"
+    "text": "Quarte féerique",
+    "from": "0d67ea77b1"
   },
   "lib.fantasy-fifth.why": {
     "text": "Le 6e degré haussé rend majeur l’accord du 4e degré en mineur : une tonique sombre s’ouvre sur un accord lumineux une quarte plus haut, le son d’une porte vers un autre monde.",
