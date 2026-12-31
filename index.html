@@ -169,6 +169,14 @@ h1 { font-size: 15px; font-weight: 500; color: var(--text2); margin-bottom: 0; }
 .seg-btn { min-height:24px; padding:3px 11px; font-size:11px; border-radius: 999px; border:none; background:none; color:var(--text3); cursor:pointer; font-family:var(--font); transition:all .15s; white-space:nowrap; }
 .seg-btn.active { background:var(--text); color:var(--bg); font-weight:500; }
 .seg-btn:hover:not(.active) { color:var(--text2); }
+/* Settings: every segmented button a 44 px target, set once here (Dafa, 31 Dec 2026: «увеличь
+   кнопки в Keymood»; they were 24 px). Show / Hide, On / Off, the notation choice and the Pro
+   row all share this rule. */
+.settings-pop .seg-btn { min-height:44px; padding:0 11px; display:inline-flex; align-items:center; justify-content:center;
+  line-height:1; }
+/* Taller rows make the popover taller than a phone (824 px at 375 x 812): it scrolls inside
+   the screen instead of running off its bottom (_fitSettings sets the height). */
+.settings-pop { overflow-y:auto; overscroll-behavior:contain; }
 
 /* App bar (header) + utility cluster */
 .appbar { display:flex; align-items:center; gap:7px; margin-bottom:10px; }
@@ -224,7 +232,7 @@ h1 { font-size: 15px; font-weight: 500; color: var(--text2); margin-bottom: 0; }
 .settings-pop { max-width: calc(100vw - 24px); }
 .pro-row { flex-wrap: wrap; }
 .settings-pop .set-row[hidden] { display: none; }
-/* Set by _fitSettings() only when a row no longer fits (never in English): the control goes
+/* Set by _fitSettings() only when a row no longer fits (never in English at 375): the control goes
    under its label. */
 .settings-pop.wrap .set-row { flex-wrap: wrap; row-gap: 6px; }
 .settings-pop.wrap .seg { flex-wrap: wrap; border-radius: 14px; }
@@ -2458,6 +2466,7 @@ function toggleSettings() {
 function _fitSettings() {
   var p = document.getElementById('settings-pop');
   if (!p || p.style.display === 'none') return;
+  p.style.maxHeight = Math.max(240, Math.floor(window.innerHeight - p.getBoundingClientRect().top - 12)) + 'px';
   // A palette name stays on one line and is drawn smaller if it must: Japanese
   // スクリャービン broke mid-word with "ー" opening the second line (18 Dec).
   [].forEach.call(p.querySelectorAll('.pal-btn > [data-t]'), function(e) {
@@ -2467,7 +2476,17 @@ function _fitSettings() {
   });
   p.classList.remove('wrap');
   var rows = p.querySelectorAll('.set-row');
-  for (var i = 0; i < rows.length; i++) if (rows[i].scrollWidth > rows[i].clientWidth + 1) { p.classList.add('wrap'); return; }
+  // What the row's children need side by side, not scrollWidth: the links' wider tap area
+  // (.tap-link's negative margins) read as overflow, so every row wrapped even in English
+  // (found 31 Dec 2026).
+  for (var i = 0; i < rows.length; i++) {
+    var r = rows[i], cs = getComputedStyle(r);
+    if (r.offsetParent === null || cs.flexDirection !== 'row') continue;
+    var kids = r.children, need = 0;
+    for (var k = 0; k < kids.length; k++) need += kids[k].getBoundingClientRect().width;
+    need += (parseFloat(cs.columnGap) || 0) * Math.max(0, kids.length - 1);
+    if (need > r.clientWidth + 1) { p.classList.add('wrap'); return; }
+  }
 }
 window.toggleSettings = toggleSettings;
 document.addEventListener('click', function(e) {
