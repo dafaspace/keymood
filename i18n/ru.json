@@ -3674,5 +3674,13 @@
   "move.newNotes.other": {
     "text": "{n} новой ноты",
     "from": "a5e20e168c"
+  },
+  "metro.start": {
+    "text": "Старт",
+    "from": "952f375412"
+  },
+  "metro.stop": {
+    "text": "Стоп",
+    "from": "9e253470c8"
   }
 }

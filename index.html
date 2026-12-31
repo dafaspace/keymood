@@ -648,6 +648,10 @@ canvas:focus-visible { outline-offset: 3px; }
    less-ui review: the panel's "Tap tempo" went), so it gets a bigger target. 15vw is 56 px
    at 375, which clears the wheel's rim by about 9 px; on a 320 phone 56 px would cover the
    rim by 4, so it follows the width down (measured). Never under the 44 px floor. */
+.wheel-ctl button.hub { left: 50%; top: 50%; height: 40%; width: auto; min-width: 0; aspect-ratio: 1 / 1; padding: 0;
+  transform: translate(-50%, -50%); border-radius: 50%; background: none; pointer-events: none; }
+.wheel-ctl button.hub:active { transform: translate(-50%, -50%); }
+.wheel-ctl button.hub:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
 .wheel-ctl button.big { min-width: max(44px, min(56px, 15vw)); height: max(44px, min(56px, 15vw)); border-radius: 999px;
   font-size: 12px; font-weight: 600; }
 .wheel-ctl button.on { color: var(--text); box-shadow: inset 0 0 0 1.5px var(--text); font-weight: 600; }
@@ -1379,6 +1383,9 @@ var I18N_EN = {
 "metro.placeholder": "3+3+2/8 or 6/8 3/4",
 "metro.anyAria": "Any meter, for example 3+3+2/8 or 6/8 3/4",
 "metro.invalid": "Write it as 7/8, 2+2+3/8 or 6/8 3/4 - up to 64 pulses in all.",
+//: The spoken name of the middle of the wheel while the metronome is open (it starts and stops it).
+"metro.start": "Start",
+"metro.stop": "Stop",
 //: What the tempo number counts, one sentence each.
 "metro.counts.1": "The tempo counts wholes.",
 "metro.counts.2": "The tempo counts halves.",
@@ -6927,12 +6934,23 @@ function _paintWheelCtl(tl) {
     h += b('tr', 'ctl.roll', TL_ICON.dice, null, 'diceRoll()', 'ctl.rollAria');
   } else if (tl === 'metro') {
     h += b('tl', 'ctl.tap', '', null, 'metroTap()', 'ctl.tapAria');
+    // The middle of the wheel starts and stops the metronome, but it is canvas: no key or
+    // screen reader reached it once the panel's Start went (31 Dec 2026). This button lies
+    // over the middle for them; taps pass through it to the wheel, which does the same.
+    h += '<button type="button" class="hub" aria-label="' + ta(_metroOn ? 'metro.stop' : 'metro.start') + '" onclick="metroToggle()"></button>';
     if (_pro) h += b('tr', 'ctl.drone', TL_ICON.drone, !!_drone, 'droneToggle()', 'ctl.droneAria');
   } else if (tl === 'prog') {
     h += b('tl', 'ctl.loop', TL_ICON.loop, _pg.loop, "progToggle('loop')", 'ctl.loopAria');
     if (_pg.id) h += b('tr', 'ctl.twist', TL_ICON.shuffle, null, 'progTwist()', 'ctl.twistAria');
   }
+  // Repainting replaces the buttons; a keyboard user who just pressed one keeps focus on
+  // its successor, or Enter would land nowhere the second time.
+  var ae = document.activeElement, act = ae && el.contains(ae) ? ae.getAttribute('onclick') : null;
   el.innerHTML = h;
+  if (act) {
+    var nb = el.querySelector('button[onclick="' + act.replace(/"/g, '\\"') + '"]');
+    if (nb) nb.focus({ preventScroll: true });
+  }
 }
 function _diceHTML() {
   // [pref, label, spoken name]. "Maj/min", not "Major/minor": with the full word the four

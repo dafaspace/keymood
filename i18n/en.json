@@ -1013,6 +1013,15 @@
     "text": "Write it as 7/8, 2+2+3/8 or 6/8 3/4 - up to 64 pulses in all.",
     "hash": "b40837104e"
   },
+  "metro.start": {
+    "text": "Start",
+    "hash": "952f375412",
+    "note": "The spoken name of the middle of the wheel while the metronome is open (it starts and stops it)."
+  },
+  "metro.stop": {
+    "text": "Stop",
+    "hash": "9e253470c8"
+  },
   "metro.counts.1": {
     "text": "The tempo counts wholes.",
     "hash": "6a703b37b1",

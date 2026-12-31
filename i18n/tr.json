@@ -3626,5 +3626,13 @@
   "move.newNotes.other": {
     "text": "{n} yeni ses",
     "from": "a5e20e168c"
+  },
+  "metro.start": {
+    "text": "Başlat",
+    "from": "952f375412"
+  },
+  "metro.stop": {
+    "text": "Durdur",
+    "from": "9e253470c8"
   }
 }

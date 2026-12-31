@@ -3650,5 +3650,13 @@
   "move.newNotes.other": {
     "text": "{n} צלילים חדשים",
     "from": "a5e20e168c"
+  },
+  "metro.start": {
+    "text": "התחלה",
+    "from": "952f375412"
+  },
+  "metro.stop": {
+    "text": "עצירה",
+    "from": "9e253470c8"
   }
 }

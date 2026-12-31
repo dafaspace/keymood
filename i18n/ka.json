@@ -3626,5 +3626,13 @@
   "move.newNotes.other": {
     "text": "{n} ახალი ბგერა",
     "from": "a5e20e168c"
+  },
+  "metro.start": {
+    "text": "დაწყება",
+    "from": "952f375412"
+  },
+  "metro.stop": {
+    "text": "გაჩერება",
+    "from": "9e253470c8"
   }
 }

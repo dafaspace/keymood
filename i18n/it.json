@@ -3650,5 +3650,13 @@
   "move.newNotes.other": {
     "text": "{n} note nuove",
     "from": "a5e20e168c"
+  },
+  "metro.start": {
+    "text": "Avvia",
+    "from": "952f375412"
+  },
+  "metro.stop": {
+    "text": "Ferma",
+    "from": "9e253470c8"
   }
 }

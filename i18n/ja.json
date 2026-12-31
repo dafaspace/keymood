@@ -3602,5 +3602,13 @@
   "move.newNotes.other": {
     "text": "新しい音{n}つ",
     "from": "a5e20e168c"
+  },
+  "metro.start": {
+    "text": "開始",
+    "from": "952f375412"
+  },
+  "metro.stop": {
+    "text": "停止",
+    "from": "9e253470c8"
   }
 }
