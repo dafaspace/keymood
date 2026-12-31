@@ -935,10 +935,6 @@
     "text": "{name}：このまま",
     "from": "ac083877b9"
   },
-  "dice.roll": {
-    "text": "振る",
-    "from": "03d4b05666"
-  },
   "dice.stop": {
     "text": "停止",
     "from": "9e253470c8"
@@ -982,18 +978,6 @@
   "metro.invalid": {
     "text": "7/8、2+2+3/8、6/8 3/4のように入力してください。パルスは合計64までです。",
     "from": "b40837104e"
-  },
-  "metro.start": {
-    "text": "開始",
-    "from": "952f375412"
-  },
-  "metro.stop": {
-    "text": "停止",
-    "from": "9e253470c8"
-  },
-  "metro.tapTempo": {
-    "text": "タップテンポ",
-    "from": "bee03e8bbf"
   },
   "metro.counts.1": {
     "text": "テンポは全音符で数えます。",
@@ -1735,10 +1719,6 @@
     "text": "次のキー",
     "from": "3d880772f1"
   },
-  "assist.legend": {
-    "text": "明るく/暗く = 響きの明暗 &nbsp;·&nbsp; シームレス{arrow}カット = 移行の大きさ",
-    "from": "6298d93295"
-  },
   "assist.moreBolder": {
     "text": "さらに表示 - 大胆なキー",
     "from": "0f079ec47a"
@@ -1748,48 +1728,24 @@
     "from": "526cb7425a"
   },
   "move.muchBrighter": {
-    "text": "ずっと明るく",
-    "from": "da921c44a2"
+    "text": "ずっと明るい響き",
+    "from": "dc8014bc73"
   },
   "move.brighter": {
-    "text": "明るく",
-    "from": "f545eda98f"
+    "text": "より明るい響き",
+    "from": "81ddfe88e6"
   },
   "move.same": {
     "text": "同じ明るさ",
-    "from": "059518684c"
+    "from": "182fa9cd64"
   },
   "move.darker": {
-    "text": "暗く",
-    "from": "520f62c5b9"
+    "text": "より暗い響き",
+    "from": "277e285f2a"
   },
   "move.muchDarker": {
-    "text": "ずっと暗く",
-    "from": "84e98b9fec"
-  },
-  "hard.0": {
-    "text": "シームレス",
-    "from": "662a2c3a94"
-  },
-  "hard.1": {
-    "text": "ソフト",
-    "from": "968c009e49"
-  },
-  "hard.2": {
-    "text": "ミディアム",
-    "from": "d404968ea9"
-  },
-  "hard.3": {
-    "text": "ハード",
-    "from": "20a89915f1"
-  },
-  "hard.4": {
-    "text": "超ハード",
-    "from": "5017214025"
-  },
-  "hard.5": {
-    "text": "カット",
-    "from": "38d13bda5c"
+    "text": "ずっと暗い響き",
+    "from": "a4ff521f3a"
   },
   "tip.relMinor": {
     "text": "平行短調 - 調号が同じ",
@@ -3638,5 +3594,13 @@
   "lib.le-sol-fi-sol.why": {
     "text": "ベースが♭6から5へ下がり、♯4へ滑ってまた上がるので、最初の3つのコードが増六のようなアプローチとなり、ドミナントを影で包みます。",
     "from": "107ca17024"
+  },
+  "move.sameNotes": {
+    "text": "同じ音",
+    "from": "cd2bc7f504"
+  },
+  "move.newNotes.other": {
+    "text": "新しい音{n}つ",
+    "from": "a5e20e168c"
   }
 }

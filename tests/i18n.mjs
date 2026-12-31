@@ -53,7 +53,6 @@ for (const p of src.lib) family.push('pmode.' + p.tonic);
 for (const id of grab(/\['(\w+)', \[/g, block('var PROG_FAMILIES', '\n];'))) family.push('pg.fam.' + id);
 for (const id of grab(/'(\w+)'/g, block('var ALL_REL_KEYS', ';'))) family.push('rel.' + id, 'rel.' + id + '.text');
 for (const id of grab(/\{id:'(\w+)'/g, block('var DJMOVES', '\n];'))) family.push('dj.' + id, 'dj.' + id + '.sub');
-for (let i = 0; i <= 5; i++) family.push('hard.' + i);
 for (const d of [1, 2, 4, 8, 16, 32, 64]) family.push('metro.counts.' + d, 'metro.dotted.' + d);
 const devs = grab(/\{ id: '(\w+)', L: \d, needs:/g);
 if (devs.length < 20) fail(`Twist: only ${devs.length} devices found in TWIST_DEVS`);

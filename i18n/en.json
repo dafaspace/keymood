@@ -95,6 +95,14 @@
     "text": "Hide",
     "hash": "34d8b60fe2"
   },
+  "panel.minorRing": {
+    "text": "Minor ring",
+    "hash": "d828c5d20e"
+  },
+  "panel.minorRingTip": {
+    "text": "Show the minor (inner) ring",
+    "hash": "96bfe4f21a"
+  },
   "set.awake": {
     "text": "Keep screen on",
     "hash": "d984efac3b"
@@ -538,14 +546,6 @@
     "hash": "cc7acba469",
     "note": "\"3♯ (F♯ C♯ G♯) · Bright\": the signature, its notes, the mode's mood word."
   },
-  "panel.minorRing": {
-    "text": "Minor ring",
-    "hash": "d828c5d20e"
-  },
-  "panel.minorRingTip": {
-    "text": "Show the minor (inner) ring",
-    "hash": "96bfe4f21a"
-  },
   "panel.scale": {
     "text": "Scale",
     "hash": "a29f025627"
@@ -968,10 +968,6 @@
     "text": "{name}, stays as it is",
     "hash": "ac083877b9"
   },
-  "dice.roll": {
-    "text": "Roll",
-    "hash": "03d4b05666"
-  },
   "dice.stop": {
     "text": "Stop",
     "hash": "9e253470c8"
@@ -1016,18 +1012,6 @@
   "metro.invalid": {
     "text": "Write it as 7/8, 2+2+3/8 or 6/8 3/4 - up to 64 pulses in all.",
     "hash": "b40837104e"
-  },
-  "metro.start": {
-    "text": "Start",
-    "hash": "952f375412"
-  },
-  "metro.stop": {
-    "text": "Stop",
-    "hash": "9e253470c8"
-  },
-  "metro.tapTempo": {
-    "text": "Tap tempo",
-    "hash": "bee03e8bbf"
   },
   "metro.counts.1": {
     "text": "The tempo counts wholes.",
@@ -1789,11 +1773,6 @@
     "text": "Next key",
     "hash": "3d880772f1"
   },
-  "assist.legend": {
-    "text": "brighter/darker = tone shift &nbsp;·&nbsp; Seamless{arrow}Cut = how big the jump",
-    "hash": "6298d93295",
-    "note": "{arrow} is drawn by the app (an arrow that turns round in a right-to-left language). \"Seamless\" and \"Cut\" are hard.0 and hard.5."
-  },
   "assist.moreBolder": {
     "text": "More - bolder keys",
     "hash": "0f079ec47a"
@@ -1803,50 +1782,40 @@
     "hash": "526cb7425a"
   },
   "move.muchBrighter": {
-    "text": "much brighter",
-    "hash": "da921c44a2",
-    "note": "How the light changes from the key you are in to the suggested one."
+    "text": "sounds much brighter",
+    "hash": "dc8014bc73",
+    "note": "How the sound's brightness changes from the key you are in to the suggested one. Shown on the suggestion card with no legend, so it must explain itself."
   },
   "move.brighter": {
-    "text": "brighter",
-    "hash": "f545eda98f"
+    "text": "sounds brighter",
+    "hash": "81ddfe88e6"
   },
   "move.same": {
-    "text": "same light",
-    "hash": "059518684c"
+    "text": "same brightness",
+    "hash": "182fa9cd64"
   },
   "move.darker": {
-    "text": "darker",
-    "hash": "520f62c5b9"
+    "text": "sounds darker",
+    "hash": "277e285f2a"
   },
   "move.muchDarker": {
-    "text": "much darker",
-    "hash": "84e98b9fec"
+    "text": "sounds much darker",
+    "hash": "a4ff521f3a"
   },
-  "hard.0": {
-    "text": "Seamless",
-    "hash": "662a2c3a94",
-    "note": "How big the join is, from no seam (Seamless) to a scene change (Cut). One word on a small chip."
+  "move.sameNotes": {
+    "text": "same notes",
+    "hash": "cd2bc7f504",
+    "note": "How big the jump is: how many of the seven scale notes change from the key you are in to the suggested one. sameNotes is none; {n} is 1 to 5. A short chip."
   },
-  "hard.1": {
-    "text": "Soft",
-    "hash": "968c009e49"
+  "move.newNotes.one": {
+    "text": "{n} new note",
+    "hash": "a5e20e168c",
+    "plural": true
   },
-  "hard.2": {
-    "text": "Medium",
-    "hash": "d404968ea9"
-  },
-  "hard.3": {
-    "text": "Hard",
-    "hash": "20a89915f1"
-  },
-  "hard.4": {
-    "text": "Very hard",
-    "hash": "5017214025"
-  },
-  "hard.5": {
-    "text": "Cut",
-    "hash": "38d13bda5c"
+  "move.newNotes.other": {
+    "text": "{n} new notes",
+    "hash": "a5e20e168c",
+    "plural": true
   },
   "tip.relMinor": {
     "text": "relative minor - same key signature",

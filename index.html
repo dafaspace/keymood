@@ -110,14 +110,14 @@ body { font: 400 15px/1.4 var(--font); background: var(--bg); color: var(--text)
 h1, .wm-txt { letter-spacing: .08em; }                     /* was .10em - loose even for caps */
 .seg-btn, .ta-seg, .etile, .pal-btn, .key-sub, .ctx-line, .cp, .hl-pill,
 .nk, .sn, .rel-memo, .quiz-hint, .more-btn, .sugg-hard, .sd-item { letter-spacing: .01em; }   /* 11px */
-.mb-mode, .mb-mood, .nl, .sugg-cam, .sugg-bright, .axis-legend,
+.mb-mode, .mb-mood, .nl, .sugg-cam, .sugg-bright,
 .recipe-hint, .metro-btn, .cp span, .rel-desc, .sd-to { letter-spacing: .02em; }              /* 10px */
 
 /* LEADING, only where the text actually WRAPS. A blanket line-height would have inflated
    every single-line pill and chip and eaten the phone's no-scroll budget for nothing -
    the panel already overflows 47px in Tonal + More. These are the nodes measured to run
    to two or more lines at 375px. */
-.axis-legend, .recipe-hint, .empty, .set-label, .sugg-tip { line-height: 1.45; }
+.recipe-hint, .empty, .set-label, .sugg-tip { line-height: 1.45; }
 /* ...and taken back off the boxes that are single-line by construction. A base leading
    is right for copy and pure cost for a chip: inheriting 1.4 added 24px to Tonal + More
    without making one pill more readable. Measured back to +2px after this. */
@@ -414,21 +414,29 @@ html:lang(ar) body * { letter-spacing: 0 !important; }
   .mood-pad .etile-dot.active .dot { transform:scale(1.31); }
 }
 /* Relation tiles (Assist > Relations lens) - no hue, neutral active state */
-.etile.rel { border-inline-start-color:var(--bd2); }
-.etile.rel.active { background:var(--text); color:var(--bg); border-color:var(--text); font-weight:600; }
+/* DJ move tiles too (Dafa, 31 Dec 2026, less-ui review): their five hues looked like key
+   colours on a wheel where colour means a key, and meant nothing. */
+.etile.rel, .etile.mv { border-inline-start-color:var(--bd2); }
+.etile.rel.active, .etile.mv.active { background:var(--text); color:var(--bg); border-color:var(--text); font-weight:600; }
 .rel-memo { font-size:11px; line-height:1.5; color:var(--text2); margin-top:8px; padding:9px 11px; background:var(--bg2); border-radius: 10px; border:0.5px solid var(--bd); }
-.axis-legend { font-size:10px; color:var(--text3); margin:2px 0 6px; }
 .sugg-list { display:flex; flex-direction:column; gap:4px; }
 /* Fixed-height single-row card so switching suggestions never resizes it.
    44px = a real tap target (was 34px, flagged by every design review). */
-.sugg-card { display:grid; grid-template-columns:auto auto 1fr auto; align-items:center; gap:8px; width:100%; height:44px; text-align:start; padding:0 12px; border-radius: 10px; border:0.5px solid var(--bd); background:var(--bg2); cursor:pointer; font-family:var(--font); transition:background .12s; }
+.sugg-card { display:grid; grid-template-columns:auto auto auto 1fr auto; align-items:center; gap:8px; width:100%; height:44px; text-align:start; padding:0 12px; border-radius: 10px; border:0.5px solid var(--bd); background:var(--bg2); cursor:pointer; font-family:var(--font); transition:background .12s; }
 /* Camelot hidden by default (see showCamHere) - 3 columns instead of 4 so bright/hard
    don't get squeezed into the column meant for the (now absent) Camelot chip. */
-.sugg-card.no-cam { grid-template-columns:auto 1fr auto; }
+.sugg-card.no-cam { grid-template-columns:auto auto 1fr auto; }
+/* The card's number, drawn like its badge on the wheel: a ring, not a filled disc. */
+.sugg-n { display:inline-flex; align-items:center; justify-content:center; width:20px; height:20px; box-sizing:border-box;
+  border-radius:50%; border:1.2px solid var(--text3); font-size:11px; font-weight:600; line-height:1; color:var(--text2);
+  font-variant-numeric: tabular-nums; }
 .sugg-card:hover { background:var(--bg3); }
 .sugg-key { font-size:13px; font-weight:500; color:var(--text); }
 .sugg-cam { font-size:10px; color:var(--text3); }
-.sugg-bright { font-size:10px; color:var(--text2); overflow:hidden; white-space:nowrap; text-overflow:ellipsis; }
+/* Up to two lines: the label explains itself now ("sounds brighter"), and in Georgian at
+   320 px one line cut it to "უფრო ნათლად ჟღ..." (31 Dec 2026). The 44 px card holds two. */
+.sugg-bright { font-size:10px; line-height:1.2; color:var(--text2); overflow:hidden; display:-webkit-box;
+  -webkit-box-orient:vertical; -webkit-line-clamp:2; line-clamp:2; overflow-wrap:break-word; }
 .sugg-hard { font-size:10px; font-weight:600; color:var(--text2); padding:1px 7px; border-radius:10px; background:var(--bg); border:0.5px solid var(--bd2); justify-self:end; white-space:nowrap; }
 .more-btn { width:100%; margin-top:5px; padding:6px; font-size:11px; color:var(--text3); background:none; border:0.5px dashed var(--bd2); border-radius:8px; cursor:pointer; font-family:var(--font); transition:all .12s; }
 .more-btn:hover { color:var(--text2); background:var(--bg2); }
@@ -587,8 +595,8 @@ html:lang(ar) body * { letter-spacing: 0 !important; }
      a name breaks only between words, and a word still too long for its box is drawn
      smaller (Russian "миксолидийский" was hyphenated mid-word, 18 Dec). */
   .mode-strip.two { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-  .mode-strip.two .mbtn { min-width: 0; }
-  .mode-strip.two .mb-mode { white-space: normal; text-align: center; overflow-wrap: normal;
+  .mode-strip.two .mbtn { min-width: 0; padding-inline: 1px; }
+  .mode-strip.two .mb-mode { white-space: normal; text-align: center; overflow-wrap: normal; word-break: keep-all; letter-spacing: 0;
                              -webkit-hyphens: manual; hyphens: manual; line-height: 1.15; }
   .mbtn .mb-mood { display: none; }
   .mode-div { display: none; }
@@ -636,6 +644,12 @@ canvas:focus-visible { outline-offset: 3px; }
   border: 0; margin: 0; font: inherit; font-size: 10px; line-height: 1; color: var(--text2);
   background: var(--bg2); cursor: pointer; -webkit-appearance: none; appearance: none; text-box: normal; white-space: nowrap; }
 .wheel-ctl button.tl { left: 0; } .wheel-ctl button.tr { right: 0; }
+/* Tap tempo is tapped four times in a row and is now its only button (Dafa, 31 Dec 2026,
+   less-ui review: the panel's "Tap tempo" went), so it gets a bigger target. 15vw is 56 px
+   at 375, which clears the wheel's rim by about 9 px; on a 320 phone 56 px would cover the
+   rim by 4, so it follows the width down (measured). Never under the 44 px floor. */
+.wheel-ctl button.big { min-width: max(44px, min(56px, 15vw)); height: max(44px, min(56px, 15vw)); border-radius: 999px;
+  font-size: 12px; font-weight: 600; }
 .wheel-ctl button.on { color: var(--text); box-shadow: inset 0 0 0 1.5px var(--text); font-weight: 600; }
 .wheel-ctl button:active { transform: scale(.94); transition-duration: 0s; }
 /* The tool's switch and its tempo stay at the top of the scrolling column while its
@@ -752,7 +766,7 @@ canvas:focus-visible { outline-offset: 3px; }
             font-variant-numeric: tabular-nums; }
 .tl-meter[aria-invalid="true"] { box-shadow: inset 0 0 0 1px #d0453b; }
 .tl-mnote { margin:6px 0 12px; }
-.phead { padding: 9px 13px; border-bottom: 0.5px solid var(--bd); font-size: 12px; font-weight: 500; color: var(--text2); display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
+.phead { padding: 9px 13px; border-bottom: 0.5px solid var(--bd); font-size: 12px; font-weight: 500; color: var(--text2); display: flex; flex-wrap: wrap; align-items: center; gap: 6px; flex-shrink: 0; }
 .sw { width: 10px; height: 10px; border-radius: 50%; display: inline-block; flex-shrink: 0; }
 .pbody { padding: 11px 13px; overflow-y: auto; }
 /* Transpose stepper - lives next to the key name (pitch-shift is core to Assist).
@@ -847,7 +861,7 @@ canvas:focus-visible { outline-offset: 3px; }
   <!-- The mark is drawn from the LIVE palette (see paintWordmark), so the app's own
        identity changes colour with the wheel it draws. Version moved into Settings -
        a build number doesn't belong in a product's name. -->
-  <h1 style="pointer-events:none"><canvas id="wm" width="44" height="44" aria-hidden="true" dir="ltr"></canvas><span class="wm-txt">Keymood</span></h1>
+  <h1 style="pointer-events:none"><canvas id="wm" width="44" height="44" aria-hidden="true" dir="ltr"></canvas><span class="wm-txt" dir="ltr">Keymood</span></h1>
   <div style="flex:1"></div>
   <div class="util">
     <!-- Shown once the stored code (if any) has been checked, so a Pro device never
@@ -896,6 +910,17 @@ canvas:focus-visible { outline-offset: 3px; }
         <div class="seg" role="group" aria-label="Key signature ring" data-t-attr="aria-label:set.keySigsAria">
           <button type="button" class="seg-btn active" id="seg-acc-on"  onclick="setAccRing(true)"  title="Show the accidental count for every key on the inner ring" data-t-attr="title:set.showTip" data-t="set.show">Show</button>
           <button type="button" class="seg-btn"        id="seg-acc-off" onclick="setAccRing(false)" title="Strip the wheel back to the keys alone" data-t-attr="title:set.hideTip" data-t="set.hide">Hide</button>
+        </div>
+      </div>
+      <!-- The minor (inner) ring, a wheel setting like the key signatures. It sat in the
+           Tonal panel's header row until v2.23.0, which cost that row about 50 px of the main
+           screen (Dafa, 31 Dec 2026, less-ui review). Tonal only: Modal never shows the minor
+           ring and Assist always does. -->
+      <div class="set-row">
+        <span class="set-label" data-t="panel.minorRing">Minor ring</span>
+        <div class="seg" role="group" aria-label="Show the minor (inner) ring" data-t-attr="aria-label:panel.minorRingTip">
+          <button type="button" class="seg-btn active" id="seg-min-on"  onclick="setMinorRing(true)"  data-t="set.show">Show</button>
+          <button type="button" class="seg-btn"        id="seg-min-off" onclick="setMinorRing(false)" data-t="set.hide">Hide</button>
         </div>
       </div>
       <!-- Keep the screen on while Keymood is open, not only while something plays (Dafa,
@@ -1340,7 +1365,6 @@ var I18N_EN = {
 //: {name} is a chip's name (dice.key, dice.majminName ...).
 "dice.chipOn": "{name}, changes on the next roll",
 "dice.chipOff": "{name}, stays as it is",
-"dice.roll": "Roll",
 "dice.stop": "Stop",
 "dice.again": "Play again",
 "dice.continue": "Continue",
@@ -1355,9 +1379,6 @@ var I18N_EN = {
 "metro.placeholder": "3+3+2/8 or 6/8 3/4",
 "metro.anyAria": "Any meter, for example 3+3+2/8 or 6/8 3/4",
 "metro.invalid": "Write it as 7/8, 2+2+3/8 or 6/8 3/4 - up to 64 pulses in all.",
-"metro.start": "Start",
-"metro.stop": "Stop",
-"metro.tapTempo": "Tap tempo",
 //: What the tempo number counts, one sentence each.
 "metro.counts.1": "The tempo counts wholes.",
 "metro.counts.2": "The tempo counts halves.",
@@ -1561,23 +1582,18 @@ var I18N_EN = {
 "assist.bpmRange": "{lo}-{hi} BPM",
 "assist.pickMove": "Pick a move above to see where to go next.",
 "assist.nextKey": "Next key",
-//: {arrow} is drawn by the app (an arrow that turns round in a right-to-left language). "Seamless" and "Cut" are hard.0 and hard.5.
-"assist.legend": "brighter/darker = tone shift &nbsp;·&nbsp; Seamless{arrow}Cut = how big the jump",
 "assist.moreBolder": "More - bolder keys",
 "assist.less": "Less",
-//: How the light changes from the key you are in to the suggested one.
-"move.muchBrighter": "much brighter",
-"move.brighter": "brighter",
-"move.same": "same light",
-"move.darker": "darker",
-"move.muchDarker": "much darker",
-//: How big the join is, from no seam (Seamless) to a scene change (Cut). One word on a small chip.
-"hard.0": "Seamless",
-"hard.1": "Soft",
-"hard.2": "Medium",
-"hard.3": "Hard",
-"hard.4": "Very hard",
-"hard.5": "Cut",
+//: How the sound's brightness changes from the key you are in to the suggested one. Shown on the suggestion card with no legend, so it must explain itself.
+"move.muchBrighter": "sounds much brighter",
+"move.brighter": "sounds brighter",
+"move.same": "same brightness",
+"move.darker": "sounds darker",
+"move.muchDarker": "sounds much darker",
+//: How big the jump is: how many of the seven scale notes change from the key you are in to the suggested one. sameNotes is none; {n} is 1 to 5. A short chip.
+"move.sameNotes": "same notes",
+"move.newNotes.one": "{n} new note",
+"move.newNotes.other": "{n} new notes",
 "tip.relMinor": "relative minor - same key signature",
 "tip.relMajor": "relative major - same key signature",
 "tip.dominant": "dominant - one accidental apart",
@@ -2340,7 +2356,11 @@ function _fitWordmark() {
   var bar = document.querySelector('.appbar'), w = bar && bar.querySelector('.wm-txt');
   if (!w) return;
   bar.classList.remove('wm-off');
-  if (w.scrollWidth > w.clientWidth + 0.5) bar.classList.add('wm-off');
+  // The text's own width, not scrollWidth: scrollWidth rounds, and Arabic's Get Pro left the
+  // name a 61.6 px box for 62.3 px of text (31 Dec 2026), so it read KEYMO... while the
+  // test said fine. Both sides fractional.
+  var r = document.createRange(); r.selectNodeContents(w);
+  if (r.getBoundingClientRect().width > w.getBoundingClientRect().width + 0.05) bar.classList.add('wm-off');
 }
 // The wordmark is a 12-slice miniature of the wheel, drawn from the LIVE palette, so
 // the app's identity carries whichever colour system the user chose.
@@ -2400,15 +2420,23 @@ function onToggleMinor() { savePref('minor', document.getElementById('cb-minor')
 function minorRingShown() {
   return appMode === 'assist' || (appMode === 'tonal' && document.getElementById('cb-minor').checked);
 }
-// Minor-ring toggle (Tonal panel header) flips the hidden cb-minor state, redraws
-// the wheel, and re-renders the panel so the toggle's active state updates.
-function toggleMinorRing() {
-  var cb = document.getElementById('cb-minor');
-  cb.checked = !cb.checked;
+// The minor-ring setting (Settings, beside the key signatures) sets the hidden cb-minor
+// state, redraws the wheel and repaints its two buttons.
+function setMinorRing(on) {
+  document.getElementById('cb-minor').checked = !!on;
   onToggleMinor();   // saves pref + redraws the wheel
-  updatePanel();     // refresh the toggle's active state
+  updateMinorSeg();
+  updatePanel();
 }
-window.toggleMinorRing = toggleMinorRing;
+function updateMinorSeg() {
+  var on = document.getElementById('cb-minor').checked;
+  [['seg-min-on', true], ['seg-min-off', false]].forEach(function(p) {
+    var b = document.getElementById(p[0]); if (!b) return;
+    b.classList.toggle('active', on === p[1]);
+    b.setAttribute('aria-pressed', on === p[1] ? 'true' : 'false');
+  });
+}
+window.setMinorRing = setMinorRing;
 window.onToggleMinor = onToggleMinor;
 function _setSettingsOpen(open) {
   document.getElementById('settings-pop').style.display = open ? 'flex' : 'none';
@@ -3655,7 +3683,8 @@ function _fitModeStrip() {
   if (over) {
     strip.classList.add('two');
     [].forEach.call(strip.querySelectorAll('.mb-mode'), function(e) {
-      var avail = e.clientWidth, sw = e.scrollWidth;
+      // The button's own width: the name is a centred flex item that grows past it.
+      var avail = e.parentElement.clientWidth - 2, sw = e.scrollWidth;
       if (sw > avail + 0.5) e.style.fontSize = Math.max(8, 10 * avail / sw).toFixed(1) + 'px';
     });
     return;
@@ -3929,24 +3958,10 @@ function updatePanel() {
       + sdList[i].chord + '<span class="sd-to"><span class="flip">→</span> '+sdList[i].resolves+'</span></button>';
   }
 
-    // Minor-ring toggle lives in the Tonal panel header (TA-toggle style), since the
-    // inner ring is optional only here. Modal hides minor; Assist always shows it.
-    // role="switch" + aria-checked, not a lone button in a segmented-control shell.
-    // It is an on/off, but it was wearing .ta-toggle - the same container the Assist
-    // lens picker uses for "one of three" - so the same component meant two different
-    // things on adjacent screens, and assistive tech was told nothing about its state
-    // at all (the selection was a CSS class).
-    var _minOn = document.getElementById('cb-minor').checked;
-    var minorTog = appMode==='tonal'
-      ? '<div class="ta-toggle single" style="margin-inline-start:auto"><button class="ta-seg'
-        +(_minOn?' active':'')+'" role="switch" aria-checked="'+(_minOn?'true':'false')
-        +'" onclick="toggleMinorRing()" title="'+ta('panel.minorRingTip')+'">'+t('panel.minorRing')+'</button></div>'
-      : '';
-    // phead is FUNCTIONAL (swatch + the minor-ring control) - key-big right below is
-    // the single place the key's IDENTITY (name/Camelot) is printed, so it isn't said
-    // twice in a ~13px-tall strip.
+    // No header row (Dafa, 31 Dec 2026, less-ui review): its dot repeated the colour of the
+    // raised sector and the tonic note, and its minor-ring switch moved to Settings. key-big
+    // is the one place the key's name is printed.
     panel.innerHTML =
-    '<div class="phead"><span class="sw" style="background:'+col+'"></span>'+minorTog+'</div>' +
     '<div class="pbody">' +
       '<div class="key-big">'+keyLine+camLabel+tStepHTML()+'</div>' +
       // Naming which notes the accidentals ARE (the ring only shows the count) -
@@ -6903,7 +6918,7 @@ function _paintWheelCtl(tl) {
   var el = document.getElementById('wheelctl');
   if (!el) return;
   function b(pos, label, icon, on, act, aria) {
-    return '<button type="button" class="' + pos + (on ? ' on' : '') + '"' + (on !== null ? ' aria-pressed="' + !!on + '"' : '') +
+    return '<button type="button" class="' + pos + (on ? ' on' : '') + (act === 'metroTap()' ? ' big' : '') + '"' + (on !== null ? ' aria-pressed="' + !!on + '"' : '') +
            ' aria-label="' + ta(aria) + '" onclick="' + act + '">' + icon + t(label) + '</button>';
   }
   var h = '';
@@ -6946,13 +6961,12 @@ function _diceHTML() {
       return '<div class="' + ((_dice.playing >= 0 ? _dice.playing : _dicePausedAt()) === k ? 'now' : '') + '"><b>' + c.num + '</b>' + c.name + '</div>';
     }).join('') + '</div>';
     var dPlaying = _lp && _lp.tag === 'dice', dPaused = !dPlaying && _dicePausedAt() >= 0;
-    h += '<div class="tl-btns"><button type="button" class="tl-btn pri" onclick="diceRoll()">' + TL_ICON.dice +
-         t('dice.roll') + '</button><button type="button" class="tl-btn" onclick="' + (dPlaying ? 'diceStop()' : dPaused ? 'diceContinue()' : 'dicePlay()') + '">' +
+    // Roll lives on the wheel: its middle and the corner button (Dafa, 31 Dec 2026, less-ui
+    // review: three Roll buttons on one screen). Stop / Continue / Again stays here.
+    h += '<div class="tl-btns"><button type="button" class="tl-btn" onclick="' + (dPlaying ? 'diceStop()' : dPaused ? 'diceContinue()' : 'dicePlay()') + '">' +
          t(dPlaying ? 'dice.stop' : dPaused ? 'dice.continue' : 'dice.again') + '</button></div>';
   } else {
-    h += '<div class="tl-btns"><button type="button" class="tl-btn pri" onclick="diceRoll()">' + TL_ICON.dice +
-         t('dice.roll') + '</button></div>' +
-         '<p class="tl-note">' + t('dice.help') + '</p>';
+    h += '<p class="tl-note">' + t('dice.help') + '</p>';
   }
   return h + '</div>';
 }
@@ -6975,9 +6989,9 @@ function _metroHTML() {
        ' autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="' + ta('metro.placeholder') + '"' +
        ' aria-label="' + ta('metro.anyAria') + '" aria-describedby="tl-mnote"' +
        ' onchange="metroMeterInput(this)" onkeydown="if (event.key === \'Enter\') this.blur()">' +
-       '<div class="tl-note tl-mnote" id="tl-mnote">' + meterUnitSentence(M.unit) + '</div>' +
-       '<div class="tl-btns"><button type="button" class="tl-btn pri" onclick="metroToggle()">' +
-       t(_metroOn ? 'metro.stop' : 'metro.start') + '</button><button type="button" class="tl-btn" onclick="metroTap()">' + t('metro.tapTempo') + '</button></div>';
+       '<div class="tl-note tl-mnote" id="tl-mnote">' + meterUnitSentence(M.unit) + '</div>';
+  // Start / Stop is the middle of the wheel and Tap tempo its corner button (Dafa, 31 Dec
+  // 2026, less-ui review: both stood twice on one screen).
   if (_pro) {
     var dOn = !!_drone;
     h += '<div class="tl-lbl">' + t('drone.label') + '</div><div class="tl-chips">' +
@@ -7551,8 +7565,9 @@ function notesChanged(cs,ts){
   for(var i=0;i<12;i++) if((a&(1<<i))&&(b&(1<<i))) sh++;
   return 7-sh;                             // 0..5
 }
-// Seamless, Soft, Medium, Hard, Very Hard, Cut: hard.0 .. hard.5.
-function hardLabel(cs,ts){ return t('hard.'+Math.min(5,notesChanged(cs,ts))); }
+// The chip names the number itself: "same notes", "1 new note" .. "5 new notes" (Dafa, 31 Dec
+// 2026, less-ui review: Seamless..Cut needed a legend line under the list, now gone).
+function hardLabel(cs,ts){ var n = Math.min(5, notesChanged(cs,ts)); return n ? tn('move.newNotes', n) : t('move.sameNotes'); }
 // Technical detail kept for the hover tooltip (pitch shift + modal colour).
 function moveTip(cs,cm,ts,tm,modeLabel){
   var semi=(MROOT[ts]-MROOT[cs]+12)%12; if(semi>6) semi-=12;
@@ -7617,7 +7632,7 @@ function assistSuggest(cs,cm,emoIdx){
     return {slice:s.slice,min:s.min,name:secName(s.slice,s.min),
       cam:camelot(s.slice,s.min),
       bright:moveMood(cs,cm,s.slice,s.min),       // axis 1: brighter / darker
-      hard:hardLabel(cs,s.slice),                  // axis 2: Seamless .. Cut
+      hard:hardLabel(cs,s.slice),                  // axis 2: same notes .. 5 new notes
       tip:moveTip(cs,cm,s.slice,s.min,ml),
       // The card must select EXACTLY the key it names: plain major (Ionian) or plain
       // minor (Aeolian). The emotion's characteristic mode is a recipe HINT, not the
@@ -7767,7 +7782,7 @@ function renderAssistPanel(){
   }else if(assistStyle==='dj'){
     h+='<div class="slabel">'+t('assist.move')+'</div><div class="assist-tiles">';
     for(var i=0;i<DJMOVES.length;i++){
-      h+='<button class="etile mv'+(assistMove===i?' active':'')+'" style="--eh:'+DJMOVES[i].hue+'" '
+      h+='<button class="etile mv'+(assistMove===i?' active':'')+'" '
         +'onclick="setAssistMove('+i+')" title="'+ta('dj.'+DJMOVES[i].id+'.sub')+'">'+t('dj.'+DJMOVES[i].id)+'</button>';
     }
     h+='</div>';
@@ -7854,14 +7869,13 @@ function renderAssistPanel(){
       // so now that the list is the SECONDARY answer. "More" is right there.
       var cap = assistCardCount(sg.length);
       h+='<div class="slabel" style="margin-top:11px">'+lbl+'</div>'
-        // On-screen legend for the two card axes - previously explained only via a
-        // hover title, invisible on the touch-first primary platform.
-        +'<div class="axis-legend">'+t('assist.legend', { arrow: '<span class="flip">→</span>' })+'</div>'
         +'<div class="sugg-list">';
       for(var j=0;j<cap;j++){ var s=sg[j];
-        // A rail in the target key's own colour ties the card to its sector on the
-        // wheel - the panel was entirely grey next to a saturated colour object.
-        h+='<button class="sugg-card'+(showCamHere?'':' no-cam')+'" aria-description="'+_attr(s.tip)+'" style="border-inline-start:3px solid '+SYNTH[s.slice]+'" onclick="assistPick('+s.slice+','+(s.min?1:0)+','+s.modeIdx+')">'
+        // The card carries the same number as its badge on the wheel (Dafa, 31 Dec 2026,
+        // less-ui review). It replaced a rail in the key's sector colour, which failed in
+        // Zebra (two greys) and was shared by a key and its relative.
+        h+='<button class="sugg-card'+(showCamHere?'':' no-cam')+'" aria-description="'+_attr(s.tip)+'" onclick="assistPick('+s.slice+','+(s.min?1:0)+','+s.modeIdx+')">'
+          +'<span class="sugg-n" aria-hidden="true">'+(j+1)+'</span>'
           +'<span class="sugg-key">'+s.name+'</span>'
           +(showCamHere?'<span class="sugg-cam">'+s.cam+'</span>':'')
           +'<span class="sugg-bright">'+s.bright+'</span>'
@@ -7995,6 +8009,7 @@ function _flashShare(msg) {
   else if (notation === 'solfege') document.getElementById('cb-sol').checked = true;
   var minorPref = loadPref('minor', true);
   document.getElementById('cb-minor').checked = minorPref;
+  updateMinorSeg();
   // Sound icon markup is hardcoded to "on" in the HTML; sync it to the loaded pref
   // (was resetting to on every load regardless of the user's last choice).
   _paintSoundBtn();   // was icon-only, and only when muted - so the class never appeared on load
@@ -8015,6 +8030,7 @@ function _flashShare(msg) {
     curPalette = p.get('pal'); SYNTH = PALETTES[curPalette];
   }
   if (p.get('minor') === '0') document.getElementById('cb-minor').checked = false;
+  updateMinorSeg();
   // The app should never open doing nothing ("Shazam-simple": always populated,
   // never an empty wheel + "tap a key" as the first thing a new visitor sees).
   // Silent - no auto-playing audio on load. A malformed ?key= falls back here too,

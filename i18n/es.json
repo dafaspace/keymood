@@ -951,10 +951,6 @@
     "text": "{name}, se queda como está",
     "from": "ac083877b9"
   },
-  "dice.roll": {
-    "text": "Lanzar",
-    "from": "03d4b05666"
-  },
   "dice.stop": {
     "text": "Parar",
     "from": "9e253470c8"
@@ -998,18 +994,6 @@
   "metro.invalid": {
     "text": "Escríbelo como 7/8, 2+2+3/8 o 6/8 3/4 - hasta 64 pulsos en total.",
     "from": "b40837104e"
-  },
-  "metro.start": {
-    "text": "Iniciar",
-    "from": "952f375412"
-  },
-  "metro.stop": {
-    "text": "Parar",
-    "from": "9e253470c8"
-  },
-  "metro.tapTempo": {
-    "text": "Tap tempo",
-    "from": "bee03e8bbf"
   },
   "metro.counts.1": {
     "text": "El tempo cuenta redondas.",
@@ -1767,10 +1751,6 @@
     "text": "Siguiente tonalidad",
     "from": "3d880772f1"
   },
-  "assist.legend": {
-    "text": "más brillante/más oscura = cambio de color &nbsp;·&nbsp; Fluido{arrow}Corte = tamaño del salto",
-    "from": "6298d93295"
-  },
   "assist.moreBolder": {
     "text": "Más - tonalidades más audaces",
     "from": "0f079ec47a"
@@ -1780,48 +1760,24 @@
     "from": "526cb7425a"
   },
   "move.muchBrighter": {
-    "text": "mucho más brillante",
-    "from": "da921c44a2"
+    "text": "suena mucho más brillante",
+    "from": "dc8014bc73"
   },
   "move.brighter": {
-    "text": "más brillante",
-    "from": "f545eda98f"
+    "text": "suena más brillante",
+    "from": "81ddfe88e6"
   },
   "move.same": {
-    "text": "misma luz",
-    "from": "059518684c"
+    "text": "mismo brillo",
+    "from": "182fa9cd64"
   },
   "move.darker": {
-    "text": "más oscura",
-    "from": "520f62c5b9"
+    "text": "suena más oscuro",
+    "from": "277e285f2a"
   },
   "move.muchDarker": {
-    "text": "mucho más oscura",
-    "from": "84e98b9fec"
-  },
-  "hard.0": {
-    "text": "Fluido",
-    "from": "662a2c3a94"
-  },
-  "hard.1": {
-    "text": "Suave",
-    "from": "968c009e49"
-  },
-  "hard.2": {
-    "text": "Medio",
-    "from": "d404968ea9"
-  },
-  "hard.3": {
-    "text": "Brusco",
-    "from": "20a89915f1"
-  },
-  "hard.4": {
-    "text": "Muy brusco",
-    "from": "5017214025"
-  },
-  "hard.5": {
-    "text": "Corte",
-    "from": "38d13bda5c"
+    "text": "suena mucho más oscuro",
+    "from": "a4ff521f3a"
   },
   "tip.relMinor": {
     "text": "relativa menor - misma armadura",
@@ -3678,5 +3634,21 @@
   "lib.le-sol-fi-sol.why": {
     "text": "El bajo baja del sexto grado rebajado al quinto, se desliza al cuarto elevado y vuelve a subir, así que los tres primeros acordes funcionan como una aproximación de sexta aumentada que envuelve la dominante en sombra.",
     "from": "107ca17024"
+  },
+  "move.sameNotes": {
+    "text": "mismas notas",
+    "from": "cd2bc7f504"
+  },
+  "move.newNotes.one": {
+    "text": "{n} nota nueva",
+    "from": "a5e20e168c"
+  },
+  "move.newNotes.many": {
+    "text": "{n} de notas nuevas",
+    "from": "a5e20e168c"
+  },
+  "move.newNotes.other": {
+    "text": "{n} notas nuevas",
+    "from": "a5e20e168c"
   }
 }

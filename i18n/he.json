@@ -951,10 +951,6 @@
     "text": "{name}, נשאר כמו שהוא",
     "from": "ac083877b9"
   },
-  "dice.roll": {
-    "text": "הטלה",
-    "from": "03d4b05666"
-  },
   "dice.stop": {
     "text": "עצירה",
     "from": "9e253470c8"
@@ -998,18 +994,6 @@
   "metro.invalid": {
     "text": "כתבו כך: 7/8, 2+2+3/8 או 6/8 3/4 - עד 64 פולסים בסך הכול.",
     "from": "b40837104e"
-  },
-  "metro.start": {
-    "text": "התחלה",
-    "from": "952f375412"
-  },
-  "metro.stop": {
-    "text": "עצירה",
-    "from": "9e253470c8"
-  },
-  "metro.tapTempo": {
-    "text": "טמפו בהקשה",
-    "from": "bee03e8bbf"
   },
   "metro.counts.1": {
     "text": "הטמפו סופר שלמים.",
@@ -1767,10 +1751,6 @@
     "text": "הסולם הבא",
     "from": "3d880772f1"
   },
-  "assist.legend": {
-    "text": "בהיר/כהה יותר = שינוי בגוון &nbsp;·&nbsp; ללא תפר{arrow}קאט = גודל הקפיצה",
-    "from": "6298d93295"
-  },
   "assist.moreBolder": {
     "text": "עוד - סולמות נועזים יותר",
     "from": "0f079ec47a"
@@ -1780,48 +1760,24 @@
     "from": "526cb7425a"
   },
   "move.muchBrighter": {
-    "text": "בהיר בהרבה",
-    "from": "da921c44a2"
+    "text": "נשמע בהיר בהרבה",
+    "from": "dc8014bc73"
   },
   "move.brighter": {
-    "text": "בהיר יותר",
-    "from": "f545eda98f"
+    "text": "נשמע בהיר יותר",
+    "from": "81ddfe88e6"
   },
   "move.same": {
-    "text": "אותו אור",
-    "from": "059518684c"
+    "text": "אותה בהירות",
+    "from": "182fa9cd64"
   },
   "move.darker": {
-    "text": "כהה יותר",
-    "from": "520f62c5b9"
+    "text": "נשמע כהה יותר",
+    "from": "277e285f2a"
   },
   "move.muchDarker": {
-    "text": "כהה בהרבה",
-    "from": "84e98b9fec"
-  },
-  "hard.0": {
-    "text": "ללא תפר",
-    "from": "662a2c3a94"
-  },
-  "hard.1": {
-    "text": "רך",
-    "from": "968c009e49"
-  },
-  "hard.2": {
-    "text": "בינוני",
-    "from": "d404968ea9"
-  },
-  "hard.3": {
-    "text": "חד",
-    "from": "20a89915f1"
-  },
-  "hard.4": {
-    "text": "חד מאוד",
-    "from": "5017214025"
-  },
-  "hard.5": {
-    "text": "קאט",
-    "from": "38d13bda5c"
+    "text": "נשמע כהה בהרבה",
+    "from": "a4ff521f3a"
   },
   "tip.relMinor": {
     "text": "המינור המקביל - אותם סימני היתק",
@@ -3678,5 +3634,21 @@
   "lib.le-sol-fi-sol.why": {
     "text": "הבס יורד מהשישית המונמכת אל החמישית, מחליק אל הרביעית המוגבהת ומטפס חזרה, כך ששלושת האקורדים הראשונים פועלים כמו גישה של סקסטה מוגדלת שעוטפת את הדומיננטה בצל.",
     "from": "107ca17024"
+  },
+  "move.sameNotes": {
+    "text": "אותם צלילים",
+    "from": "cd2bc7f504"
+  },
+  "move.newNotes.one": {
+    "text": "{n} צליל חדש",
+    "from": "a5e20e168c"
+  },
+  "move.newNotes.two": {
+    "text": "{n} צלילים חדשים",
+    "from": "a5e20e168c"
+  },
+  "move.newNotes.other": {
+    "text": "{n} צלילים חדשים",
+    "from": "a5e20e168c"
   }
 }

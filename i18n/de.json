@@ -943,10 +943,6 @@
     "text": "{name}, bleibt, wie es ist",
     "from": "ac083877b9"
   },
-  "dice.roll": {
-    "text": "Würfeln",
-    "from": "03d4b05666"
-  },
   "dice.stop": {
     "text": "Stopp",
     "from": "9e253470c8"
@@ -990,18 +986,6 @@
   "metro.invalid": {
     "text": "Schreib es als 7/8, 2+2+3/8 oder 6/8 3/4 - insgesamt bis zu 64 Zählzeiten.",
     "from": "b40837104e"
-  },
-  "metro.start": {
-    "text": "Start",
-    "from": "952f375412"
-  },
-  "metro.stop": {
-    "text": "Stopp",
-    "from": "9e253470c8"
-  },
-  "metro.tapTempo": {
-    "text": "Tap Tempo",
-    "from": "bee03e8bbf"
   },
   "metro.counts.1": {
     "text": "Das Tempo zählt Ganze.",
@@ -1751,10 +1735,6 @@
     "text": "Nächste Tonart",
     "from": "3d880772f1"
   },
-  "assist.legend": {
-    "text": "heller/dunkler = Klangfarbe &nbsp;·&nbsp; Nahtlos{arrow}Schnitt = wie groß der Sprung ist",
-    "from": "6298d93295"
-  },
   "assist.moreBolder": {
     "text": "Mehr - kühnere Tonarten",
     "from": "0f079ec47a"
@@ -1764,48 +1744,24 @@
     "from": "526cb7425a"
   },
   "move.muchBrighter": {
-    "text": "viel heller",
-    "from": "da921c44a2"
+    "text": "klingt viel heller",
+    "from": "dc8014bc73"
   },
   "move.brighter": {
-    "text": "heller",
-    "from": "f545eda98f"
+    "text": "klingt heller",
+    "from": "81ddfe88e6"
   },
   "move.same": {
-    "text": "gleiches Licht",
-    "from": "059518684c"
+    "text": "gleiche Helligkeit",
+    "from": "182fa9cd64"
   },
   "move.darker": {
-    "text": "dunkler",
-    "from": "520f62c5b9"
+    "text": "klingt dunkler",
+    "from": "277e285f2a"
   },
   "move.muchDarker": {
-    "text": "viel dunkler",
-    "from": "84e98b9fec"
-  },
-  "hard.0": {
-    "text": "Nahtlos",
-    "from": "662a2c3a94"
-  },
-  "hard.1": {
-    "text": "Weich",
-    "from": "968c009e49"
-  },
-  "hard.2": {
-    "text": "Mittel",
-    "from": "d404968ea9"
-  },
-  "hard.3": {
-    "text": "Hart",
-    "from": "20a89915f1"
-  },
-  "hard.4": {
-    "text": "Sehr hart",
-    "from": "5017214025"
-  },
-  "hard.5": {
-    "text": "Schnitt",
-    "from": "38d13bda5c"
+    "text": "klingt viel dunkler",
+    "from": "a4ff521f3a"
   },
   "tip.relMinor": {
     "text": "Mollparallele - gleiche Vorzeichen",
@@ -3658,5 +3614,17 @@
   "lib.le-sol-fi-sol.why": {
     "text": "Der Bass steigt von der kleinen Sexte zur Quinte ab, rutscht zur erhöhten Quarte und steigt zurück, so wirken die ersten drei Akkorde wie eine Ansteuerung mit übermäßigem Sextakkord, die die Dominante in Schatten hüllt.",
     "from": "107ca17024"
+  },
+  "move.sameNotes": {
+    "text": "gleiche Töne",
+    "from": "cd2bc7f504"
+  },
+  "move.newNotes.one": {
+    "text": "{n} neuer Ton",
+    "from": "a5e20e168c"
+  },
+  "move.newNotes.other": {
+    "text": "{n} neue Töne",
+    "from": "a5e20e168c"
   }
 }

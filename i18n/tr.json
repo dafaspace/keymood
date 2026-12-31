@@ -943,10 +943,6 @@
     "text": "{name}, olduğu gibi kalır",
     "from": "ac083877b9"
   },
-  "dice.roll": {
-    "text": "Zar at",
-    "from": "03d4b05666"
-  },
   "dice.stop": {
     "text": "Durdur",
     "from": "9e253470c8"
@@ -990,18 +986,6 @@
   "metro.invalid": {
     "text": "7/8, 2+2+3/8 ya da 6/8 3/4 biçiminde yazın - toplamda en fazla 64 vuruş.",
     "from": "b40837104e"
-  },
-  "metro.start": {
-    "text": "Başlat",
-    "from": "952f375412"
-  },
-  "metro.stop": {
-    "text": "Durdur",
-    "from": "9e253470c8"
-  },
-  "metro.tapTempo": {
-    "text": "Tap tempo",
-    "from": "bee03e8bbf"
   },
   "metro.counts.1": {
     "text": "Tempo birlikleri sayar.",
@@ -1751,10 +1735,6 @@
     "text": "Sonraki ton",
     "from": "3d880772f1"
   },
-  "assist.legend": {
-    "text": "daha parlak/karanlık = renk değişimi &nbsp;·&nbsp; Kesintisiz{arrow}Kesme = sıçramanın büyüklüğü",
-    "from": "6298d93295"
-  },
   "assist.moreBolder": {
     "text": "Daha fazla - daha cesur tonlar",
     "from": "0f079ec47a"
@@ -1764,48 +1744,24 @@
     "from": "526cb7425a"
   },
   "move.muchBrighter": {
-    "text": "çok daha parlak",
-    "from": "da921c44a2"
+    "text": "çok daha parlak tınlar",
+    "from": "dc8014bc73"
   },
   "move.brighter": {
-    "text": "daha parlak",
-    "from": "f545eda98f"
+    "text": "daha parlak tınlar",
+    "from": "81ddfe88e6"
   },
   "move.same": {
-    "text": "aynı ışık",
-    "from": "059518684c"
+    "text": "aynı parlaklık",
+    "from": "182fa9cd64"
   },
   "move.darker": {
-    "text": "daha karanlık",
-    "from": "520f62c5b9"
+    "text": "daha karanlık tınlar",
+    "from": "277e285f2a"
   },
   "move.muchDarker": {
-    "text": "çok daha karanlık",
-    "from": "84e98b9fec"
-  },
-  "hard.0": {
-    "text": "Kesintisiz",
-    "from": "662a2c3a94"
-  },
-  "hard.1": {
-    "text": "Yumuşak",
-    "from": "968c009e49"
-  },
-  "hard.2": {
-    "text": "Orta",
-    "from": "d404968ea9"
-  },
-  "hard.3": {
-    "text": "Sert",
-    "from": "20a89915f1"
-  },
-  "hard.4": {
-    "text": "Çok sert",
-    "from": "5017214025"
-  },
-  "hard.5": {
-    "text": "Kesme",
-    "from": "38d13bda5c"
+    "text": "çok daha karanlık tınlar",
+    "from": "a4ff521f3a"
   },
   "tip.relMinor": {
     "text": "ilgili minör - aynı değiştiriciler",
@@ -3658,5 +3614,17 @@
   "lib.le-sol-fi-sol.why": {
     "text": "Bas alçaltılmış altıncı dereceden beşinciye iner, yükseltilmiş dördüncüye kayar ve geri tırmanır; böylece ilk üç akor dominantı gölgeye saran bir artık altılı yaklaşımı gibi davranır.",
     "from": "107ca17024"
+  },
+  "move.sameNotes": {
+    "text": "aynı sesler",
+    "from": "cd2bc7f504"
+  },
+  "move.newNotes.one": {
+    "text": "{n} yeni ses",
+    "from": "a5e20e168c"
+  },
+  "move.newNotes.other": {
+    "text": "{n} yeni ses",
+    "from": "a5e20e168c"
   }
 }

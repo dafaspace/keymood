@@ -951,10 +951,6 @@
     "text": "{name}, resta così",
     "from": "ac083877b9"
   },
-  "dice.roll": {
-    "text": "Lancia",
-    "from": "03d4b05666"
-  },
   "dice.stop": {
     "text": "Ferma",
     "from": "9e253470c8"
@@ -998,18 +994,6 @@
   "metro.invalid": {
     "text": "Scrivilo come 7/8, 2+2+3/8 o 6/8 3/4, fino a 64 pulsazioni in tutto.",
     "from": "b40837104e"
-  },
-  "metro.start": {
-    "text": "Avvia",
-    "from": "952f375412"
-  },
-  "metro.stop": {
-    "text": "Ferma",
-    "from": "9e253470c8"
-  },
-  "metro.tapTempo": {
-    "text": "Batti il tempo",
-    "from": "bee03e8bbf"
   },
   "metro.counts.1": {
     "text": "I BPM si riferiscono alla semibreve.",
@@ -1767,10 +1751,6 @@
     "text": "Prossima tonalità",
     "from": "3d880772f1"
   },
-  "assist.legend": {
-    "text": "più chiaro/più scuro = cambio di colore &nbsp;·&nbsp; Invisibile{arrow}Stacco = ampiezza del salto",
-    "from": "6298d93295"
-  },
   "assist.moreBolder": {
     "text": "Altre - tonalità più audaci",
     "from": "0f079ec47a"
@@ -1780,48 +1760,24 @@
     "from": "526cb7425a"
   },
   "move.muchBrighter": {
-    "text": "molto più chiaro",
-    "from": "da921c44a2"
+    "text": "suona molto più chiaro",
+    "from": "dc8014bc73"
   },
   "move.brighter": {
-    "text": "più chiaro",
-    "from": "f545eda98f"
+    "text": "suona più chiaro",
+    "from": "81ddfe88e6"
   },
   "move.same": {
-    "text": "stessa luce",
-    "from": "059518684c"
+    "text": "stessa luminosità",
+    "from": "182fa9cd64"
   },
   "move.darker": {
-    "text": "più scuro",
-    "from": "520f62c5b9"
+    "text": "suona più scuro",
+    "from": "277e285f2a"
   },
   "move.muchDarker": {
-    "text": "molto più scuro",
-    "from": "84e98b9fec"
-  },
-  "hard.0": {
-    "text": "Invisibile",
-    "from": "662a2c3a94"
-  },
-  "hard.1": {
-    "text": "Morbido",
-    "from": "968c009e49"
-  },
-  "hard.2": {
-    "text": "Medio",
-    "from": "d404968ea9"
-  },
-  "hard.3": {
-    "text": "Duro",
-    "from": "20a89915f1"
-  },
-  "hard.4": {
-    "text": "Molto duro",
-    "from": "5017214025"
-  },
-  "hard.5": {
-    "text": "Stacco",
-    "from": "38d13bda5c"
+    "text": "suona molto più scuro",
+    "from": "a4ff521f3a"
   },
   "tip.relMinor": {
     "text": "relativa minore - stessa armatura",
@@ -3678,5 +3634,21 @@
   "lib.le-sol-fi-sol.why": {
     "text": "Il basso scende dal sesto grado abbassato al quinto, scivola al quarto grado alzato e risale, così i primi tre accordi fanno da approccio di sesta eccedente che avvolge la dominante nell’ombra.",
     "from": "107ca17024"
+  },
+  "move.sameNotes": {
+    "text": "stesse note",
+    "from": "cd2bc7f504"
+  },
+  "move.newNotes.one": {
+    "text": "{n} nota nuova",
+    "from": "a5e20e168c"
+  },
+  "move.newNotes.many": {
+    "text": "{n} di note nuove",
+    "from": "a5e20e168c"
+  },
+  "move.newNotes.other": {
+    "text": "{n} note nuove",
+    "from": "a5e20e168c"
   }
 }

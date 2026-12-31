@@ -975,10 +975,6 @@
     "text": "{name}، يبقى كما هو",
     "from": "ac083877b9"
   },
-  "dice.roll": {
-    "text": "رمي",
-    "from": "03d4b05666"
-  },
   "dice.stop": {
     "text": "إيقاف",
     "from": "9e253470c8"
@@ -1022,18 +1018,6 @@
   "metro.invalid": {
     "text": "الصيغة المقبولة: 7/8 أو 2+2+3/8 أو 6/8 3/4 - حتى 64 نبضة في المجموع.",
     "from": "b40837104e"
-  },
-  "metro.start": {
-    "text": "بدء",
-    "from": "952f375412"
-  },
-  "metro.stop": {
-    "text": "إيقاف",
-    "from": "9e253470c8"
-  },
-  "metro.tapTempo": {
-    "text": "السرعة بالنقر",
-    "from": "bee03e8bbf"
   },
   "metro.counts.1": {
     "text": "السرعة تعدّ النوتات الكاملة.",
@@ -1815,10 +1799,6 @@
     "text": "السلّم التالي",
     "from": "3d880772f1"
   },
-  "assist.legend": {
-    "text": "أكثر إشراقًا/قتامة = تحوّل اللون &nbsp;·&nbsp; سلس{arrow}قطع = حجم القفزة",
-    "from": "6298d93295"
-  },
   "assist.moreBolder": {
     "text": "المزيد - سلالم أجرأ",
     "from": "0f079ec47a"
@@ -1828,48 +1808,24 @@
     "from": "526cb7425a"
   },
   "move.muchBrighter": {
-    "text": "أكثر إشراقًا بكثير",
-    "from": "da921c44a2"
+    "text": "صوت أكثر إشراقًا بكثير",
+    "from": "dc8014bc73"
   },
   "move.brighter": {
-    "text": "أكثر إشراقًا",
-    "from": "f545eda98f"
+    "text": "صوت أكثر إشراقًا",
+    "from": "81ddfe88e6"
   },
   "move.same": {
-    "text": "الإضاءة نفسها",
-    "from": "059518684c"
+    "text": "الإشراق نفسه",
+    "from": "182fa9cd64"
   },
   "move.darker": {
-    "text": "أكثر قتامة",
-    "from": "520f62c5b9"
+    "text": "صوت أكثر قتامة",
+    "from": "277e285f2a"
   },
   "move.muchDarker": {
-    "text": "أكثر قتامة بكثير",
-    "from": "84e98b9fec"
-  },
-  "hard.0": {
-    "text": "سلس",
-    "from": "662a2c3a94"
-  },
-  "hard.1": {
-    "text": "ناعم",
-    "from": "968c009e49"
-  },
-  "hard.2": {
-    "text": "متوسط",
-    "from": "d404968ea9"
-  },
-  "hard.3": {
-    "text": "حاد",
-    "from": "20a89915f1"
-  },
-  "hard.4": {
-    "text": "حاد جدًا",
-    "from": "5017214025"
-  },
-  "hard.5": {
-    "text": "قطع",
-    "from": "38d13bda5c"
+    "text": "صوت أكثر قتامة بكثير",
+    "from": "a4ff521f3a"
   },
   "tip.relMinor": {
     "text": "الصغير النسبي - دليل المقام نفسه",
@@ -3738,5 +3694,33 @@
   "lib.le-sol-fi-sol.why": {
     "text": "ينزل الباص من السادسة المخفوضة إلى الخامسة، وينزلق إلى الرابعة المرفوعة ثم يصعد عائدًا، فتعمل التآلفات الثلاثة الأولى كاقتراب بالسادسة الزائدة يلفّ الدومينانت بالظل.",
     "from": "107ca17024"
+  },
+  "move.sameNotes": {
+    "text": "النوتات نفسها",
+    "from": "cd2bc7f504"
+  },
+  "move.newNotes.zero": {
+    "text": "{n} نوتة جديدة",
+    "from": "a5e20e168c"
+  },
+  "move.newNotes.one": {
+    "text": "{n} نوتة جديدة",
+    "from": "a5e20e168c"
+  },
+  "move.newNotes.two": {
+    "text": "{n} نوتتان جديدتان",
+    "from": "a5e20e168c"
+  },
+  "move.newNotes.few": {
+    "text": "{n} نوتات جديدة",
+    "from": "a5e20e168c"
+  },
+  "move.newNotes.many": {
+    "text": "{n} نوتة جديدة",
+    "from": "a5e20e168c"
+  },
+  "move.newNotes.other": {
+    "text": "{n} نوتة جديدة",
+    "from": "a5e20e168c"
   }
 }

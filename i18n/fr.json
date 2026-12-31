@@ -951,10 +951,6 @@
     "text": "{name}, ne change pas",
     "from": "ac083877b9"
   },
-  "dice.roll": {
-    "text": "Lancer",
-    "from": "03d4b05666"
-  },
   "dice.stop": {
     "text": "Arrêter",
     "from": "9e253470c8"
@@ -998,18 +994,6 @@
   "metro.invalid": {
     "text": "Écrivez-la sous la forme 7/8, 2+2+3/8 ou 6/8 3/4, avec 64 pulsations au plus.",
     "from": "b40837104e"
-  },
-  "metro.start": {
-    "text": "Démarrer",
-    "from": "952f375412"
-  },
-  "metro.stop": {
-    "text": "Arrêter",
-    "from": "9e253470c8"
-  },
-  "metro.tapTempo": {
-    "text": "Taper le tempo",
-    "from": "bee03e8bbf"
   },
   "metro.counts.1": {
     "text": "Le tempo est donné à la ronde.",
@@ -1767,10 +1751,6 @@
     "text": "Tonalité suivante",
     "from": "3d880772f1"
   },
-  "assist.legend": {
-    "text": "plus clair/plus sombre = changement de couleur &nbsp;·&nbsp; Invisible{arrow}Cut = ampleur du saut",
-    "from": "6298d93295"
-  },
   "assist.moreBolder": {
     "text": "Plus - des tonalités plus osées",
     "from": "0f079ec47a"
@@ -1780,48 +1760,24 @@
     "from": "526cb7425a"
   },
   "move.muchBrighter": {
-    "text": "bien plus clair",
-    "from": "da921c44a2"
+    "text": "sonne bien plus clair",
+    "from": "dc8014bc73"
   },
   "move.brighter": {
-    "text": "plus clair",
-    "from": "f545eda98f"
+    "text": "sonne plus clair",
+    "from": "81ddfe88e6"
   },
   "move.same": {
-    "text": "même lumière",
-    "from": "059518684c"
+    "text": "même luminosité",
+    "from": "182fa9cd64"
   },
   "move.darker": {
-    "text": "plus sombre",
-    "from": "520f62c5b9"
+    "text": "sonne plus sombre",
+    "from": "277e285f2a"
   },
   "move.muchDarker": {
-    "text": "bien plus sombre",
-    "from": "84e98b9fec"
-  },
-  "hard.0": {
-    "text": "Invisible",
-    "from": "662a2c3a94"
-  },
-  "hard.1": {
-    "text": "Doux",
-    "from": "968c009e49"
-  },
-  "hard.2": {
-    "text": "Moyen",
-    "from": "d404968ea9"
-  },
-  "hard.3": {
-    "text": "Dur",
-    "from": "20a89915f1"
-  },
-  "hard.4": {
-    "text": "Très dur",
-    "from": "5017214025"
-  },
-  "hard.5": {
-    "text": "Cut",
-    "from": "38d13bda5c"
+    "text": "sonne bien plus sombre",
+    "from": "a4ff521f3a"
   },
   "tip.relMinor": {
     "text": "relatif mineur - même armure",
@@ -3678,5 +3634,21 @@
   "lib.le-sol-fi-sol.why": {
     "text": "La basse descend du 6e degré abaissé au 5e, glisse au 4e degré haussé puis remonte : les trois premiers accords agissent comme une approche de sixte augmentée qui enveloppe la dominante d’ombre.",
     "from": "107ca17024"
+  },
+  "move.sameNotes": {
+    "text": "mêmes notes",
+    "from": "cd2bc7f504"
+  },
+  "move.newNotes.one": {
+    "text": "{n} nouvelle note",
+    "from": "a5e20e168c"
+  },
+  "move.newNotes.many": {
+    "text": "{n} de nouvelles notes",
+    "from": "a5e20e168c"
+  },
+  "move.newNotes.other": {
+    "text": "{n} nouvelles notes",
+    "from": "a5e20e168c"
   }
 }
